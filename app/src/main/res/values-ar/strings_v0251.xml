@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">أُغلق Outlaw أثناء فتحه</string>
+    <string name="v0251_boot_body">مشاريعك وإعداداتك سليمة. الوضع الآمن يفتح Outlaw دون مساعديه في الخلفية ودون رسم المعادلات، لهذه المرة فقط.</string>
+    <string name="v0251_boot_safe">افتح في الوضع الآمن</string>
+    <string name="v0251_boot_retry">أعد المحاولة عاديًا</string>
+    <string name="v0251_boot_share">أرسل التقرير</string>
+</resources>

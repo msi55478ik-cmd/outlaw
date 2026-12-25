@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">Efectos de cristal</string>
+    <string name="ds_glass_effects_on">Activos</string>
+    <string name="ds_glass_effects_reduced">Reducidos</string>
+    <string name="ds_glass_reason_power_save">Ahorro de batería</string>
+    <string name="ds_glass_reason_thermal">El teléfono está caliente</string>
+    <string name="ds_glass_reason_contrast">Texto de alto contraste</string>
+    <string name="ds_glass_reason_teinte">Cristal tintado elegido</string>
+    <string name="ds_glass_reason_old_android">Android demasiado antiguo para el desenfoque</string>
+    <string name="ds_glass_reason_jank">Tirones medidos</string>
+    <string name="ds_glass_reason_setting">Tu ajuste</string>
+    <string name="ds_glass_reason_battery">Batería por debajo del 50 %</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">Completo no está disponible en este teléfono</string>
+</resources>

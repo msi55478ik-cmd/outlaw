@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">Engine and model</string>
+    <string name="picker_state_in_use">In use</string>
+    <string name="picker_state_connected">Connected</string>
+    <string name="picker_state_to_connect">Not connected</string>
+    <string name="picker_state_blocked">Account refused</string>
+    <string name="picker_state_key_refused">Key refused</string>
+    <string name="picker_state_not_installed">Not installed</string>
+    <string name="picker_state_own_tab">Opens in its own tab</string>
+    <string name="picker_connect">Sign in</string>
+    <string name="picker_install">Install</string>
+    <string name="picker_manage">Manage</string>
+    <string name="picker_provider_empty">No models</string>
+    <string name="picker_outlaw_add_key">Add a key</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">Works</string>
+    <string name="picker_key_no_quota">Out of quota</string>
+    <string name="picker_key_unreachable">Not reachable</string>
+    <string name="picker_key_unchecked">Not checked yet</string>
+    <string name="picker_managed">Managed by %1$s</string>
+    <string name="picker_provider_discovered">List read from the provider.</string>
+    <string name="picker_provider_loading">Reading the provider\'s models…</string>
+    <string name="picker_engine_row">Engine</string>
+    <string name="picker_engine_change">Change engine</string>
+    <string name="picker_model_change">Change model</string>
+    <string name="picker_outlaw_manage_keys">Manage keys</string>
+</resources>

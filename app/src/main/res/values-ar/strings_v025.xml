@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.5 steps card (CopilotKit human in the loop): heading above the plan steps. -->
+    <string name="v025_steps_title">اختر الخطوات التي تريد تنفيذها</string>
+    <!-- 0.2.5 steps card: one step, « number. step ». -->
+    <string name="v025_step_line">%1$d. %2$s</string>
+    <!-- 0.2.5 steps card: primary button, ticked/total steps. -->
+    <string name="v025_steps_run">تنفيذ %1$d/%2$d خطوات</string>
+    <!-- 0.2.5 drawer (Guest 11:16): the group rooms section. -->
+    <string name="v025_drawer_rooms">الغرف</string>
+    <!-- 0.2.5 drawer: the agents' private conversations section. -->
+    <string name="v025_drawer_privates">الرسائل الخاصة</string>
+    <!-- 0.2.5 drawer: the one list of chats (no date sections). -->
+    <string name="v025_drawer_chats">المحادثات</string>
+    <!-- 0.2.5 drawer: the new-chat glyph beside the search (TalkBack). -->
+    <string name="v025_drawer_new_chat">محادثة جديدة</string>
+    <!-- 0.2.5 drawer: long press menu, rename a chat. -->
+    <string name="v025_drawer_rename">إعادة التسمية</string>
+    <!-- 0.2.5 drawer: a room's member count (TalkBack). -->
+    <plurals name="v025_drawer_members">
+        <item quantity="zero">%d عضو</item>
+        <item quantity="one">عضو واحد</item>
+        <item quantity="two">عضوان</item>
+        <item quantity="few">%d أعضاء</item>
+        <item quantity="many">%d عضوًا</item>
+        <item quantity="other">%d أعضاء</item>
+    </plurals>
+    <string name="v025_key_title">مفتاح API لـ %1$s</string>
+    <string name="v025_key_placeholder">الصق مفتاحك هنا</string>
+    <string name="v025_key_save">حفظ</string>
+    <string name="v025_key_checking">جارٍ التحقق…</string>
+    <string name="v025_key_footer">محمي بواسطة Outlaw · لا يُعرض على الوكيل أبدًا</string>
+    <string name="v025_key_saved">تم حفظ مفتاح %1$s %2$s</string>
+    <string name="v025_key_replace">استبدال</string>
+    <string name="v025_key_rejected">هذا المفتاح لا يعمل مع %1$s (مرفوض). تحقق منه أو الصق مفتاحًا آخر.</string>
+    <string name="v025_key_unreachable">تعذّر التحقق الآن. هل تريد الحفظ على أي حال؟</string>
+    <string name="v025_key_save_anyway">الحفظ على أي حال</string>
+    <string name="v025_key_retry">إعادة المحاولة</string>
+    <string name="v025_key_vault_failed">لم يُحفظ المفتاح. أعد المحاولة.</string>
+    <string name="v025_key_declined">لا مفتاح لـ %1$s</string>
+    <string name="v025_key_expired">انتهت صلاحية الطلب</string>
+    <string name="v025_key_close">ليس الآن</string>
+    <string name="v025_key_show">إظهار ما كتبته</string>
+    <string name="v025_key_hide">إخفاء ما كتبته</string>
+    <string name="v025_key_paste">لصق</string>
+    <string name="v025_key_replace_auth">استبدال مفتاح %1$s</string>
+    <string name="v025_key_tool_saved">تم حفظ مفتاح %1$s %2$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_tab_activity">النشاط</string>
+    <string name="v025_page_tab_approvals">الموافقات</string>
+    <string name="v025_page_tab_computer">الحاسوب</string>
+    <string name="v025_page_tab_scheduled">المهام المجدولة</string>
+    <string name="v025_page_tab_identity">الهوية</string>
+    <string name="v025_page_today">اليوم</string>
+    <string name="v025_page_earlier">سابقًا</string>
+    <string name="v025_page_activity_empty">لا شيء اليوم بعد</string>
+    <string name="v025_page_running">قيد العمل</string>
+    <string name="v025_page_approvals_title">سجل الموافقات</string>
+    <string name="v025_page_approvals_empty">لا موافقات بعد</string>
+    <string name="v025_page_outcome_allowed">تمت الموافقة</string>
+    <string name="v025_page_outcome_always">مسموح دائمًا</string>
+    <string name="v025_page_outcome_refused">مرفوض</string>
+    <string name="v025_page_outcome_expired">منتهي</string>
+    <string name="v025_page_outcome_line">%1$s — %2$s</string>
+    <string name="v025_page_open_browser">فتح المتصفح</string>
+    <string name="v025_page_computer_idle">متصفح %1$s في وضع الراحة</string>
+    <string name="v025_page_group_daily">يومي</string>
+    <string name="v025_page_group_interval">فاصل زمني</string>
+    <string name="v025_page_group_weekly">أسبوعي</string>
+    <string name="v025_page_group_once">مرة واحدة</string>
+    <string name="v025_page_every_hour">كل ساعة</string>
+    <string name="v025_page_every_day">كل يوم</string>
+    <string name="v025_page_weekdays">من الاثنين إلى الجمعة</string>
+    <string name="v025_page_scheduled_empty">لا مهام مجدولة</string>
+    <string name="v025_page_new_task">مهمة مجدولة جديدة</string>
+    <string name="v025_page_modify">تعديل</string>
+    <string name="v025_page_soul">الروح</string>
+    <string name="v025_page_memory">الذاكرة</string>
+    <string name="v025_page_handle_with_care">تعامل بعناية</string>
+    <string name="v025_page_online">متصل</string>
+    <string name="v025_page_working">يعمل</string>
+    <string name="v025_page_close">إغلاق</string>
+    <string name="v025_page_share">مشاركة</string>
+    <string name="v025_page_edit_avatar">تغيير صورة %1$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_lineage">السلالة</string>
+    <string name="v025_page_subagents">الوكلاء الفرعيون</string>
+    <string name="v025_page_state_working">يعمل</string>
+    <string name="v025_page_state_done">منتهٍ</string>
+    <string name="v025_page_state_idle">خامل</string>
+    <string name="v025_routine_pause">إيقاف مؤقت</string>
+    <string name="v025_routine_resume">استئناف</string>
+    <string name="v025_routine_test">اختبار</string>
+    <string name="v025_routine_delete">حذف</string>
+    <string name="v025_routine_at">%1$s في %2$s</string>
+    <string name="v025_routine_paused">متوقف مؤقتًا</string>
+    <!-- 0.2.5 item 5 A: Buzz threads and « Prendre à part ». -->
+    <string name="v025_thread_reply">الرد في سلسلة</string>
+    <string name="v025_thread_title">السلسلة</string>
+    <string name="v025_thread_take_aside">انفراد</string>
+    <string name="v025_thread_aside_hint">مع من؟ (حتى %1$d)</string>
+    <string name="v025_thread_aside_private">محادثة خاصة</string>
+    <string name="v025_thread_aside_group">مجموعة صغيرة</string>
+    <string name="v025_thread_you">أنت</string>
+    <string name="v025_thread_hint">الرد في السلسلة…</string>
+    <string name="v025_thread_send">إرسال</string>
+    <string name="v025_thread_aside_seed">متابعة السلسلة « %1$s » من غرفة %2$s.</string>
+    <plurals name="v025_thread_replies">
+        <item quantity="one">%d رد</item>
+        <item quantity="zero">%d ردود</item>
+        <item quantity="two">%d ردان</item>
+        <item quantity="few">%d ردود</item>
+        <item quantity="many">%d ردًا</item>
+        <item quantity="other">%d ردود</item>
+    </plurals>
+    <!-- 0.2.5 item 5 B: go-ahead by reaction and room automations. -->
+    <string name="v025_gate_title">مطلوب الإذن</string>
+    <string name="v025_gate_hint">لن يحدث شيء قبل ردك.</string>
+    <string name="v025_gate_yes">موافقة</string>
+    <string name="v025_gate_no">رفض</string>
+    <string name="v025_gate_always">دائمًا لهذا النوع من الإجراءات هنا</string>
+    <string name="v025_gate_never_always">الدفع أو الإرسال يطلب موافقتك دائمًا.</string>
+    <string name="v025_gate_approved">تمت الموافقة</string>
+    <string name="v025_gate_always_done">موافقة دائمة</string>
+    <string name="v025_gate_refused">مرفوض</string>
+    <string name="v025_react_with">التفاعل بـ %1$s</string>
+    <string name="v025_wf_title">الأتمتة</string>
+    <string name="v025_wf_new">أتمتة جديدة</string>
+    <string name="v025_wf_edit">أتمتة</string>
+    <string name="v025_wf_when_message_line">رسالة تحتوي « %1$s » ‏←‏ %2$s</string>
+    <string name="v025_wf_when_reaction_line">تفاعل %1$s ‏←‏ %2$s</string>
+    <string name="v025_wf_when_time_line">كل يوم الساعة %1$s ‏←‏ %2$s</string>
+    <string name="v025_wf_when_hook_line">ويب هوك ‏←‏ %1$s</string>
+    <string name="v025_wf_name">الاسم</string>
+    <string name="v025_wf_name_hint">مراجعة المساء</string>
+    <string name="v025_wf_when">متى</string>
+    <string name="v025_wf_when_message">رسالة تحتوي</string>
+    <string name="v025_wf_when_reaction">تفاعل</string>
+    <string name="v025_wf_when_time">كل يوم</string>
+    <string name="v025_wf_when_hook">ويب هوك</string>
+    <string name="v025_wf_words">الكلمات</string>
+    <string name="v025_wf_words_hint">تم النشر</string>
+    <string name="v025_wf_time">الوقت</string>
+    <string name="v025_wf_hook_how">يبدأ تطبيق آخر (Tasker أو Automate…) هذه الأتمتة بإرسال هذا الرمز إلى Outlaw.</string>
+    <string name="v025_wf_hook_copy">نسخ الرمز</string>
+    <string name="v025_wf_who">من</string>
+    <string name="v025_wf_what">ماذا</string>
+    <string name="v025_wf_what_hint">راجع آخر تعديل وقل ما الخطأ</string>
+    <string name="v025_wf_ask">اطلب موافقتي أولًا</string>
+    <string name="v025_wf_save">حفظ</string>
+    <string name="v025_wf_test">تجربة</string>
+    <string name="v025_wf_delete">حذف الأتمتة</string>
+    <string name="v025_wf_err_name">أعطها اسمًا.</string>
+    <string name="v025_wf_err_member">اختر من يتولاها.</string>
+    <string name="v025_wf_err_instruction">قل ما يجب فعله.</string>
+    <string name="v025_wf_err_match">قل ما الذي يبدؤها.</string>
+    <string name="v025_wf_err_time">اكتب الوقت هكذا 08:30.</string>
+    <string name="v025_wf_err_emoji">اختر تفاعلًا.</string>
+    <string name="v025_wf_err_no_room">اكتب رسالة في الغرفة أولًا.</string>
+    <string name="v025_wf_run">« %1$s »: %2$s</string>
+    <!-- 0.2.5 item 5 C: the room canvas. -->
+    <string name="v025_canvas_title">اللوحة</string>
+    <string name="v025_canvas_updated">حدّث اللوحة</string>
+    <string name="v025_canvas_by">عدّله %1$s — %2$s</string>
+    <string name="v025_canvas_empty">فارغة حاليًا. يمكنك أنت أو أحد الأعضاء كتابة الخطة أو قائمة أو القرارات هنا.</string>
+    <string name="v025_canvas_edit">تعديل</string>
+    <string name="v025_canvas_save">حفظ</string>
+    <string name="v025_canvas_versions">الإصدارات</string>
+    <string name="v025_canvas_restore">استعادة</string>
+    <string name="v025_canvas_you">أنت</string>
+    <string name="v025_canvas_hint">الخطة، قائمة، القرارات…</string>
+    <string name="v025_canvas_open">لوحة الغرفة</string>
+    <!-- 0.2.5 item 5 D: private message to one member of a room. -->
+    <string name="v025_dm_menu">رسالة خاصة</string>
+    <string name="v025_dm_opened">محادثة خاصة مع %1$s. لا تراها غرفة %2$s.</string>
+    <string name="v025_dm_task">رسالة خاصة من %1$s</string>
+    <!-- 0.2.5 item 6: the threebot ask card. -->
+    <string name="v025_ask_send">إرسال</string>
+    <string name="v025_ask_later">ليس بعد</string>
+    <string name="v025_ask_other">شيء آخر</string>
+    <string name="v025_ask_yes_message">نعم، تابع: %1$s</string>
+    <string name="v025_ask_later_message">ليس بعد، انتظر إشارتي.</string>
+    <string name="v025_ask_done_sent">اخترتَ: %1$s</string>
+    <string name="v025_ask_done_later">ليس بعد</string>
+    <string name="v025_ask_done_other">أجبت بكلماتي</string>
+    <!-- 0.2.5 item 6: dangerous approvals behind the phone lock. -->
+    <string name="v025_danger_unlock_title">السماح بإجراء خطِر</string>
+    <string name="v025_danger_changed">تغيّر الطلب: لم يُشغَّل شيء.</string>
+    <string name="v025_danger_nolock_title">لا يوجد قفل للشاشة</string>
+    <string name="v025_danger_nolock_body">هذا الإجراء خطِر. راجعه كلمةً كلمة:</string>
+    <string name="v025_danger_allow">سماح</string>
+    <!-- 0.2.5 item 6: model and tokens per answer. -->
+    <string name="v025_usage_setting">النموذج والرموز أسفل الردود</string>
+    <string name="v025_usage_tokens">%1$s ‏←‏ %2$s رمز</string>
+    <string name="v025_usage_decimal_comma">0</string>
+    <!-- 0.2.5 item 6: conversation only. -->
+    <string name="v025_conversation_only">المحادثة فقط (إخفاء الخطوات المنتهية)</string>
+    <!-- 0.2.5 item 6: accent palettes. -->
+    <string name="v025_accent_title">لون التمييز</string>
+    <string name="v025_accent_nasa">أزرق ناسا</string>
+    <string name="v025_accent_indigo">نيلي</string>
+    <string name="v025_accent_violet">بنفسجي</string>
+    <!-- 0.2.5 item 7: A2UI. -->
+    <string name="v025_a2ui_unknown">%1$d عنصر غير معروض (خارج كتالوج Outlaw)</string>
+    <!-- 0.2.5 item 6 (root steer Nov 7): no screen lock, a typed word. -->
+    <string name="v025_danger_confirm_word">تأكيد</string>
+    <string name="v025_danger_type_word">للتأكيد، اكتب %1$s</string>
+    <string name="v025_danger_touch_sensor">المس مستشعر البصمة</string>
+    <!-- 0.2.5 item 7: MausBot in the background, its inbox in Outlaw. -->
+    <string name="v025_mausbot_background">إبقاء MausBot يعمل في الخلفية</string>
+    <string name="v025_mausbot_background_hint">تصل طلباته إلى إشعاراتك حتى والتطبيق مغلق.</string>
+    <string name="v025_mausbot_inbox_channel">طلبات MausBot</string>
+    <string name="v025_mausbot_inbox_ask">%1$s ينتظر ردّك</string>
+    <string name="v025_mausbot_inbox_new">%1$s — MausBot</string>
+    <string name="v025_mausbot_inbox_title">للمعالجة (%1$d)</string>
+    <string name="v025_herdr_channel">Herdr</string>
+    <string name="v025_herdr_channel_changes">أخبار الوكلاء</string>
+    <string name="v025_herdr_running">يُبقي Herdr وكلاءك يعملون</string>
+    <string name="v025_herdr_working">يعمل</string>
+    <string name="v025_herdr_blocked">متوقف</string>
+    <string name="v025_herdr_question">سؤال</string>
+    <string name="v025_herdr_done">انتهى</string>
+    <string name="v025_herdr_idle">خامل</string>
+    <string name="v025_herdr_all">الكل %1$d</string>
+    <string name="v025_herdr_empty">لا يوجد وكيل هنا.</string>
+    <string name="v025_herdr_now_working">%1$s يعمل</string>
+    <string name="v025_herdr_now_blocked">%1$s متوقف</string>
+    <string name="v025_herdr_now_question">لدى %1$s سؤال لك</string>
+    <string name="v025_herdr_now_done">انتهى %1$s</string>
+    <string name="v025_herdr_now_idle">%1$s خامل</string>
+    <string name="v025_herdr_title">الوكلاء</string>
+    <string name="v025_herdr_sub">يواصل وكلاء البرمجة العمل حين يكون Outlaw مغلقًا، كلٌّ في طرفيته ونسخته من المشروع.</string>
+    <string name="v025_herdr_enable">تشغيل Herdr</string>
+    <string name="v025_herdr_size">نحو %1$d ميغابايت للتنزيل</string>
+    <string name="v025_herdr_install">تثبيت Herdr</string>
+    <string name="v025_herdr_remove">إزالة Herdr</string>
+    <string name="v025_team_goal">هدف الفريق</string>
+    <string name="v025_team_goal_set">حدّد هدفًا</string>
+    <string name="v025_team_goal_hint">ما يجب أن يحققه الفريق</string>
+    <string name="v025_team_tickets">التذاكر</string>
+    <string name="v025_team_st_todo">للتنفيذ</string>
+    <string name="v025_team_st_doing">قيد التنفيذ</string>
+    <string name="v025_team_st_blocked">متوقف</string>
+    <string name="v025_team_st_done">انتهى</string>
+    <string name="v025_team_new_ticket">تذكرة جديدة</string>
+    <string name="v025_team_ticket_hint">ما يجب فعله</string>
+    <string name="v025_team_assignee">إلى</string>
+    <string name="v025_team_nobody">لا أحد</string>
+    <string name="v025_team_comment_hint">اكتب تعليقًا</string>
+    <string name="v025_team_send">إرسال</string>
+    <string name="v025_team_watchdog">المراقب</string>
+    <string name="v025_team_wd_done">انتهى، بحسب آخر رد من %1$s.</string>
+    <string name="v025_team_wd_ping">توقف %1$s دون أن ينهي: تمت إعادة تحريكه.</string>
+    <string name="v025_team_wd_gave_up">توقف %1$s مرتين دون أن ينهي: القرار لك.</string>
+    <string name="v025_team_brief">تذكرة الفريق: «%1$s».%2$s نفّذها، ثم قل «انتهيت» عند الانتهاء، أو قل ما يعيقك.</string>
+    <string name="v025_team_goal_line">هدف الفريق: %1$s.</string>
+    <string name="v025_team_ping">التذكرة «%1$s» لم تنتهِ وقد توقفت. أكمل من حيث كنت، أو قل ما يعيقك.</string>
+    <string name="v025_team_notif_blocked">تذكرة متوقفة: %1$s</string>
+    <string name="v025_team_channel">الفريق</string>
+    <string name="v025_team_you">أنت</string>
+    <string name="v025_team_save">حفظ</string>
+    <string name="v025_scope_title">النطاق</string>
+    <string name="v025_scope_folder">المجلد: %1$s</string>
+    <string name="v025_scope_hosts">المواقع المسموح بها</string>
+    <string name="v025_scope_none">لا شيء: يُسأل عن كل موقع</string>
+    <string name="v025_scope_else">خارج هذا النطاق، يسألك Outlaw دائمًا، حتى في الوضع التلقائي.</string>
+    <string name="v025_scope_add">إضافة</string>
+    <string name="v025_scope_confined">البقاء ضمن هذا النطاق</string>
+    <string name="v025_scope_no_project">لا مشروع بعد: سيُطبَّق النطاق على أول مجلد له.</string>
+    <string name="v025_dict_offer_title">إملاء يبقى على هاتفك؟</string>
+    <string name="v025_dict_offer_body">يستطيع Outlaw الاستماع دون إنترنت: لا يغادر الهاتفَ شيءٌ مما تقوله. يلزم تنزيل نموذج %1$s مرة واحدة (%2$d ميغابايت).</string>
+    <string name="v025_dict_offer_yes">تنزيل</string>
+    <string name="v025_dict_offer_no">ليس الآن</string>
+    <string name="v025_agent_budget_park">بلغ الوكيل ميزانية اليوم · متابعة؟</string>
+    <string name="v025_agent_budget_title">الميزانية اليومية</string>
+    <string name="v025_agent_budget_today">اليوم</string>
+    <string name="v025_agent_budget_cap">الحد</string>
+    <string name="v025_agent_budget_none">بلا حد</string>
+    <string name="v025_agent_budget_edit">تعيين</string>
+    <string name="v025_mausbot_inbox_from">%1$s</string>
+    <string name="v025_dur_s">%1$d ث</string>
+    <string name="v025_dur_min">%1$d د</string>
+    <string name="v025_dur_h">%1$d س</string>
+    <string name="v025_herdr_chip">%1$s %2$d</string>
+    <string name="v025_scope_host_hint">example.com</string>
+</resources>

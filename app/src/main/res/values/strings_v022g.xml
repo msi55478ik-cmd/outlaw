@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 integration: the agent page (x-refs/a-agents/sesame-profile-01/02.jpg) — ⋯ menu and Sesame's empty cards. -->
+<resources>
+    <string name="v022g_more">More</string>
+    <string name="v022g_empty_activity_title">No tasks yet</string>
+    <string name="v022g_empty_activity">Ask your agent for something and its tasks show up here.</string>
+    <string name="v022g_empty_scheduled_title">Nothing scheduled</string>
+    <string name="v022g_empty_scheduled">Ask for a daily briefing or a weekly check and it shows up here.</string>
+</resources>

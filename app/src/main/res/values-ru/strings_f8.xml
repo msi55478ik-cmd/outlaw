@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f8_tier_title">Уровень</string>
+    <string name="f8_tier_eco">Эконом</string>
+    <string name="f8_tier_normal">Обычный</string>
+    <string name="f8_tier_max">Максимум</string>
+    <string name="f8_claude_signin">Войти</string>
+    <string name="f8_claude_signin_opening">Открытие…</string>
+    <string name="f8_claude_signin_waiting">Браузер открыт</string>
+    <string name="f8_claude_signin_checking">Проверка…</string>
+    <string name="f8_claude_signin_done">Подключено</string>
+    <string name="f8_claude_signin_code">Код</string>
+    <string name="f8_claude_signin_send">Подтвердить</string>
+    <string name="f8_claude_signin_no_claude">Нет Claude Code</string>
+    <string name="f8_claude_signin_refused">Код отклонён</string>
+    <string name="f8_claude_signin_timeout">Время истекло</string>
+    <string name="f8_claude_signin_not_saved">Токен не сохранён</string>
+    <string name="f8_claude_signin_failed">Вход не удался</string>
+</resources>

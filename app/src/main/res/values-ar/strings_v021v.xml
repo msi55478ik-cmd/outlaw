@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.1, lane V (résultats) : plein écran, lecteur PDF, export PDF, navigateur intégré, commenter une capture, graphiques. -->
+<resources>
+    <string name="v021v_full_screen">ملء الشاشة</string>
+    <string name="v021v_export_pdf">تصدير بصيغة PDF</string>
+    <string name="v021v_share">مشاركة</string>
+    <string name="v021v_close">إغلاق</string>
+    <string name="v021v_reply_title">الرد</string>
+    <string name="v021v_pdf_page">الصفحة %1$d من %2$d</string>
+    <string name="v021v_pdf_unreadable">لا يمكن فتح ملف PDF هذا هنا.</string>
+    <string name="v021v_open_with">فتح بتطبيق آخر</string>
+    <string name="v021v_web_back">السابق</string>
+    <string name="v021v_web_forward">التالي</string>
+    <string name="v021v_web_reload">إعادة التحميل</string>
+    <string name="v021v_web_open_out">فتح في المتصفح</string>
+    <string name="v021v_web_secure">اتصال آمن</string>
+    <string name="v021v_web_not_secure">اتصال غير آمن</string>
+    <string name="v021v_web_loading">جارٍ التحميل…</string>
+    <string name="v021v_web_cite">اقتباس</string>
+    <string name="v021v_web_cite_empty">حدّد مقطعًا أولًا</string>
+    <string name="v021v_comment">تعليق</string>
+    <string name="v021v_comment_hint">اسحب لتحديد منطقة</string>
+    <string name="v021v_comment_note_hint">ملاحظتك عن هذه المنطقة</string>
+    <string name="v021v_comment_add">إضافة إلى الرسالة</string>
+    <string name="v021v_comment_cancel">إلغاء</string>
+    <string name="v021v_zone_tl">أعلى اليسار</string>
+    <string name="v021v_zone_tc">أعلى الوسط</string>
+    <string name="v021v_zone_tr">أعلى اليمين</string>
+    <string name="v021v_zone_ml">الوسط من اليسار</string>
+    <string name="v021v_zone_c">الوسط</string>
+    <string name="v021v_zone_mr">الوسط من اليمين</string>
+    <string name="v021v_zone_bl">أسفل اليسار</string>
+    <string name="v021v_zone_bc">أسفل الوسط</string>
+    <string name="v021v_zone_br">أسفل اليمين</string>
+    <string name="v021v_quote_image">في لقطة الشاشة، منطقة %1$s: %2$s</string>
+    <string name="v021v_quote_image_named">في لقطة الشاشة %1$s، منطقة %2$s: %3$s</string>
+    <string name="v021v_quote_page">في الصفحة %1$s: «%2$s»</string>
+    <string name="v021v_chart_bar">رسم بياني بالأعمدة</string>
+    <string name="v021v_chart_line">رسم بياني خطي</string>
+    <string name="v021v_chart_pie">رسم بياني دائري</string>
+    <string name="v021v_chart_a11y">%1$s: %2$s. %3$s</string>
+    <string name="v021v_chart_open">فتح الرسم البياني بملء الشاشة</string>
+    <string name="v021v_export_failed">لم ينجح التصدير. حاول مرة أخرى.</string>
+    <string name="v021v_pdf_title">الرد</string>
+    <string name="v021v_web_page_a11y">صفحة ويب: %1$s</string>
+    <string name="v021v_quote_whole">في لقطة الشاشة: %1$s</string>
+    <string name="v021v_quote_whole_named">في لقطة الشاشة %1$s: %2$s</string>
+</resources>

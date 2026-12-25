@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">只保留部分改动</string>
+    <string name="uxh_allow_hunks">允许 %1$d/%2$d 处改动</string>
+    <string name="uxh_todo_title">任务 · %1$d/%2$d</string>
+    <string name="uxh_recap_title">回顾</string>
+    <string name="uxh_budget_reached">已达预算 · 继续？</string>
+    <string name="uxh_budget_continue">继续</string>
+    <string name="uxh_suggestions_label">建议回复</string>
+    <string name="uxh_tools_title">项目工具</string>
+    <string name="uxh_tools_cmd">导出、导入、技能、插件</string>
+    <string name="uxh_skillify">把这个做成技能</string>
+    <string name="uxh_skill_done">已创建技能：%1$s</string>
+    <string name="uxh_plugins">仓库插件</string>
+    <string name="uxh_plugin_allow">允许</string>
+    <string name="uxh_plugin_revoke">移除</string>
+    <string name="uxh_plugins_none">没有插件</string>
+    <string name="uxh_import_rules">导入其他代理的规则</string>
+    <string name="uxh_import_done">已导入 %1$d 项</string>
+    <string name="uxh_export">导出最近的会话</string>
+    <string name="uxh_import_session">导入会话</string>
+    <string name="uxh_export_done">会话已导出</string>
+    <string name="uxh_export_none">没有可导出的会话</string>
+    <string name="uxh_import_failed">会话文件无法读取</string>
+    <string name="uxh_close">关闭</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">从你停下的地方继续。</string>
+    <string name="uxh_budget_cap">上限</string>
+    <string name="uxh_budget_cap_set">上限已设</string>
+    <string name="uxh_budget_cap_title">项目预算上限</string>
+    <string name="uxh_budget_cap_tokens">令牌（千）</string>
+    <string name="uxh_budget_cap_cost">费用（$）</string>
+    <string name="uxh_budget_cap_mb">数据（MB）</string>
+    <string name="uxh_budget_cap_save">保存</string>
+    <string name="uxh_specs">规格书</string>
+    <string name="uxh_specs_none">没有规格</string>
+    <string name="uxh_spec_progress">« %1$s » · %2$s 个任务</string>
+    <string name="uxh_spec_run">任务 %1$d：%2$s</string>
+</resources>

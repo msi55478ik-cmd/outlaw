@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">मैं पूरा करने से पहले रुक गया।</string>
+    <string name="v027d_welcome_value">आपका एजेंट जो आपके लिए काम करता है, आपके फ़ोन में।</string>
+    <string name="v027d_value_1">आपके फ़ोन पर कोड लिखता और ठीक करता है</string>
+    <string name="v027d_value_2">आप कुछ और करें, आपके एजेंट काम करते रहें</string>
+    <string name="v027d_value_3">आपकी मंज़ूरी के बिना कुछ नहीं जाता</string>
+    <string name="v027d_close">बंद करें</string>
+    <string name="v027d_notif_on">चालू</string>
+    <string name="v027d_notif_off">बंद</string>
+    <string name="v027d_background_row">बैकग्राउंड</string>
+    <string name="v027d_what_i_started">जो मैंने शुरू किया</string>
+</resources>

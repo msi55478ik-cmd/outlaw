@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">Сеть телефона оборвала соединение. Повторите попытку или переключитесь между Wi-Fi и 4G.</string>
+    <string name="v21_verify_key_refused">Не вставляйте ключ в команду: он сохранится открытым текстом. Положите его в Сейф и читайте из переменной окружения.</string>
+    <string name="v21_stop_still_winding_down">Остановленная задача ещё завершается. Попробуйте ещё раз через мгновение.</string>
+</resources>

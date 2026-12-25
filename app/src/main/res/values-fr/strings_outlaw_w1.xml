@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">Terminer sans vérifier</string>
+    <string name="outlaw_run_restore_best">Revenir au meilleur point</string>
+    <string name="outlaw_run_best_none">Aucun meilleur point à restaurer pour cette mission.</string>
+    <string name="outlaw_run_best_restored">Meilleur point restauré (%1$d fichiers).</string>
+    <string name="outlaw_selfimprove_no_linux">Linux n’est pas installé : le banc ne peut pas tourner.</string>
+    <string name="outlaw_selfimprove_outcome_off">auto-amélioration coupée</string>
+    <string name="outlaw_selfimprove_outcome_refused">refusée (%1$s)</string>
+    <string name="outlaw_selfimprove_outcome_tampered">rejetée : %1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">pas meilleure (banc %1$s → %2$s)</string>
+    <string name="outlaw_selfimprove_outcome_declined">Non validée</string>
+    <string name="outlaw_selfimprove_outcome_kept">gardée</string>
+    <string name="outlaw_selfimprove_outcome_stale">À retester</string>
+    <string name="outlaw_keys_checking">Vérification…</string>
+    <string name="outlaw_run_steering_back">Ton message non lu est revenu dans la zone de saisie.</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">Outlaw a redémarré pendant ta tâche. Reprends exactement où tu t’étais arrêté. Si une autorisation était en attente, elle n’a PAS été donnée : redemande-la.</string>
+</resources>

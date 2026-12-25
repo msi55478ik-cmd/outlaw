@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">Effets de verre</string>
+    <string name="ds_glass_effects_on">Actifs</string>
+    <string name="ds_glass_effects_reduced">Réduits</string>
+    <string name="ds_glass_reason_power_save">Économiseur de batterie</string>
+    <string name="ds_glass_reason_thermal">Téléphone chaud</string>
+    <string name="ds_glass_reason_contrast">Texte à contraste élevé</string>
+    <string name="ds_glass_reason_teinte">Verre teinté choisi</string>
+    <string name="ds_glass_reason_old_android">Android trop ancien pour le flou</string>
+    <string name="ds_glass_reason_jank">Pour garder l’appli fluide</string>
+    <string name="ds_glass_reason_setting">Ton réglage</string>
+    <string name="ds_glass_reason_battery">Batterie sous 50 %</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">Complet indisponible sur ce téléphone</string>
+</resources>

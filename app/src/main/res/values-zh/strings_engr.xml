@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">已关闭</string>
+    <string name="engr_no_server">尚无服务器</string>
+    <string name="engr_enable">开启 Rakazo</string>
+    <string name="engr_url_label">服务器地址（https）</string>
+    <string name="engr_test">测试</string>
+    <string name="engr_open">打开 Rakazo</string>
+    <string name="engr_forget">忘记此服务器</string>
+    <string name="engr_forget_note">从手机上删除地址和此服务器已保存的登录数据。</string>
+    <string name="engr_docs">安装 Rakazo 服务器（官方指南，英文）</string>
+    <string name="engr_testing">正在测试…</string>
+    <string name="engr_ok">OK · 服务器可访问，地址已保存（HTTP %1$d）</string>
+    <string name="engr_ok_login">OK · 地址已保存，服务器要求登录（HTTP %1$d）</string>
+    <string name="engr_err_https">已拒绝：只接受 https:// 地址。</string>
+    <string name="engr_err_invalid">此地址无效。</string>
+    <string name="engr_err_unresolvable">找不到服务器：请检查地址。</string>
+    <string name="engr_err_private">已拒绝：此地址位于私有或本地网络。需要一个可从互联网访问的 https 地址（域名或隧道）。</string>
+    <string name="engr_err_http">服务器返回 HTTP %1$d。</string>
+    <string name="engr_err_tls">无法建立安全连接（证书被拒绝）。</string>
+    <string name="engr_err_unreachable">无法连接服务器：请检查它是否已开启并可从互联网访问。</string>
+</resources>

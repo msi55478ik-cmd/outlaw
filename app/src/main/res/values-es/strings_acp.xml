@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6 lane L6: ACP engines (Cursor, GitHub Copilot CLI). ar/hi/ru/zh carry the English text until translated. -->
+<resources>
+    <string name="agent_title_cursor">Cursor CLI</string>
+    <string name="agent_title_copilot">GitHub Copilot CLI</string>
+    <string name="acp_auth_title">Iniciar sesión en %1$s</string>
+    <string name="acp_auth_start_login">Iniciar sesión</string>
+    <string name="acp_auth_open_link">Abrir la página de inicio de sesión</string>
+    <string name="acp_auth_code">Código: %1$s</string>
+    <string name="acp_auth_signed_in">Sesión iniciada</string>
+    <string name="acp_auth_failed">El inicio de sesión no terminó. Vuelve a intentarlo.</string>
+    <string name="acp_auth_token_cursor">Clave API de Cursor</string>
+    <string name="acp_auth_token_copilot">Token de GitHub</string>
+    <string name="acp_auth_save_token">Guardar la clave</string>
+    <string name="acp_auth_forget_token">Olvidar la clave guardada</string>
+    <string name="acp_auth_preview_note">Vista previa</string>
+    <string name="acp_stopped_unasked">%1$s ejecutó «%2$s» sin preguntar, así que el turno se detuvo.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDEAS-1b: the five « 1.0 » items (C85-R1). -->
+<resources>
+    <string name="ideas_idle_compaction">الضغط عند الخمول</string>
+    <string name="ideas_idle_compaction_body">Wi-Fi أو أثناء الشحن</string>
+    <string name="ideas_idle_compacted">تم ضغط المحادثة أثناء الخمول (Wi-Fi أو الشحن)</string>
+    <string name="ideas_sched_run_line">%1$s&#160;— %2$s&#160;— وضع&#160;%3$s</string>
+    <string name="ideas_sched_launched">بدأ</string>
+    <string name="ideas_sched_delivered">تم تسليم النتيجة</string>
+    <string name="ideas_sched_failed">فشل</string>
+    <string name="ideas_sched_interrupted_relaunched">توقفت · أُعيد تشغيلها</string>
+    <string name="ideas_sched_interrupted">توقفت</string>
+    <string name="ideas_mode_ask">اسأل</string>
+    <string name="ideas_mode_plan">خطة</string>
+    <string name="ideas_mode_auto">تلقائي</string>
+    <string name="ideas_shell_detach">نقل إلى الخلفية</string>
+    <string name="ideas_loaded_title">ما حمّله الوكيل</string>
+    <string name="ideas_loaded_rules">القواعد</string>
+    <string name="ideas_loaded_skills">المهارات</string>
+    <string name="ideas_loaded_agents">الوكلاء</string>
+    <string name="ideas_loaded_hooks">القواعد التلقائية</string>
+    <string name="ideas_loaded_plugins">الإضافات</string>
+    <string name="ideas_loaded_mcp">خوادم MCP للمشروع</string>
+    <string name="ideas_loaded_empty">لا شيء محمّل</string>
+    <string name="ideas_loaded_not_approved">غير معتمد</string>
+</resources>

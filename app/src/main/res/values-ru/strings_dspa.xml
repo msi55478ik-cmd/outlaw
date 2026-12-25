@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspa_hermes_empty_title">Нет открытого проекта</string>
+    <string name="dspa_hermes_pick">Выбрать проект</string>
+    <string name="dspa_projects_add">Добавить проект</string>
+    <string name="dspa_projects_search">Поиск</string>
+    <string name="dspa_projects_no_match">Проекты не найдены</string>
+    <string name="dspa_projects_create">Создать</string>
+    <string name="dspa_projects_import">Импорт</string>
+</resources>

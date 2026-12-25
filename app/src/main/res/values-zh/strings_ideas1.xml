@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDEAS-1b: the five « 1.0 » items (C85-R1). -->
+<resources>
+    <string name="ideas_idle_compaction">空闲时压缩</string>
+    <string name="ideas_idle_compaction_body">Wi-Fi 或充电时</string>
+    <string name="ideas_idle_compacted">对话已在空闲时压缩（Wi-Fi 或充电）</string>
+    <string name="ideas_sched_run_line">%1$s&#160;· %2$s&#160;· %3$s模式</string>
+    <string name="ideas_sched_launched">已启动</string>
+    <string name="ideas_sched_delivered">已交付结果</string>
+    <string name="ideas_sched_failed">失败</string>
+    <string name="ideas_sched_interrupted_relaunched">已中断 · 已重新运行</string>
+    <string name="ideas_sched_interrupted">已中断</string>
+    <string name="ideas_mode_ask">询问</string>
+    <string name="ideas_mode_plan">计划</string>
+    <string name="ideas_mode_auto">自动</string>
+    <string name="ideas_shell_detach">转到后台</string>
+    <string name="ideas_loaded_title">代理加载的内容</string>
+    <string name="ideas_loaded_rules">规则</string>
+    <string name="ideas_loaded_skills">技能</string>
+    <string name="ideas_loaded_agents">代理</string>
+    <string name="ideas_loaded_hooks">自动规则</string>
+    <string name="ideas_loaded_plugins">插件</string>
+    <string name="ideas_loaded_mcp">项目 MCP 服务器</string>
+    <string name="ideas_loaded_empty">未加载任何内容</string>
+    <string name="ideas_loaded_not_approved">未批准</string>
+</resources>

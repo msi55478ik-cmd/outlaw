@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">Update available</string>
+    <string name="f3_vault_save_failed">Not saved</string>
+    <string name="f3_acp_key_refused">%1$s: the key was refused. Replace it in Engines.</string>
+    <string name="f3_acp_quota">%1$s: limit reached for this key.</string>
+    <string name="f3_acp_key_missing">%1$s: add your key in Engines.</string>
+    <string name="f3_acp_policy_blocked">%1$s: a system rule blocks the start.</string>
+    <string name="f3_acp_settings_unwritable">%1$s: settings could not be written.</string>
+</resources>

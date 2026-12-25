@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta3 (Guest 2026-10-24 15:54 PDT): one interruption card, Outlaw Studio pending proposals, MCP pill -->
+    <string name="b3_relaunch">Перезапустить</string>
+    <string name="b3_undo_turn">Отменить изменения этого хода</string>
+    <string name="b3_studio_pending_title">Предложения Outlaw Studio ждут</string>
+    <string name="b3_studio_pending_body">Предложено: %1$d, пауза</string>
+    <string name="b3_studio_activate">Включить самоулучшение и проверить на стенде</string>
+    <string name="b3_studio_later">Позже</string>
+    <string name="b3_mcp_details">Подробности вызова</string>
+</resources>

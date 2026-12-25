@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s टोकन · %2$.1f MB · $%3$.2f</string>
+    <string name="pb1_meter_cache">कैश %1$d</string>
+    <string name="pb1_over_tokens">टोकन</string>
+    <string name="pb1_over_cost">लागत</string>
+    <string name="pb1_over_data">डेटा</string>
+    <string name="pb1_cmd_cost">सत्र मीटर: %1$s</string>
+    <string name="pb1_not_measured">मापा नहीं गया</string>
+    <string name="pb1_cmd_compact">/compact: सीमा के पास संदर्भ अपने आप सारांशित होता है; अभी करने के लिए थ्रेड मेनू में सारांश का उपयोग करें।</string>
+    <string name="pb1_cmd_undo">/undo: थ्रेड में अंतिम बदलाव (रीस्टोर पॉइंट) पर पूर्ववत करें का उपयोग करें।</string>
+    <string name="pb1_cmd_model">/model: कंपोज़र के पिकर में मॉडल चुनें।</string>
+    <string name="pb1_bang_refused">(अस्वीकृत: कमांड नहीं चलाया गया)</string>
+    <string name="pb1_shell_unavailable">शेल उपलब्ध नहीं</string>
+    <string name="pb1_refused">अस्वीकृत</string>
+    <string name="pb1_error">त्रुटि</string>
+    <string name="pb1_hunks_all_rejected">बदलाव अस्वीकृत (%1$d हिस्से)</string>
+    <string name="pb1_hunks_some_rejected">%1$d हिस्सा/हिस्से अस्वीकृत</string>
+    <string name="pb1_hunks_stale">बदलाव लागू नहीं हुआ: समीक्षा के बाद फ़ाइल बदल गई</string>
+    <string name="pb1_disk_free">%1$.1f GB खाली</string>
+    <string name="pb1_disk_freed">%1$.0f MB खाली किए गए</string>
+    <string name="pb1_disk_free_of">%2$.1f में से %1$.1f GB खाली</string>
+    <string name="pb1_compact_busy">रन चलते समय सारांश नहीं बन सकता: उसके ख़त्म होने के बाद /compact फिर से भेजें।</string>
+</resources>

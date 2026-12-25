@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta2 (Guest 2026-10-24): one recovery card after a stop; the network-drop status line -->
+    <string name="b2_network_resuming">انقطع الاتصال — استئناف تلقائي</string>
+    <string name="b2_network_resuming_detail">بانتظار الشبكة</string>
+    <!-- beta2: « @ » in the composer -->
+    <string name="b2_mention_busy">مشغولة</string>
+    <string name="b2_mention_idle">خاملة</string>
+    <string name="b2_mention_root">جذر المشروع</string>
+    <string name="b2_mention_list">ملفات وجلسات للإشارة إليها</string>
+</resources>

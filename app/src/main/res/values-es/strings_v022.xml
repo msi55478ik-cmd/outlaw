@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v022_key_lock">Cifrada en tu teléfono · nunca se muestra en el chat</string>
+    <string name="v022_key_save">Guardar</string>
+    <string name="v022_key_cancel">Cancelar</string>
+    <string name="v022_key_saved">Clave de %1$s guardada</string>
+    <string name="v022_key_edit">Editar</string>
+    <string name="v022_key_from">pedida por %1$s</string>
+    <string name="v022_key_in_vault">en la Caja fuerte</string>
+    <string name="v022_live_thinks">pensando…</string>
+    <string name="v022_live_searches">buscando…</string>
+    <string name="v022_live_reads">mira tu proyecto…</string>
+    <string name="v022_live_types">escribe…</string>
+    <string name="v022_live_edits">hace los cambios…</string>
+    <string name="v022_live_runs">se encarga…</string>
+    <string name="v022_live_checks">comprobando…</string>
+    <string name="v022_live_browses">navegando…</string>
+    <string name="v022_live_works">trabajando…</string>
+    <string name="v022_agents_home">Volver a Outlaw</string>
+    <string name="v022_agents_main">Agente principal</string>
+    <string name="v022_key_used_by">Usada por %1$s</string>
+    <string name="v022_key_remove">Quitar</string>
+    <string name="v022_live_reads_many">mira tu proyecto…</string>
+    <string name="v022_live_tests">comprueba que todo funcione…</string>
+    <string name="v022_live_waits">espera tu respuesta</string>
+    <string name="v022_step_dir">Recorrió la carpeta %1$s</string>
+    <string name="v022_step_project">Recorrió el proyecto</string>
+    <string name="v022_step_read">Leyó %1$s</string>
+    <string name="v022_step_search_project">Buscó «%1$s» en el proyecto</string>
+    <string name="v022_step_search_web">Buscó «%1$s» en la web</string>
+    <string name="v022_step_tests">Ejecutó las pruebas</string>
+    <string name="v022_step_edited">Modificó %1$s</string>
+    <string name="v022_step_changes">Revisó los cambios</string>
+    <string name="v022_step_commit">Guardó los cambios</string>
+    <string name="v022_step_fetched">Consultó %1$s</string>
+    <string name="v022_step_browsed">Navegó en %1$s</string>
+    <string name="v022_step_browsed_web">Navegó por la web</string>
+    <string name="v022_step_thought">Lo pensó</string>
+    <string name="v022_copy">Copiar</string>
+    <string name="v022_worked_for">Trabajó %1$s</string>
+    <string name="v022_steps_title">Pasos</string>
+    <plurals name="v022_step_dirs">
+        <item quantity="one">Recorrió %d carpeta</item>
+        <item quantity="many">Recorrió %d carpetas</item>
+        <item quantity="other">Recorrió %d carpetas</item>
+    </plurals>
+    <plurals name="v022_step_files_read">
+        <item quantity="one">Leyó %d archivo</item>
+        <item quantity="many">Leyó %d archivos</item>
+        <item quantity="other">Leyó %d archivos</item>
+    </plurals>
+    <plurals name="v022_step_searches">
+        <item quantity="one">Hizo %d búsqueda en el proyecto</item>
+        <item quantity="many">Hizo %d búsquedas en el proyecto</item>
+        <item quantity="other">Hizo %d búsquedas en el proyecto</item>
+    </plurals>
+    <plurals name="v022_step_web_searches">
+        <item quantity="one">Hizo %d búsqueda en la web</item>
+        <item quantity="many">Hizo %d búsquedas en la web</item>
+        <item quantity="other">Hizo %d búsquedas en la web</item>
+    </plurals>
+    <plurals name="v022_step_files_edited">
+        <item quantity="one">Modificó %d archivo</item>
+        <item quantity="many">Modificó %d archivos</item>
+        <item quantity="other">Modificó %d archivos</item>
+    </plurals>
+    <plurals name="v022_step_pages">
+        <item quantity="one">Consultó %d página</item>
+        <item quantity="many">Consultó %d páginas</item>
+        <item quantity="other">Consultó %d páginas</item>
+    </plurals>
+    <plurals name="v022_step_commands">
+        <item quantity="one">Ejecutó %d comando</item>
+        <item quantity="many">Ejecutó %d comandos</item>
+        <item quantity="other">Ejecutó %d comandos</item>
+    </plurals>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated. -->
+<resources>
+    <string name="engm_section_header">实验性引擎</string>
+    <string name="engm_badge">实验性</string>
+    <string name="engm_off">已关闭</string>
+    <string name="engm_not_installed">未安装 · ≈ %1$d MB</string>
+    <string name="engm_installing">正在安装 · %1$d %%</string>
+    <string name="engm_size">下载 ≈ %1$d MB · 安装后 ≈ %2$d MB</string>
+    <string name="engm_enable">开启 MausBot</string>
+    <string name="engm_install">安装</string>
+    <string name="engm_cancel">取消</string>
+    <string name="engm_open">打开 MausBot</string>
+    <string name="engm_remove">卸载</string>
+    <string name="engm_openbot">打开 OpenBot</string>
+    <string name="engm_openbot_sub">电脑或 VPS</string>
+    <string name="engm_starting">正在启动 MausBot…</string>
+    <string name="engm_stopped">MausBot 已停止。</string>
+    <string name="engm_start">启动</string>
+    <string name="engm_stop">停止</string>
+    <string name="engm_retry">重试</string>
+    <string name="engm_reinstall">重新安装</string>
+    <string name="engm_fail_port">端口 8799 已被其他应用占用：为安全起见 MausBot 保持停止。</string>
+    <string name="engm_fail_locked">无法将 MausBot 锁定为仅供 Outlaw 使用：为安全起见保持停止。</string>
+    <string name="engm_fail_timeout">MausBot 未及时响应。</string>
+    <string name="engm_fail_exited">MausBot 在启动时停止了。</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot 正在运行</string>
+    <string name="engm_install_failed">安装中断。请重试：下载会从中断处继续。</string>
+    <string name="engm_fail_patch">MausBot 的文件与 Outlaw 校验过的锁定版本不一致：为安全起见保持停止。请重新安装 MausBot 以恢复校验过的版本。</string>
+    <string name="engm_fail_orphan">停止后 MausBot 仍在端口 8799 上响应。如果反复出现，请重启手机。</string>
+    <string name="engm_remove_keeps_data">卸载后，你的 MausBot 对话仍保留在手机上。</string>
+</resources>

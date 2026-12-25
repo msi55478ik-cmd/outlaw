@@ -1,0 +1,232 @@
+verdict	statut	via	url	mots_trouves	mots_testes	retenu
+OK	200	direct	https://github.com/skylot/jadx/issues/884	enum|synthetic	enum|synthetic	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/2803	dex	dex	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/1050	decompil	decompil	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/164	classes2	classes2|multidex	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/763	class|missing	class|missing	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/758	kotlin|metadata	kotlin|metadata	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/1406	name|collision	name|collision	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/1911	resources.arsc	resources.arsc	oui
+OK	200	direct	https://github.com/skylot/jadx/issues/751	entry|chunk	entry|chunk	oui
+OK	200	direct	https://github.com/iBotPeaches/Apktool/issues/2922	resources.arsc|Android 11|compress	resources.arsc|Android 11|compress	oui
+OK	200	direct	https://github.com/iBotPeaches/Apktool/issues/2880	split|base.apk	split|base.apk	oui
+OK	200	direct	https://github.com/patrickfav/uber-apk-signer/issues/12	signature|sdk	signature|sdk	oui
+OK	200	direct	https://github.com/ReFirmLabs/binwalk/issues/155	zlib|binwalk	zlib|binwalk	oui
+OK	200	direct	https://github.com/ReFirmLabs/binwalk/issues/100	TIFF|JPEG	TIFF|JPEG	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/5992	calling convention	calling convention	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/5796	array	array	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/5591	pointer|array	pointer|array	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/1782	endian	endian	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/2417	rsb|thumb	rsb|thumb	oui
+OK	200	direct	https://github.com/androguard/androguard/issues/595	namespace|attribute	namespace|attribute	oui
+DEAD	429	-	https://www.malwaretech.com/2017/05/how-to-accidentally-stop-a-global-cyber-attacks.html		WannaCry|kill switch|domain	non
+OK	200	direct	https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/	GTA|sscanf|JSON	GTA|sscanf|JSON	oui
+OK	200	direct	https://blog.0patch.com/2017/11/did-microsoft-just-manually-patch-their.html	Equation Editor|CVE-2017-11882	Equation Editor|CVE-2017-11882	oui
+DEAD	429	-	https://www.samba.org/ftp/tridge/misc/french_cafe.txt		French Cafe|network	non
+OK	200	direct	https://lwn.net/Articles/130746/	BitKeeper|Tridgell	BitKeeper|Tridgell	oui
+OK	200	direct	https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf	Channel File 291|21|out-of-bounds	Channel File 291|21|out-of-bounds	oui
+OK	200	direct	https://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/	security researchers|Visual Studio	security researchers|Visual Studio	oui
+OK	200	direct	https://www.uptycs.com/blog/new-poc-exploit-backdoor-malware	PoC|researchers	PoC|researchers	oui
+OK	200	direct	https://onekey.com/blog/security-advisory-remote-command-execution-in-binwalk/	binwalk|CVE-2022-4510|path traversal	binwalk|CVE-2022-4510|path traversal	oui
+OK	200	direct	https://github.com/iBotPeaches/Apktool/security/advisories/GHSA-2hqv-2xv4-5h5w	path traversal|resource	path traversal|resource	oui
+OK	200	direct	https://github.com/NationalSecurityAgency/ghidra/issues/6	JDWP|18001|debug	JDWP|18001|debug	oui
+OK	200	direct	https://www.wireshark.org/security/	wnpa-sec	wnpa-sec	oui
+DEAD	429	-	https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/350778/		Sega|Accolade|reverse engineering	non
+DEAD	ERR SSLError	-	https://law.justia.com/cases/federal/appellate-courts/F3/203/596/478434/		Connectix|Sony	non
+OK	200	direct	https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf	Oracle|fair use|API	Oracle|fair use|API	oui
+WEAK	202	direct	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0024		interoperability|decompilation	non
+WEAK	202	direct	https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32009L0024		interopérabilité|décompilation	non
+OK	200	direct	https://www.law.cornell.edu/uscode/text/17/1201	interoperability|reverse engineering	interoperability|reverse engineering	non
+OK	200	direct	https://www.eff.org/cases/blizzard-v-bnetd	bnetd|reverse engineering	bnetd|reverse engineering	oui
+OK	200	direct	https://www.eff.org/cases/us-v-elcomsoft-sklyarov	Sklyarov|Elcomsoft	Sklyarov|Elcomsoft	oui
+DEAD	ERR SSLError	-	https://www.eff.org/cases/felten-et-al-v-riaa		SDMI|Felten	non
+OK	200	direct	https://www.theguardian.com/technology/2013/jul/26/scientist-banned-revealing-codes-cars	Megamos|Volkswagen	Megamos|Volkswagen	oui
+OK	200	direct	https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/verdult	Megamos	Megamos	oui
+DEAD	ERR SSLError	-	https://www.wired.com/2005/08/cisco-ios-flaw/		Lynn|Cisco	non
+OK	200	direct	https://dolphin-emu.org/blog/2023/05/27/dolphin-steam-indefinitely-postponed/	Steam|Nintendo	Steam|Nintendo|Wii Common Key	oui
+OK	200	direct	https://github.blog/news-insights/policy-news-and-insights/standing-up-for-developers-youtube-dl-is-back/	youtube-dl	youtube-dl|RIAA	oui
+DEAD	ERR SSLError	-	https://blog.beeper.com/2023/12/08/an-update-on-beeper-mini/		Beeper Mini|Apple	non
+OK	200	direct	https://asahilinux.org/2022/11/tales-of-the-m1-gpu/	M1|GPU	M1|GPU	oui
+OK	200	direct	https://rosenzweig.io/blog/asahi-gpu-part-1.html	M1|GPU	M1|GPU	non
+WEAK	200	direct	https://wiki.winehq.org/Clean_Room_Guidelines		clean room|disassembl	non
+WEAK	200	direct	https://wiki.winehq.org/Developer_FAQ		disassembl	non
+WEAK	200	direct	https://reactos.org/wiki/Audit		audit	non
+DEAD	ERR SSLError	-	https://www.guardsquare.com/blog/new-android-vulnerability-allows-attackers-to-modify-apps-without-affecting-their-signatures		Janus|signature|DEX	non
+OK	200	direct	https://source.android.com/docs/security/features/apksigning/v2	APK Signature Scheme v2|ZIP	APK Signature Scheme v2|ZIP	oui
+OK	200	direct	https://source.android.com/docs/security/features/apksigning/v3	rotation|proof-of-rotation	rotation|proof-of-rotation	non
+OK	200	direct	https://developer.android.com/build/shrink-code	retrace	retrace|mapping.txt	oui
+OK	200	direct	https://developer.android.com/tools/retrace	retrace|mapping	retrace|mapping	non
+OK	200	direct	https://github.com/google/gson/blob/main/Troubleshooting.md	R8|TypeToken	R8|TypeToken	oui
+WEAK	200	se-api	https://stackoverflow.com/questions/3185444/install-failed-update-incompatible		INSTALL_FAILED_UPDATE_INCOMPATIBLE|signature	non
+OK	200	se-api	https://stackoverflow.com/questions/2914105/what-is-install-parse-failed-no-certificates-error	INSTALL_PARSE_FAILED_NO_CERTIFICATES	INSTALL_PARSE_FAILED_NO_CERTIFICATES	oui
+OK	200	direct	https://saurik.com/id/17	Master Key|zip	Master Key|zip	oui
+DEAD	ERR SSLError	-	https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/w32_stuxnet_dossier.pdf		Stuxnet|PLC	non
+OK	200	direct	https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en	Stuxnet|PLC	Stuxnet|PLC	oui
+OK	200	direct	https://securelist.com/schroedingers-petya/78870/	ExPetr|decrypt	ExPetr|decrypt	oui
+DEAD	ERR SSLError	-	https://www.comae.com/posts/petya.2017-is-a-wiper-not-a-ransomware/		wiper|Petya	non
+DEAD	ERR SSLError	-	https://www.europol.europa.eu/media-press/newsroom/news/world%E2%80%99s-most-dangerous-malware-emotet-disrupted-through-international-coordinated-action		Emotet	non
+WEAK	200	direct	https://www.justice.gov/opa/pr/justice-department-announces-court-authorized-effort-disrupt-exploitation-microsoft-exchange		web shells|court-authorized	non
+WEAK	200	direct	https://www.justice.gov/opa/pr/qakbot-malware-disrupted-international-cyber-takedown		Qakbot|uninstall	non
+OK	200	direct	https://randomascii.wordpress.com/2017/07/09/24-core-cpu-and-i-cant-move-my-mouse/	ETW|24-core	ETW|24-core	oui
+OK	200	direct	https://hacks.mozilla.org/2023/03/	x	x	non
+OK	200	direct	https://securelist.com/olympic-destroyer-is-here-to-trick-the-industry/84295/	Olympic Destroyer|Rich header|false flag	Olympic Destroyer|Rich header|false flag	oui
+OK	200	direct	https://blog.talosintelligence.com/olympic-destroyer/	Olympic Destroyer	Olympic Destroyer	non
+WEAK	200	direct	https://www.mandiant.com/resources/blog/apt1-exposing-one-of-chinas-cyber-espionage-units		APT1	non
+DEAD	ERR SSLError	-	https://www.stlpr.org/government-politics-issues/2021-10-14/parson-calls-for-prosecution-of-st-louis-post-dispatch-reporter-who-found-flaw-in-state-website		Parson|Post-Dispatch|Social Security	non
+DEAD	ERR SSLError	-	https://www.eff.org/deeplinks/2014/04/weev-conviction-vacated		weev|AT&T	non
+DEAD	ERR SSLError	-	https://www.eff.org/press/releases/appeals-court-overturns-andrew-auernheimer-conviction		Auernheimer	non
+OK	200	direct	https://gynvael.coldwind.pl/?lang=en&id=782	xz	xz	oui
+OK	200	direct	https://research.swtch.com/xz-script	xz|build-to-host	xz|build-to-host	oui
+OK	200	direct	https://www.home-assistant.io/blog/2016/02/12/classifying-the-internet-of-things/	local	local	non
+WEAK	200	direct	https://openwrt.org/docs/guide-user/installation/generic.flashing		firmware	non
+OK	200	direct	https://developer.android.com/guide/practices/page-sizes	16 KB|page size|alignment	16 KB|page size|alignment	oui
+OK	200	direct	https://developer.android.com/ndk/guides/ndk-stack	ndk-stack|symbol	ndk-stack|symbol	oui
+OK	200	direct	https://source.android.com/docs/core/tests/debug	tombstone|crash	tombstone|crash	non
+OK	200	direct	https://source.android.com/docs/security/features/selinux/validate	avc|denied|permissive	avc|denied|permissive	oui
+OK	200	direct	https://github.com/termux/termux-app/issues/2366	phantom|killed|Android 12	phantom|killed|Android 12	oui
+OK	200	direct	https://github.com/termux/termux-app/issues/1072	W^X|exec	W^X|Android 10|exec	oui
+OK	200	direct	https://developer.android.com/about/versions/10/behavior-changes-10	execute|writable|app home	execute|writable|app home	non
+WEAK	200	se-api	https://stackoverflow.com/questions/7130917/install-failed-no-matching-abis		INSTALL_FAILED_NO_MATCHING_ABIS	non
+OK	200	se-api	https://stackoverflow.com/questions/27421134/system-loadlibrary-couldnt-find-native-library-in-my-case	UnsatisfiedLinkError|armeabi	UnsatisfiedLinkError|armeabi	oui
+OK	200	se-api	https://stackoverflow.com/questions/51360250/google-sign-in-error-12500	SHA	12500|SHA	oui
+OK	200	se-api	https://stackoverflow.com/questions/37273145/error-statuscode-developer-error-in-google-play-games	DEVELOPER_ERROR	DEVELOPER_ERROR|SHA1	non
+OK	200	direct	https://developers.google.com/android/guides/client-auth	SHA-1|Play App Signing|fingerprint	SHA-1|Play App Signing|fingerprint	non
+OK	200	direct	https://developer.android.com/studio/publish/app-signing	upload key|app signing key	upload key|app signing key	non
+DEAD	429	-	https://news.sophos.com/en-us/2012/09/19/sophos-antivirus-false-positive-shhupdater-b/		Shh/Updater-B|false positive	non
+DEAD	429	-	https://www.zdnet.com/article/mcafee-update-deletes-critical-windows-xp-file/		McAfee|svchost	non
+OK	200	direct	https://daniel.haxx.se/blog/2023/08/26/cve-2020-19909-is-everything-that-is-wrong-with-cves/	CVE-2020-19909|retry	CVE-2020-19909|retry	oui
+OK	200	direct	https://daniel.haxx.se/blog/2024/01/02/the-i-in-llm-stands-for-intelligence/	AI|HackerOne	AI|HackerOne	oui
+DEAD	429	-	https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies		Supermicro	non
+OK	200	direct	https://www.apple.com/newsroom/2018/10/what-businessweek-got-wrong-about-apple/	Businessweek	Businessweek|Supermicro	oui
+OK	200	direct	https://www.welivesecurity.com/2017/07/04/analysis-of-telebots-cunning-backdoor/	M.E.Doc|TeleBots	M.E.Doc|TeleBots	oui
+OK	200	direct	https://www.welivesecurity.com/2017/06/12/industroyer-biggest-threat-industrial-control-systems-since-stuxnet/	Industroyer	Industroyer	non
+OK	200	direct	https://github.com/gentilkiwi/wanakiwi	wanakiwi|primes	wanakiwi|primes	oui
+OK	200	direct	https://www.nomoreransom.org/en/index.html	decryption	decryption	non
+OK	200	direct	https://www.copyright.gov/1201/2021/	exemption	exemption|security research	non
+OK	200	direct	https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf	Van Buren|exceeds authorized access	Van Buren|exceeds authorized access	oui
+WEAK	200	direct	https://www.justice.gov/opa/pr/department-justice-announces-new-policy-charging-cases-under-computer-fraud-and-abuse-act		good-faith security research|CFAA	non
+WEAK	200	direct	https://ec.europa.eu/commission/presscorner/detail/en/IP_04_382		Microsoft|interoperability	non
+DEAD	404	-	https://curia.europa.eu/jcms/upload/docs/application/pdf/2009-03/cp070063en.pdf		Microsoft|interoperability	non
+DEAD	429	-	https://www.samba.org/samba/PFIF/		PFIF|protocol	non
+OK	200	direct	https://en.wikipedia.org/wiki/Clean_room_design	Phoenix|clean room	Phoenix|clean room	non
+WEAK	200	direct	https://www.collabora.com/news-and-blog/blog/2019/02/25/panfrost-update-a-new-graphics-driver-for-arm-mali-gpus/		Panfrost|Mali	non
+DEAD	ERR SSLError	-	https://www.bleepingcomputer.com/news/security/hackers-target-security-researchers-with-fake-dnspy-app/		dnSpy	non
+OK	200	direct	https://www.bleepingcomputer.com/news/security/microsoft-defender-flags-google-chrome-updates-as-suspicious/	Defender|Chrome	Defender|Chrome	oui
+DEAD	429	-	https://www.reactos.org/project-news/reactos-audit-update		audit	non
+DEAD	ERR SSLError	-	https://www.copyright.gov/fair-use/summaries/sega-accolade-9thcir1992.pdf		Sega|Accolade|disassembly	non
+DEAD	ERR SSLError	-	https://www.copyright.gov/fair-use/summaries/sonycomputer-connectix-9thcir2000.pdf		Connectix|Sony	non
+DEAD	ERR SSLError	-	https://www.copyright.gov/fair-use/summaries/oracle-google-scotus2021.pdf		Oracle|Google	non
+OK	200	direct	https://www.eff.org/cases/lexmark-v-static-control-case-archive	Lexmark|Static Control	Lexmark|Static Control	oui
+WEAK	200	direct	https://www.virustotal.com/gui/home/upload		x	non
+DEAD	ERR SSLError	-	https://blog.virustotal.com/2023/07/apology-and-clarification-on-data.html		VirusTotal|customer	non
+DEAD	ERR SSLError	-	https://support.virustotal.com/hc/en-us/articles/115002145529-Terms-of-Service		upload	non
+DEAD	ERR SSLError	-	https://www.spiegel.de/netzwelt/web/virustotal-datenleck-namen-und-e-mail-adressen-von-geheimdienstlern-geleakt-a-9a8bc1ef-56f5-4b59-b8da-c4a7e8edd0b5		VirusTotal	non
+OK	200	direct	https://isc.sans.edu/diary/27788	x	x	non
+OK	200	direct	https://www.cisa.gov/news-events/news/apache-log4j-vulnerability-guidance	Log4j	Log4j	non
+OK	200	direct	https://upx.github.io/	UPX|packer	UPX|packer	non
+OK	200	direct	https://virustotal.github.io/yara/	YARA	YARA	non
+OK	200	direct	https://yara.readthedocs.io/en/stable/writingrules.html	strings|condition	strings|condition	non
+DEAD	ERR SSLError	-	https://www.nextron-systems.com/2020/08/31/how-to-write-simple-but-sound-yara-rules/		YARA	non
+OK	200	direct	https://github.com/Neo23x0/YARA-Performance-Guidelines	performance|atom	performance|atom	non
+DEAD	ERR SSLError	-	https://capa.readthedocs.io/en/latest/		capa	non
+OK	200	direct	https://github.com/mandiant/capa	capa|capabilities	capa|capabilities	non
+OK	200	direct	https://www.hex-rays.com/blog/igors-tip-of-the-week-42-renaming-and-retyping-in-the-decompiler/	decompiler	decompiler	non
+OK	200	direct	https://lief.re/doc/latest/index.html	LIEF	LIEF	non
+OK	200	direct	https://github.com/proot-me/proot/issues/162	proot	proot	non
+OK	200	direct	https://source.android.com/docs/security/bulletin/2017-12-01	CVE-2017-13156	CVE-2017-13156	oui
+OK	200	direct	https://en.wikipedia.org/wiki/WannaCry_ransomware_attack	kill switch|Hutchins	kill switch|Hutchins	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Sega_v._Accolade	Accolade|fair use|disassembl	Accolade|fair use|disassembl	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Sony_Computer_Entertainment,_Inc._v._Connectix_Corp.	Connectix|Virtual Game Station	Connectix|Virtual Game Station	non
+DEAD	429	-	https://nakedsecurity.sophos.com/2012/09/19/sophos-antivirus-false-positive-shhupdater-b/		Updater-B	non
+WEAK	200	direct	https://www.kaspersky.com/about/press-releases/2017_preliminary-results-of-the-internal-investigation-into-alleged-incidents-reported-by-us-media		Equation|archive	non
+OK	200	direct	https://signal.org/blog/cellebrite-vulnerabilities/	Cellebrite|FFmpeg	Cellebrite|FFmpeg	oui
+OK	200	direct	https://blog.cryptographyengineering.com/2015/12/22/on-juniper-backdoor/	Juniper|Dual EC	Juniper|Dual EC	oui
+OK	200	direct	https://www.cisa.gov/news-events/alerts/2015/02/20/lenovo-superfish-adware-vulnerable-https-spoofing	Superfish|root CA	Superfish|root CA	oui
+WEAK	200	direct	https://learn.microsoft.com/en-us/archive/blogs/markrussinovich/sony-rootkits-and-digital-rights-management-gone-too-far		Sony|rootkit|XCP	non
+DEAD	429	-	https://cseweb.ucsd.edu/~klevchen/diesel-sp17.pdf		defeat device|EDC17	non
+DEAD	429	-	https://www.cs.ucsd.edu/~klevchen/diesel-sp17.pdf		defeat device	non
+OK	200	direct	https://en.wikipedia.org/wiki/ReactOS	audit|2006	audit|2006	oui
+DEAD	429	-	https://www.samba.org/samba/docs/myths_about_samba.html		reverse	non
+OK	200	direct	https://developer.android.com/guide/topics/data/autobackup	allowBackup	allowBackup	non
+OK	200	direct	https://github.com/skylot/jadx/wiki/Troubleshooting-Q&A	memory	memory	non
+OK	200	direct	https://github.com/iBotPeaches/Apktool/issues/1909	x	x	non
+OK	200	direct	https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/	NotPetya|M.E.Doc	NotPetya|M.E.Doc	oui
+OK	200	direct	https://citizenlab.ca/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/	Mansoor|Pegasus	Mansoor|Pegasus	oui
+DEAD	429	-	https://www.welivesecurity.com/2018/04/05/apt28-zebrocy/		x	non
+OK	200	direct	https://objective-see.org/blog/blog_0x4E.html	x	x	non
+DEAD	429	-	https://therecord.media/missouri-governor-wont-charge-reporter		x	non
+DEAD	429	-	https://www.eff.org/deeplinks/2021/10/missouri-governor-and-highway-patrol-should-not-be-investigating-st-louis-post		Missouri|HTML	non
+OK	200	direct	https://krebsonsecurity.com/2021/10/missouri-governor-vows-to-prosecute-st-louis-post-dispatch-for-reporting-security-vulnerability/	Missouri|source	Missouri|source	oui
+OK	200	extra:direct	https://github.com/radareorg/radare2	radare2	radare2	oui
+OK	200	extra:direct	https://github.com/iBotPeaches/Apktool	apktool	apktool	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/openjdk-17-jre-headless	openjdk-17-jre-headless|openjdk	openjdk-17-jre-headless|openjdk	oui
+OK	200	extra:direct	https://github.com/androguard/androguard	androguard	androguard	oui
+OK	200	extra:direct	https://github.com/rednaga/APKiD	APKiD|apkid	APKiD|apkid	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/apksigner	apksigner	apksigner	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/aapt	aapt	aapt	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/zipalign	zipalign	zipalign	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/binutils	binutils	binutils	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/file	file	file	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/xxd	xxd	xxd	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/checksec	checksec	checksec	oui
+OK	200	extra:direct	https://github.com/mandiant/capa	flare	flare-capa|flare	oui
+OK	200	extra:direct	https://github.com/mandiant/flare-floss	flare-floss|flare	flare-floss|flare	oui
+OK	200	extra:direct	https://github.com/lief-project/LIEF	lief	lief	oui
+OK	200	extra:direct	https://github.com/VirusTotal/yara	yara	yara	oui
+OK	200	extra:direct	https://github.com/ReFirmLabs/binwalk	binwalk	binwalk	oui
+OK	200	extra:direct	https://diffoscope.org/	diffoscope	diffoscope	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/protobuf-compiler	protobuf-compiler|protobuf	protobuf-compiler|protobuf	oui
+OK	200	extra:direct	https://www.wireshark.org/docs/man-pages/tshark.html	tshark	tshark	oui
+OK	200	extra:direct	https://github.com/skylot/jadx	jadx	jadx	oui
+OK	200	extra:direct	https://github.com/iBotPeaches/Apktool	apktool	apktool	oui
+OK	200	extra:direct	https://github.com/androguard/androguard	androguard	androguard	oui
+OK	200	extra:direct	https://github.com/radareorg/radare2	radare2	radare2	oui
+OK	200	extra:direct	https://github.com/mandiant/capa	flare	flare-capa|flare	oui
+OK	200	extra:direct	https://github.com/mandiant/capa-rules	capa-rules	capa-rules	oui
+OK	200	extra:direct	https://github.com/mandiant/flare-floss	flare-floss|flare	flare-floss|flare	oui
+OK	200	extra:direct	https://github.com/VirusTotal/yara	yara	yara	oui
+OK	200	extra:direct	https://github.com/Neo23x0/signature-base	signature-base	signature-base	oui
+OK	200	extra:direct	https://github.com/lief-project/LIEF	lief	lief	oui
+OK	200	extra:direct	https://github.com/OWASP/mastg	mastg	mastg	oui
+OK	200	extra:direct	https://github.com/mytechnotalent/Reverse-Engineering	Reverse-Engineering	Reverse-Engineering	oui
+OK	200	extra:direct	https://github.com/ReFirmLabs/binwalk	binwalk	binwalk	oui
+OK	200	extra:direct	https://github.com/radareorg/radare2-mcp	r2mcp|MCP	r2mcp|MCP	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=radare2&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	radare2 5.5.0+dfsg-1.1ubuntu3 licence(copyright Ubuntu):LGPL-3.0-or-later	radare2	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=apktool&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	apktool 2.7.0+dfsg-7 licence(copyright Ubuntu):Apache-2.0	apktool	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=openjdk-17-jre-headless&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	openjdk-17-jre-headless 17.0.20.1+1-1~24.04 licence(copyright Ubuntu):GPL-2.0-only WITH Classpath-exception-2.0	openjdk-17-jre-headless	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/androguard/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	androguard	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/apkid/json	roue aarch64 ou py3-none-any; licence:GPL-3.0 (double licence commerciale)	apkid	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=apksigner&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	apksigner 31.0.2-1ubuntu1 licence(copyright Ubuntu):Apache-2.0	apksigner	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=aapt&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	aapt 1:14~beta1-2build3 licence(copyright Ubuntu):Apache-2.0	aapt	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=zipalign&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	zipalign 1:10.0.0+r36-1ubuntu2 licence(copyright Ubuntu):Apache-2.0	zipalign	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=binutils&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	binutils 2.42-4ubuntu2.10 licence(copyright Ubuntu):GPL-3.0-or-later	binutils	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=file&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	file 1:5.45-3build1 licence(copyright Ubuntu):BSD-2-Clause	file	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=xxd&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	xxd 2:9.1.0016-1ubuntu7.20 licence(copyright Ubuntu):Vim	xxd	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=checksec&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	checksec 2.6.0-2 licence(copyright Ubuntu):BSD-3-Clause	checksec	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/flare-capa/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	flare-capa	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/flare-floss/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	flare-floss	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/lief/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	lief	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=yara&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	yara 4.5.0-1build2 licence(copyright Ubuntu):BSD-3-Clause	yara	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=binwalk&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	binwalk 2.3.4+dfsg1-5 licence(copyright Ubuntu):MIT	binwalk	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=diffoscope&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	diffoscope 259 licence(copyright Ubuntu):GPL-3.0-or-later	diffoscope	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=protobuf-compiler&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	protobuf-compiler 3.21.12-8.2ubuntu0.4 licence(copyright Ubuntu):BSD-3-Clause	protobuf-compiler	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=tshark&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	tshark 4.2.2-1.1build3 licence(copyright Ubuntu):GPL-2.0-or-later	tshark	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fskylot%2Fjadx	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	skylot/jadx	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fibotpeaches%2Fapktool	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	iBotPeaches/Apktool	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fandroguard%2Fandroguard	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	androguard/androguard	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fradareorg%2Fradare2	licence:LGPL-3.0-or-later (deps.dev:non-standard); archived:False; lire_dabord doc:dir	radareorg/radare2	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fmandiant%2Fcapa	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord doc/usage.md:file	mandiant/capa	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fmandiant%2Fcapa-rules	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	mandiant/capa-rules	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fmandiant%2Fflare-floss	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord doc/usage.md:file	mandiant/flare-floss	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fvirustotal%2Fyara	licence:BSD-3-Clause (deps.dev:BSD-3-Clause); archived:False; lire_dabord docs/writingrules.rst:file	VirusTotal/yara	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fneo23x0%2Fsignature-base	licence:DRL-1.1 (deps.dev:non-standard); archived:False; lire_dabord yara:dir	Neo23x0/signature-base	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Flief-project%2Flief	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	lief-project/LIEF	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fowasp%2Fmastg	licence:CC-BY-SA-4.0 (deps.dev:non-standard); archived:False; lire_dabord README.md:file	OWASP/mastg	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fmytechnotalent%2Freverse-engineering	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	mytechnotalent/Reverse-Engineering	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Frefirmlabs%2Fbinwalk	licence:MIT (deps.dev:MIT); archived:False; lire_dabord README.md:file	ReFirmLabs/binwalk	oui
+RETIRÉ	-	extra:decision	rednaga/APKiD	aucun fichier de licence lu, API deps.dev non-standard	repo	non
+RETIRÉ	-	extra:decision	Yara-Rules/rules	GPL-2.0, inactif depuis 2024	repo	non
+RETIRÉ	-	extra:decision	jadx	zip de release Java seulement ; gardé en dépôt avec la procédure d’installation	paquet	non
+RETIRÉ	-	extra:decision	LaurieWired/GhidraMCP	exige Ghidra avec interface graphique	mcp	non
+RETIRÉ	-	extra:decision	zinja-coder/jadx-mcp-server	exige jadx-gui	mcp	non
+RETIRÉ	-	extra:decision	frida/mitmproxy	usage premier de contournement/interception, exclus par principe	paquet	non

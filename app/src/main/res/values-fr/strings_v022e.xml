@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">Indique la commande à lancer après chaque modification.</string>
+    <string name="v022e_signin_retry">Réessayer</string>
+    <string name="v022e_signin_back">Retour</string>
+    <string name="v022e_signin_why_refused">Le code n’a pas été accepté. Il expire vite : relance la connexion et colle le nouveau code.</string>
+    <string name="v022e_signin_why_no_claude">Claude Code n’est pas encore installé. Installe-le, puis réessaie.</string>
+    <string name="v022e_signin_why_timeout">La connexion a pris trop de temps. Réessaie quand tu es prêt.</string>
+    <string name="v022e_signin_why_not_saved">La connexion a réussi mais n’a pas pu être enregistrée. Réessaie.</string>
+    <string name="v022e_signin_why_failed">La connexion n’a pas abouti. Réessaie dans un instant.</string>
+    <string name="v022e_not_installed">Pas installé</string>
+    <string name="v022e_stopped">Arrêté</string>
+</resources>

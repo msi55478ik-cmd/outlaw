@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Display labels for model enums and related UI (ui/ModelLabels.kt). -->
+<resources>
+    <string name="md_stack_web_label">Web (JavaScript / TypeScript)</string>
+    <string name="md_stack_python_label">Python</string>
+    <string name="md_stack_android_label">Android (Java / Kotlin)</string>
+    <string name="md_stack_cpp_label">C / C++</string>
+    <string name="md_stack_php_label">PHP</string>
+    <string name="md_time_just_now">À l’instant</string>
+    <string name="md_time_minutes_ago">Il y a %1$d min</string>
+    <string name="md_time_hours_ago">Il y a %1$d h</string>
+    <string name="md_time_yesterday">Hier</string>
+    <string name="md_time_days_ago">Il y a %1$d j</string>
+    <string name="md_model_default">%1$s par défaut (%2$s)</string>
+    <string name="md_model_opencode_default">OpenCode Zen par défaut</string>
+    <string name="md_activity_permission_denied">Autorisation refusée</string>
+    <string name="md_reason_stopped_by_user">Arrêté par l’utilisateur</string>
+    <string name="md_reason_no_api_key">Aucune clé API enregistrée pour %1$s.</string>
+    <string name="md_reason_no_claude_token">Aucun jeton d’abonnement Claude enregistré. Ajoutes-en un dans Agent → Fournisseur IA.</string>
+    <string name="md_reason_dsh_not_installed">DeepSeek Harness n’est pas installé. Ouvre l’onglet Moteurs pour l’installer.</string>
+    <string name="md_reason_antigravity_not_installed">Antigravity CLI n’est pas installé. Ouvre l’onglet Moteurs pour l’installer.</string>
+    <string name="md_chat_title_attachments">Examiner les fichiers joints</string>
+    <string name="md_reason_user_not_found">Utilisateur introuvable. Vérifie la clé API et le compte du fournisseur.</string>
+    <string name="md_reason_key_rejected">Le fournisseur a refusé la clé API enregistrée.</string>
+    <string name="md_reason_verification_failed">Échec de la vérification de l’environnement. Rien de non vérifié n’a été exécuté.</string>
+    <string name="md_reason_claude_could_not_start">Claude Code n’a pas pu démarrer.</string>
+    <string name="md_reason_claude_reported_error">Claude Code a signalé une erreur</string>
+    <string name="md_reason_agent_exit_code">%1$s s’est arrêté avec le code de sortie %2$d</string>
+    <string name="md_reason_antigravity_exit_code">Antigravity s’est arrêté avec le code %1$d</string>
+    <string name="md_reason_antigravity_signin">Antigravity nécessite une connexion Google. Ouvre l’onglet Moteurs.</string>
+    <string name="md_reason_antigravity_no_credits">Ton compte Antigravity n’a plus de crédits. Vérifie ton forfait ou attends leur renouvellement.</string>
+    <string name="md_reason_antigravity_time_limit">Antigravity a atteint la limite de 60 minutes par tâche.</string>
+    <string name="md_reason_antigravity_model_unavailable">Le modèle Antigravity choisi n’est pas disponible. Actualise les modèles dans l’onglet Moteurs.</string>
+    <string name="md_reason_antigravity_failed">Antigravity n’a pas pu terminer la tâche.</string>
+    <string name="md_reason_antigravity_cli_missing_short">Antigravity CLI n’est pas installé.</string>
+    <string name="md_reason_dsh_stopped_before_prompt">DeepSeek Harness s’est arrêté avant de traiter le prompt</string>
+    <string name="md_reason_dsh_no_key">Aucune clé API n’a atteint DeepSeek Harness. Réenregistre la clé du fournisseur dans l’onglet Moteurs.</string>
+    <string name="md_reason_dsh_could_not_start">DeepSeek Harness n’a pas pu démarrer.</string>
+    <string name="md_reason_dsh_unspecified">DeepSeek Harness a signalé une erreur non précisée</string>
+    <string name="md_reason_dsh_turn_failed">Échec du tour de DeepSeek Harness</string>
+    <string name="md_reason_dsh_blocked">DeepSeek Harness a été empêché de terminer la tâche</string>
+    <string name="md_tool_failed">Échec de l’outil</string>
+    <string name="md_tool_completed_successfully">Terminé avec succès</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">Linux रीसेट करें</string>
+    <string name="f4_lx_reset_confirm_title">Linux रीसेट करें?</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu मिटाकर फिर से इंस्टॉल किया जाता है। तुम्हारे प्रोजेक्ट के बाहर Linux में सब कुछ हट जाता है: इंजन, उनके साइन-इन, पैकेज, सेटिंग और Linux होम की फ़ाइलें। तुम्हारे प्रोजेक्ट बने रहते हैं।</string>
+    <string name="f4_lx_reset_confirm_action">रीसेट करें</string>
+    <string name="f4_lx_reset_cancel">रद्द करें</string>
+    <string name="f4_lx_reset_counting">तैयारी हो रही है…</string>
+    <string name="f4_lx_reset_running">Linux मिटाया जा रहा है… %1$d%%</string>
+    <string name="f4_lx_reset_busy">पहले जो चल रहा है उसे रोको।</string>
+    <string name="f4_lx_reset_refused">Linux रीसेट नहीं हुआ (%1$s)। कुछ भी नहीं मिटाया गया।</string>
+    <string name="f4_lx_reset_partial">Linux सिर्फ़ आंशिक रूप से मिटा (%1$d%%)। पूरा करने के लिए फिर से रीसेट करो।</string>
+    <string name="f4_ok">ठीक है</string>
+    <string name="f4_si_bench">बेंच %1$d%% → %2$d%% (ट्रेनिंग %3$d%% → %4$d%%)</string>
+    <string name="f4_si_touches_tests">टेस्ट या स्कोर को छूता है</string>
+    <string name="f4_si_validate">सुधार मंज़ूर करो: %1$s</string>
+    <string name="f4_hm_skill_delete">हटाएँ</string>
+    <string name="f4_hm_skill_delete_title">स्किल “%1$s” हटाएँ?</string>
+    <string name="f4_hm_skill_delete_body">इसकी फ़ाइल मिट जाती है। यह वापस नहीं होगा।</string>
+    <string name="f4_hm_skill_save_failed">स्किल सेव नहीं हुई।</string>
+    <string name="f4_hm_skill_delete_failed">स्किल नहीं हटी।</string>
+    <string name="f4_hm_skill_too_long">बहुत लंबा: ज़्यादा से ज़्यादा %1$d अक्षर।</string>
+    <string name="f4_hm_skill_unreadable">यह स्किल खुल नहीं सकती।</string>
+    <string name="f4_hm_load_failed">मेमोरी और स्किल पढ़ी नहीं जा सकीं।</string>
+    <string name="f4_hm_retry">फिर कोशिश करो</string>
+    <string name="f4_hm_curate_failed">क्यूरेटर स्किल नहीं पढ़ सका।</string>
+    <string name="f4_proj_engine_to_install">%1$s · इंस्टॉल करना है</string>
+    <string name="f4_lx_why_link">Linux फ़ोल्डर एक लिंक है</string>
+    <string name="f4_lx_why_unreadable">Linux फ़ोल्डर पढ़ा नहीं जा सकता</string>
+    <string name="f4_lx_why_overlap">रखा गया फ़ोल्डर Linux के अंदर है</string>
+    <string name="f4_lx_why_move">Linux फ़ोल्डर ले जाया नहीं जा सका</string>
+    <string name="f4_si_busy">एक परीक्षण पहले से चल रहा है</string>
+    <string name="f4_si_gone">यह प्रस्ताव अब प्रतीक्षा में नहीं है</string>
+    <string name="f4_picker_auto">ऑटो</string>
+    <string name="f4_picker_no_key">कोई कुंजी नहीं</string>
+    <string name="f4_lx_why_outside">Linux फ़ोल्डर ऐप के फ़ोल्डर के अंदर नहीं है</string>
+    <string name="f4_lx_why_running">कुछ Linux प्रोसेस रोके नहीं जा सके</string>
+</resources>

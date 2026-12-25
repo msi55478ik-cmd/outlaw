@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">Mise à jour disponible</string>
+    <string name="f3_vault_save_failed">Échec de l’enregistrement</string>
+    <string name="f3_acp_key_refused">%1$s : clé refusée. Remplace-la dans Moteurs.</string>
+    <string name="f3_acp_quota">%1$s : limite atteinte pour cette clé.</string>
+    <string name="f3_acp_key_missing">%1$s : ajoute ta clé dans Moteurs.</string>
+    <string name="f3_acp_policy_blocked">%1$s : une règle système bloque le démarrage.</string>
+    <string name="f3_acp_settings_unwritable">%1$s : réglages non enregistrés.</string>
+</resources>

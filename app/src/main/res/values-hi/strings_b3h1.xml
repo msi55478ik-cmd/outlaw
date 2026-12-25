@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hotfix beta 3.1: the one-line changed-files summary at the end of an answer (TurnChangesLine). -->
+<resources>
+    <string name="b3h1_changes_undo">पूर्ववत करें</string>
+    <string name="b3h1_changes_undone">पूर्ववत किया</string>
+</resources>

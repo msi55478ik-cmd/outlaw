@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane B (débrander): RuntimeInstaller literals moved to resources. -->
+<resources>
+    <string name="rt_dsh_incompatible">DeepSeek Harness n’est pas compatible avec cette version d’Outlaw</string>
+    <string name="rt_dsh_invalid_version">Version de DeepSeek Harness invalide</string>
+    <string name="rt_dsh_activate">Activer DeepSeek Harness</string>
+    <string name="rt_dsh_restore_previous">Restaurer la version précédente de DeepSeek Harness</string>
+    <string name="rt_bundle_checksum_mismatch">Le paquet %1$s a échoué au contrôle d’intégrité</string>
+    <string name="rt_bundle_stage_failed">Impossible de préparer le paquet %1$s</string>
+    <string name="rt_activate_failed">Impossible d’activer %1$s</string>
+    <string name="rt_install_no_space">Pas assez de stockage libre : il faut %1$d Mo, il en reste %2$d Mo. Libère de la place, puis réessaie.</string>
+</resources>

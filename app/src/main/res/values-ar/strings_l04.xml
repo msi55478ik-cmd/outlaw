@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L, 0.4 (L5): sessions, background runs, notifications. -->
+<resources>
+    <string name="l5_attachments_only_prompt">انظر إلى الملفات المرفقة.</string>
+    <string name="l5_sent_in_other_chat">أُرسلت الرسالة في «%1$s»</string>
+    <string name="l5_queued_behind_chat">في قائمة الانتظار</string>
+    <string name="l5_resume_prompt">توقف التشغيل السابق قبل أن ينتهي (أوقف الهاتف التطبيق). تحقق من الحالة الحالية للملفات، ثم أكمل المهمة من حيث توقفت.</string>
+    <string name="l5_notif_working">Outlaw يعمل… — %1$s</string>
+    <string name="l5_notif_done">تم — %1$s</string>
+    <string name="l5_notif_failed">فشل — %1$s</string>
+    <string name="l5_notif_open">اضغط لفتح المحادثة.</string>
+    <string name="l5_notif_ask_title">هل نُعلمك عند الانتهاء؟</string>
+    <string name="l5_notif_ask_allow">السماح</string>
+    <string name="l5_notif_ask_later">ليس الآن</string>
+    <plurals name="l5_notif_queued">
+        <item quantity="zero">%d رسالة في الانتظار</item>
+        <item quantity="one">%d رسالة في الانتظار</item>
+        <item quantity="two">%d رسالتان في الانتظار</item>
+        <item quantity="few">%d رسائل في الانتظار</item>
+        <item quantity="many">%d رسالة في الانتظار</item>
+        <item quantity="other">%d رسالة في الانتظار</item>
+    </plurals>
+
+    <!-- L6: Ubuntu 24.04 upgrade -->
+    <string name="l04_linux_upgrade_title">يتوفر تحديث لـ Linux</string>
+    <string name="l04_linux_upgrade_action">تحديث</string>
+    <string name="l04_linux_upgrade_later">لاحقًا</string>
+    <string name="l04_linux_upgrade_switching">جارٍ الانتقال إلى لينكس الجديد…</string>
+    <string name="l04_linux_upgrade_done">%1$s جاهز</string>
+    <string name="l04_linux_upgrade_rolled_back">لم ينجح التحديث، وعاد لينكس السابق كما كان. التفاصيل: %1$s</string>
+    <string name="l04_linux_upgrade_no_space">لا توجد مساحة كافية: يلزم توفر %1$s (المتاح %2$s).</string>
+    <string name="l04_linux_upgrade_failed">توقف التحديث: %1$s. لم يتغير شيء.</string>
+    <string name="l04_linux_upgrade_stacks_failed">%1$s جاهز، لكن تعذّرت إعادة تثبيت %2$s. أعد المحاولة من الإعدادات.</string>
+    <string name="l04_linux_upgrade_busy">أوقف الوكيل أو الطرفية أو البناء قبل التحديث.</string>
+    <string name="l04_linux_env_label">\u200F\u2068%1$s\u2069 (دون صلاحيات \u2066root\u2069)</string>
+    <string name="l04_linux_upgrade_wait">جارٍ التحديث…</string>
+    <string name="l8_restore_waiting_approval">كان ينتظر إذنك</string>
+    <string name="l8_older_messages">الرسائل السابقة (%1$d)</string>
+    <string name="fl4_guard_failed">وضع «اسأل قبل الأوامر» مفعّل، لكن تعذّر إعادة حمايته في هذا المشروع. لم يبدأ أي شيء. أوقف الوضع أو أعد المحاولة.</string>
+    <string name="fl4_linux_upgrade_notice">جارٍ ترقية Linux…</string>
+    <string name="fl4_trust_needed">يحتوي هذا المشروع على قواعد تلقائية خاصة به تبدأ مع الوكيل. راجعها وثِق بهذا المشروع، ثم أعد المحاولة. لم يبدأ أي شيء.</string>
+    <string name="fl4_trust_title">هل تثق بهذا المشروع؟</string>
+    <string name="fl4_trust_action">ثِق</string>
+    <string name="fl4_new_chat_while_running">تستمر المحادثة الأخرى؛ ستنتظر رسالتك دورها</string>
+    <string name="fl5_block_title_verify">يجب أن تتحقق Google من حسابك قبل استخدام Antigravity</string>
+    <string name="fl5_block_title">ترفض Google الوصول إلى Antigravity حاليًا</string>
+    <string name="fl5_block_body">رفضت Google الوصول</string>
+    <string name="fl5_block_no_link">لا يوجد رابط تحقق في سجل Antigravity: هذا الزر يفتح حسابك في Google.</string>
+    <string name="fl5_block_verify">تحقق من حسابي</string>
+    <string name="fl5_block_switch">تبديل الحساب</string>
+    <string name="fl5_block_retry_checked">تحققت، أعد المحاولة</string>
+    <string name="fl5_show_all">عرض الكل</string>
+    <string name="fl5_show_less">عرض أقل</string>
+    <string name="fl5_link_copied">لا يوجد متصفح: تم نسخ الرابط</string>
+    <string name="fl5_stop_not_eligible">يجب أن تتحقق Google من حسابك قبل استخدام Antigravity.</string>
+    <string name="fl5_custom_model">نموذج مخصص…</string>
+    <string name="fl5_custom_model_hint">معرّف النموذج</string>
+    <string name="fl5_custom_model_use">استخدام</string>
+    <string name="fl5_block_how">افتحه في متصفحك بحساب Google نفسه، وأكمل التحقق، ثم ارجع واضغط «تحققت، أعد المحاولة».</string>
+    <string name="fl5_account_check">جارٍ التحقق من الحساب…</string>
+    <string name="fl5_account_check_skip">تخطٍّ</string>
+    <string name="fl5_block_more">إذا عرضت Google رمز QR فامسحه بهاتف آخر أو اضغط «إرسال رسالة SMS». قد تطلب أيضًا عمرك (myaccount.google.com/age-verification) أو مراجعة تنبيه أمان (myaccount.google.com/security).</string>
+    <string name="rel043_claude_approvals_unavailable">صار Claude Code يسألك قبل كل أمر أو تعديل على ملف، لكن موافقات Outlaw ليست جاهزة بعد. لم يبدأ أي شيء. انتظر حتى ينتهي Linux من الإقلاع، ثم أعد المحاولة.</string>
+</resources>

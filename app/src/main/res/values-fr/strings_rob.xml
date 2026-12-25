@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">sortie trop longue</string>
+    <string name="rob_storage_full_banner">Stockage plein — la discussion n’est plus enregistrée. Libère de l’espace pour reprendre.</string>
+    <string name="rob_storage_full_new_chat">Stockage plein — impossible de créer une discussion. Libère de l’espace, puis réessaie.</string>
+    <string name="rob_chat_damaged">Discussion endommagée : impossible de la lire. Une copie de secours est conservée dans l’app.</string>
+    <string name="rob_build_failed_hint">Corrige l’erreur ci-dessous, puis relance le build.</string>
+    <string name="rob_build_failed_reason">Raison de l’échec</string>
+    <string name="rob_storage_full_new_project">Stockage plein — impossible de créer le projet. Libère de l’espace, puis réessaie.</string>
+    <string name="rob_storage_full_move">Stockage plein — impossible de déplacer cette discussion. Libère de l’espace, puis réessaie.</string>
+    <string name="rob_storage_full_delete_chat">Stockage plein — la discussion n’a pas été supprimée. Libère de l’espace, puis réessaie.</string>
+</resources>

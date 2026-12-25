@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">बंद</string>
+    <string name="engr_no_server">कोई सर्वर नहीं</string>
+    <string name="engr_enable">Rakazo चालू करें</string>
+    <string name="engr_url_label">सर्वर का पता (https)</string>
+    <string name="engr_test">जाँचें</string>
+    <string name="engr_open">Rakazo खोलें</string>
+    <string name="engr_forget">यह सर्वर भूल जाएँ</string>
+    <string name="engr_forget_note">फ़ोन से पता और इस सर्वर का सहेजा गया साइन-इन डेटा हटाता है।</string>
+    <string name="engr_docs">Rakazo सर्वर इंस्टॉल करें (आधिकारिक गाइड, अंग्रेज़ी में)</string>
+    <string name="engr_testing">जाँच हो रही है…</string>
+    <string name="engr_ok">OK · सर्वर पहुँच में है, पता सहेजा गया (HTTP %1$d)</string>
+    <string name="engr_ok_login">OK · पता सहेजा गया, सर्वर साइन-इन माँगता है (HTTP %1$d)</string>
+    <string name="engr_err_https">अस्वीकृत: केवल https:// पते स्वीकार हैं।</string>
+    <string name="engr_err_invalid">यह पता मान्य नहीं है।</string>
+    <string name="engr_err_unresolvable">सर्वर नहीं मिला: पता जाँचें।</string>
+    <string name="engr_err_private">अस्वीकृत: यह पता निजी या लोकल नेटवर्क पर है। इंटरनेट से पहुँचने लायक https पता चाहिए (डोमेन नाम या टनल)।</string>
+    <string name="engr_err_http">सर्वर ने HTTP %1$d लौटाया।</string>
+    <string name="engr_err_tls">सुरक्षित कनेक्शन नहीं बना (प्रमाणपत्र अस्वीकृत)।</string>
+    <string name="engr_err_unreachable">सर्वर तक नहीं पहुँच सके: देखें कि वह चालू है और इंटरनेट से पहुँच में है।</string>
+</resources>

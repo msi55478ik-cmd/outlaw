@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 2.0 (Guest 2026-10-25): Apple-grade redesign, Agents space, action cards -->
+    <string name="v2_agents_title">Агенты</string>
+    <string name="v2_agents_back">Outlaw</string>
+    <string name="v2_agents_tab_chat">Чат</string>
+    <string name="v2_agents_tab_tasks">Задачи</string>
+    <string name="v2_agents_footer">У каждого агента своя память, он работает в фоне. Его инструменты по-прежнему спрашивают разрешение.</string>
+    <string name="v2_agents_running">Работает</string>
+    <string name="v2_agents_running_bg">Выполняется</string>
+    <string name="v2_agents_idle">Отдыхает</string>
+    <string name="v2_agents_empty_title">Твои агенты</string>
+    <string name="v2_agents_create_first">Создать агента</string>
+    <string name="v2_agents_no_task">Нет задач</string>
+    <string name="v2_agents_running_header">В работе</string>
+    <string name="v2_agents_done_header">Ранее</string>
+    <string name="v2_agent_tpl_review_name">Ревьюер</string>
+    <string name="v2_agent_tpl_review_role">Проверяет каждое изменение, находит ошибки и рискованные правки, предлагает исправления.</string>
+    <string name="v2_agent_tpl_tests_name">Тестировщик</string>
+    <string name="v2_agent_tpl_tests_role">Пишет и запускает тесты, говорит, что падает и почему.</string>
+    <string name="v2_agent_tpl_watch_name">Дозорный</string>
+    <string name="v2_agent_tpl_watch_role">Следит за сборками и зависимостями, предупреждает до поломки.</string>
+    <string name="v2_agent_name_hint">Имя агента</string>
+    <string name="v2_agents_create_title">Новый агент</string>
+    <string name="v2_agents_templates">Начать с</string>
+    <string name="v2_agents_identity">Личность</string>
+    <string name="v2_agent_name_label">Имя</string>
+    <string name="v2_agent_role_label">Роль</string>
+    <string name="v2_agent_role_hint">Роль</string>
+    <string name="v2_agents_look">Аватар</string>
+    <string name="v2_agents_create_button">Создать агента</string>
+    <string name="v2_agent_task_hint">Задача для %1$s</string>
+    <string name="v2_agent_memory">Память</string>
+    <string name="v2_agent_memory_empty">Пока пусто</string>
+    <string name="v2_agent_memory_save">Сохранить память</string>
+    <string name="v2_agent_delete">Удалить агента</string>
+    <string name="v2_agent_send">Дать задачу</string>
+    <string name="v2_action_proposed">Предложено агентом</string>
+    <string name="v2_action_to">Кому: %1$s</string>
+    <string name="v2_action_later">Не сейчас</string>
+    <string name="v2_action_send">Отправить</string>
+    <string name="v2_action_sent">Одобрено, агент продолжает</string>
+    <string name="v2_action_postponed">Отложено на потом</string>
+    <string name="v2_memory_note_title">Запомнить</string>
+    <string name="v2_action_go">Одобрено: %1$s. Действуй.</string>
+</resources>

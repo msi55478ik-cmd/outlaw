@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">Outlaw</string>
+
+    <!-- Navigation / Bottom Tabs -->
+    <string name="tab_projects">Proyectos</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_chat">Chat</string>
+    <string name="tab_files">Archivos</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_preview">Vista previa</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_remove">Quitar</string>
+    <string name="action_add">Añadir</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_next">Siguiente</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_test">Probar</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_tools">Herramientas de desarrollo</string>
+    <string name="settings_runtime">Entorno Linux</string>
+    <string name="settings_privacy">Política de privacidad</string>
+
+    <!-- Theme Modes -->
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_system">Auto</string>
+
+    <!-- Language Selector -->
+    <string name="language_choose_title">Seleccionar idioma</string>
+    <string name="language_system_default">Predeterminado del sistema</string>
+
+    <!-- Developer Tools -->
+    <string name="tools_included">Incluido</string>
+    <string name="tools_installing">Instalando…</string>
+    <string name="tools_removing">Eliminando…</string>
+    <string name="tools_remove_dialog_title">¿Eliminar %1$s?</string>
+    <string name="tools_remove_dialog_desc">Esto eliminará la cadena de herramientas y sus cachés para liberar espacio.</string>
+
+    <!-- Linux Runtime -->
+    <string name="runtime_architecture">Arquitectura</string>
+    <string name="runtime_active_agent">Agente activo</string>
+    <string name="runtime_installed_agents">Agentes instalados</string>
+    <string name="runtime_clear_history">Borrar historial de terminal</string>
+    <string name="runtime_history_cleared">Historial de terminal borrado</string>
+    <string name="runtime_advanced_reliability">Fiabilidad avanzada del entorno</string>
+
+    <!-- Provider & Connection -->
+    <string name="provider_active_connection">Conexión activa</string>
+    <string name="provider_label">Proveedor</string>
+    <string name="provider_base_url">URL base</string>
+    <string name="provider_model_id">ID del modelo</string>
+    <string name="provider_api_keys">Claves de API</string>
+    <string name="provider_add_key">Añadir clave</string>
+    <string name="provider_key_name">Nombre de clave</string>
+    <string name="provider_api_key">Clave API</string>
+    <string name="provider_testing">Probando…</string>
+
+    <!-- Projects -->
+
+    <!-- Chat / Workspace -->
+    <string name="chat_send">Enviar</string>
+    <string name="chat_stop">Detener</string>
+
+    <!-- Agent -->
+    <string name="agent_google_signin">Iniciar sesión con Google</string>
+
+    <!-- Background & Runtime Onboarding -->
+    <string name="bg_setup_title">Prepárate para una configuración confiable</string>
+    <string name="bg_step_notifications">Notificaciones</string>
+    <string name="bg_step_background">Segundo plano</string>
+    <string name="bg_step_task_protection">Protección de tareas</string>
+    <string name="bg_status_required">Requerido</string>
+    <string name="bg_status_next">Siguiente</string>
+    <string name="bg_status_granted">Concedido</string>
+    <string name="bg_notifications_title">Notificaciones de tareas</string>
+    <string name="bg_notifications_allow">Permitir notificaciones</string>
+    <string name="bg_notifications_settings">Abrir ajustes de notificaciones</string>
+    <string name="bg_notifications_skip">Continuar sin notificaciones</string>
+    <string name="bg_reliability_title">Confiabilidad en segundo plano</string>
+    <string name="bg_reliability_desc">Sigue con la pantalla bloqueada</string>
+    <string name="bg_reliability_settings">Abrir ajustes de batería</string>
+    <string name="bg_reliability_skip">Continuar sin optimización de batería</string>
+    <string name="bg_protection_title">Protección de tareas</string>
+    <string name="bg_protection_desc">Mantiene la CPU activa</string>
+    <string name="bg_protection_enable">Habilitar y finalizar</string>
+
+
+    <!-- Setup and Runtime Installation Screens -->
+    <string name="setup_time_minutes">%1$d–%2$d minutos</string>
+    <string name="setup_live_terminal">Terminal de instalación en vivo</string>
+    <string name="startup_msg_setting_up">Configurando tu espacio de trabajo</string>
+    <string name="startup_msg_preparing_tools">Preparando tus herramientas de desarrollo</string>
+    <string name="startup_msg_almost_ready">Casi listo</string>
+
+    <!-- Runtime Installer Dynamic Progress Messages -->
+    <string name="runtime_msg_downloading_bundle">Descargando paquete de %1$s</string>
+    <string name="runtime_msg_loading_bundle">Cargando paquete de %1$s</string>
+    <string name="runtime_msg_preparing_runtime">Preparando el entorno de desarrollo privado</string>
+    <string name="runtime_msg_verifying_unpacking">Verificando y descomprimiendo el entorno de %1$s</string>
+    <string name="runtime_msg_tools_installed">Herramientas de %1$s instaladas</string>
+    <string name="runtime_msg_checking_files">Comprobando archivos de entorno privados</string>
+    <string name="runtime_msg_preparing_bridge">Preparando el puente de entorno de Android</string>
+    <string name="runtime_msg_runtime_ready">El entorno privado está listo</string>
+    <string name="runtime_msg_setup_complete">Configuración completa</string>
+    <string name="runtime_msg_resuming_setup">Reanudando la configuración de Outlaw</string>
+    <string name="runtime_msg_downloading_generic">Descargando %1$s</string>
+    <string name="runtime_msg_installing_generic">Instalando %1$s</string>
+    <string name="theme_toggle">Cambiar tema</string>
+    <string name="provider_title_claude">Suscripción a Claude</string><string name="provider_title_anthropic">API de Anthropic</string><string name="provider_title_openrouter">OpenRouter</string><string name="provider_title_deepseek">DeepSeek</string><string name="provider_title_kimi">Kimi</string><string name="provider_title_opencode">OpenCode Zen</string><string name="provider_title_nvidia">NVIDIA NIM</string><string name="provider_title_custom">API personalizada</string><string name="provider_gateway_protocol">Protocolo de pasarela</string><string name="provider_available_models">Modelos disponibles</string><string name="provider_refresh_models">Actualizar modelos</string>
+    <string name="provider_fixed_by">Fijado por %1$s</string><string name="provider_find_models">Buscar modelos disponibles</string><string name="provider_available_models_count">Modelos disponibles (%1$d)</string><string name="provider_checking">Comprobando</string>
+    <string name="provider_claude_token">Token de configuración de Claude</string>
+    <string name="agent_choose_title">Elegir agente de programación</string><string name="agent_recommended">Recomendado</string><string name="agent_title_claude">Claude Code</string><string name="agent_title_deepseek">DeepSeek Harness</string><string name="agent_title_antigravity">Antigravity CLI</string><string name="projects_hero_title">Crea desde tu teléfono</string><string name="projects_quick_project">Proyecto rápido</string><string name="projects_new_project">Nuevo proyecto</string><string name="projects_bring_existing">Añadir un proyecto existente</string><string name="projects_import_expanded">Importa archivos o clona todo el historial de Git</string><string name="projects_import_sources">Archivo ZIP, repositorio Git o GitHub</string><string name="projects_your_projects">Tus proyectos</string><string name="projects_empty_title">Sin proyectos</string>    <string name="agent_screen_title">Agente de IA</string><string name="agent_provider_title">Proveedor de IA</string><string name="agent_custom_api_settings">Ajustes de API personalizada</string><string name="agent_endpoint_protocol">Endpoint y protocolo</string><string name="agent_model_access">Modelo y acceso</string><string name="agent_discovering">Buscando…</string><string name="agent_discover_models">Buscar modelos</string><string name="agent_models_count">%1$d modelos</string><string name="agent_ai_model">Modelo de IA</string><string name="agent_subscription_token">Token de suscripción</string><string name="agent_credentials">Credenciales</string><string name="agent_test_connection">Probar conexión</string><string name="agent_runtime_updates">Actualizaciones del entorno</string><string name="agent_check_updates">Buscar actualizaciones</string>    <string name="projects_importing">Importando…</string><string name="projects_zip_file">Archivo ZIP</string><string name="projects_cloning">Clonando…</string><string name="projects_git_url">URL de Git</string><string name="projects_github_account">GitHub · @%1$s</string><string name="projects_connect_github">Conectar GitHub</string><string name="projects_browse_repositories">Explorar repositorios públicos y privados</string><string name="projects_sign_in_repositories">Inicia sesión para acceder a tus repositorios</string>
+    <string name="agent_installing_binary">Instalando…</string><string name="workspace_files">Archivos</string><string name="workspace_no_files">Aún no hay archivos</string><string name="workspace_project_terminal">Terminal del proyecto</string><string name="workspace_preview_url">URL de vista previa</string><string name="workspace_preview_not_running">La vista previa no está en ejecución</string>    <string name="agent_connection_verified">Conexión con %1$s verificada.</string><string name="agent_status_verified">Verificado</string>
+    <string name="chat_take_photo">Tomar foto</string><string name="chat_choose_files">Elegir archivos</string><string name="chat_camera_unavailable">No hay ninguna app de cámara disponible</string>
+    <string name="export_busy">Detén la tarea, terminal, compilación o guardado antes de exportar.</string><string name="export_success">%1$s exportado</string><string name="export_failed">Error al exportar: %1$s</string><string name="unknown_error">Error desconocido</string><string name="file_saved">Archivo guardado</string><string name="file_save_failed">No se pudo guardar el archivo</string><string name="select_files">Seleccionar archivos</string><string name="select_all">Seleccionar todo</string><string name="export_project_zip">Exportar proyecto como ZIP</string><string name="creating_zip">Creando ZIP…</string><string name="download_zip">Descargar ZIP</string><string name="unsaved_changes">Cambios sin guardar</string><string name="unsaved_changes_description">¿Guardar los cambios antes de salir?</string><string name="save">Guardar</string><string name="discard">Descartar</string><string name="keep_editing">Seguir editando</string><string name="file_changed_title">El archivo cambió</string><string name="file_changed_description">El archivo cambió fuera del editor. Recárgalo para no sobrescribir cambios nuevos.</string><string name="reload">Recargar</string><string name="cancel">Cancelar</string><string name="close_file">Cerrar archivo</string><string name="save_file">Guardar archivo</string><string name="copy_file_contents">Copiar contenido</string><string name="edit_file">Editar archivo</string><string name="no_content">Sin contenido</string><string name="file_could_not_read">No se pudo leer el archivo.</string><string name="file_binary_description">Los archivos binarios no se pueden mostrar ni editar.</string><string name="file_invalid_utf8_description">Solo se pueden editar archivos de texto UTF-8 válidos.</string><string name="file_unsafe_description">Esta ruta protegida o insegura no se puede abrir.</string><string name="file_too_large_description">Vista previa, solo lectura</string><string name="undo">Deshacer</string><string name="redo">Rehacer</string><string name="find_in_file">Buscar en el archivo</string><string name="find">Buscar</string><string name="previous_match">Coincidencia anterior</string><string name="next_match">Coincidencia siguiente</string><string name="unsaved">Sin guardar</string><string name="saved">Guardado</string>
+<string name="android_build_tab">Compilar</string><string name="android_logcat_tab">Logcat</string><string name="android_health_tab">Estado</string><string name="close">Cerrar</string><string name="refresh">Actualizar</string><string name="more_options">Más opciones</string><string name="force_rebuild">Forzar recompilación</string><string name="clean_project">Limpiar proyecto</string><string name="build_progress">Progreso de compilación</string><string name="android_stage_idle">Listo</string><string name="android_stage_preparing">Preparando</string><string name="android_stage_resolving">Resolviendo</string><string name="android_stage_compiling">Compilando</string><string name="android_stage_resources">Recursos</string><string name="android_stage_packaging">Empaquetando</string><string name="android_stage_finding_apk">Buscando APK</string><string name="android_stage_installing">Instalando</string><string name="android_stage_launching">Iniciando</string><string name="android_stage_complete">Completado</string><string name="android_stage_failed">Falló</string><string name="android_stage_cancelling">Cancelando</string><string name="android_stage_cancelled">Cancelado</string><string name="android_tools_required">Se requieren las herramientas de Android para compilar.</string><string name="install_android_tools">Instalar herramientas Android</string><string name="build">Compilar</string><string name="install">Instalar</string><string name="run">Ejecutar</string><string name="build_and_run">Compilar y ejecutar</string><string name="cancel_operation">Cancelar operación</string><string name="build_issues">Problemas de compilación</string><string name="unknown_package">Paquete desconocido</string><string name="installed">Instalado</string><string name="not_installed">No instalado</string><string name="stale_apk_warning">El código cambió después de crear este APK.</string><string name="apk_version_info">SDK mín. %1$s · SDK destino %2$s</string><string name="share">Compartir</string><string name="save_copy">Guardar copia</string><string name="copy_path">Copiar ruta</string><string name="app_info">Información</string><string name="uninstall">Desinstalar</string><string name="show_build_details">Mostrar detalles</string><string name="hide_build_details">Ocultar detalles</string><string name="copy_log">Copiar registro</string><string name="logcat_access_required">Se requiere acceso a Logcat</string><string name="logcat_access_description">Concede una vez el permiso de registros con ADB y actualiza esta pantalla.</string><string name="copy_command">Copiar comando</string><string name="search_logs">Buscar registros</string><string name="pause">Pausar</string><string name="resume">Reanudar</string><string name="clear">Limpiar</string><string name="project_health">Estado del proyecto</string><string name="fix">Corregir</string>
+<string name="android_screen_title">Android</string><string name="android_ready_to_build">Listo para compilar</string><string name="android_ready_to_rebuild">Listo para recompilar</string><string name="android_ready_to_run">Listo para ejecutar</string><string name="android_ready_to_install">Listo para instalar</string><string name="android_build_failed_title">La compilación falló</string><string name="android_source_changed_short">Código modificado</string><string name="android_build_current_installed">Al día · instalado</string><string name="android_build_current_not_installed">Compilación actualizada · Lista para instalar</string><string name="run_app">Ejecutar app</string><string name="android_build_again">Compilar de nuevo</string><string name="android_build_output">Salida de compilación</string><string name="android_view">Ver</string><string name="android_completed_in">Completado en %1$s</string><string name="android_build_in_progress">En ejecución durante %1$s</string><string name="android_no_build_yet">Sin build</string><string name="android_no_build_output">Aún no hay salida de compilación.</string>
+<string name="project_type">Tipo de proyecto</string><string name="project_type_general">General</string><string name="project_type_compose">Compose</string><string name="project_type_xml">XML</string><string name="android_estimated_remaining">Quedan unos %1$s</string><string name="android_finishing_build">Finalizando compilación…</string><string name="android_estimating_build">Calculando el tiempo…</string><string name="android_usually_takes">Suele tardar unos %1$s</string>
+<string name="diagnostics_title">Diagnóstico para desarrolladores</string><string name="diagnostics_refresh">Actualizar diagnóstico</string><string name="diagnostics_memory">Memoria</string><string name="diagnostics_app_memory">Memoria de la app</string><string name="diagnostics_java_heap">Memoria Java</string><string name="diagnostics_processes">Procesos activos</string><string name="diagnostics_no_processes">No hay procesos de desarrollo activos</string><string name="diagnostics_stop_inactive">Detener procesos inactivos</string><string name="diagnostics_buffers">Búferes internos</string><string name="diagnostics_messages">Mensajes del chat</string><string name="diagnostics_live_activity">Filas de actividad</string><string name="diagnostics_terminal_buffer">Texto del terminal</string><string name="diagnostics_build_log">Registro de compilación</string><string name="diagnostics_logcat_lines">Líneas de registro</string><string name="diagnostics_file_entries">Archivos cargados</string><string name="diagnostics_runtime_cache">Caché de ejecución</string><string name="diagnostics_cached_output">Salida almacenada</string><string name="diagnostics_clear_cache">Borrar salida temporal</string><string name="diagnostics_cache_disabled">Tarea en curso</string><string name="diagnostics_recent_exit">Problema reciente</string><string name="diagnostics_no_recent_exit">No hay fallos ni ANR recientes</string><string name="diagnostics_inactive_stopped">Procesos inactivos detenidos</string><string name="diagnostics_cache_busy">Espera a que termine el trabajo activo</string><string name="diagnostics_cache_cleared">Salida temporal eliminada</string>
+    <string name="run_detail_resuming">Reanudando tras el reinicio</string>
+    <string name="run_detail_interrupted_by_restart">Interrumpida por un reinicio</string>
+    <string name="run_detail_engine_unavailable">Motor no disponible</string>
+    <string name="run_detail_resume_impossible">No se pudo reanudar tras reiniciar Outlaw</string>
+    <string name="run_detail_cancelled">Cancelado</string>
+    <string name="run_detail_stopped">Detenido</string>
+    <string name="run_detail_interrupted">Interrumpido</string>
+    <string name="run_detail_park_refused">Rechazado: sin respuesta en 10 min</string>
+    <!-- H6b autonomy (R2) -->
+    <string name="run_detail_queued">En cola</string>
+    <string name="run_wait_previous">espera la tarea anterior</string>
+    <string name="run_wait_network">espera la red</string>
+    <string name="run_wait_wifi">espera el Wi-Fi</string>
+    <string name="run_wait_charging">espera el cargador</string>
+    <string name="run_wait_battery">batería baja</string>
+    <string name="run_wait_thermal">teléfono demasiado caliente</string>
+    <string name="run_detail_previous_failed">Cancelada: la tarea anterior no pasó</string>
+    <string name="run_detail_waiting_network">Esperando la red</string>
+    <string name="run_detail_paused_network">En pausa · red</string>
+    <string name="run_detail_emergency_stop">Parada de emergencia</string>
+    <string name="run_detail_undelivered">%1$d mensaje(s) no entregado(s)</string>
+    <string name="run_stop_all_label">Detener todo (parada de emergencia)</string>
+    <string name="autonomy_title">Autonomía</string>
+    <string name="autonomy_power_low">Batería baja</string>
+    <string name="autonomy_power_hot">Teléfono muy caliente</string>
+    <string name="autonomy_schedules">Tareas programadas</string>
+    <string name="autonomy_schedules_empty">Sin rutinas</string>
+    <string name="autonomy_schedule_next">Próxima: %1$s</string>
+    <string name="autonomy_schedule_failed_off">Desactivada tras %1$d inicios fallidos</string>
+    <string name="autonomy_schedule_retrying">Inicio fallido %1$d× — reintentando</string>
+    <string name="autonomy_schedule_remove">Quitar</string>
+    <string name="autonomy_repeat_once">Una vez</string>
+    <string name="autonomy_repeat_hourly">Cada hora</string>
+    <string name="autonomy_repeat_daily">Cada día</string>
+    <string name="autonomy_repeat_weekdays">Entre semana</string>
+    <string name="autonomy_repeat_weekly">Cada semana</string>
+    <!-- S2: Outlaw first run + project sheet -->
+    <string name="firstrun_step">Paso %1$d de %2$d</string>
+    <string name="firstrun_language_title">Tu idioma</string>
+    <string name="firstrun_language_body">Outlaw lo usa en todas partes: pantallas, notificaciones y respuestas del agente.</string>
+    <string name="firstrun_continue">Continuar</string>
+    <string name="firstrun_later">Más tarde</string>
+    <string name="firstrun_engine_title">Tu motor</string>
+    <string name="firstrun_engine_recommended">Recomendado</string>
+    <string name="firstrun_runtime_title">Linux en tu teléfono</string>
+    <string name="firstrun_runtime_body">Linux privado, una vez</string>
+    <string name="firstrun_runtime_size">Unos %1$s para descargar</string>
+    <string name="firstrun_runtime_start">Descargar</string>
+    <string name="firstrun_runtime_resume">Reanudar</string>
+    <string name="firstrun_runtime_bytes">%1$s de %2$s</string>
+    <string name="firstrun_runtime_weak">Red débil</string>
+    <string name="firstrun_runtime_interrupted">En pausa · %1$s guardados</string>
+    <string name="firstrun_runtime_stopped">La descarga se detuvo. No se pierde nada: inténtalo de nuevo.</string>
+    <string name="firstrun_runtime_installing">Instalando…</string>
+    <string name="firstrun_signin_title">Conectar %1$s</string>
+    <string name="firstrun_project_title">Tu primer proyecto</string>
+    <string name="projsheet_name">Nombre</string>
+    <string name="projsheet_source">Empezar desde</string>
+    <string name="projsheet_source_new">Nuevo</string>
+    <string name="projsheet_source_folder">Carpeta</string>
+    <string name="projsheet_source_git">Clonar Git</string>
+    <string name="projsheet_source_zip">Zip</string>
+    <string name="projsheet_git_url">URL del repositorio</string>
+    <string name="projsheet_pick_folder">Elegir una carpeta</string>
+    <string name="projsheet_pick_zip">Elegir un zip</string>
+    <string name="projsheet_path">Carpeta del proyecto</string>
+    <string name="projsheet_engine">Motor</string>
+    <string name="projsheet_mode">Aprobaciones</string>
+    <string name="projsheet_mode_demander">Preguntar</string>
+    <string name="projsheet_mode_plan">Plan</string>
+    <string name="projsheet_mode_auto">Auto</string>
+    <string name="projsheet_mode_demander_hint">Pregunta antes de actuar</string>
+    <string name="projsheet_mode_plan_hint">Planifica y luego pregunta</string>
+    <string name="projsheet_mode_auto_hint">Actúa sin preguntar</string>
+    <string name="projsheet_create">Crear el proyecto</string>
+    <string name="projsheet_error_name">Ponle un nombre al proyecto</string>
+    <string name="projsheet_error_url">Escribe una dirección https:// o git@</string>
+    <string name="projsheet_error_pick">Elige primero qué importar</string>
+    <string name="projsheet_copying">Copiando la carpeta…</string>
+    <string name="projsheet_folder_failed">No se pudo copiar la carpeta: %1$s</string>
+    <string name="projsheet_folder_too_large">Esta carpeta es demasiado grande para copiarla (más de %1$s).</string>
+    <string name="projsheet_folder_too_deep">Esta carpeta tiene demasiados niveles para copiarla (más de %1$d).</string>
+    <string name="projsheet_folder_empty">Carpeta vacía</string>
+    <string name="projsheet_folder_imported">Proyecto %1$s importado</string>
+    <!-- S4 Réglages -->
+    <string name="s4_sec_engines">Motores</string>
+    <string name="s4_engines_row">Motores</string>
+    <string name="s4_sec_projects">Proyectos y aprobaciones</string>
+    <string name="s4_approvals_row">Aprobaciones por proyecto</string>
+    <string name="s4_approvals_title">Proyectos y aprobaciones</string>
+    <string name="s4_approvals_none">Aún no hay proyectos</string>
+    <string name="s4_mode_demander">Preguntar</string>
+    <string name="s4_mode_plan">Plan</string>
+    <string name="s4_mode_auto">Auto</string>
+    <string name="s4_sec_appearance_language">Apariencia e idioma</string>
+    <string name="s4_sec_updates">Actualizaciones</string>
+    <string name="s4_update_check">Buscar actualizaciones</string>
+    <string name="s4_update_checking">Buscando…</string>
+    <string name="s4_update_check_failed">No se pudo contactar con el servidor de actualizaciones. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="s4_update_uptodate">Al día</string>
+    <string name="s4_update_install">Instalar la actualización</string>
+    <string name="s4_update_downloading">Descargando… %1$s de %2$s</string>
+    <string name="s4_update_downloading_unknown">Descargando…</string>
+    <string name="s4_update_installing">Abriendo el instalador…</string>
+    <string name="s4_update_permission">Permite que Outlaw instale apps en los ajustes de Android y vuelve a tocar.</string>
+    <string name="s4_sec_advanced">Avanzado</string>
+    <string name="s4_approvals_page_title">Aprobaciones</string>
+    <string name="s4_approvals_section_modes">Modo por proyecto</string>
+    <!-- FX111b: DEV11 item 2, private-address refusal; %3$s = settings_title -->
+    <string name="mcp_refused_private" formatted="true">%1$s apunta a una dirección privada o local (%2$s); solo un servidor que hayas añadido tú en %3$s puede usarla</string>
+    <string name="uxa_image_open">Abrir imagen</string>
+    <string name="uxa_image_unavailable">Imagen no disponible</string>
+    <string name="uxv1_engine_download">%1$d MB · ~%2$d min con 4G</string>
+    <string name="uxv1_tab_discussions">Inicio</string>
+    <string name="uxv1_tab_agents">Agentes</string>
+    <string name="uxv1_hub_engines">Motores</string>
+    <string name="uxv1_hub_engine_active">En uso</string>
+    <string name="uxv1_hub_interfaces">Interfaces web</string>
+    <string name="uxv1_hub_dsh_web">DeepSeek Harness</string>
+    <string name="uxv1_hub_opencode_web">OpenCode</string>
+    <string name="uxv1_hub_web_install_first">Instálalo primero</string>
+    <string name="uxv1_hub_memory">Memoria y skills</string>
+    <string name="uxv1_hub_hermes">Memoria del proyecto</string>
+    <string name="uxv1_hub_memory_global">Memoria global</string>
+    <string name="uxv1_hub_self">Automejora</string>
+    <string name="uxv1_web_need_project_title">Abre primero un proyecto</string>
+    <string name="uxv1_web_need_project_body">Abre un proyecto</string>
+    <string name="uxv1_dsh_not_installed_title">DeepSeek Harness no está instalado</string>
+    <string name="uxv1_dsh_not_installed_body">No instalado · 28 MB</string>
+    <string name="uxv1_dsh_not_auto_title">Pon el proyecto en Libre</string>
+    <string name="uxv1_dsh_failed_title">DeepSeek Harness no se inició</string>
+    <string name="uxv1_dsh_failed_body">Su servidor se detuvo o tardó demasiado. Vuelve a intentarlo; los detalles muestran sus últimas líneas.</string>
+    <string name="uxv1_dsh_starting">Iniciando DeepSeek Harness…</string>
+    <string name="uxv1_dsh_starting_body">Iniciando…</string>
+    <string name="uxv1_dsh_running">Activo · %1$s</string>
+    <string name="uxv1_web_reload">Recargar</string>
+    <string name="uxv1_web_stop">Detener</string>
+    <string name="uxv1_welcome_title">Bienvenido a Outlaw</string>
+    <string name="uxv1_welcome_body">Tu taller de código, en tu teléfono.</string>
+    <string name="uxv1_dl_stop">Detener la descarga</string>
+    <string name="uxv1_dl_estimate">≈ %1$d min</string>
+    <string name="uxv1_dl_speed">%1$s/s</string>
+    <string name="uxv1_dl_left_seconds">menos de un minuto</string>
+    <string name="uxv1_dl_left_minutes">~%1$d min restantes</string>
+    <!-- v23-int: F2's remote-MCP on-state still uses it (F3 had dropped it as dead) -->
+    <string name="uxv1_mcp_status_on">Activo</string>
+    <string name="v23_dsh_project_mode">Modo del proyecto</string>
+</resources>

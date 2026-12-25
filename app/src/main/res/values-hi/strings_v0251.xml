@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">Outlaw खुलते समय बंद हो गया</string>
+    <string name="v0251_boot_body">आपके प्रोजेक्ट और सेटिंग सुरक्षित हैं। सुरक्षित मोड Outlaw को बैकग्राउंड मददगारों और बने हुए सूत्रों के बिना खोलता है, सिर्फ़ इस बार।</string>
+    <string name="v0251_boot_safe">सुरक्षित मोड में खोलें</string>
+    <string name="v0251_boot_retry">सामान्य रूप से फिर कोशिश करें</string>
+    <string name="v0251_boot_share">रिपोर्ट भेजें</string>
+</resources>

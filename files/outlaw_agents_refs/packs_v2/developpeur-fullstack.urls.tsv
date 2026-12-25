@@ -1,0 +1,175 @@
+verdict	status	via	url	final_url	hits	kept
+OK	200	direct	https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm	https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm	left-pad|kik	yes
+OK	200	direct	https://github.com/then/is-promise/issues/13	https://github.com/then/is-promise/issues/13	exports|is-promise	yes
+OK	200	direct	https://engineering.atspotify.com/2013/06/creative-usernames	https://engineering.atspotify.com/2013/06/creative-usernames	unicode|username	yes
+OK	200	direct	https://github.blog/news-insights/the-library/public-key-security-vulnerability-and-mitigation/	https://github.blog/news-insights/the-library/public-key-security-vulnerability-and-mitigation/	public key	yes
+OK	200	direct	https://signalvnoise.com/svn3/update-on-basecamp-3-being-stuck-in-read-only-as-of-nov-8-922am-cst/	https://signalvnoise.com/svn3/update-on-basecamp-3-being-stuck-in-read-only-as-of-nov-8-922am-cst/	read-only	yes
+OK	200	direct	https://blog.sentry.io/transaction-id-wraparound-in-postgres/	https://blog.sentry.io/transaction-id-wraparound-in-postgres/	wraparound|transaction	yes
+OK	200	direct	https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/	https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/	wraparound|Mandrill	yes
+OK	200	direct	https://monzo.com/blog/2019/09/08/why-monzo-wasnt-working-on-july-29th	https://monzo.com/blog/2019/09/08/why-monzo-wasnt-working-on-july-29th	Cassandra	yes
+OK	200	direct	https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/	https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/	DST Root CA X3|ISRG Root X1	yes
+OK	200	direct	https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/	https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/	add-ons|certificate	yes
+OK	200	direct	https://aws.amazon.com/message/41926/	https://aws.amazon.com/message/41926/	S3|us-east-1|capacity	yes
+OK	200	direct	https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage	https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage	delete|site|ID	yes
+OK	200	direct	https://aws.amazon.com/message/12721/	https://aws.amazon.com/message/12721/	us-east-1|network	yes
+OK	200	direct	https://slack.engineering/slacks-incident-on-2-22-22/	https://slack.engineering/slacks-incident-on-2-22-22/	cache|database|2-22-22	yes
+OK	200	direct	https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/	https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/	BGP|prefixes	yes
+OK	200	direct	https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/	https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/	flighting|Azure Storage	yes
+OK	200	direct	https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/	https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/	Workers KV|storage	yes
+OK	200	direct	https://blog.cloudflare.com/cloudflare-1-1-1-1-incident-on-july-14-2025/	https://blog.cloudflare.com/cloudflare-1-1-1-1-incident-on-july-14-2025/	1.1.1.1|configuration	yes
+OK	200	direct	https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/	https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/	db1|pg_basebackup|backup	yes
+DEAD	429	-	https://www.sec.gov/litigation/admin/2013/34-70694.pdf	https://www.sec.gov/litigation/admin/2013/34-70694.pdf		no
+DEAD	429	-	https://stackstatus.tumblr.com/post/147710624694/outage-postmortem-july-20-2016	https://stackstatus.tumblr.com/post/147710624694/outage-postmortem-july-20-2016		no
+OK	200	direct	https://github.blog/2018-10-30-oct21-post-incident-analysis/	https://github.blog/news-insights/company-news/oct21-post-incident-analysis/	43 seconds|Orchestrator	yes
+OK	200	direct	https://discord.com/blog/how-discord-stores-billions-of-messages	https://discord.com/blog/how-discord-stores-billions-of-messages	Cassandra|MongoDB	yes
+OK	200	direct	https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/	https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/	Postgres|sharding	yes
+OK	200	direct	https://www.fastly.com/blog/summary-of-june-8-outage	https://www.fastly.com/blog/summary-of-june-8-outage	customer|configuration|May 12	yes
+OK	200	direct	https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/	https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/	backbone|BGP|DNS	yes
+OK	200	direct	https://blog.roblox.com/2022/01/roblox-return-to-service-10-28-10-31-2021/	https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021	Consul|BoltDB	yes
+OK	200	direct	https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident	https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident	event-stream|flatmap-stream	yes
+OK	200	direct	https://github.com/advisories/GHSA-pjwm-rvh2-c87w	https://github.com/advisories/GHSA-pjwm-rvh2-c87w	ua-parser-js|malicious	yes
+OK	200	direct	https://logging.apache.org/log4j/2.x/security.html	https://logging.apache.org/security.html	CVE-2021-44228|JNDI	yes
+DEAD	429	-	https://www.gao.gov/products/gao-18-559	https://www.gao.gov/products/gao-18-559		no
+OK	200	direct	https://heartbleed.com/	https://heartbleed.com/	Heartbleed|OpenSSL	yes
+OK	200	direct	https://about.codecov.io/security-update/	https://about.codecov.io/security-update/	Bash Uploader|credentials	yes
+OK	200	direct	https://slack.engineering/slacks-outage-on-january-4th-2021/	https://slack.engineering/slacks-outage-on-january-4th-2021/	AWS|Transit Gateway	yes
+DEAD	429	-	http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/	http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/		no
+OK	200	direct	https://segment.com/blog/goodbye-microservices/	https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices	microservices|Centrifuge|monolith	yes
+OK	200	direct	https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0	https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0	cloud|rent	yes
+OK	200	direct	https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale	https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale	pods	yes
+OK	200	direct	https://stripe.com/blog/idempotency	https://stripe.com/blog/idempotency	idempotency|Idempotency-Key	yes
+OK	200	direct	https://stripe.com/blog/online-migrations	https://stripe.com/blog/online-migrations	dual writing|migration	yes
+OK	200	direct	https://github.blog/2016-08-01-gh-ost-github-s-online-migration-tool-for-mysql/	https://github.blog/news-insights/company-news/gh-ost-github-s-online-migration-tool-for-mysql/	gh-ost|triggerless	no
+DEAD	429	-	https://www.fca.org.uk/news/press-releases/fca-and-pra-fine-tsb-fails-operational-resilience-it-failure	https://www.fca.org.uk/news/press-releases/fca-and-pra-fine-tsb-fails-operational-resilience-it-failure		no
+DEAD	429	-	https://www.gao.gov/products/gao-15-238	https://www.gao.gov/products/gao-15-238		no
+DEAD	429	-	https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-british-airways-20m-for-data-breach-affecting-more-than-400-000-customers/	https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-british-airways-20m-for-data-breach-affecting-more-than-400-000-customers/		no
+OK	200	direct	https://about.fb.com/news/2018/09/security-update/	https://about.fb.com/news/2018/09/security-update/	View As|access tokens	yes
+OK	200	direct	https://privacy.twitter.com/en/blog/2022/an-issue-affecting-some-anonymous-accounts	https://privacy.x.com/en/blog/2022/an-issue-affecting-some-anonymous-accounts	email|phone number	yes
+DEAD	429	-	https://eng.getwisdom.io/hacking-github-with-unicode-dotless-i/	https://eng.getwisdom.io/hacking-github-with-unicode-dotless-i/		no
+OK	200	direct	https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/	https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/	leap day|certificate	yes
+OK	200	direct	https://www.wired.com/2012/07/leap-second-glitch-explained/	https://www.wired.com/2012/07/leap-second-glitch-explained/	leap second|Reddit	yes
+OK	200	direct	https://mathiasbynens.be/notes/mysql-utf8mb4	https://mathiasbynens.be/notes/mysql-utf8mb4	utf8mb4|emoji	yes
+DEAD	429	-	https://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time	https://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time		no
+OK	206	direct	https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/	https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/	falsehoods|names	yes
+OK	200	direct	https://blog.heroku.com/april-2022-incident-review	https://www.heroku.com/blog/april-2022-incident-review/	OAuth|GitHub	yes
+OK	200	direct	https://circleci.com/blog/jan-4-2023-incident-report/	https://circleci.com/blog/jan-4-2023-incident-report/	malware	yes
+DEAD	429	-	https://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014	https://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014		no
+OK	200	direct	https://sre.google/sre-book/postmortem-culture/	https://sre.google/sre-book/postmortem-culture/	blameless|postmortem	yes
+OK	200	direct	https://sre.google/sre-book/addressing-cascading-failures/	https://sre.google/sre-book/addressing-cascading-failures/	cascading|retries	yes
+OK	200	direct	https://nextjs.org/blog/cve-2025-29927	https://vercel.com/blog/postmortem-on-next-js-middleware-bypass	x-middleware-subrequest|middleware	yes
+OK	200	direct	https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components	https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components	React Server Components|CVE	yes
+OK	200	direct	https://github.com/advisories/GHSA-jf85-cpcp-j695	https://github.com/advisories/GHSA-jf85-cpcp-j695	lodash|prototype	yes
+OK	200	direct	https://sansec.io/research/polyfill-supply-chain-attack	https://sansec.io/research/polyfill-supply-chain-attack	polyfill.io|100	yes
+OK	200	direct	https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/	https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/	none|alg	yes
+OK	200	direct	https://github.blog/engineering/infrastructure/upgrading-github-com-to-mysql-8-0/	https://github.blog/engineering/infrastructure/upgrading-github-com-to-mysql-8-0/	MySQL 8.0|replicas	yes
+OK	200	direct	https://www.notion.com/blog/sharding-postgres-at-notion	https://www.notion.com/blog/sharding-postgres-at-notion	shard|Postgres	yes
+OK	200	direct	https://discord.com/blog/why-discord-is-switching-from-go-to-rust	https://discord.com/blog/why-discord-is-switching-from-go-to-rust	Rust|garbage collection|Read States	yes
+OK	200	direct	https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591	https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591	CAA|revoke	yes
+OK	200	direct	https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-year-2022-bug-in-fip-fs-breaks-email-delivery/	https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-year-2022-bug-in-fip-fs-breaks-email-delivery/	2022|FIP-FS	yes
+OK	200	direct	https://www.docker.com/blog/what-you-need-to-know-about-upcoming-docker-hub-rate-limiting/	https://docs.docker.com/docker-hub/usage/	rate limit|pull	no
+OK	200	direct	https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/	https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/	systemd|Ubuntu	yes
+OK	200	direct	https://www.theverge.com/2020/2/3/21120248/microsoft-teams-down-outage-certificate-issue-status	https://www.theverge.com/2020/2/3/21120248/microsoft-teams-down-outage-certificate-issue-status	Teams|certificate	yes
+OK	200	direct	https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties	https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties	CORS|Origin	yes
+OK	200	direct	https://github.com/twitter-archive/snowflake	https://github.com/twitter-archive/snowflake	snowflake|id	yes
+OK	200	direct	https://www.troyhunt.com/introducing-306-million-freely-downloadable-pwned-passwords/	https://www.troyhunt.com/introducing-306-million-freely-downloadable-pwned-passwords/	Pwned Passwords|NIST	yes
+OK	200	direct	https://krebsonsecurity.com/2019/05/first-american-financial-corp-leaked-hundreds-of-millions-of-title-insurance-records/	https://krebsonsecurity.com/2019/05/first-american-financial-corp-leaked-hundreds-of-millions-of-title-insurance-records/	First American|885 million	yes
+OK	200	direct	https://krebsonsecurity.com/2018/11/usps-site-exposed-data-on-60-million-users/	https://krebsonsecurity.com/2018/11/usps-site-exposed-data-on-60-million-users/	USPS|60 million|API	yes
+OK	200	direct	https://krebsonsecurity.com/2018/04/panerabread-com-leaks-millions-of-customer-records/	https://krebsonsecurity.com/2018/04/panerabread-com-leaks-millions-of-customer-records/	Panera|plain text	yes
+OK	200	direct	https://www.capitalone.com/digital/facts2019/	https://www.capitalone.com/digital/facts2019/	Capital One	no
+OK	200	direct	https://www.wired.com/story/parler-hack-data-public-posts-images-video/	https://www.wired.com/story/parler-hack-data-public-posts-images-video/	Parler|insecure direct object reference|rate limiting	yes
+WEAK	200	direct	https://www.comparitech.com/blog/information-security/firebase-misconfiguration-report/	https://www.comparitech.com/blog/information-security/what-are-third-party-apps/		no
+OK	200	direct	https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/	https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/	MongoDB|ransom	yes
+OK	200	direct	https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/	https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter	jitter|backoff|retries	yes
+OK	200	direct	https://momentjs.com/docs/#/-project-status/	https://momentjs.com/docs/#/-project-status/	legacy|Luxon	yes
+OK	200	direct	https://nickcraver.com/blog/2016/05/03/stack-overflow-how-we-do-deployment-2016-edition/	https://nickcraver.com/blog/2016/05/03/stack-overflow-how-we-do-deployment-2016-edition/	deployment|build	yes
+OK	200	direct	https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/	https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/	SQL Server|Redis	yes
+OK	200	direct	https://www.figma.com/blog/how-figmas-multiplayer-technology-works/	https://www.figma.com/blog/how-figmas-multiplayer-technology-works/	multiplayer|CRDT	yes
+OK	200	direct	https://slack.engineering/scaling-datastores-at-slack-with-vitess/	https://slack.engineering/scaling-datastores-at-slack-with-vitess/	Vitess|MySQL	yes
+OK	200	direct	https://jepsen.io/analyses/mongodb-4.2.6	https://jepsen.io/analyses/mongodb-4.2.6	MongoDB|read concern	yes
+OK	200	direct	https://signalvnoise.com/posts/3729-basecamp-network-attack-postmortem	https://signalvnoise.com/posts/3729-basecamp-network-attack-postmortem	Basecamp|DDoS	yes
+OK	200	direct	https://www.troyhunt.com/the-773-million-record-collection-1-data-reach/	https://www.troyhunt.com/the-773-million-record-collection-1-data-reach/	Collection #1	no
+OK	200	direct	https://martinfowler.com/bliki/StranglerFigApplication.html	https://martinfowler.com/bliki/StranglerFigApplication.html	strangler	no
+OK	200	direct	https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop	https://nodejs.org/learn/asynchronous-work/dont-block-the-event-loop	event loop|REDOS|JSON.parse	no
+WEAK	200	direct	https://owasp.org/Top10/A01_2021-Broken_Access_Control/	https://top10.owasp.org/A01_2021-Broken_Access_Control/		no
+OK	200	direct	https://technology.blog.gov.uk/2021/03/24/how-we-fixed-a-strange-week-year-bug/	https://technology.blog.gov.uk/2021/03/24/how-we-fixed-a-strange-week-year-bug/	week year|YYYY	yes
+OK	200	extra:direct	https://hurl.dev/	https://hurl.dev/	Hurl|HTTP	yes
+OK	200	extra:crates	https://crates.io/api/v1/crates/hurl	hurl	licence=Apache-2.0 ; release aarch64 vérifiée	yes
+OK	200	extra:direct	https://httpie.io/docs/cli	https://httpie.io/docs/cli	HTTPie|http	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	httpie 3.2.2-1 arch=all	licence=BSD-3-Clause (copyright Ubuntu)	yes
+OK	200	extra:direct	https://jqlang.org/manual/	https://jqlang.org/manual/	jq|filter	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	jq 1.7.1-3ubuntu0.24.04.2 arch=arm64	licence=MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://www.postgresql.org/docs/current/app-psql.html	https://www.postgresql.org/docs/current/app-psql.html	psql|PostgreSQL	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	postgresql-client 16+257build1.1 arch=all	licence=PostgreSQL (psql) ; métapaquet Ubuntu GPL-2.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://www.pgcli.com/	https://www.pgcli.com/	pgcli|Postgres	yes
+OK	200	extra:pypi	https://pypi.org/pypi/pgcli/json	pgcli	licence=BSD-3-Clause	yes
+OK	200	extra:direct	https://sqlite.org/cli.html	https://sqlite.org/cli.html	sqlite3|command line	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	sqlite3 3.45.1-1ubuntu2.8 arch=arm64	licence=domaine public (copyright Ubuntu)	yes
+OK	200	extra:direct	https://redis.io/docs/latest/develop/tools/cli/	https://redis.io/docs/latest/develop/tools/cli/	redis-cli|Redis	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.xz	redis-tools 5:7.0.15-1ubuntu0.24.04.5 arch=arm64	licence=BSD-3-Clause (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/sbdchd/squawk	https://github.com/sbdchd/squawk	squawk	yes
+OK	200	extra:npm	https://registry.npmjs.org/squawk-cli	squawk-cli	licence=Apache-2.0 OR MIT	yes
+OK	200	extra:direct	https://docs.sqlfluff.com/	https://docs.sqlfluff.com/en/stable/	SQLFluff|linter	yes
+OK	200	extra:pypi	https://pypi.org/pypi/sqlfluff/json	sqlfluff	licence=MIT	yes
+OK	200	extra:direct	https://github.com/semgrep/semgrep	https://github.com/semgrep/semgrep	Semgrep|static analysis	yes
+OK	200	extra:pypi	https://pypi.org/pypi/semgrep/json	semgrep	licence=LGPL-2.1-or-later	yes
+OK	200	extra:direct	https://github.com/gitleaks/gitleaks	https://github.com/gitleaks/gitleaks	gitleaks|secrets	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.xz	gitleaks 8.16.0-1ubuntu0.24.04.3 arch=arm64	licence=MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/google/osv-scanner	https://github.com/google/osv-scanner	osv-scanner	yes
+OK	200	extra:goproxy	https://proxy.golang.org/github.com/google/osv-scanner/v2/@latest	osv-scanner	licence=Apache-2.0 (GitHub) ; release linux-arm64 vérifiée	yes
+OK	200	extra:direct	https://github.com/raineorshine/npm-check-updates	https://github.com/raineorshine/npm-check-updates	npm-check-updates|upgrade	yes
+OK	200	extra:npm	https://registry.npmjs.org/npm-check-updates	npm-check-updates	licence=Apache-2.0	yes
+OK	200	extra:direct	https://knip.dev/	https://knip.dev/	Knip|unused	yes
+OK	200	extra:npm	https://registry.npmjs.org/knip	knip	licence=ISC	yes
+OK	200	extra:direct	https://biomejs.dev/	https://biomejs.dev/	Biome|lint	yes
+OK	200	extra:npm	https://registry.npmjs.org/@biomejs/biome	@biomejs/biome	licence=MIT OR Apache-2.0	yes
+OK	200	extra:direct	https://github.com/sharkdp/hyperfine	https://github.com/sharkdp/hyperfine	hyperfine|benchmark	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	hyperfine 1.18.0-2build1 arch=arm64	licence=MIT OR Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/hatoo/oha	https://github.com/hatoo/oha	oha|load	yes
+OK	200	extra:crates	https://crates.io/api/v1/crates/oha	oha	licence=MIT ; release aarch64 vérifiée	yes
+OK	200	extra:direct	https://grafana.com/docs/k6/latest/	https://grafana.com/docs/k6/latest/	k6|load test	yes
+OK	200	extra:goproxy	https://proxy.golang.org/go.k6.io/k6/v2/@latest	k6	licence=AGPL-3.0 (GitHub) ; release linux-arm64 vérifiée	yes
+OK	200	extra:direct	https://www.shellcheck.net/	https://www.shellcheck.net/	ShellCheck|shell	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	shellcheck 0.9.0-1 arch=arm64	licence=GPL-3.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/goldbergyoni/nodebestpractices	https://github.com/goldbergyoni/nodebestpractices	nodebestpractices	yes
+OK	200	extra:github-api	https://api.github.com/repos/goldbergyoni/nodebestpractices	https://github.com/goldbergyoni/nodebestpractices	spdx=CC-BY-SA-4.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/goldbergyoni/nodebestpractices/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/goldbergyoni/javascript-testing-best-practices	https://github.com/goldbergyoni/javascript-testing-best-practices	javascript-testing-best-practices	yes
+OK	200	extra:github-api	https://api.github.com/repos/goldbergyoni/javascript-testing-best-practices	https://github.com/goldbergyoni/javascript-testing-best-practices	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/goldbergyoni/javascript-testing-best-practices/master/readme.md	readme.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/OWASP/CheatSheetSeries	https://github.com/OWASP/CheatSheetSeries	CheatSheetSeries	yes
+OK	200	extra:github-api	https://api.github.com/repos/OWASP/CheatSheetSeries	https://github.com/OWASP/CheatSheetSeries	spdx=CC-BY-SA-4.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/OWASP/CheatSheetSeries/master/cheatsheets/Authentication_Cheat_Sheet.md	cheatsheets/Authentication_Cheat_Sheet.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/OWASP/ASVS	https://github.com/OWASP/ASVS	ASVS	yes
+OK	200	extra:github-api	https://api.github.com/repos/OWASP/ASVS	https://github.com/OWASP/ASVS	spdx=CC-BY-SA-4.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/OWASP/ASVS/master/5.0	5.0	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/ankane/strong_migrations	https://github.com/ankane/strong_migrations	strong_migrations	yes
+OK	200	extra:github-api	https://api.github.com/repos/ankane/strong_migrations	https://github.com/ankane/strong_migrations	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/ankane/strong_migrations/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/sbdchd/squawk	https://github.com/sbdchd/squawk	squawk	yes
+OK	200	extra:github-api	https://api.github.com/repos/sbdchd/squawk	https://github.com/sbdchd/squawk	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/sbdchd/squawk/master/docs/docs	docs/docs	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/zalando/restful-api-guidelines	https://github.com/zalando/restful-api-guidelines	restful-api-guidelines	yes
+OK	200	extra:github-api	https://api.github.com/repos/zalando/restful-api-guidelines	https://github.com/zalando/restful-api-guidelines	spdx=CC-BY-4.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/zalando/restful-api-guidelines/main/chapters	chapters	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/kdeldycke/awesome-falsehood	https://github.com/kdeldycke/awesome-falsehood	awesome-falsehood	yes
+OK	200	extra:github-api	https://api.github.com/repos/kdeldycke/awesome-falsehood	https://github.com/kdeldycke/awesome-falsehood	spdx=CC0-1.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/kdeldycke/awesome-falsehood/main/readme.md	readme.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/github/gitignore	https://github.com/github/gitignore	gitignore	yes
+OK	200	extra:github-api	https://api.github.com/repos/github/gitignore	https://github.com/github/gitignore	spdx=CC0-1.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/github/gitignore/main/Node.gitignore	Node.gitignore	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/Orange-OpenSource/hurl	https://github.com/Orange-OpenSource/hurl	hurl	yes
+OK	200	extra:github-api	https://api.github.com/repos/Orange-OpenSource/hurl	https://github.com/Orange-OpenSource/hurl	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/Orange-OpenSource/hurl/master/docs/tutorial	docs/tutorial	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/google/osv-scanner	https://github.com/google/osv-scanner	osv-scanner	yes
+OK	200	extra:github-api	https://api.github.com/repos/google/osv-scanner	https://github.com/google/osv-scanner	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/google/osv-scanner/main/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/upstash/context7	https://github.com/upstash/context7	context7|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@upstash/context7-mcp	@upstash/context7-mcp	licence=MIT	yes
+OK	200	extra:direct	https://github.com/github/github-mcp-server	https://github.com/github/github-mcp-server	github-mcp-server|MCP	yes
+OK	200	extra:github-release	https://github.com/github/github-mcp-server/releases/latest	github/github-mcp-server	licence=MIT	yes
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/git	https://github.com/modelcontextprotocol/servers/tree/main/src/git	git|MCP	yes
+OK	200	extra:pypi	https://pypi.org/pypi/mcp-server-git/json	mcp-server-git	licence=MIT	yes
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	fetch|MCP	yes
+OK	200	extra:pypi	https://pypi.org/pypi/mcp-server-fetch/json	mcp-server-fetch	licence=MIT	yes
+OK	200	extra:direct	https://github.com/microsoft/playwright-mcp	https://github.com/microsoft/playwright-mcp	playwright-mcp|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@playwright/mcp	@playwright/mcp	licence=Apache-2.0	yes

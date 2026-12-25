@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.4: what TalkBack says a mascot is doing (its pose). -->
+<resources>
+    <string name="o14m_mood_idle">отдыхает</string>
+    <string name="o14m_mood_thinking">думает</string>
+    <string name="o14m_mood_working">работает</string>
+    <string name="o14m_mood_done">готово</string>
+    <string name="o14m_mood_needs_you">ждёт тебя</string>
+    <string name="o14m_mood_error">что-то пошло не так</string>
+</resources>

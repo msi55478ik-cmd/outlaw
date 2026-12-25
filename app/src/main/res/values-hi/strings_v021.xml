@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">यह चरण पूरा होने पर भेजा जाएगा</string>
+    <string name="v021_send_now">अभी भेजें</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">पिछले संस्करण पर लौटें</string>
+    <string name="v021_update_all">सभी अपडेट करें</string>
+    <string name="v021_rolled_back">%1$s पिछले संस्करण पर लौट आया</string>
+    <string name="v021_rollback_failed">%1$s वापस नहीं जा सका; मौजूदा संस्करण रखा गया</string>
+    <string name="v021_auto_chip_a11y">%1$s मोड चालू है: काम बिना पूछे होते हैं। बंद करने के लिए छुएँ</string>
+    <string name="v021_cmd_grill">विचार साफ़ होने तक आपसे सवाल पूछता है</string>
+    <string name="v021_cmd_schedule">तय समय पर काम चलाता है</string>
+    <string name="v021_cmd_btw">काम रोके बिना एक अलग सवाल</string>
+    <string name="v021_cmd_compact">बातचीत का सार बनाकर आगे बढ़ता है</string>
+    <string name="v021_btw_title">अलग सवाल</string>
+    <string name="v021_btw_after_step">मौजूदा चरण खत्म होते ही जवाब दूँगा</string>
+    <string name="v021_btw_thinking">देख रहा हूँ…</string>
+    <string name="v021_btw_none">जवाब नहीं आया। थोड़ी देर में फिर पूछें।</string>
+    <string name="v021_btw_note">बातचीत में नहीं जोड़ा जाता</string>
+    <string name="v021_btw_close">बंद करें</string>
+    <string name="v021_shield_a11y">अनुमतियाँ: %1$s। बदलने के लिए छुएँ</string>
+    <string name="v021_level_plan">योजना</string>
+    <string name="v021_hint_prudent">हर काम से पहले पूछता है</string>
+    <string name="v021_hint_auto">सुरक्षित काम होते हैं; जोखिम वाले अब भी पूछते हैं</string>
+    <string name="v021_hint_plan">योजना लिखता है, कुछ नहीं बदलता</string>
+    <string name="v021_recommended_option">%1$s · सुझाया गया</string>
+    <string name="v021_running_one">1 काम चल रहा है</string>
+    <string name="v021_running_many">%1$d काम चल रहे हैं</string>
+    <string name="v021_expanded">खुला</string>
+    <string name="v021_collapsed">बंद</string>
+    <string name="v021_stop">रोकें</string>
+    <string name="v021_stop_named">रोकें: %1$s</string>
+    <string name="v021_running_summary">बातचीत का सार</string>
+    <string name="v021_running_review">जवाब की दोबारा जाँच</string>
+</resources>

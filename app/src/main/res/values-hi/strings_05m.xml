@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">ग्लास</string>
+    <string name="m_verre_clair">साफ़</string>
+    <string name="m_verre_equilibre">संतुलित</string>
+    <string name="m_verre_teinte">रंगीन</string>
+    <string name="m_verre_forced">Android द्वारा तय</string>
+    <string name="m_verre_preview">पूर्वावलोकन</string>
+    <string name="m_verre_preview_hint">संदेश</string>
+    <string name="m_quality_title">ग्लास क्वालिटी</string>
+    <string name="m_quality_auto">ऑटो</string>
+    <string name="m_quality_complet">पूरा</string>
+    <string name="m_quality_allege">हल्का</string>
+    <string name="m_quality_warning">यह फ़ोन धीमा हो सकता है।</string>
+    <string name="m_quality_current">अभी: %1$s</string>
+    <string name="m_tier_a">पूरा ग्लास</string>
+    <string name="m_tier_b">धुंधला</string>
+    <string name="m_tier_c">अपारदर्शी</string>
+    <string name="m_tier_teinte">रंगीन</string>
+    <string name="m_reduce_motion">एनिमेशन कम करें</string>
+    <string name="m_system_anim_off">Android सेटिंग में एनिमेशन बंद हैं।</string>
+    <string name="m_high_contrast_note">Android द्वारा तय</string>
+    <string name="m_section_motion">हलचल और पारदर्शिता</string>
+    <string name="m_banc_title">ग्लास बेंच</string>
+    <string name="m_banc_scene_defilement">स्क्रॉल</string>
+    <string name="m_banc_scene_streaming">स्ट्रीमिंग</string>
+    <string name="m_banc_scene_micro">माइक्रो</string>
+    <string name="m_banc_scene_partout">हर जगह</string>
+    <string name="m_banc_start">शुरू करें</string>
+    <string name="m_banc_stop">रोकें</string>
+    <string name="m_banc_copy">माप कॉपी करें</string>
+    <string name="m_banc_copied">माप कॉपी हो गए</string>
+    <string name="m_banc_frames">फ़्रेम: %1$d</string>
+    <string name="m_banc_tier">स्तर</string>
+    <string name="m_pill_new">नया</string>
+    <string name="m_pill_waiting">आपके जवाब का इंतज़ार</string>
+</resources>

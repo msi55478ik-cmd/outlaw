@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L, 0.4 (L5): sessions, background runs, notifications. -->
+<resources>
+    <string name="l5_attachments_only_prompt">请查看附加的文件。</string>
+    <string name="l5_sent_in_other_chat">消息已在“%1$s”中发送</string>
+    <string name="l5_queued_behind_chat">排队中</string>
+    <string name="l5_resume_prompt">上一次运行在完成前被中断（手机停止了应用）。请检查文件的当前状态，然后从中断处继续任务。</string>
+    <string name="l5_notif_working">Outlaw 正在工作… · %1$s</string>
+    <string name="l5_notif_done">已完成 · %1$s</string>
+    <string name="l5_notif_failed">失败 · %1$s</string>
+    <string name="l5_notif_open">点按打开对话。</string>
+    <string name="l5_notif_ask_title">完成后通知你？</string>
+    <string name="l5_notif_ask_allow">允许</string>
+    <string name="l5_notif_ask_later">以后再说</string>
+    <plurals name="l5_notif_queued">
+        <item quantity="other">%d 条消息等待中</item>
+    </plurals>
+
+    <!-- L6: Ubuntu 24.04 upgrade -->
+    <string name="l04_linux_upgrade_title">Linux 更新可用</string>
+    <string name="l04_linux_upgrade_action">更新</string>
+    <string name="l04_linux_upgrade_later">稍后</string>
+    <string name="l04_linux_upgrade_switching">正在切换到新的 Linux…</string>
+    <string name="l04_linux_upgrade_done">%1$s 已就绪</string>
+    <string name="l04_linux_upgrade_rolled_back">更新未成功，之前的 Linux 已原样恢复。详情：%1$s</string>
+    <string name="l04_linux_upgrade_no_space">空间不足：需要 %1$s 可用空间（当前 %2$s）。</string>
+    <string name="l04_linux_upgrade_failed">更新已中止：%1$s。没有任何更改。</string>
+    <string name="l04_linux_upgrade_stacks_failed">%1$s 已就绪，但无法重新安装 %2$s。请在设置中重试。</string>
+    <string name="l04_linux_upgrade_busy">更新前请先停止智能体、终端或构建。</string>
+    <string name="l04_linux_env_label">%1$s（无需 root）</string>
+    <string name="l04_linux_upgrade_wait">正在更新…</string>
+    <string name="l8_restore_waiting_approval">正在等待你的授权</string>
+    <string name="l8_older_messages">更早的消息（%1$d）</string>
+    <string name="fl4_guard_failed">“执行命令前询问”已开启，但无法在此项目中恢复其防护。没有启动任何操作。请关闭此模式或重试。</string>
+    <string name="fl4_linux_upgrade_notice">正在升级 Linux…</string>
+    <string name="fl4_trust_needed">此项目自带自动规则，会随智能体一起启动。请检查后信任此项目，然后重试。没有启动任何操作。</string>
+    <string name="fl4_trust_title">信任此项目？</string>
+    <string name="fl4_trust_action">信任</string>
+    <string name="fl4_new_chat_while_running">另一个对话仍在运行；你的消息会排队等待</string>
+    <string name="fl5_block_title_verify">Google 需要先验证你的账号，才能使用 Antigravity</string>
+    <string name="fl5_block_title">Google 暂时拒绝访问 Antigravity</string>
+    <string name="fl5_block_body">Google 拒绝访问</string>
+    <string name="fl5_block_no_link">Antigravity 的日志里没有验证链接：此按钮会打开你的 Google 账号。</string>
+    <string name="fl5_block_verify">验证我的账号</string>
+    <string name="fl5_block_switch">切换账号</string>
+    <string name="fl5_block_retry_checked">已验证，重试</string>
+    <string name="fl5_show_all">显示全部</string>
+    <string name="fl5_show_less">收起</string>
+    <string name="fl5_link_copied">没有浏览器：已复制链接</string>
+    <string name="fl5_stop_not_eligible">Google 需要先验证你的账号，才能使用 Antigravity。</string>
+    <string name="fl5_custom_model">自定义模型…</string>
+    <string name="fl5_custom_model_hint">模型 ID</string>
+    <string name="fl5_custom_model_use">使用</string>
+    <string name="fl5_block_how">请在浏览器中用同一个 Google 账号打开，完成验证后回来点按“已验证，重试”。</string>
+    <string name="fl5_account_check">正在检查账号…</string>
+    <string name="fl5_account_check_skip">跳过</string>
+    <string name="fl5_block_more">如果 Google 显示二维码，请用另一部手机扫描，或点按“发送短信”。它也可能要求验证年龄（myaccount.google.com/age-verification ）或处理安全提醒（myaccount.google.com/security ）。</string>
+    <string name="rel043_claude_approvals_unavailable">Claude Code 现在会在每条命令或文件修改前询问你，但 Outlaw 的批准功能尚未就绪。没有启动任何操作。请等 Linux 启动完成后重试。</string>
+</resources>

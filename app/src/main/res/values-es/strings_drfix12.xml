@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DRFIX12 (RV-DRFIX10 MUST 1): the ONE separator for parts joined in Kotlin (percent then bytes, size then date). A middle dot between two parts built in code. -->
+<resources>
+    <string name="ui_join_sep">" · "</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta2 (Guest 2026-10-24): one recovery card after a stop; the network-drop status line -->
+    <string name="b2_network_resuming">Connection lost — resuming automatically</string>
+    <string name="b2_network_resuming_detail">Waiting for network</string>
+    <!-- beta2: « @ » in the composer -->
+    <string name="b2_mention_busy">Busy</string>
+    <string name="b2_mention_idle">Idle</string>
+    <string name="b2_mention_root">Project root</string>
+    <string name="b2_mention_list">Files and sessions to mention</string>
+    <!-- beta2: the header pill while a debug APK builds (the tool's own name, same in every language) -->
+    <string name="b2_island_build_apk" translatable="false">Build APK</string>
+</resources>

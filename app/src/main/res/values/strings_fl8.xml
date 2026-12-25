@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4.1 (FL8): account-refusal card (critic 5 N-M1, N-M2) and the onboarding key CTA. -->
+<resources>
+    <string name="fl8_lead_repeated">Same refusal as before: with a Gemini API key you can keep going without waiting for Google.</string>
+    <string name="fl8_how">How to</string>
+    <string name="fl8_opens_on">The link opens on %1$s</string>
+    <string name="fl8_use_key">Use a Gemini API key</string>
+    <string name="fl8_verify_key">Verify the key</string>
+    <string name="fl8_key_forget_title">Delete the key?</string>
+    <string name="fl8_key_forget_body">Outlaw removes it from this phone and goes back to Google sign-in.</string>
+</resources>

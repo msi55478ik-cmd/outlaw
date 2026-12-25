@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F7 « Cerveau d’expert »: agent page rows, pack picker, Vécu list. -->
+<resources>
+    <string name="f7_brain_title">दिमाग</string>
+    <string name="f7_brain_none">कोई नहीं</string>
+    <string name="f7_pack_analyste_donnees">डेटा विश्लेषक</string>
+    <string name="f7_pack_android_kotlin">Android डेवलपर</string>
+    <string name="f7_pack_audit_securite">सुरक्षा ऑडिटर</string>
+    <string name="f7_pack_chef_produit">प्रोडक्ट मैनेजर</string>
+    <string name="f7_pack_chercheur">शोधकर्ता</string>
+    <string name="f7_pack_debogueur">डीबगर</string>
+    <string name="f7_pack_designer_ui">UI डिज़ाइनर</string>
+    <string name="f7_pack_developpeur_fullstack">फ़ुल-स्टैक डेवलपर</string>
+    <string name="f7_pack_redacteur">लेखक</string>
+    <string name="f7_pack_relecteur_code">कोड समीक्षक</string>
+    <string name="f7_pack_retro_ingenierie">इंटरऑपरेबिलिटी विश्लेषक</string>
+    <!-- B4.3: each agent's toolbox (Outils, Repos) on its Cerveau page and the approval card's words. -->
+    <string name="f43_tools">टूल</string>
+    <string name="f43_repos">संदर्भ</string>
+    <string name="f43_install">इंस्टॉल करें</string>
+    <string name="f43_update">अपडेट करें</string>
+    <string name="f43_clone">क्लोन करें</string>
+    <string name="f43_installed">इंस्टॉल है</string>
+    <string name="f43_failed">विफल</string>
+    <string name="f43_ask_install">%2$s के लिए %1$s इंस्टॉल करें</string>
+    <string name="f43_ask_clone">%2$s के लिए %1$s क्लोन करें</string>
+    <string name="f43_agent_retro_name">रिवर्स इंजीनियरिंग</string>
+    <string name="f43_agent_retro_role">जिन APK, बाइनरी, फ़ॉर्मैट और प्रोटोकॉल का अध्ययन करने का तुम्हें अधिकार है, उनका radare2, jadx, apktool, capa और YARA से विश्लेषण करता है। केवल रक्षात्मक।</string>
+</resources>

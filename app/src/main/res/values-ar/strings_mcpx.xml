@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">مطلوب مفتاح</string>
+    <string name="mcpx_vault_card_title">مفتاح لـ %1$s</string>
+    <string name="mcpx_vault_card_field">الصق المفتاح هنا</string>
+    <string name="mcpx_vault_card_save">احفظه في الخزنة</string>
+    <string name="mcpx_vault_card_cancel">إلغاء</string>
+    <string name="mcpx_vault_card_oauth">تسجيل الدخول إلى %1$s</string>
+    <string name="mcpx_vault_title">الخزنة</string>
+    <string name="mcpx_vault_empty">لا مفاتيح</string>
+    <string name="mcpx_vault_remove">إزالة</string>
+    <string name="mcpx_vault_section">المفاتيح المحفوظة</string>
+    <string name="mcpx_vault_back">الإعدادات</string>
+    <string name="mcpx_vault_card_header_from">مفتاح يطلبه %1$s</string>
+    <string name="mcpx_vault_remove_confirm_title">إزالة «%1$s»؟</string>
+    <string name="mcpx_vault_remove_confirm_body">يُمحى المفتاح من هذا الهاتف. سيحتاج الخادم الذي يستخدمه إلى طلبه من جديد.</string>
+    <string name="mcpx_vault_notif_title">مفتاح مطلوب — %1$s</string>
+    <string name="mcpx_vault_notif_text">مطلوب مفتاح %1$s</string>
+    <string name="sec12_vault_card_oauth_unavailable">لا يمكن تسجيل الدخول إلى %1$s من هنا. إذا كان خادم MCP، فاربطه من الإعدادات ‏←‏ الموصلات ثم أعد المحاولة.</string>
+</resources>

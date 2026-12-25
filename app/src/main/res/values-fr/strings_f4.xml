@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">Réinitialiser Linux</string>
+    <string name="f4_lx_reset_confirm_title">Réinitialiser Linux ?</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu est effacé puis réinstallé. Tout ce qui est dans Linux hors de tes projets est supprimé : moteurs, leurs connexions, paquets, réglages et fichiers du dossier personnel Linux. Tes projets sont gardés.</string>
+    <string name="f4_lx_reset_confirm_action">Réinitialiser</string>
+    <string name="f4_lx_reset_cancel">Annuler</string>
+    <string name="f4_lx_reset_counting">Préparation…</string>
+    <string name="f4_lx_reset_running">Effacement de Linux… %1$d %%</string>
+    <string name="f4_lx_reset_busy">Arrête d’abord ce qui tourne.</string>
+    <string name="f4_lx_reset_refused">Linux n’a pas été réinitialisé (%1$s). Rien n’a été effacé.</string>
+    <string name="f4_lx_reset_partial">Linux n’a été effacé qu’en partie (%1$d %%). Relance la réinitialisation pour finir.</string>
+    <string name="f4_ok">OK</string>
+    <string name="f4_si_bench">banc %1$d %% → %2$d %% (entraînement %3$d %% → %4$d %%)</string>
+    <string name="f4_si_touches_tests">touche aux tests ou au score</string>
+    <string name="f4_si_validate">Valider l’amélioration : %1$s</string>
+    <string name="f4_hm_skill_delete">Supprimer</string>
+    <string name="f4_hm_skill_delete_title">Supprimer le skill « %1$s » ?</string>
+    <string name="f4_hm_skill_delete_body">Son fichier est effacé. Ce n’est pas annulable.</string>
+    <string name="f4_hm_skill_save_failed">Le skill n’a pas été enregistré.</string>
+    <string name="f4_hm_skill_delete_failed">Le skill n’a pas été supprimé.</string>
+    <string name="f4_hm_skill_too_long">Trop long : %1$d caractères au plus.</string>
+    <string name="f4_hm_skill_unreadable">Ce skill ne peut pas être ouvert.</string>
+    <string name="f4_hm_load_failed">La mémoire et les skills n’ont pas pu être lus.</string>
+    <string name="f4_hm_retry">Réessayer</string>
+    <string name="f4_hm_curate_failed">Le curateur n’a pas pu lire les skills.</string>
+    <string name="f4_proj_engine_to_install">%1$s · à installer</string>
+    <string name="f4_lx_why_link">le dossier Linux est un lien</string>
+    <string name="f4_lx_why_unreadable">le dossier Linux est illisible</string>
+    <string name="f4_lx_why_overlap">un dossier gardé est dans Linux</string>
+    <string name="f4_lx_why_move">le dossier Linux n’a pas pu être déplacé</string>
+    <string name="f4_si_busy">un test tourne déjà</string>
+    <string name="f4_si_gone">cette proposition n’attend plus</string>
+    <string name="f4_picker_auto">Auto</string>
+    <string name="f4_picker_no_key">Aucune clé</string>
+    <string name="f4_lx_why_outside">le dossier Linux n’est pas dans celui de l’app</string>
+    <string name="f4_lx_why_running">des processus Linux n’ont pas pu être arrêtés</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 B: the approval card (ChatGPT / Claude / Gemini style). -->
+<resources>
+    <string name="v022b_ap_pay">用你的卡付款？</string>
+    <string name="v022b_ap_send_mail">发送邮件给 %1$s？</string>
+    <string name="v022b_ap_send_via">通过 %1$s 发送消息？</string>
+    <string name="v022b_ap_send">发送消息？</string>
+    <string name="v022b_ap_secret">使用你的一个密钥？</string>
+    <string name="v022b_ap_delete_folder">删除文件夹 %1$s？</string>
+    <string name="v022b_ap_delete">删除 %1$s？</string>
+    <string name="v022b_ap_write_outside">修改项目外的文件？</string>
+    <string name="v022b_ap_edit">修改 %1$s？</string>
+    <string name="v022b_ap_read_phone">打开手机上的文件？</string>
+    <string name="v022b_ap_phone_data">访问手机数据？</string>
+    <string name="v022b_ap_upload">发送文件到 %1$s？</string>
+    <string name="v022b_ap_network_host">发送数据到 %1$s？</string>
+    <string name="v022b_ap_network">连接互联网？</string>
+    <string name="v022b_ap_push">在线发布代码？</string>
+    <string name="v022b_ap_install">安装 %1$s？</string>
+    <string name="v022b_ap_system">修改 Linux 系统？</string>
+    <string name="v022b_ap_command">运行 %1$s？</string>
+    <string name="v022b_ap_ssh">在 %1$s 上运行命令？</string>
+    <string name="v022b_ap_app">在 %1$s 中操作？</string>
+    <string name="v022b_ap_browser">打开浏览器？</string>
+    <string name="v022b_ap_kill">停止一个程序？</string>
+    <string name="v022b_ap_git_undo">撤销 Git 更改？</string>
+    <string name="v022b_ap_protected">修改智能体的指令？</string>
+    <string name="v022b_ap_memory">记住关于你的事？</string>
+    <string name="v022b_ap_other">继续此操作？</string>
+    <string name="v022b_ap_sensitive">敏感</string>
+    <string name="v022b_ap_details">详情 ›</string>
+    <string name="v022b_ap_hide">收起</string>
+    <string name="v022b_ap_allow">允许一次</string>
+    <string name="v022b_ap_refuse">拒绝</string>
+    <string name="v022b_ap_always">始终允许</string>
+    <string name="v022b_ap_allowed">已允许 · %1$s</string>
+    <string name="v022b_ap_refused">已拒绝 · %1$s</string>
+    <plurals name="v022b_ap_delete_outside">
+        <item quantity="other">删除项目外的 %1$d 个文件？</item>
+    </plurals>
+    <string name="v022b_ui_validate">确认</string>
+    <string name="v022b_ui_validate_n">确认（%1$d）</string>
+    <string name="v022b_ui_copy">复制</string>
+    <string name="v022b_ui_copied">已复制</string>
+    <string name="v022b_ui_pick_date">选择日期</string>
+    <string name="v022b_ui_pick_time">选择时间</string>
+</resources>

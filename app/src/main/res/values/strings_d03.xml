@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D (0.3 design) strings. Every key exists in all 7 locales. -->
+<resources>
+    <string name="d03_tab_web">Web</string>
+    <string name="d03_runtime_subtitle">Private Linux · ARM64</string>
+    <string name="d03_runtime_environment">Ubuntu (no root needed)</string>
+    <string name="d03_tools_subtitle">Toolchains installed: %1$d</string>
+    <string name="d03_sheet_remembered">Saved</string>
+    <!-- Chunk 3: conversation drawer (M12). -->
+    <string name="d03_drawer_search_hint">Search chats</string>
+    <string name="d03_drawer_search_clear">Clear search</string>
+    <string name="d03_drawer_pinned">Pinned</string>
+    <string name="d03_drawer_last_7_days">Previous 7 days</string>
+    <string name="d03_drawer_archived">Archived</string>
+    <string name="d03_drawer_archived_empty">No archived chats.</string>
+    <string name="d03_drawer_back">Back</string>
+    <string name="d03_drawer_empty">No chats in this project yet.</string>
+    <string name="d03_drawer_results">Results</string>
+    <string name="d03_drawer_no_results">No results for “%1$s”</string>
+    <string name="d03_drawer_no_results_hint">Try another word. Titles and message text are searched.</string>
+    <string name="d03_chat_rename">Rename</string>
+    <string name="d03_chat_rename_title">Rename chat</string>
+    <string name="d03_chat_rename_save">Save</string>
+    <string name="d03_chat_pin">Pin</string>
+    <string name="d03_chat_unpin">Unpin</string>
+    <string name="d03_chat_archive">Archive</string>
+    <string name="d03_chat_unarchive">Unarchive</string>
+    <string name="d03_chat_delete">Delete</string>
+    <string name="d03_chat_delete_title">Delete this chat?</string>
+    <string name="d03_chat_delete_body">“%1$s” and its messages will be removed from this phone. Your project files stay as they are.</string>
+    <string name="d03_chat_deleted">Chat deleted</string>
+    <string name="d03_chat_archived">Chat archived</string>
+    <string name="d03_chat_archived_label">Archived</string>
+    <string name="d03_undo">Undo</string>
+    <string name="d03_chat_working">Agent is working</string>
+    <string name="d03_chat_options">Options</string>
+    <string name="d03_plan_run">Run</string>
+    <string name="d03_new_chat_after_run">Available once the current reply ends</string>
+    <string name="d03_nav_chat">Chat</string>
+</resources>

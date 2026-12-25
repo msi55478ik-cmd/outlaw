@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). -->
+<resources>
+    <string name="a_header">Outlaw आपसे पूछ रहा है</string>
+    <string name="a_title_shell">%1$s में यह कमांड चलाएँ?</string>
+    <string name="a_title_network">%1$s खोलें?</string>
+    <string name="a_title_trust">इस प्रोजेक्ट पर भरोसा करें?</string>
+    <string name="a_title_mcp">मोबाइल डेटा पर %1$s इस्तेमाल करें?</string>
+    <string name="a_title_expired">अनुरोध की समय-सीमा खत्म</string>
+    <string name="a_expired_app_killed">एजेंट इंतज़ार कर रहा था तभी Outlaw बंद हो गया। कुछ भी अनुमति नहीं दी गई।</string>
+    <string name="a_expired_agent_stopped">आपके जवाब से पहले एजेंट रुक गया। कुछ भी अनुमति नहीं दी गई।</string>
+    <string name="a_allow">अनुमति दें</string>
+    <string name="a_refuse">मना करें</string>
+    <string name="a_trust">भरोसा करें</string>
+    <string name="a_resume">फिर शुरू करें</string>
+    <string name="a_reply">जवाब दें</string>
+    <string name="a_always">इस प्रोजेक्ट में %1$s को 7 दिन अनुमति दें</string>
+    <string name="a_always_confirm_title">%1$s को 7 दिन अनुमति दें?</string>
+    <string name="a_always_confirm_body">एजेंट इस प्रोजेक्ट में बिना पूछे इसे दोबारा कर सकेगा। आप इसे सेटिंग्स → अनुमतियाँ में हटा सकते हैं।</string>
+    <string name="a_cancel">रद्द करें</string>
+    <string name="a_see_all">सब देखें</string>
+    <string name="a_trust_body">यह अपनी सेटिंग्स खुद चला सकेगा:</string>
+    <string name="a_trust_body_none">यह खुद कुछ नहीं चलाता। एजेंट इसमें काम करेगा।</string>
+    <string name="a_mcp_body">मोबाइल डेटा पर इंटरनेट</string>
+    <string name="a_andon_hint">आपका जवाब</string>
+    <string name="a_andon_timeout_note">10 मिनट में जवाब न मिलने पर एजेंट सबसे सुरक्षित विकल्प चुनेगा और बताएगा।</string>
+    <string name="a_done_allowed">अनुमति दी · %1$s</string>
+    <string name="a_done_refused">मना किया · %1$s</string>
+    <string name="a_done_answered">जवाब दिया · %1$s</string>
+    <string name="a_auto_scope">Auto मोड में एजेंट बिना पूछे काम करता है।</string>
+    <string name="a_channel_name">एजेंट के अनुरोध</string>
+    <string name="a_channel_desc">जब कोई एजेंट आपकी अनुमति या जवाब का इंतज़ार करता है।</string>
+    <string name="a_notif_title">%1$s पूछ रहा है</string>
+    <string name="a_notif_private">एक एजेंट आपके जवाब का इंतज़ार कर रहा है</string>
+    <string name="a_perm_card">लॉक स्क्रीन से जवाब देने के लिए सूचनाएँ चालू करें</string>
+    <string name="a_perm_turn_on">चालू करें</string>
+    <string name="a_perm_open_settings">सेटिंग्स खोलें</string>
+    <plurals name="a_title_edit">
+        <item quantity="one">%2$s में %1$d फ़ाइल बदलें?</item>
+        <item quantity="other">%2$s में %1$d फ़ाइलें बदलें?</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="one">%2$s में %1$d फ़ाइल हटाएँ?</item>
+        <item quantity="other">%2$s में %1$d फ़ाइलें हटाएँ?</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="one">+%1$d लाइन</item>
+        <item quantity="other">+%1$d लाइनें</item>
+    </plurals>
+    <string name="a_mig_title">पूछें मोड चालू</string>
+    <string name="a_mig_agy_kept_value">Antigravity · मोड नहीं बदला</string>
+    <string name="a_mig_restore">Auto पर वापस</string>
+    <string name="a_mig_restore_all">हर जगह Auto पर वापस</string>
+    <string name="a_mig_ok">समझ गया</string>
+</resources>

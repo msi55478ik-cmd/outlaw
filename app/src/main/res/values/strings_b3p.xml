@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">Available</string>
+    <string name="b3p_tab_connected">Connected</string>
+    <string name="b3p_sec_web">On the web</string>
+    <string name="b3p_web">Web search</string>
+    <string name="b3p_weather">Weather</string>
+    <string name="b3p_maps">Maps</string>
+    <string name="b3p_on">On</string>
+    <string name="b3p_builtin">Built in · always on</string>
+    <string name="b3p_examples">Try asking</string>
+    <string name="b3p_consent">You give access once, here. Your agents then read %1$s without asking again; sending or changing anything always asks you first.</string>
+    <string name="b3p_copied">Copied — paste it in a chat</string>
+    <string name="b3p_d_mail">Read, sort and draft your emails</string>
+    <string name="b3p_d_calendar">See your upcoming events</string>
+    <string name="b3p_d_notion">Search your pages and notes</string>
+    <string name="b3p_d_github">Repos, issues and pull requests</string>
+    <string name="b3p_d_slack">Post in your channels</string>
+    <string name="b3p_d_telegram">Send you a message when it’s done</string>
+    <string name="b3p_d_discord">Post to your server</string>
+    <string name="b3p_d_ai">Another model for your agents</string>
+    <string name="b3p_d_composio">Hundreds of apps in one connection</string>
+    <string name="b3p_d_web">Search and read pages</string>
+    <string name="b3p_d_weather">Forecast for any city</string>
+    <string name="b3p_d_maps">Find a place and its address</string>
+    <string name="b3p_ex_mail_1">Summarize my unread emails from today</string>
+    <string name="b3p_ex_mail_2">Find the last invoice I received</string>
+    <string name="b3p_ex_mail_3">Draft a polite reply to the latest email</string>
+    <string name="b3p_ex_calendar_1">What’s on my calendar this week?</string>
+    <string name="b3p_ex_calendar_2">Am I free tomorrow afternoon?</string>
+    <string name="b3p_ex_calendar_3">List my meetings for Monday</string>
+    <string name="b3p_ex_notion_1">Find my notes about the launch</string>
+    <string name="b3p_ex_notion_2">Summarize my roadmap page</string>
+    <string name="b3p_ex_notion_3">Which pages mention the budget?</string>
+    <string name="b3p_ex_github_1">List the open issues on my repo</string>
+    <string name="b3p_ex_github_2">What changed in the last pull request?</string>
+    <string name="b3p_ex_github_3">Open an issue for the login bug</string>
+    <string name="b3p_ex_slack_1">Post the release notes in #general</string>
+    <string name="b3p_ex_slack_2">Tell the team the build is ready</string>
+    <string name="b3p_ex_slack_3">Share today’s summary in #updates</string>
+    <string name="b3p_ex_telegram_1">Text me when the tests pass</string>
+    <string name="b3p_ex_telegram_2">Send me today’s summary</string>
+    <string name="b3p_ex_telegram_3">Ping me if the site goes down</string>
+    <string name="b3p_ex_discord_1">Announce the new version on the server</string>
+    <string name="b3p_ex_discord_2">Post the changelog</string>
+    <string name="b3p_ex_discord_3">Share the screenshot of the new screen</string>
+    <string name="b3p_ex_web_1">What’s the latest version of Kotlin?</string>
+    <string name="b3p_ex_web_2">Compare the three best budget phones</string>
+    <string name="b3p_ex_web_3">Summarize this article for me</string>
+    <string name="b3p_ex_weather_1">Will it rain in Abidjan tomorrow?</string>
+    <string name="b3p_ex_weather_2">Weather in Paris this weekend</string>
+    <string name="b3p_ex_weather_3">Do I need a jacket tonight?</string>
+    <string name="b3p_ex_maps_1">Where is the nearest pharmacy to Cocody?</string>
+    <string name="b3p_ex_maps_2">Find the address of the Louvre</string>
+    <string name="b3p_ex_maps_3">Show me where this restaurant is</string>
+</resources>

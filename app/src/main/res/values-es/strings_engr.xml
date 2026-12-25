@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">Desactivado</string>
+    <string name="engr_no_server">Ningún servidor</string>
+    <string name="engr_enable">Activar Rakazo</string>
+    <string name="engr_url_label">Dirección del servidor (https)</string>
+    <string name="engr_test">Probar</string>
+    <string name="engr_open">Abrir Rakazo</string>
+    <string name="engr_forget">Olvidar este servidor</string>
+    <string name="engr_forget_note">Borra del teléfono la dirección y los datos de sesión guardados de este servidor.</string>
+    <string name="engr_docs">Instalar un servidor Rakazo (guía oficial, en inglés)</string>
+    <string name="engr_testing">Probando…</string>
+    <string name="engr_ok">OK · servidor accesible, dirección guardada (HTTP %1$d)</string>
+    <string name="engr_ok_login">OK · dirección guardada, el servidor pide iniciar sesión (HTTP %1$d)</string>
+    <string name="engr_err_https">Rechazado: solo se aceptan direcciones https://.</string>
+    <string name="engr_err_invalid">Esta dirección no es válida.</string>
+    <string name="engr_err_unresolvable">Servidor no encontrado: revisa la dirección.</string>
+    <string name="engr_err_private">Rechazado: esta dirección está en una red privada o local. Necesitas una dirección https accesible desde Internet (nombre de dominio o túnel).</string>
+    <string name="engr_err_http">El servidor respondió HTTP %1$d.</string>
+    <string name="engr_err_tls">No se pudo establecer una conexión segura (certificado rechazado).</string>
+    <string name="engr_err_unreachable">Servidor inaccesible: comprueba que está encendido y accesible desde Internet.</string>
+</resources>

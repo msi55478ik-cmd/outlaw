@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">内置</string>
+    <string name="mcp1_section_online">在线</string>
+    <string name="mcp1_section_mine">我的服务器</string>
+    <string name="mcp1_fs">文件</string>
+    <string name="mcp1_fetch">网页</string>
+    <string name="mcp1_memory">记忆</string>
+    <string name="mcp1_thinking">逐步思考</string>
+    <string name="mcp1_time">时间</string>
+    <string name="mcp1_search">网页搜索</string>
+    <string name="mcp1_search_key_missing">需要密钥</string>
+    <string name="mcp1_key_set">密钥已保存</string>
+    <string name="mcp1_key_missing">需要令牌</string>
+    <string name="mcp1_github_readonly">只读</string>
+    <string name="mcp1_key_title">%1$s 密钥</string>
+    <string name="mcp1_key_hint">粘贴你的密钥</string>
+    <string name="mcp1_save">保存</string>
+    <string name="mcp1_remove">移除密钥</string>
+    <string name="mcp1_cancel">取消</string>
+    <string name="mcp1_search_title">网页搜索引擎</string>
+    <string name="mcp1_no_key">无需密钥</string>
+</resources>

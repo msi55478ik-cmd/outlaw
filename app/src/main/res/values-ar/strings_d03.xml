@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D (0.3 design) strings. Every key exists in all 7 locales. -->
+<resources>
+    <string name="d03_tab_web">الويب</string>
+    <string name="d03_runtime_subtitle">لينكس خاص · ARM64</string>
+    <string name="d03_runtime_environment">Ubuntu (بدون صلاحيات الجذر)</string>
+    <string name="d03_tools_subtitle">سلاسل الأدوات المثبتة: %1$d</string>
+    <string name="d03_sheet_remembered">محفوظ</string>
+    <!-- Chunk 3: conversation drawer (M12). -->
+    <string name="d03_drawer_search_hint">البحث في المحادثات</string>
+    <string name="d03_drawer_search_clear">مسح البحث</string>
+    <string name="d03_drawer_pinned">المثبّتة</string>
+    <string name="d03_drawer_last_7_days">آخر 7 أيام</string>
+    <string name="d03_drawer_archived">المؤرشفة</string>
+    <string name="d03_drawer_archived_empty">لا توجد محادثات مؤرشفة.</string>
+    <string name="d03_drawer_back">رجوع</string>
+    <string name="d03_drawer_empty">لا توجد محادثات في هذا المشروع بعد.</string>
+    <string name="d03_drawer_results">النتائج</string>
+    <string name="d03_drawer_no_results">لا نتائج لـ «%1$s»</string>
+    <string name="d03_drawer_no_results_hint">جرّب كلمة أخرى. يشمل البحث العناوين ونص الرسائل.</string>
+    <string name="d03_chat_rename">إعادة التسمية</string>
+    <string name="d03_chat_rename_title">إعادة تسمية المحادثة</string>
+    <string name="d03_chat_rename_save">حفظ</string>
+    <string name="d03_chat_pin">تثبيت</string>
+    <string name="d03_chat_unpin">إلغاء التثبيت</string>
+    <string name="d03_chat_archive">أرشفة</string>
+    <string name="d03_chat_unarchive">إلغاء الأرشفة</string>
+    <string name="d03_chat_delete">حذف</string>
+    <string name="d03_chat_delete_title">حذف هذه المحادثة؟</string>
+    <string name="d03_chat_delete_body">ستُحذف «%1$s» ورسائلها من هذا الهاتف. تبقى ملفات المشروع كما هي.</string>
+    <string name="d03_chat_deleted">حُذفت المحادثة</string>
+    <string name="d03_chat_archived">أُرشفت المحادثة</string>
+    <string name="d03_chat_archived_label">مؤرشفة</string>
+    <string name="d03_undo">تراجع</string>
+    <string name="d03_chat_working">الوكيل يعمل</string>
+    <string name="d03_chat_options">خيارات</string>
+    <string name="d03_plan_run">تنفيذ</string>
+    <string name="d03_new_chat_after_run">متاح بعد انتهاء الرد الحالي</string>
+    <string name="d03_nav_chat">دردشة</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021t_worked">Работал %1$s</string>
+    <string name="v021t_open">открыто</string>
+    <string name="v021t_closed">закрыто</string>
+    <string name="v021t_waits_for_you">ждёт вас</string>
+    <string name="v021t_progress_working">Думает уже %1$s</string>
+    <string name="v021t_progress_done">Ответ готов</string>
+    <string name="v021t_progress_cancelled">Отменено</string>
+    <string name="v021t_progress_failed">Ошибка</string>
+    <string name="v021t_tasks_title">Задачи</string>
+    <string name="v021t_tasks_count">%1$d из %2$d</string>
+    <string name="v021t_task_done">готово</string>
+    <string name="v021t_task_todo">в очереди</string>
+    <string name="v021t_tasks_progress">Задачи: готово %1$d из %2$d</string>
+    <string name="v021t_tasks_progress_bare">Задачи: готово %1$d</string>
+    <string name="v021t_report_title">Отчёт</string>
+    <string name="v021t_report_changes">Что изменилось</string>
+    <string name="v021t_report_files">Файлы</string>
+    <string name="v021t_report_media">Снимки</string>
+    <string name="v021t_open_named">Открыть %1$s</string>
+    <string name="v021t_plan_title">План</string>
+    <string name="v021t_plan_open">Читать план</string>
+    <string name="v021t_plan_continued">Продолжил по плану</string>
+    <string name="v021t_plan_reviewed">Замечания отправлены</string>
+    <string name="v021t_close">Закрыть</string>
+    <string name="v021t_plan_continue_message">Продолжай по этому плану.</string>
+    <string name="v021t_plan_review_message">Прежде чем продолжить, вот мои замечания к плану:</string>
+    <string name="v021t_plan_hint">Нажмите и удерживайте фрагмент, чтобы прокомментировать</string>
+    <string name="v021t_plan_comment">Комментировать</string>
+    <string name="v021t_plan_review">Пересмотреть</string>
+    <string name="v021t_plan_continue">Продолжить</string>
+    <string name="v021t_quote">«%1$s»</string>
+    <string name="v021t_plan_comment_hint">Ваше замечание к этому фрагменту</string>
+    <string name="v021t_plan_comment_save">Добавить</string>
+    <string name="v021t_cancel">Отмена</string>
+    <string name="v021t_sub_research">Поиск</string>
+    <string name="v021t_sub_browser">Браузер</string>
+    <string name="v021t_sub_self">Помощник</string>
+    <string name="v021t_sub_running">Работает</string>
+    <string name="v021t_sub_waiting">Ждёт вас</string>
+    <string name="v021t_sub_done">Готово</string>
+    <string name="v021t_sub_stopped">Остановлен</string>
+    <string name="v021t_sub_open">Открыть ветку %1$s</string>
+    <string name="v021t_sub_stop_named">Остановить %1$s</string>
+    <string name="v021t_sub_stop">Остановить</string>
+    <string name="v021t_back">Назад</string>
+    <string name="v021t_sub_starting">%1$s начинает…</string>
+    <string name="v021t_sub_input">Написать: %1$s</string>
+    <string name="v021t_sub_send">Отправить: %1$s</string>
+    <string name="v021t_step_read">Чтение</string>
+    <string name="v021t_step_command">Команда</string>
+    <string name="v021t_step_edit">Правка</string>
+    <string name="v021t_step_search">Поиск</string>
+    <string name="v021t_step_other">Шаг</string>
+    <string name="v021t_sub_wrote">Вы написали: %1$s</string>
+    <string name="v021t_sub_stop_message">Останови помощника @%1$s сейчас.</string>
+    <plurals name="v021t_reads">
+        <item quantity="one">%d чтение</item>
+        <item quantity="few">%d чтения</item>
+        <item quantity="many">%d чтений</item>
+        <item quantity="other">%d чтения</item>
+    </plurals>
+    <plurals name="v021t_commands">
+        <item quantity="one">%d команда</item>
+        <item quantity="few">%d команды</item>
+        <item quantity="many">%d команд</item>
+        <item quantity="other">%d команды</item>
+    </plurals>
+    <plurals name="v021t_edits">
+        <item quantity="one">%d правка</item>
+        <item quantity="few">%d правки</item>
+        <item quantity="many">%d правок</item>
+        <item quantity="other">%d правки</item>
+    </plurals>
+    <plurals name="v021t_comments">
+        <item quantity="one">%d комментарий</item>
+        <item quantity="few">%d комментария</item>
+        <item quantity="many">%d комментариев</item>
+        <item quantity="other">%d комментария</item>
+    </plurals>
+</resources>

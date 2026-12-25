@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane S3 « Feuilles + MCP »: the project's tools as Outlaw sheets over the Fil; the project's own MCP servers. -->
+<resources>
+    <string name="s3_tool_mcp">MCP 服务器</string>
+    <string name="s3_sheet_close">关闭</string>
+    <string name="s3_sheet_opencode">OpenCode 网页版</string>
+</resources>

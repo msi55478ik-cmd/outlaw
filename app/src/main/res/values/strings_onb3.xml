@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding V3 (Guest 2026-10-26 11:27Z, il est confus): Bienvenue, IA, Ubuntu, launch. -->
+<resources>
+    <string name="onb3_welcome_title">Welcome to Outlaw</string>
+    <string name="onb3_start">Get started</string>
+    <string name="onb3_language">Language: %1$s</string>
+    <string name="onb3_back">Back</string>
+    <string name="onb3_ai_title">How should the AI run?</string>
+    <string name="onb3_ai_key_title">Paste an API key</string>
+    <string name="onb3_recommended">Recommended</string>
+    <string name="onb3_ai_key_field">Your API key</string>
+    <string name="onb3_ai_key_ok">%1$s key recognised</string>
+    <string name="onb3_ai_key_unknown">This is not an Anthropic (sk-ant-…) or OpenRouter (sk-or-…) key.</string>
+    <string name="onb3_ai_account_title">Sign in with an account</string>
+    <string name="onb3_account_claude">Claude</string>
+    <string name="onb3_account_google">Google</string>
+    <string name="onb3_continue">Continue</string>
+    <string name="onb3_later">I’ll decide later</string>
+    <string name="onb3_ubuntu_title">Install Ubuntu</string>
+    <string name="onb3_ubuntu_size">%1$s to download</string>
+    <string name="onb3_ubuntu_free">%1$s free on this phone</string>
+    <string name="onb3_ubuntu_once">Resumes by itself if the network drops</string>
+    <string name="onb3_ubuntu_low_space">Space is tight: free some up if the install stops.</string>
+    <string name="onb3_ubuntu_install">Install (%1$s)</string>
+    <string name="onb3_ubuntu_install_plain">Install</string>
+    <string name="onb3_ubuntu_downloading">Downloading…</string>
+    <string name="onb3_ubuntu_unpacking">Installing…</string>
+    <string name="onb3_ubuntu_background">Continue in the background</string>
+    <string name="onb3_ubuntu_pause">Pause</string>
+    <string name="onb3_ubuntu_error_title">The install stopped</string>
+    <string name="onb3_ubuntu_error_offline">No internet connection. Reconnect and it picks up where it stopped.</string>
+    <string name="onb3_ubuntu_kept">%1$s already downloaded is kept.</string>
+    <string name="onb3_ubuntu_paused">Paused, %1$s already downloaded.</string>
+    <string name="onb3_retry">Try again</string>
+    <string name="onb3_resume">Resume</string>
+    <string name="onb3_connect_title">Connect your %1$s account</string>
+    <string name="onb3_launch_starting">Starting…</string>
+    <!-- Round 2 (critic CRITIC_ONB_R1 M2/S1/S2/S3/N2): friendly startup errors, key paste/eye/help, step dots. -->
+    <string name="onb3_err_space">Not enough space: %1$s needed, %2$s free. Free some up, then try again.</string>
+    <string name="onb3_err_space_free">Not enough space on this phone (%1$s free). Free some up, then try again.</string>
+    <string name="onb3_err_space_plain">Not enough space on this phone. Free some up, then try again.</string>
+    <string name="onb3_err_network">The connection dropped during the download. Try again: it picks up where it stopped.</string>
+    <string name="onb3_err_server">The download server is not answering right now. Try again in a few minutes.</string>
+    <string name="onb3_err_cert">The secure connection was refused. Check the phone’s date and time, or open the Wi-Fi sign-in page, then try again.</string>
+    <string name="onb3_err_corrupt">The downloaded file is damaged. Try again to get a fresh copy.</string>
+    <string name="onb3_err_other">Something unexpected stopped the install. Try again; if it happens again, open the details.</string>
+    <string name="onb3_err_details">Details</string>
+    <string name="onb3_err_details_hide">Hide details</string>
+    <string name="onb3_err_copy">Copy</string>
+    <string name="onb3_err_copied">Copied</string>
+    <string name="onb3_key_paste">Paste</string>
+    <string name="onb3_key_show">Show key</string>
+    <string name="onb3_key_hide">Hide key</string>
+    <string name="onb3_key_placeholder">sk-ant-… or sk-or-…</string>
+    <string name="onb3_key_where">Where do I get a key?</string>
+    <string name="onb3_key_where_title">Get an API key</string>
+    <string name="onb3_key_where_anthropic">Anthropic (Claude)</string>
+    <string name="onb3_key_where_openrouter">OpenRouter (many models)</string>
+    <string name="onb3_step">Step %1$d of %2$d</string>
+    <string name="onb3_dl_left_minutes">about %1$d min left</string>
+    <string name="onb3_bg_on">On</string>
+    <string name="onb3_bg_off">Off</string>
+</resources>

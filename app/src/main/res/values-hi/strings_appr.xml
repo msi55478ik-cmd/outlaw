@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">एजेंट %1$s चाहता है</string>
+    <string name="appr_always_project">इस प्रोजेक्ट में 7 दिन</string>
+    <string name="appr_kind_read">फ़ाइलें पढ़ना</string>
+    <string name="appr_kind_web">वेब पर खोजना</string>
+    <string name="appr_kind_git_local">प्रोजेक्ट में git चलाना</string>
+    <string name="appr_kind_edit">प्रोजेक्ट की फ़ाइलें बदलना</string>
+    <string name="appr_kind_delete_in">प्रोजेक्ट की एक फ़ाइल हटाना</string>
+    <string name="appr_kind_test">टेस्ट या बिल्ड चलाना</string>
+    <string name="appr_kind_install">प्रोजेक्ट में पैकेज इंस्टॉल करना</string>
+    <string name="appr_kind_render">Blender से रेंडर करना</string>
+    <string name="appr_kind_ssh">कंप्यूटर पर कमांड चलाना</string>
+    <string name="appr_kind_network">इंटरनेट का उपयोग करना</string>
+    <string name="appr_kind_local">अपना एक टूल इस्तेमाल करना</string>
+    <string name="appr_kind_read_private">निजी फ़ाइल पढ़ना</string>
+    <string name="appr_kind_secret_edit">सीक्रेट वाली फ़ाइल बदलना</string>
+    <string name="appr_kind_write_outside">प्रोजेक्ट के बाहर फ़ाइल लिखना या बदलना</string>
+    <string name="appr_kind_delete_outside">प्रोजेक्ट के बाहर फ़ाइलें हटाना</string>
+    <string name="appr_kind_delete_recursive">पूरा फ़ोल्डर हटाना</string>
+    <string name="appr_kind_push">रिमोट रिपॉज़िटरी पर push करना</string>
+    <string name="appr_kind_git_destructive">git के बदलाव मिटाना</string>
+    <string name="appr_kind_send">संदेश भेजना या पोस्ट करना</string>
+    <string name="appr_kind_payment">भुगतान करना</string>
+    <string name="appr_kind_ssh_sensitive">कंप्यूटर पर संवेदनशील कमांड चलाना</string>
+    <string name="appr_kind_vault">तिजोरी से एक सीक्रेट पढ़ना</string>
+    <string name="appr_kind_upload">इंटरनेट पर फ़ाइलें भेजना</string>
+    <string name="appr_kind_system_pkg">सिस्टम पैकेज इंस्टॉल करना या हटाना</string>
+    <string name="appr_kind_memory_write">अपनी मेमोरी बदलना</string>
+    <string name="appr_kind_mcp_write">कनेक्टर के ज़रिए कुछ करना</string>
+    <string name="appr_kind_browser">ब्राउज़र में कुछ करना</string>
+    <string name="appr_kind_kill">एक प्रोसेस रोकना</string>
+    <string name="appr_kind_other">कमांड चलाना</string>
+    <string name="appr_kind_protected">अपने ही निर्देश बदलना</string>
+    <string name="appr_kind_secret_exfil">सीक्रेट दिखाना या भेजना</string>
+    <string name="appr_kind_outside_sandbox">ऐप के बाहर लिखना</string>
+    <string name="appr_kind_kill_foreign">दूसरे ऐप रोकना</string>
+    <string name="appr_done_auto">अपने-आप हुआ</string>
+    <string name="appr_done_denied">रोका गया: वर्जित कार्य</string>
+    <string name="appr_level_prudent">सावधान</string>
+    <string name="appr_level_auto">ऑटो</string>
+    <string name="appr_level_libre">मुक्त</string>
+    <string name="appr_default_section">डिफ़ॉल्ट</string>
+    <string name="appr_default_row">नए प्रोजेक्ट और चैट</string>
+    <string name="appr_follow_default">डिफ़ॉल्ट अपनाएँ (%1$s)</string>
+    <string name="appr_libre_warn_title">मुक्त पर जाएँ?</string>
+    <string name="appr_libre_warn_body">एजेंट बिना पूछे काम करेगा: कमांड, भेजना, push, हटाना। वर्जित कार्य तब रुके रहेंगे जब वे कमांड में साफ़ लिखे हों; कोई स्क्रिप्ट, बिल्ड या पहले से सेट किया गया वेरिएबल बाद में क्या करता है, इसकी जाँच नहीं होती। निर्देश फ़ाइलों के लिए यह फिर भी पूछेगा। हर बारी से पहले एक रिस्टोर पॉइंट बनता है।</string>
+    <string name="appr_libre_warn_ok">मुक्त पर जाएँ</string>
+    <string name="appr_always_section">7 दिन के लिए अनुमति</string>
+    <string name="appr_always_none">अभी कोई नियम नहीं</string>
+    <string name="appr_revoke_cd">नियम %1$s हटाएँ</string>
+    <string name="appr_family_project">सभी %1$s</string>
+    <string name="appr_always_family">7 दिन: %1$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">Motor y modelo</string>
+    <string name="picker_state_in_use">En uso</string>
+    <string name="picker_state_connected">Conectado</string>
+    <string name="picker_state_to_connect">Sin conectar</string>
+    <string name="picker_state_blocked">Cuenta rechazada</string>
+    <string name="picker_state_key_refused">Clave rechazada</string>
+    <string name="picker_state_not_installed">No instalado</string>
+    <string name="picker_state_own_tab">Se abre en su pestaña</string>
+    <string name="picker_connect">Iniciar sesión</string>
+    <string name="picker_install">Instalar</string>
+    <string name="picker_manage">Gestionar</string>
+    <string name="picker_provider_empty">Sin modelos</string>
+    <string name="picker_outlaw_add_key">Añadir una clave</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">Funciona</string>
+    <string name="picker_key_no_quota">Sin cuota</string>
+    <string name="picker_key_unreachable">Inaccesible</string>
+    <string name="picker_key_unchecked">Sin comprobar</string>
+    <string name="picker_managed">Gestionado por %1$s</string>
+    <string name="picker_provider_discovered">Lista leída del proveedor.</string>
+    <string name="picker_provider_loading">Leyendo los modelos del proveedor…</string>
+    <string name="picker_engine_row">Motor</string>
+    <string name="picker_engine_change">Cambiar de motor</string>
+    <string name="picker_model_change">Cambiar de modelo</string>
+    <string name="picker_outlaw_manage_keys">Gestionar las claves</string>
+</resources>

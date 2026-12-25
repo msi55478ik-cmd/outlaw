@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 (Guest 2026-10-25): mascots, drawer, memory and skills. -->
+<resources>
+    <string name="v2b2_agent_default_role" formatted="true">%1$s · %2$s</string>
+    <string name="v2b2_agent_tpl_design_name">Designer</string>
+    <string name="v2b2_agent_tpl_design_role">Polishes the interface: mockups, colours, spacing, accessibility.</string>
+    <string name="v2b2_agent_tpl_research_name">Researcher</string>
+    <string name="v2b2_agent_tpl_research_role">Searches the docs, the code and the web, sums up with sources.</string>
+    <string name="v2b2_agent_tpl_docs_name">Docs</string>
+    <string name="v2b2_agent_tpl_docs_role">Writes and keeps README, guides and release notes up to date.</string>
+    <string name="v2b2_agents_mascot">Mascot</string>
+    <string name="v2b2_agents_no_mascot">No mascot</string>
+    <string name="v2b2_agents_fallback">Colour and symbol (no mascot)</string>
+    <string name="v2b2_memory_skills">Memory and skills</string>
+</resources>

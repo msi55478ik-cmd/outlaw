@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-B: MCP OAuth (Higgsfield) and Blender (PC) -->
+<resources>
+    <string name="mcpxb_oauth_connected_as">कनेक्टेड · %1$s</string>
+    <string name="mcpxb_oauth_connected">कनेक्टेड</string>
+    <string name="mcpxb_oauth_disconnected">कनेक्ट नहीं</string>
+    <string name="mcpxb_oauth_reauth">फिर से साइन इन करें</string>
+    <string name="mcpxb_oauth_unavailable">साइन इन अभी उपलब्ध नहीं</string>
+    <string name="mcpxb_oauth_connecting">कनेक्ट हो रहा है…</string>
+    <string name="mcpxb_oauth_account">खाता</string>
+    <string name="mcpxb_oauth_server">सर्वर</string>
+    <string name="mcpxb_oauth_connect">साइन इन करें</string>
+    <string name="mcpxb_oauth_reconnect">फिर से साइन इन करें</string>
+    <string name="mcpxb_oauth_retry">फिर कोशिश करें</string>
+    <string name="mcpxb_oauth_disconnect">साइन आउट</string>
+    <string name="mcpxb_oauth_close">बंद करें</string>
+    <string name="mcpxb_oauth_failed">साइन इन पूरा नहीं हुआ। फिर कोशिश करें।</string>
+    <string name="mcpxb_oauth_unavailable_note">Higgsfield अभी Outlaw का साइन इन स्वीकार नहीं करता। कुछ सहेजा नहीं गया।</string>
+    <string name="mcpxb_oauth_ask">%1$s की हर कॉल आपकी मंज़ूरी माँगती है।</string>
+    <string name="mcpxb_blender_title">Blender (PC)</string>
+    <string name="mcpxb_blender_not_set">पता चाहिए</string>
+    <string name="mcpxb_blender_section_address">PC का पता</string>
+    <string name="mcpxb_blender_host">होस्ट</string>
+    <string name="mcpxb_blender_port">पोर्ट</string>
+    <string name="mcpxb_blender_address_footnote">Tailscale पता · 100.x.y.z</string>
+    <string name="mcpxb_blender_test">कनेक्शन जाँचें</string>
+    <string name="mcpxb_blender_testing">जाँच हो रही है…</string>
+    <string name="mcpxb_blender_test_ok">कनेक्टेड · टूल: %1$d</string>
+    <string name="mcpxb_blender_test_failed">कोई जवाब नहीं: देखें कि PC पर ब्रिज चल रहा है और फ़ोन उसी नेटवर्क पर है।</string>
+    <string name="mcpxb_blender_section_howto">Blender कैसे जोड़ें</string>
+    <string name="mcpxb_blender_step1">MCP ऐड-ऑन › Connect</string>
+    <string name="mcpxb_blender_step2">ब्रिज शुरू करें</string>
+    <string name="mcpxb_blender_step_tailscale">केवल Tailscale, Wi-Fi कभी नहीं</string>
+    <string name="mcpxb_blender_step3">Tailscale पता</string>
+    <string name="mcpxb_blender_safe_mode">Blender आपके PC पर Python कोड चला सकता है। ब्रिज को कभी 0.0.0.0 पर न चलाएँ और Wi-Fi के लिए न खोलें: उस नेटवर्क पर कोई भी आपसे पूछे बिना इसका इस्तेमाल कर सकता है। BLENDER_MCP_SAFE_MODE=1 रखें, इसे केवल Tailscale (या SSH टनल) से साझा करें और काम न होने पर « Blender (PC) » बंद रखें।</string>
+    <string name="mcpxb_copy">कॉपी करें</string>
+</resources>

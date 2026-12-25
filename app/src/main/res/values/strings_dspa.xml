@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DSP-A: 4-tab shell + Hermes tab (C70/P22). -->
+<resources>
+    <string name="dspa_tab_hermes" translatable="false">Memory and skills</string>
+    <string name="dspa_hermes_empty_title">No project open</string>
+    <string name="dspa_hermes_pick">Choose a project</string>
+    <string name="dspa_projects_add">Add a project</string>
+    <string name="dspa_projects_search">Search</string>
+    <string name="dspa_projects_no_match">No matching project</string>
+    <string name="dspa_projects_create">Create</string>
+    <string name="dspa_projects_import">Import</string>
+</resources>

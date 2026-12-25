@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1: chat reconnections, offline, composer, messaging. -->
+    <plurals name="o11_reconnected">
+        <item quantity="one">अपने-आप दोबारा जुड़ा (%d रुकावट)</item>
+        <item quantity="other">अपने-आप दोबारा जुड़ा (%d रुकावटें)</item>
+    </plurals>
+    <string name="o11_offline_resuming">ऑफ़लाइन — नेटवर्क लौटते ही फिर शुरू करूँगा</string>
+    <string name="o11_typing">लिख रहा है…</string>
+    <string name="o11_reply">जवाब दें</string>
+    <string name="o11_reply_to_you">आप</string>
+    <string name="o11_reply_to_agent">एजेंट</string>
+    <string name="o11_reply_cancel">जवाब रद्द करें</string>
+</resources>

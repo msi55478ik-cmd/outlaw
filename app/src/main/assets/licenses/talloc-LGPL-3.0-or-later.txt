@@ -1,0 +1,9 @@
+talloc is Copyright (C) Andrew Tridgell 2004-2005 and
+Copyright (C) Stefan Metzmacher 2006.
+
+The talloc library is distributed under the GNU Lesser General Public License,
+version 3 or (at your option) any later version. The complete license text
+ships with this app as lgpl-3.0.txt, together with gpl-3.0.txt (the LGPL-3.0
+adds permissions to the GNU General Public License, version 3); both are also
+at https://www.gnu.org/licenses/. The corresponding source is available from
+https://talloc.samba.org/.

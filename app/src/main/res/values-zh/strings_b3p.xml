@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">可用</string>
+    <string name="b3p_tab_connected">已连接</string>
+    <string name="b3p_sec_web">网络</string>
+    <string name="b3p_web">网页搜索</string>
+    <string name="b3p_weather">天气</string>
+    <string name="b3p_maps">地图</string>
+    <string name="b3p_on">已开启</string>
+    <string name="b3p_builtin">内置 · 始终开启</string>
+    <string name="b3p_examples">试着问</string>
+    <string name="b3p_consent">只需在这里授权一次。之后你的智能体读取 %1$s 不会再问你；发送或修改任何内容前都会先征得你的同意。</string>
+    <string name="b3p_copied">已复制，粘贴到对话中即可</string>
+    <string name="b3p_d_mail">阅读、整理和起草邮件</string>
+    <string name="b3p_d_calendar">查看即将到来的日程</string>
+    <string name="b3p_d_notion">搜索你的页面和笔记</string>
+    <string name="b3p_d_github">仓库、议题和拉取请求</string>
+    <string name="b3p_d_slack">在你的频道中发消息</string>
+    <string name="b3p_d_telegram">完成后给你发消息</string>
+    <string name="b3p_d_discord">发布到你的服务器</string>
+    <string name="b3p_d_ai">为智能体添加另一个模型</string>
+    <string name="b3p_d_composio">一次连接上百款应用</string>
+    <string name="b3p_d_web">搜索并阅读网页</string>
+    <string name="b3p_d_weather">任意城市的天气预报</string>
+    <string name="b3p_d_maps">查找地点及其地址</string>
+    <string name="b3p_ex_mail_1">总结我今天的未读邮件</string>
+    <string name="b3p_ex_mail_2">找到我最近收到的发票</string>
+    <string name="b3p_ex_mail_3">为最新一封邮件起草礼貌的回复</string>
+    <string name="b3p_ex_calendar_1">我这周有什么安排？</string>
+    <string name="b3p_ex_calendar_2">我明天下午有空吗？</string>
+    <string name="b3p_ex_calendar_3">列出我周一的会议</string>
+    <string name="b3p_ex_notion_1">找到我关于发布的笔记</string>
+    <string name="b3p_ex_notion_2">总结我的路线图页面</string>
+    <string name="b3p_ex_notion_3">哪些页面提到了预算？</string>
+    <string name="b3p_ex_github_1">列出我仓库中未关闭的议题</string>
+    <string name="b3p_ex_github_2">最近的拉取请求改了什么？</string>
+    <string name="b3p_ex_github_3">为登录错误新建一个议题</string>
+    <string name="b3p_ex_slack_1">把发布说明发到 #general</string>
+    <string name="b3p_ex_slack_2">告诉团队构建已经好了</string>
+    <string name="b3p_ex_slack_3">把今天的总结分享到 #updates</string>
+    <string name="b3p_ex_telegram_1">测试通过时给我发消息</string>
+    <string name="b3p_ex_telegram_2">把今天的总结发给我</string>
+    <string name="b3p_ex_telegram_3">网站宕机时提醒我</string>
+    <string name="b3p_ex_discord_1">在服务器上宣布新版本</string>
+    <string name="b3p_ex_discord_2">发布更新日志</string>
+    <string name="b3p_ex_discord_3">分享新界面的截图</string>
+    <string name="b3p_ex_web_1">Kotlin 最新版本是多少？</string>
+    <string name="b3p_ex_web_2">比较三款最好的平价手机</string>
+    <string name="b3p_ex_web_3">帮我总结这篇文章</string>
+    <string name="b3p_ex_weather_1">阿比让明天会下雨吗？</string>
+    <string name="b3p_ex_weather_2">这个周末巴黎的天气</string>
+    <string name="b3p_ex_weather_3">今晚需要穿外套吗？</string>
+    <string name="b3p_ex_maps_1">离科科迪最近的药店在哪里？</string>
+    <string name="b3p_ex_maps_2">查找卢浮宫的地址</string>
+    <string name="b3p_ex_maps_3">告诉我这家餐厅在哪里</string>
+</resources>

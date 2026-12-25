@@ -1,0 +1,475 @@
+OK	200	direct	https://www.rollingstone.com/culture/culture-news/rolling-stone-and-uva-the-columbia-university-graduate-school-of-journalism-report-44930/	https://www.rollingstone.com/culture/culture-news/rolling-stone-and-uva-the-columbia-university-graduate-school-of-journalism-report-44930/	Columbia|Jackie
+OK	200	direct	https://www.theguardian.com/commentisfree/2009/may/04/journalism-obituaries-shane-fitzgerald	https://www.theguardian.com/commentisfree/2009/may/04/journalism-obituaries-shane-fitzgerald	Jarre|Wikipedia|Fitzgerald
+OK	200	direct	https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/Mata-v-Avianca-Inc.pdf	https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/Mata-v-Avianca-Inc.pdf	Avianca|ChatGPT|Schwartz
+OK	200	direct	https://www.bbc.com/news/technology-22263020	https://www.bbc.com/news/technology-22263020	Reddit|Boston|Sunil
+OK	200	direct	https://www.spiegel.de/kultur/gesellschaft/fall-claas-relotius-abschlussbericht-der-aufklaerungskommission-a-1269110.html	https://www.spiegel.de/kultur/gesellschaft/fall-claas-relotius-abschlussbericht-der-aufklaerungskommission-a-1269110.html	Relotius|Kommission
+OK	200	direct	https://www.tilburguniversity.edu/sites/default/files/download/Final%20report%20Flawed%20Science_2.pdf	https://www.tilburguniversity.edu/sites/default/files/download/Final%20report%20Flawed%20Science_2.pdf	Stapel|Levelt|fraud
+OK	200	direct	https://www.nature.com/articles/s41586-023-06774-2	https://www.nature.com/articles/s41586-023-06774-2	retract|superconductivity
+OK	200	direct	https://www.theguardian.com/world/2020/jun/03/covid-19-surgisphere-who-world-health-organization-hydroxychloroquine	https://www.theguardian.com/world/2020/jun/03/covid-19-surgisphere-who-world-health-organization-hydroxychloroquine	Surgisphere|Lancet|hydroxychloroquine
+OK	200	direct	https://www.theguardian.com/society/2010/feb/02/lancet-retracts-mmr-paper	https://www.theguardian.com/society/2010/feb/02/lancet-retracts-mmr-paper	Lancet|Wakefield|MMR
+OK	200	direct	https://www.theverge.com/2023/2/8/23590864/google-ai-chatbot-bard-mistake-error-exoplanet-demo	https://www.theverge.com/2023/2/8/23590864/google-ai-chatbot-bard-mistake-error-exoplanet-demo	Bard|James Webb|exoplanet
+OK	200	direct	https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/	https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/	AI Overviews|satire
+OK	200	direct	https://chicago.suntimes.com/news/2025/05/20/syndicated-content-sunday-print-sun-times-ai-misinformation	https://chicago.suntimes.com/news/2025/05/20/syndicated-content-sunday-print-sun-times-ai-misinformation	King Features|AI|books
+DEAD	ERR SSLError	-	https://www.bellingcat.com/news/uk-and-europe/2016/05/03/mh17-the-open-source-investigation-two-years-later/	https://www.bellingcat.com/news/uk-and-europe/2016/05/03/mh17-the-open-source-investigation-two-years-later/	
+WEAK	200	direct	https://www.nature.com/articles/d41586-023-03974-8	https://www.nature.com/articles/d41586-023-03974-8	retractions
+OK	200	direct	https://www.nature.com/articles/d41586-021-02134-0	https://www.nature.com/articles/d41586-021-02134-0	tortured phrases|Cabanac
+DEAD	ERR SSLError	-	https://journals.asm.org/doi/10.1128/mbio.00809-16	https://journals.asm.org/doi/10.1128/mbio.00809-16	
+OK	200	direct	https://www.nature.com/articles/nature.2015.16830	https://www.nature.com/articles/nature.2015.16830	BICEP2|dust|Planck
+OK	200	direct	https://www.nature.com/articles/d41586-023-02585-7	https://www.nature.com/articles/d41586-023-02585-7	LK-99|superconductor
+OK	200	direct	https://www.nature.com/news/neutrinos-not-faster-than-light-1.10249	https://www.nature.com/articles/nature.2012.10249	OPERA|neutrino
+DEAD	ERR SSLError	-	https://www.nhm.ac.uk/discover/piltdown-man-hoax.html	https://www.nhm.ac.uk/discover/piltdown-man-hoax.html	
+OK	200	direct	https://www.nature.com/articles/nature.2014.14763	https://www.nature.com/articles/nature.2014.14763	SCIgen|Springer
+OK	200	direct	https://stanforddaily.com/2023/07/19/stanford-president-resigns-over-manipulated-research-will-retract-at-least-3-papers/	https://stanforddaily.com/2023/07/19/stanford-president-resigns-over-manipulated-research-will-retract-at-least-3-papers/	Tessier-Lavigne|resign|retract
+OK	200	direct	http://datacolada.org/109	http://datacolada.org/109	Gino|Harvard
+OK	200	direct	https://economics.mit.edu/news/assuring-accurate-research-record	https://economics.mit.edu/news/assuring-accurate-research-record	MIT|withdrawn|Artificial Intelligence
+OK	200	direct	https://www.theverge.com/news/668315/anthropic-claude-legal-filing-citation-error	https://www.theverge.com/news/668315/anthropic-claude-legal-filing-citation-error	Anthropic|citation
+OK	200	direct	https://www.theguardian.com/australia-news/2025/oct/06/deloitte-to-pay-money-back-to-albanese-government-after-using-ai-in-440000-report	https://www.theguardian.com/australia-news/2025/oct/06/deloitte-to-pay-money-back-to-albanese-government-after-using-ai-in-440000-report	Deloitte|AI|report
+OK	200	direct	https://hapgood.us/2019/06/19/sift-the-four-moves/	https://hapgood.us/2019/06/19/sift-the-four-moves/	SIFT|Stop|Investigate
+DEAD	ERR SSLError	-	https://www.nytimes.com/2004/05/26/world/from-the-editors-the-times-and-iraq.html	https://www.nytimes.com/2004/05/26/world/from-the-editors-the-times-and-iraq.html	
+DEAD	ERR SSLError	-	https://www.bmj.com/tamiflu	https://www.bmj.com/tamiflu	
+DEAD	ERR SSLError	-	https://pubmed.ncbi.nlm.nih.gov/20940209/	https://pubmed.ncbi.nlm.nih.gov/20940209/	
+DEAD	ERR SSLError	-	https://pubmed.ncbi.nlm.nih.gov/18199864/	https://pubmed.ncbi.nlm.nih.gov/18199864/	
+DEAD	ERR SSLError	-	https://pubmed.ncbi.nlm.nih.gov/28564576/	https://pubmed.ncbi.nlm.nih.gov/28564576/	
+DEAD	ERR SSLError	-	https://www.science.org/doi/10.1126/science.342.6154.60	https://www.science.org/doi/10.1126/science.342.6154.60	
+DEAD	ERR SSLError	-	https://www.cnbc.com/2013/04/23/false-rumor-of-explosion-at-white-house-causes-stocks-to-briefly-plunge-ap-corrects.html	https://www.cnbc.com/2013/04/23/false-rumor-of-explosion-at-white-house-causes-stocks-to-briefly-plunge-ap-corrects.html	
+OK	200	direct	https://quoteinvestigator.com/2014/04/06/they-feel/	https://quoteinvestigator.com/2014/04/06/they-feel/	Maya Angelou|feel
+OK	200	direct	https://www.snopes.com/fact-check/chevrolet-nova-name-spanish/	https://www.snopes.com/fact-check/chevrolet-nova-name-spanish/	Nova|Spanish
+OK	200	direct	https://www.cbsnews.com/news/no-lie-jayson-blairs-new-job-life-coach/	https://www.cbsnews.com/news/no-lie-jayson-blairs-new-job-life-coach/	Blair|fabricat|Times
+OK	200	direct	https://www.theguardian.com/world/2023/apr/24/fake-hitler-diaries-to-go-on-public-display-in-germany	https://www.theguardian.com/world/2023/apr/24/fake-hitler-diaries-to-go-on-public-display-in-germany	Hitler|diaries|Stern
+OK	200	direct	https://www.bbc.com/news/world-us-canada-40136881	https://www.bbc.com/news/world-us-canada-40136881	Jick|addiction
+OK	200	direct	https://www.npr.org/templates/story/story.php?storyId=1509330	https://www.npr.org/2003/11/17/1509330/former-editor-of-the-new-republic-charles-lane	Glass|Hack Heaven|fabricat
+OK	200	direct	http://www.cbsnews.com/news/panel-mulls-revoking-pulitzer/	http://www.cbsnews.com/news/panel-mulls-revoking-pulitzer/	Cooke|Pulitzer
+OK	200	direct	https://news.bbc.co.uk/2/hi/technology/4520678.stm	http://news.bbc.co.uk/2/hi/technology/4520678.stm	Seigenthaler|Wikipedia
+WEAK	200	direct	https://www.theguardian.com/world/2014/jul/30/mh17-vast-majority-russians-believe-ukraine-downed-plane-poll	https://www.theguardian.com/world/2014/jul/30/mh17-vast-majority-russians-believe-ukraine-downed-plane-poll	MH17
+OK	200	direct	https://www.theguardian.com/world/2014/jul/17/malaysia-airlines-plane-crashes-ukraine-live	https://www.theguardian.com/world/2014/jul/17/malaysia-airlines-plane-crashes-ukraine-live	MH17|Buk
+WEAK	200	direct	https://www.cbsnews.com/news/cbs-news-statement-on-panel/	https://www.cbsnews.com/news/cbs-news-statement-on-panel/	CBS
+OK	200	direct	https://wwwimage.cbsnews.com/htdocs/pdf/complete_report/1F.pdf	https://wwwimage.cbsnews.com/htdocs/pdf/complete_report/1F.pdf	Killian|documents|CBS
+WEAK	200	direct	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	
+WEAK	200	direct	https://www.theguardian.com/international/story/0,,2024434,00.html	https://www.theguardian.com/technology/2007/mar/01/wikipedia.news	Wikipedia
+WEAK	200	direct	https://www.theguardian.com/technology/2007/jun/14/media.comment	https://www.theguardian.com/technology/2007/jun/14/media.comment	Wikipedia
+WEAK	200	direct	https://www.theguardian.com/technology/2004/oct/26/g2.onlinesupplement	https://www.theguardian.com/technology/2004/oct/26/g2.onlinesupplement	Wikipedia
+WEAK	200	direct	https://news.bbc.co.uk/2/hi/technology/6947532.stm	http://news.bbc.co.uk/2/hi/technology/6947532.stm	Wikipedia
+OK	200	direct	https://www.bbc.co.uk/news/the-reporters-63622746	https://www.bbc.co.uk/news/the-reporters-63622746	hoax|Wikipedia
+OK	200	direct	https://www.theguardian.com/education/2005/mar/24/research.highereducation2	https://www.theguardian.com/education/2005/mar/24/research.highereducation2	Fleischmann|Pons|replicat
+OK	200	direct	http://www.theguardian.com/science/2021/may/22/world-expert-in-scientific-misconduct-faces-legal-action-for-challenging-integrity-of-hydroxychloroquine-study	https://www.theguardian.com/science/2021/may/22/world-expert-in-scientific-misconduct-faces-legal-action-for-challenging-integrity-of-hydroxychloroquine-study	Bik|image|duplicat
+OK	200	direct	https://www.bbc.co.uk/news/science-environment-11886943	https://www.bbc.co.uk/news/science-environment-11886943	arsenic|NASA|Wolfe-Simon
+WEAK	200	direct	https://www.theguardian.com/science/2015/dec/26/british-couple-celebrate-after-birth-of-first-cloned-puppy-of-its-kind	https://www.theguardian.com/science/2015/dec/26/british-couple-celebrate-after-birth-of-first-cloned-puppy-of-its-kind	Hwang
+OK	200	direct	https://www.theguardian.com/science/2005/dec/23/stemcells.genetics	https://www.theguardian.com/science/2005/dec/23/stemcells.genetics	Hwang|stem cell|fabricat
+OK	200	direct	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	Reproducibility Project|replicat|psychology
+OK	200	direct	https://www.theguardian.com/media/from-the-archive-blog/2014/oct/22/ben-bradlee-james-cameron-lecture-1987	https://www.theguardian.com/media/from-the-archive-blog/2014/oct/22/ben-bradlee-james-cameron-lecture-1987	Tonkin|August 4
+WEAK	200	direct	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	
+OK	200	direct	https://www.wired.com/story/inside-the-diy-race-to-replicate-lk-99/	https://www.wired.com/story/inside-the-diy-race-to-replicate-lk-99/	LK-99|superconduct|replicat
+OK	200	direct	https://www.theguardian.com/technology/2022/mar/09/theranos-sunny-balwani-trial-begins-elizabeth-holmes	https://www.theguardian.com/technology/2022/mar/09/theranos-sunny-balwani-trial-begins-elizabeth-holmes	Theranos|Wall Street Journal
+OK	200	direct	https://www.nature.com/articles/d41586-021-01436-7	https://www.nature.com/articles/d41586-021-01436-7	gibberish|Springer
+OK	200	direct	https://www.npr.org/blogs/thetwo-way/2015/02/06/384309735/more-questions-emerge-about-brian-williams-comments	https://www.npr.org/sections/thetwo-way/2015/02/06/384309735/more-questions-emerge-about-brian-williams-comments	Williams|helicopter|Iraq
+OK	200	direct	http://www.nature.com/news/neutrinos-not-faster-than-light-1.10249	https://www.nature.com/articles/nature.2012.10249	OPERA|neutrino
+OK	200	direct	https://www.bbc.co.uk/programmes/b00lny48	https://www.bbc.co.uk/programmes/b00lny48	Rosenhan
+OK	200	direct	https://news.bbc.co.uk/2/hi/entertainment/1218778.stm	http://news.bbc.co.uk/2/hi/entertainment/1218778.stm	Cottingley|fairies|photographs
+OK	200	direct	https://www.nature.com/articles/s41467-019-08987-4	https://www.nature.com/articles/s41467-019-08987-4	Clever Hans|Pfungst
+OK	200	direct	https://arstechnica.com/science/2021/03/cuttlefish-can-pass-the-marshmallow-test/	https://arstechnica.com/science/2021/03/cuttlefish-can-pass-the-marshmallow-test/	marshmallow|replicat
+OK	200	direct	https://www.theguardian.com/film/2015/sep/29/the-witness-documentary-kitty-genovese-murder	https://www.theguardian.com/film/2015/sep/29/the-witness-documentary-kitty-genovese-murder	Genovese|witnesses
+OK	200	direct	http://www.theguardian.com/science/2021/may/22/world-expert-in-scientific-misconduct-faces-legal-action-for-challenging-integrity-of-hydroxychloroquine-study	https://www.theguardian.com/science/2021/may/22/world-expert-in-scientific-misconduct-faces-legal-action-for-challenging-integrity-of-hydroxychloroquine-study	Raoult|hydroxychloroquine|study
+OK	200	direct	https://www.theguardian.com/education/2005/oct/31/highereducation.uk1	https://www.theguardian.com/education/2005/oct/31/highereducation.uk1	Stanford prison
+DEAD	503	-	https://money.cnn.com/2003/04/16/news/companies/pfizer_pharma/	https://money.cnn.com/2003/04/16/news/companies/pfizer_pharma/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/20393461	https://pubmed.ncbi.nlm.nih.gov/20393461/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/15843764	https://pubmed.ncbi.nlm.nih.gov/15843764/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/1814741	https://pubmed.ncbi.nlm.nih.gov/1814741	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/35837681	https://pubmed.ncbi.nlm.nih.gov/35837681	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/15359375	https://pubmed.ncbi.nlm.nih.gov/15359375	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16452053	https://pubmed.ncbi.nlm.nih.gov/16452053	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11322710	https://pubmed.ncbi.nlm.nih.gov/11322710	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12649369	https://pubmed.ncbi.nlm.nih.gov/12649369	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11110011	https://pubmed.ncbi.nlm.nih.gov/11110011	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/21432596	https://pubmed.ncbi.nlm.nih.gov/21432596	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/19185342	https://pubmed.ncbi.nlm.nih.gov/19185342	
+WEAK	200	direct	https://www.theguardian.com/us-news/2017/apr/28/trump-russia-intelligence-uk-government-m16-kremlin	https://www.theguardian.com/us-news/2017/apr/28/trump-russia-intelligence-uk-government-m16-kremlin	Cohen
+WEAK	200	direct	https://www.theguardian.com/us-news/2017/may/10/qa-what-we-know-about-alleged-links-between-trump-and-russia	https://www.theguardian.com/us-news/2017/may/10/qa-what-we-know-about-alleged-links-between-trump-and-russia	Cohen
+WEAK	200	direct	https://www.theguardian.com/us-news/2018/oct/11/michael-cohen-registers-democrat-trump	https://www.theguardian.com/us-news/2018/oct/11/michael-cohen-registers-democrat-trump	Cohen
+WEAK	200	direct	https://www.theguardian.com/us-news/2017/nov/15/christopher-steele-trump-russia-dossier-accurate	https://www.theguardian.com/us-news/2017/nov/15/christopher-steele-trump-russia-dossier-accurate	
+DEAD	404	-	http://www.bbc.com/news/world-us-canada-44215656	http://www.bbc.com/news/world-us-canada-44215656	
+WEAK	200	direct	https://www.bbc.co.uk/news/world-us-canada-45265546	https://www.bbc.co.uk/news/world-us-canada-45265546	Cohen
+WEAK	200	direct	https://www.bbc.com/news/world-us-canada-46546238	https://www.bbc.com/news/world-us-canada-46546238	Cohen
+DEAD	404	-	https://www.bbc.com/news/world-us-canada-40098658	https://www.bbc.com/news/world-us-canada-40098658	
+WEAK	200	direct	https://www.bbc.co.uk/news/world-us-canada-45279047	https://www.bbc.co.uk/news/world-us-canada-45279047	Cohen
+WEAK	200	direct	https://www.bbc.com/news/world-us-canada-47719166	https://www.bbc.com/news/world-us-canada-47719166	Cohen
+WEAK	200	direct	https://www.bbc.com/news/world-us-canada-46390368	https://www.bbc.com/news/world-us-canada-46390368	Cohen
+WEAK	200	direct	https://www.bbc.co.uk/news/world-us-canada-45270339	https://www.bbc.co.uk/news/world-us-canada-45270339	Cohen
+OK	200	direct	https://www.theguardian.com/science/blog/2011/jan/12/andrew-wakefield-fraud-mmr-autism	https://www.theguardian.com/science/blog/2011/jan/12/andrew-wakefield-fraud-mmr-autism	Deer|Wakefield|Sunday Times
+WEAK	200	direct	https://www.theguardian.com/world/2010/jun/02/sewage-mozart-germany	https://www.theguardian.com/world/2010/jun/02/sewage-mozart-germany	
+OK	200	direct	https://www.npr.org/templates/story/story.php?storyId=128104580	https://www.npr.org/2010/06/28/128104580/mozart-effect-was-just-what-we-wanted-to-hear	Mozart effect|Rauscher
+OK	200	direct	https://www.theguardian.com/business/2020/sep/17/deloitte-fined-record-15m-for-failings-in-autonomy-audits	https://www.theguardian.com/business/2020/sep/17/deloitte-fined-record-15m-for-failings-in-autonomy-audits	Deloitte|AI|report
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/22404311	https://pubmed.ncbi.nlm.nih.gov/22404311/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/11421822	https://pubmed.ncbi.nlm.nih.gov/11421822/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/10735823	https://pubmed.ncbi.nlm.nih.gov/10735823	
+OK	200	direct	http://retractionwatch.wordpress.com/2012/06/18/three-more-fujii-papers-fall-for-lack-of-irb-approval/	https://retractionwatch.com/2012/06/18/three-more-fujii-papers-fall-for-lack-of-irb-approval/	Fujii|Carlisle|retract
+WEAK	200	direct	http://www.bbc.co.uk/science/horizon/2004/hendrikschon.shtml	https://www.bbc.co.uk/science/horizon/2004/hendrikschon.shtml	Schön
+DEAD	404	-	https://www.npr.org/ramfiles/totn/20021018.totn.01.ram	https://www.npr.org/ramfiles/totn/20021018.totn.01.ram	
+DEAD	410	-	http://blogs.nature.com/news/2014/10/schon-loses-last-appeal-against-phd-revocation.html	http://blogs.nature.com/news/2014/10/schon-loses-last-appeal-against-phd-revocation.html	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/11719801	https://pubmed.ncbi.nlm.nih.gov/11719801/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/10667788	https://pubmed.ncbi.nlm.nih.gov/10667788	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17769842	https://pubmed.ncbi.nlm.nih.gov/17769842	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12621444	https://pubmed.ncbi.nlm.nih.gov/12621444	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12730576	https://pubmed.ncbi.nlm.nih.gov/12730576	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12557900	https://pubmed.ncbi.nlm.nih.gov/12557900	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12621442	https://pubmed.ncbi.nlm.nih.gov/12621442	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11117735	https://pubmed.ncbi.nlm.nih.gov/11117735	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12621441	https://pubmed.ncbi.nlm.nih.gov/12621441	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/17546727	https://pubmed.ncbi.nlm.nih.gov/17546727/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11273412	https://pubmed.ncbi.nlm.nih.gov/11273412	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/20565167	https://pubmed.ncbi.nlm.nih.gov/20565167	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/8165271	https://pubmed.ncbi.nlm.nih.gov/8165271	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/22995892	https://pubmed.ncbi.nlm.nih.gov/22995892	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/31599635	https://pubmed.ncbi.nlm.nih.gov/31599635	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/15796662	https://pubmed.ncbi.nlm.nih.gov/15796662	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/34520296	https://pubmed.ncbi.nlm.nih.gov/34520296	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/18096409	https://pubmed.ncbi.nlm.nih.gov/18096409	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/22947794	https://pubmed.ncbi.nlm.nih.gov/22947794	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/22039469	https://pubmed.ncbi.nlm.nih.gov/22039469	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/10748642	https://pubmed.ncbi.nlm.nih.gov/10748642	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/31996920	https://pubmed.ncbi.nlm.nih.gov/31996920/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/20950645	https://pubmed.ncbi.nlm.nih.gov/20950645/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/32031570	https://pubmed.ncbi.nlm.nih.gov/32031570/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16855962	https://pubmed.ncbi.nlm.nih.gov/16855962	
+WEAK	200	direct	https://precision.fda.gov/uniisearch/srs/unii/20O93L6F9H	https://precision.fda.gov/uniisearch/srs/unii/20O93L6F9H	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/29186364	https://pubmed.ncbi.nlm.nih.gov/29186364	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12885681	https://pubmed.ncbi.nlm.nih.gov/12885681	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/23553030	https://pubmed.ncbi.nlm.nih.gov/23553030	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/25246619	https://pubmed.ncbi.nlm.nih.gov/25246619	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/24882627	https://pubmed.ncbi.nlm.nih.gov/24882627	
+DEAD	403	-	https://www.cdc.gov/flu/professionals/antivirals/antiviral-drug-resistance.htm	https://www.cdc.gov/flu/professionals/antivirals/antiviral-drug-resistance.htm	
+OK	200	direct	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3c9555-60f2-4f82-a760-11983c86e97b	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3c9555-60f2-4f82-a760-11983c86e97b	Tamiflu|Roche
+DEAD	429	-	https://id.loc.gov/authorities/sh85089464	https://id.loc.gov/authorities/sh85089464	
+OK	200	direct	http://boole.stanford.edu/Wood/	http://boole.stanford.edu/Wood/	N-rays|Blondlot|Wood
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/23538808	https://pubmed.ncbi.nlm.nih.gov/23538808/	
+DEAD	429	-	https://id.loc.gov/authorities/no2004049935	https://id.loc.gov/authorities/no2004049935	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/23538810	https://pubmed.ncbi.nlm.nih.gov/23538810/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/24092725	https://pubmed.ncbi.nlm.nih.gov/24092725/	
+WEAK	200	direct	https://find-and-update.company-information.service.gov.uk/company/08671628	https://find-and-update.company-information.service.gov.uk/company/08671628	Hindawi
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2013Natur.495..426V	https://ui.adsabs.harvard.edu/abs/2013Natur.495..426V	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2013Natur.495..433B	https://ui.adsabs.harvard.edu/abs/2013Natur.495..433B	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2013Sci...342...60B	https://ui.adsabs.harvard.edu/abs/2013Sci...342...60B	
+DEAD	403	-	https://lux.collections.yale.edu/view/group/d224266c-004f-4de1-9110-c992cddcb1e4	https://lux.collections.yale.edu/view/group/d224266c-004f-4de1-9110-c992cddcb1e4	
+DEAD	403	-	https://direct.mit.edu/qss/article/doi/10.1162/qss_a_00327/124269/The-strain-on-scientific-publishing	https://direct.mit.edu/qss/article/doi/10.1162/qss_a_00327/124269/The-strain-on-scientific-publishing	
+OK	200	direct	https://retractionwatch.com/2023/03/29/norway-demotes-hindawi-journals-after-claims-one-published-a-stolen-paper/	https://retractionwatch.com/2023/03/29/norway-demotes-hindawi-journals-after-claims-one-published-a-stolen-paper/	Hindawi|retract|paper mill
+OK	200	direct	https://www.independent.co.uk/news/world/europe/living-in-poverty-the-man-who-found-hitlers-diaries-814757.html	https://www.independent.co.uk/news/world/europe/living-in-poverty-the-man-who-found-hitler-s-diaries-814757.html	Hitler|diaries|Stern
+OK	200	direct	https://www.nbcnews.com/business/business-news/elizabeth-holmes-sentenced-theranos-trial-rcna57344	https://www.nbcnews.com/business/business-news/elizabeth-holmes-sentenced-theranos-trial-rcna57344	Theranos
+OK	200	direct	https://www.npr.org/templates/story/story.php?storyId=5041077	https://www.npr.org/2005/12/06/5041077/wikipedia-to-require-contributors-to-register	Seigenthaler|Wikipedia
+DEAD	404	-	http://www.nbcnews.com/id/10940784	http://www.nbcnews.com/id/10940784	
+OK	200	direct	http://edition.cnn.com/2009/WORLD/asiapcf/10/26/south.korea.scientist.stem.cell/index.html?iref=allsearch	https://edition.cnn.com/2009/WORLD/asiapcf/10/26/south.korea.scientist.stem.cell/index.html?iref=allsearch	Hwang|stem cell|fabricat
+OK	200	direct	https://www.cbsnews.com/news/cold-fusion-is-hot-again/	https://www.cbsnews.com/news/cold-fusion-is-hot-again/	Fleischmann|Pons|cold fusion
+OK	200	direct	https://www.npr.org/templates/story/story.php?storyId=5504298	https://www.npr.org/2006/06/22/5504298/expert-iraq-wmd-find-did-not-point-to-ongoing-program	weapons|intelligence
+OK	200	direct	https://www.npr.org/2011/05/30/136771401/study-of-arsenic-eating-microbe-finds-doubters	https://www.npr.org/2011/05/30/136771401/study-of-arsenic-eating-microbe-finds-doubters	arsenic|Wolfe-Simon
+OK	200	direct	https://www.npr.org/2014/03/03/284002294/what-really-happened-the-night-kitty-genovese-was-murdered	https://www.npr.org/2014/03/03/284002294/what-really-happened-the-night-kitty-genovese-was-murdered	Genovese|38|witnesses
+WEAK	200	direct	https://www.npr.org/2015/08/10/431343137/coca-cola-funds-scientists-who-downplay-diets-role-in-obesity	https://www.npr.org/2015/08/10/431343137/coca-cola-funds-scientists-who-downplay-diets-role-in-obesity	sugar
+OK	200	direct	https://www.npr.org/sections/thetwo-way/2016/09/13/493739074/50-years-ago-sugar-industry-quietly-paid-scientists-to-point-blame-at-fat	https://www.npr.org/sections/thetwo-way/2016/09/13/493739074/50-years-ago-sugar-industry-quietly-paid-scientists-to-point-blame-at-fat	sugar|1967|Harvard
+OK	200	direct	https://www.npr.org/templates/story/story.php?storyId=4988532	https://www.npr.org/2005/11/03/4988532/jury-rules-merck-not-liable-for-heart-attack-death	Vioxx|Merck|heart
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/31404057	https://pubmed.ncbi.nlm.nih.gov/31404057/	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/32205204	https://pubmed.ncbi.nlm.nih.gov/32205204/	Raoult|hydroxychloroquine
+DEAD	403	-	http://libweb5.princeton.edu/visual_materials/maps/websites/africa/maps-central/central.html	http://libweb5.princeton.edu/visual_materials/maps/websites/africa/maps-central/central.html	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11437014	https://pubmed.ncbi.nlm.nih.gov/11437014/	paroxetine|adolescent
+OK	200	direct	https://www.npr.org/2019/12/12/785587180/sneer-campaign-richard-jewell	https://www.npr.org/2019/12/12/785587180/sneer-campaign-richard-jewell	Jewell|bomb
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/27853612	https://pubmed.ncbi.nlm.nih.gov/27853612/	Piltdown
+OK	200	direct	https://www.npr.org/blogs/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story	https://www.npr.org/sections/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story	Agloe|trap
+DEAD	404	-	https://www.npr.org/ramfiles/totn/20021018.totn.01.ram	https://www.npr.org/ramfiles/totn/20021018.totn.01.ram	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11719801	https://pubmed.ncbi.nlm.nih.gov/11719801/	Schön
+OK	200	direct	https://www.npr.org/2006/04/18/5348321/duke-lacrosse-players-arrested-on-rape-charges	https://www.npr.org/2006/04/18/5348321/duke-lacrosse-players-arrested-on-rape-charges	Duke|lacrosse|Nifong
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17546727	https://pubmed.ncbi.nlm.nih.gov/17546727/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11273412	https://pubmed.ncbi.nlm.nih.gov/11273412/	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/20565167	https://pubmed.ncbi.nlm.nih.gov/20565167/	ego depletion
+DEAD	503	-	https://money.cnn.com/2003/04/16/news/companies/pfizer_pharma/	https://money.cnn.com/2003/04/16/news/companies/pfizer_pharma/	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/20393461	https://pubmed.ncbi.nlm.nih.gov/20393461/	reboxetine
+OK	200	direct	https://www.cbsnews.com/pictures/shocking-prison-study-40-years-later-what-happened-at-stanford/12/	https://www.cbsnews.com/pictures/shocking-prison-study-40-years-later-what-happened-at-stanford/12/	Stanford prison
+OK	200	direct	https://www.npr.org/2019/02/27/696752450/michael-cohen-to-testify-publicly-before-congress-on-alleged-trump-lawbreaking	https://www.npr.org/2019/02/27/696752450/michael-cohen-to-testify-publicly-before-congress-on-alleged-trump-lawbreaking	Cohen|fake
+WEAK	200	direct	https://www.npr.org/sections/shots-health-news/2025/01/28/nx-s1-5274744/rfk-confirmation-vaccines-health-secretary	https://www.npr.org/sections/shots-health-news/2025/01/28/nx-s1-5274744/rfk-confirmation-vaccines-health-secretary	
+WEAK	200	direct	https://www.cbsnews.com/colorado/news/jared-polis-excited-robert-kennedy-jr-trump-cabinet-pick-colorado-governor-democrat/	https://www.cbsnews.com/colorado/news/jared-polis-excited-robert-kennedy-jr-trump-cabinet-pick-colorado-governor-democrat/	
+OK	200	direct	https://www.cbsnews.com/news/trump-robert-f-kennedy-make-america-healthy-again/	https://www.cbsnews.com/news/trump-robert-f-kennedy-make-america-healthy-again/	MAHA
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/5683680	https://pubmed.ncbi.nlm.nih.gov/5683680/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/3367027	https://pubmed.ncbi.nlm.nih.gov/3367027	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/36737877	https://pubmed.ncbi.nlm.nih.gov/36737877	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16260930	https://pubmed.ncbi.nlm.nih.gov/16260930	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/4683124	https://pubmed.ncbi.nlm.nih.gov/4683124	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/39585779	https://pubmed.ncbi.nlm.nih.gov/39585779/	Rosenhan
+WEAK	200	direct	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	https://www.psychologies.ru/wellbeing/kitaiskaya-domokhozyaika-10-let-pisala-v-vikipedii-feikovye-stati-o-rossii-chto-eto-bylo/	
+DEAD	404	-	https://www.npr.org/2021/03/02/972837924/how-bellingcats-online-sleuths-solve-global-crimes-using-open-source-info	https://www.npr.org/2021/03/02/972837924/how-bellingcats-online-sleuths-solve-global-crimes-using-open-source-info	
+OK	200	direct	https://www.npr.org/2018/10/12/656869598/meet-the-internet-researchers-unmasking-russian-assassins	https://www.npr.org/2018/10/12/656869598/meet-the-internet-researchers-unmasking-russian-assassins	Bellingcat|MH17
+WEAK	200	direct	https://listserv.hawaii.edu/cgi-bin/wa?A2=ind1211&L=GMT-HELP&F=&S=&P=161283	https://listserv.hawaii.edu/cgi-bin/wa?A2=ind1211&L=GMT-HELP&F=&S=&P=161283	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2013EOSTr..94..141S	https://ui.adsabs.harvard.edu/abs/2013EOSTr..94..141S	
+WEAK	200	direct	http://sydney.edu.au/news/84.html?newscategoryid=2&newsstoryid=10619	https://www.sydney.edu.au/news-opinion/latest-news.html?newscategoryid=2&newsstoryid=10619	
+WEAK	200	direct	https://listserv.hawaii.edu/cgi-bin/wa?A2=GMT-HELP;21902087.1211	https://listserv.hawaii.edu/cgi-bin/wa?A2=GMT-HELP;21902087.1211	
+OK	200	direct	http://blog.geogarage.com/2012/11/south-pacific-sandy-island-proven-not.html	https://blog.geogarage.com/2012/11/south-pacific-sandy-island-proven-not.html	Sandy Island|2012
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/24563716	https://pubmed.ncbi.nlm.nih.gov/24563716	
+OK	200	direct	https://hdl.handle.net/2003%2F43496	https://eldorado.tu-dortmund.de/items/a1c55487-1b24-4550-b502-af6eca9f4504	Clever Hans
+WEAK	200	direct	https://www.nbcnews.com/news/us-news/know-harvard-professor-francesca-gino-tenure-revoked-data-fraud-invest-rcna209219	https://www.nbcnews.com/news/us-news/know-harvard-professor-francesca-gino-tenure-revoked-data-fraud-invest-rcna209219	
+WEAK	200	direct	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	Reproducibility Project
+WEAK	200	direct	https://www.wired.com/story/social-science-reproducibility/	https://www.wired.com/story/social-science-reproducibility/	36
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/31755115	https://pubmed.ncbi.nlm.nih.gov/31755115	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/22545595	https://pubmed.ncbi.nlm.nih.gov/22545595/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/26158964	https://pubmed.ncbi.nlm.nih.gov/26158964/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/25754081	https://pubmed.ncbi.nlm.nih.gov/25754081/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/23691000	https://pubmed.ncbi.nlm.nih.gov/23691000/	36
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/29541051	https://pubmed.ncbi.nlm.nih.gov/29541051/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/31772509	https://pubmed.ncbi.nlm.nih.gov/31772509/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/35296861	https://pubmed.ncbi.nlm.nih.gov/35296861/	36
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/21892149	https://pubmed.ncbi.nlm.nih.gov/21892149/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/42265331	https://pubmed.ncbi.nlm.nih.gov/42265331/	36
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/27703703	https://pubmed.ncbi.nlm.nih.gov/27703703	
+WEAK	200	direct	https://www.nbcnews.com/politics/national-security/trump-admin-has-not-imposed-new-sanctions-russia-required-law-n962216	https://www.nbcnews.com/politics/national-security/trump-admin-has-not-imposed-new-sanctions-russia-required-law-n962216	
+WEAK	200	direct	https://www.cnn.com/2018/03/23/politics/trump-russian-diplomats-national-security-council/index.html	https://www.cnn.com/2018/03/23/politics/trump-russian-diplomats-national-security-council/index.html	
+WEAK	200	direct	https://edition.cnn.com/2018/04/06/europe/sergei-skripal-cat-guinea-pigs-dead-intl/index.html	https://edition.cnn.com/2018/04/06/europe/sergei-skripal-cat-guinea-pigs-dead-intl/index.html	
+WEAK	200	direct	https://www.cnn.com/2018/03/26/europe/full-list-of-russian-diplomats-expelled-over-s-intl/index.html	https://www.cnn.com/2018/03/26/europe/full-list-of-russian-diplomats-expelled-over-s-intl/index.html	
+WEAK	200	direct	https://edition.cnn.com/2018/03/13/europe/trump-russia-spy-intl/index.html	https://edition.cnn.com/2018/03/13/europe/trump-russia-spy-intl/index.html	
+WEAK	200	direct	https://www.cnbc.com/2018/03/09/russia-lavrov-says-uk-is-spreading-propaganda-over-spy-poisoning.html	https://www.cnbc.com/2018/03/09/russia-lavrov-says-uk-is-spreading-propaganda-over-spy-poisoning.html	
+WEAK	200	direct	https://www.judiciary.gov.uk/wp-content/uploads/2018/03/sshd-v-skripal-and-another-20180322.pdf	https://www.judiciary.uk/wp-content/uploads/2018/03/sshd-v-skripal-and-another-20180322.pdf	
+WEAK	200	direct	https://www.gov.uk/government/news/salisbury-attack-joint-statement-from-the-leaders-of-france-germany-the-united-states-and-the-united-kingdom	https://www.gov.uk/government/news/salisbury-attack-joint-statement-from-the-leaders-of-france-germany-the-united-states-and-the-united-kingdom	
+WEAK	200	direct	https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-expulsion-russian-intelligence-officers/	https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-expulsion-russian-intelligence-officers/	
+DEAD	410	-	https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/687273/PHE_public_advice_leaflet_-_Salisbury_nerve_agent_incident.pdf	https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/687273/PHE_public_advice_leaflet_-_Salisbury_nerve_agent_incident.pdf	
+WEAK	200	direct	https://www.gov.uk/government/speeches/organisation-for-the-prohibition-of-chemical-weapons-87th-executive-council-session-statement-on-the-salisbury-incident	https://www.gov.uk/government/speeches/organisation-for-the-prohibition-of-chemical-weapons-87th-executive-council-session-statement-on-the-salisbury-incident	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/33244185	https://pubmed.ncbi.nlm.nih.gov/33244185	
+DEAD	403	-	https://usun.state.gov/remarks/8336	https://usun.state.gov/remarks/8336	
+WEAK	200	direct	https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-united-kingdoms-decision-expel-russian-diplomats/	https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-united-kingdoms-decision-expel-russian-diplomats/	
+DEAD	404	-	http://www.cnn.com/SPECIALS/cold.war/episodes/11/interviews/mcnamara/	http://www.cnn.com/SPECIALS/cold.war/episodes/11/interviews/mcnamara/	
+WEAK	200	direct	https://www.gpo.gov/fdsys/pkg/STATUTE-78/pdf/STATUTE-78-Pg384.pdf	https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg384.pdf	
+DEAD	403	-	http://www.nsa.gov/public_info/_files/gulf_of_tonkin/articles/rel1_skunks_bogies.pdf	http://www.nsa.gov/public_info/_files/gulf_of_tonkin/articles/rel1_skunks_bogies.pdf	
+DEAD	429	-	https://id.loc.gov/authorities/sh85136009	https://id.loc.gov/authorities/sh85136009	
+DEAD	ERR ConnectionError	-	http://media.nara.gov/research/pentagon-papers/Pentagon-Papers-Part-IV-C-2b.pdf	http://media.nara.gov/research/pentagon-papers/Pentagon-Papers-Part-IV-C-2b.pdf	
+OK	200	direct	https://history.state.gov/historicaldocuments/frus1964-68v01/ch8	https://history.state.gov/historicaldocuments/frus1964-68v01/ch8	Tonkin|NSA
+WEAK	200	direct	http://www.cnn.com/2007/TECH/science/05/02/arctic.ice/	https://www.cnn.com/2007/TECH/science/05/02/arctic.ice/	
+DEAD	ERR ConnectionError	-	http://pubs.giss.nasa.gov/docs/2007/2007_Hansen_etal_2.pdf	http://pubs.giss.nasa.gov/docs/2007/2007_Hansen_etal_2.pdf	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17513270	https://pubmed.ncbi.nlm.nih.gov/17513270	
+DEAD	ERR ConnectionError	-	http://pubs.giss.nasa.gov/abstracts/2007/Hansen.html	http://pubs.giss.nasa.gov/abstracts/2007/Hansen.html	
+DEAD	ERR ReadTimeout	-	http://epa.gov/climatechange/endangerment/petitions/volume2.html#2-1-7	http://epa.gov/climatechange/endangerment/petitions/volume2.html#2-1-7	
+DEAD	ERR ConnectionError	-	http://www.climatescience.gov/Library/sap/sap5-2/final-report/default.htm	http://www.climatescience.gov/Library/sap/sap5-2/final-report/default.htm	
+DEAD	ERR ConnectionError	-	http://uc.princeton.edu/main/index.php/component/content/article/3165	http://uc.princeton.edu/main/index.php/component/content/article/3165	
+DEAD	404	-	http://sciencepolicy.colorado.edu/prometheus/archives/science_policy_general/000318chris_landsea_leaves.html	http://sciencepolicy.colorado.edu/prometheus/archives/science_policy_general/000318chris_landsea_leaves.html	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2007ERL.....2b4002H	https://ui.adsabs.harvard.edu/abs/2007ERL.....2b4002H	
+DEAD	404	-	https://www.law.upenn.edu/institutes/regulation/papers/YoheOpenLetter.pdf	https://www.law.upenn.edu/institutes/regulation/papers/YoheOpenLetter.pdf	
+DEAD	ERR ConnectionError	-	http://web.hwr.arizona.edu/~gleonard/2009Dec-FallAGU-Soot-PressConference-Backgrounder-Kargel.pdf	http://web.hwr.arizona.edu/~gleonard/2009Dec-FallAGU-Soot-PressConference-Backgrounder-Kargel.pdf	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2007RSPTA.365.1925H	https://ui.adsabs.harvard.edu/abs/2007RSPTA.365.1925H	
+DEAD	406	-	https://www.newscientist.com/article/dn18420-climate-chief-admits-error-over-himalayan-glaciers.html	https://www.newscientist.com/article/dn18420-climate-chief-admits-error-over-himalayan-glaciers.html	
+DEAD	406	-	https://www.newscientist.com/article/mg16221893.000	https://www.newscientist.com/article/mg16221893.000	
+OK	200	direct	https://noyb.eu/en/ai-hallucinations-chatgpt-created-fake-child-murderer	https://noyb.eu/en/ai-hallucinations-chatgpt-created-fake-child-murderer	ChatGPT|murder|Norwegian
+OK	200	direct	https://jonathanturley.org/2023/04/06/defamed-by-chatgpt-my-own-bizarre-experience-with-artificiality-of-artificial-intelligence/	https://jonathanturley.org/2023/04/06/defamed-by-chatgpt-my-own-bizarre-experience-with-artificiality-of-artificial-intelligence/	ChatGPT|harassment|Washington Post
+DEAD	403	-	https://meta.stackoverflow.com/questions/421831/temporary-policy-chatgpt-is-banned	https://meta.stackoverflow.com/questions/421831/temporary-policy-chatgpt-is-banned	
+OK	200	direct	https://www.technologyreview.com/2022/11/18/1063487/meta-large-language-model-ai-only-survived-three-days-gpt-3-science/	https://www.technologyreview.com/2022/11/18/1063487/meta-large-language-model-ai-only-survived-three-days-gpt-3-science/	Galactica|three days
+OK	200	direct	https://misinforeview.hks.harvard.edu/article/gpt-fabricated-scientific-papers-on-google-scholar-key-features-spread-and-implications-for-preempting-evidence-manipulation/	https://misinforeview.hks.harvard.edu/article/gpt-fabricated-scientific-papers-on-google-scholar-key-features-spread-and-implications-for-preempting-evidence-manipulation/	Google Scholar|GPT|fabricated
+OK	200	direct	https://arstechnica.com/science/2024/02/scientists-aghast-at-bizarre-ai-rat-with-huge-genitals-in-peer-reviewed-article/	https://arstechnica.com/science/2024/02/scientists-aghast-at-bizarre-ai-rat-with-huge-genitals-in-peer-reviewed-article/	Frontiers|rat|Midjourney
+DEAD	404	-	https://www.theverge.com/2020/8/26/21402488/scots-wikipedia-american-teen-mistakes	https://www.theverge.com/2020/8/26/21402488/scots-wikipedia-american-teen-mistakes	
+OK	200	direct	https://purl.stanford.edu/fv751yt5934	https://purl.stanford.edu/fv751yt5934	Evaluating Information|civic online reasoning
+DEAD	403	-	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3048994	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3048994	
+OK	200	direct	https://www.cochrane.org/CD008965/ARI_neuraminidase-inhibitors-for-preventing-and-treating-influenza-in-adults-and-children	https://www.cochrane.org/evidence/CD008965_regulatory-information-trials-oseltamivir-tamiflu-and-zanamivir-relenza-influenza-adults-and	neuraminidase|oseltamivir|influenza
+DEAD	ERR SSLError	-	https://www.alltrials.net/find-out-more/all-trials/	https://www.alltrials.net/find-out-more/all-trials/	
+OK	200	direct	https://fdaaa.trialstracker.net/	https://fdaaa.trialstracker.net/	FDAAA|trials|overdue
+DEAD	404	-	https://www.snopes.com/fact-check/einstein-failed-mathematics/	https://www.snopes.com/fact-check/einstein-failed-mathematics/	
+OK	200	direct	https://quoteinvestigator.com/2017/03/23/same/	https://quoteinvestigator.com/2017/03/23/same/	insanity|Einstein|same thing
+OK	200	direct	https://deadspin.com/manti-teos-dead-girlfriend-the-most-heartbreaking-an-5976517	https://deadspin.com/manti-teos-dead-girlfriend-the-most-heartbreaking-an-5976517/	Manti Te'o|Lennay Kekua|hoax
+OK	200	direct	https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said	https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said	Darwin|never said|adaptable
+DEAD	403	-	https://www.ox.ac.uk/news/2011-11-04-mozart-effect	https://www.ox.ac.uk/news/2011-11-04-mozart-effect	
+OK	200	direct	https://www.cnn.com/2023/05/27/business/chat-gpt-avianca-mata-lawyers/index.html	https://www.cnn.com/2023/05/27/business/chat-gpt-avianca-mata-lawyers/index.html	Avianca|ChatGPT
+WEAK	200	direct	https://www.nbcnews.com/tech/tech-news/maha-report-citations-studies-dont-exist-rcna209686	https://www.nbcnews.com/tech/tech-news/maha-report-citations-studies-dont-exist-rcna209686	
+OK	200	direct	https://arstechnica.com/tech-policy/2025/02/ai-making-up-cases-can-get-lawyers-fired-scandalized-law-firm-warns/	https://arstechnica.com/tech-policy/2025/02/ai-making-up-cases-can-get-lawyers-fired-scandalized-law-firm-warns/	Morgan|cases|AI
+OK	200	direct	http://www.cnn.com/US/9707/31/reno.jewell/index.html	https://www.cnn.com/US/9707/31/reno.jewell/index.html	Jewell|bomb
+DEAD	403	-	http://libweb5.princeton.edu/visual_materials/maps/websites/africa/maps-central/central.html	http://libweb5.princeton.edu/visual_materials/maps/websites/africa/maps-central/central.html	
+OK	200	direct	http://transcripts.cnn.com/TRANSCRIPTS/0512/05/lol.02.html	https://transcripts.cnn.com/show/lol/date/2005-12-05/segment/02	Seigenthaler|Wikipedia
+OK	200	direct	https://www.cnn.com/2011/12/16/justice/stephen-glass	https://www.cnn.com/2011/12/16/justice/stephen-glass	Glass
+OK	200	direct	http://www.cnn.com/2011/WORLD/meast/05/27/gay.rights.arab.spring/index.html	https://www.cnn.com/2011/WORLD/meast/05/27/gay.rights.arab.spring/index.html	Amina|MacMaster|hoax
+OK	200	direct	https://www.cnn.com/2021/11/09/media/brian-williams-leaving-nbc-news-msnbc/index.html	https://www.cnn.com/2021/11/09/media/brian-williams-leaving-nbc-news-msnbc/index.html	Williams
+OK	200	direct	https://www.cnn.com/2005/US/07/04/cnn25.tan.lynch/index.html	https://www.cnn.com/2005/US/07/04/cnn25.tan.lynch/index.html	Lynch|rescue|story
+OK	200	direct	https://www.cnn.com/2014/11/21/politics/house-gop-sue-the-president-over-obamacare/index.html	https://www.cnn.com/2014/11/21/politics/house-gop-sue-the-president-over-obamacare/index.html	Turley
+DEAD	404	-	http://edition.cnn.com/2007/LAW/04/11/cooper.transcript	http://edition.cnn.com/2007/LAW/04/11/cooper.transcript	
+WEAK	200	direct	https://www.cnn.com/2024/12/13/us/duke-lacrosse-accusations-crystal-mangum?cid=ios_app	https://www.cnn.com/2024/12/13/us/duke-lacrosse-accusations-crystal-mangum?cid=ios_app	lacrosse
+OK	200	direct	http://www.cnn.com/2007/LAW/04/11/cooper.transcript/index.html	https://www.cnn.com/2007/LAW/04/11/cooper.transcript/index.html	lacrosse|Nifong|innocent
+DEAD	404	-	http://www.nasa.gov/home/hqnews/2010/nov/HQ_M10-167_Astrobiology.html	http://www.nasa.gov/home/hqnews/2010/nov/HQ_M10-167_Astrobiology.html	
+WEAK	200	direct	https://www.ncbi.nlm.nih.gov/Traces/wgs/?val=AHBC01	https://www.ncbi.nlm.nih.gov/Traces/wgs/?val=AHBC01	
+DEAD	404	-	http://www.niehs.nih.gov/news/events/pastmtg/2006/arsenicland/docs/other/OremlandMcrblTrnsfrmtns.pdf	http://www.niehs.nih.gov/news/events/pastmtg/2006/arsenicland/docs/other/OremlandMcrblTrnsfrmtns.pdf	
+WEAK	200	direct	https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1118153/	https://www.ncbi.nlm.nih.gov/datasets/taxonomy/1118153/	
+OK	200	direct	https://www.osti.gov/biblio/1016932	https://www.osti.gov/biblio/1016932	arsenic|Wolfe-Simon
+WEAK	200	direct	https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2747085	https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2747085	
+DEAD	406	-	https://www.newscientist.com/article/mg19225791.500-copyright-traps.html	https://www.newscientist.com/article/mg19225791.500-copyright-traps.html	
+DEAD	402	-	https://www.recordonline.com/story/lifestyle/845-life/2016/10/30/the-strange-story-agloe-ny/24603254007/	https://www.recordonline.com/story/lifestyle/845-life/2016/10/30/the-strange-story-agloe-ny/24603254007/	
+DEAD	ERR ConnectionError	-	http://www.ianbyrne.free-online.co.uk/special/error2.htm	http://www.ianbyrne.free-online.co.uk/special/error2.htm	
+OK	200	direct	https://geohack.toolforge.org/geohack.php?pagename=Agloe,_New_York&params=41_57_57_N_74_54_22_W_region:US_type:city	https://geohack.toolforge.org/geohack.php?pagename=Agloe,_New_York&params=41_57_57_N_74_54_22_W_region:US_type:city	Agloe
+OK	200	direct	http://www.slate.com/blogs/lexicon_valley/2014/08/05/despite_disputes_over_whether_scots_is_separate_language_or_dialect_of_english.html	https://slate.com/human-interest/2014/08/despite-disputes-over-whether-scots-is-separate-language-or-dialect-of-english-scots-wikipedia-showcases-vibrant-speaker-and-editor-community.html	Scots|Wikipedia|American
+DEAD	403	-	https://www2.ed.gov/about/bdscomm/list/mathpanel/report/final-report.pdf	https://www2.ed.gov/about/bdscomm/list/mathpanel/report/final-report.pdf	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2016Natur.533..452B	https://ui.adsabs.harvard.edu/abs/2016Natur.533..452B	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2018DIB....16..101K	https://ui.adsabs.harvard.edu/abs/2018DIB....16..101K	
+DEAD	404	-	https://cla.umn.edu/philosophy/story/replication-success-and-unsuccessful-replication	https://cla.umn.edu/philosophy/story/replication-success-and-unsuccessful-replication	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2013PLoSO...856515S	https://ui.adsabs.harvard.edu/abs/2013PLoSO...856515S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2011NRvDD..10..712P	https://ui.adsabs.harvard.edu/abs/2011NRvDD..10..712P	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2017Sci...355..584L	https://ui.adsabs.harvard.edu/abs/2017Sci...355..584L	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2003Sci...302..290E	https://ui.adsabs.harvard.edu/abs/2003Sci...302..290E	
+OK	200	direct	https://faculty.washington.edu/agg/pdf/Gwald_PsychBull_1975.OCR.pdf	https://faculty.washington.edu/agg/pdf/Gwald_PsychBull_1975.OCR.pdf	replicat
+WEAK	200	direct	https://lccn.loc.gov/sn85042266	https://search.catalog.loc.gov/search?option=lccn&query=sn85042266	
+WEAK	200	direct	https://lccn.loc.gov/sn79002172	https://search.catalog.loc.gov/search?option=lccn&query=sn79002172	
+WEAK	200	direct	https://lccn.loc.gov/sn00061556	https://search.catalog.loc.gov/search?option=lccn&query=sn00061556	
+WEAK	200	direct	https://lccn.loc.gov/37030388	https://search.catalog.loc.gov/search?option=lccn&query=37030388	
+WEAK	200	direct	https://lccn.loc.gov/sn81004356	https://search.catalog.loc.gov/search?option=lccn&query=sn81004356	
+WEAK	202	direct	https://archives.libraries.emory.edu/repositories/7/resources/3162	https://archives.libraries.emory.edu/repositories/7/resources/3162	
+WEAK	200	direct	https://hbsp.harvard.edu/product/822052-PDF-ENG?Ntt=newsweek	https://hbsp.harvard.edu/product/822052-PDF-ENG?Ntt=newsweek	
+WEAK	200	direct	https://www.exed.hbs.edu/participant-stories/owner-president-management-dev-pragad	https://www.exed.hbs.edu/blog?category=Participant+Stories	
+WEAK	200	direct	https://onlinebooks.library.upenn.edu/webbin/serial?id=newsweek	https://onlinebooks.library.upenn.edu/webbin/serial?id=newsweek	Newsweek
+WEAK	200	direct	https://www.latimes.com/archives/la-xpm-1991-02-03-sp-797-story.html	https://www.latimes.com/archives/la-xpm-1991-02-03-sp-797-story.html	Newsweek
+WEAK	200	direct	http://opinion.latimes.com/opinionla/2009/11/newsweeks-sexism-and-sarah-palin.html	https://www.latimes.com/archives/blogs/opinion-la/story/2009-11-17/opinion-newsweeks-sexism-and-sarah-palin	Newsweek
+WEAK	200	direct	http://latimesblogs.latimes.com/thedishrag/2009/11/sarah-palin-hates-her-newsweek-cover-really-1.html	https://www.latimes.com/archives/blogs/	
+WEAK	200	direct	http://www.latimes.com/news/obituaries/la-me-elliott29-2008sep29,0,2652631.story	https://www.latimes.com/archives/la-xpm-2008-sep-29-me-elliott29-story.html	Newsweek
+WEAK	200	direct	https://www.businessinsider.com/syrian-bidder-who-wanted-to-buy-newsweek-was-ignored-2010-8	https://www.businessinsider.com/syrian-bidder-who-wanted-to-buy-newsweek-was-ignored-2010-8	Newsweek
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2001Sci...293.2432S	https://ui.adsabs.harvard.edu/abs/2001Sci...293.2432S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2001ApPhL..79.3965S	https://ui.adsabs.harvard.edu/abs/2001ApPhL..79.3965S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2003ApPhL..82S1313S	https://ui.adsabs.harvard.edu/abs/2003ApPhL..82S1313S	
+DEAD	ERR ConnectionError	-	http://www.mse.ntu.edu.sg/AboutUs/Organisation/Staff/Pages/ckloc.aspx	http://www.mse.ntu.edu.sg/AboutUs/Organisation/Staff/Pages/ckloc.aspx	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2002PhRvB..66x9903S	https://ui.adsabs.harvard.edu/abs/2002PhRvB..66x9903S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2002ApPhL..80..847S	https://ui.adsabs.harvard.edu/abs/2002ApPhL..80..847S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/1999ApPhL..75.1556S	https://ui.adsabs.harvard.edu/abs/1999ApPhL..75.1556S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2000Natur.403..408S	https://ui.adsabs.harvard.edu/abs/2000Natur.403..408S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/1998PhRvB..5812952S	https://ui.adsabs.harvard.edu/abs/1998PhRvB..5812952S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2001ApPhL..78.3538S	https://ui.adsabs.harvard.edu/abs/2001ApPhL..78.3538S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2000Sci...287.1022S	https://ui.adsabs.harvard.edu/abs/2000Sci...287.1022S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2001Sci...293.2430S	https://ui.adsabs.harvard.edu/abs/2001Sci...293.2430S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2000Sci...289..599S	https://ui.adsabs.harvard.edu/abs/2000Sci...289..599S	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2001PhRvB..63x5201S	https://ui.adsabs.harvard.edu/abs/2001PhRvB..63x5201S	
+WEAK	200	direct	https://www.cnn.com/videos/business/2020/04/20/piers-morgan-coronavirus-crisis-trump.cnn-business	https://www.cnn.com/videos/business/2020/04/20/piers-morgan-coronavirus-crisis-trump.cnn-business	
+DEAD	404	-	http://www.cnn.com/2004/WORLD/meast/05/13/iraq.abuse.statement/index.htm	http://www.cnn.com/2004/WORLD/meast/05/13/iraq.abuse.statement/index.htm	
+WEAK	200	direct	https://www.cnn.com/2021/03/09/media/good-morning-britain-piers-morgan-leaving-after-walk-out/index.html	https://www.cnn.com/2021/03/09/media/good-morning-britain-piers-morgan-leaving-after-walk-out/index.html	
+DEAD	404	-	http://www.cnn.com/2004/WORLD/meast/05/14/iraq.abuse.uk/	http://www.cnn.com/2004/WORLD/meast/05/14/iraq.abuse.uk/	
+DEAD	429	-	https://id.loc.gov/authorities/no2005042269	https://id.loc.gov/authorities/no2005042269	
+DEAD	403	-	https://lux.collections.yale.edu/view/person/f7cd0844-a0b2-4e56-acbb-d67c669e6a33	https://lux.collections.yale.edu/view/person/f7cd0844-a0b2-4e56-acbb-d67c669e6a33	
+WEAK	200	direct	https://www.businessinsider.com/piers-morgan-insists-donald-trump-lost-election-stormed-out-interview-2022-4	https://www.businessinsider.com/piers-morgan-insists-donald-trump-lost-election-stormed-out-interview-2022-4	
+OK	200	direct	http://www.businessinsider.com/piers-morgan-hacking-murdoch-bio-2011-7	https://www.businessinsider.com/piers-morgan-hacking-murdoch-bio-2011-7	Mirror|photographs|fake
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/1999Natur.400..826C	https://ui.adsabs.harvard.edu/abs/1999Natur.400..826C	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/1999Natur.400..827S	https://ui.adsabs.harvard.edu/abs/1999Natur.400..827S	
+DEAD	404	-	http://www.uwosh.edu/psychology/faculty-and-staff/frances-rauscher-ph.d/Rauscher_ShawKy_1993.pdf/view	http://www.uwosh.edu/psychology/faculty-and-staff/frances-rauscher-ph.d/Rauscher_ShawKy_1993.pdf/view	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/1993Natur.365..611R	https://ui.adsabs.harvard.edu/abs/1993Natur.365..611R	
+DEAD	ERR ConnectionError	-	http://www1.appstate.edu/~kms//documents/Arousal.pdf	http://www1.appstate.edu/~kms//documents/Arousal.pdf	
+DEAD	ERR SSLError	-	http://www.cs.rutgers.edu/~biglars/Mozart.html	http://www.cs.rutgers.edu/~biglars/Mozart.html	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2005NYASA1060..202S	https://ui.adsabs.harvard.edu/abs/2005NYASA1060..202S	
+WEAK	202	direct	http://libres.uncg.edu/ir/asu/f/Steele_KM_1999_Prelude_or_Requiem.pdf	https://appstate.figshare.com/	
+DEAD	ERR ConnectionError	-	http://www.acs.appstate.edu/~kms/research/Steele.htm	http://www.acs.appstate.edu/~kms/research/Steele.htm	
+OK	200	direct	http://discovery.ucl.ac.uk/1507375/1/SchellenbergHallam2006Music202.pdf	https://discovery.ucl.ac.uk/id/eprint/1507375/1/SchellenbergHallam2006Music202.pdf	Mozart effect|Rauscher
+DEAD	404	-	http://www.cnn.com/SPECIALS/cold.war/episodes/11/interviews/mcnamara/	http://www.cnn.com/SPECIALS/cold.war/episodes/11/interviews/mcnamara/	
+WEAK	200	direct	https://www.gpo.gov/fdsys/pkg/STATUTE-78/pdf/STATUTE-78-Pg384.pdf	https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg384.pdf	
+DEAD	403	-	http://www.nsa.gov/public_info/_files/gulf_of_tonkin/articles/rel1_skunks_bogies.pdf	http://www.nsa.gov/public_info/_files/gulf_of_tonkin/articles/rel1_skunks_bogies.pdf	
+DEAD	429	-	https://id.loc.gov/authorities/sh85136009	https://id.loc.gov/authorities/sh85136009	
+DEAD	ERR ConnectionError	-	http://media.nara.gov/research/pentagon-papers/Pentagon-Papers-Part-IV-C-2b.pdf	http://media.nara.gov/research/pentagon-papers/Pentagon-Papers-Part-IV-C-2b.pdf	
+OK	200	direct	https://history.state.gov/historicaldocuments/frus1964-68v01/ch8	https://history.state.gov/historicaldocuments/frus1964-68v01/ch8	Tonkin|NSA|second
+DEAD	503	-	https://money.cnn.com/2017/12/02/media/abc-news-brian-ross/	https://money.cnn.com/2017/12/02/media/abc-news-brian-ross/	
+DEAD	503	-	https://money.cnn.com/2018/01/05/media/brian-ross-abc-news/index.html?iid=hp-stack-dom	https://money.cnn.com/2018/01/05/media/brian-ross-abc-news/index.html?iid=hp-stack-dom	
+DEAD	429	-	https://id.loc.gov/authorities/no2009162748	https://id.loc.gov/authorities/no2009162748	
+DEAD	403	-	http://www.journalism.columbia.edu/page/412-past-dupont-award-winners/594	http://www.journalism.columbia.edu/page/412-past-dupont-award-winners/594	
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#1988	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#1988	
+WEAK	200	direct	http://news.yale.edu/2010/09/17/journalist-discuss-scams-scandals-and-scoundrels	https://news.yale.edu/2010/09/17/journalist-discuss-scams-scandals-and-scoundrels	Ross
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#2005	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#2005	
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#1997	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#1997	
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#1992	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#1992	
+WEAK	200	direct	http://clas.uiowa.edu/sjmc/people/brian-ross-0	https://journalism.uiowa.edu	Ross
+DEAD	403	-	http://www.journalism.columbia.edu/page/412/4	http://www.journalism.columbia.edu/page/412/4	
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#2011	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#2011	
+DEAD	404	-	http://www.anderson.ucla.edu/media-relations/2014/2014-gerald-loeb-awards	http://www.anderson.ucla.edu/media-relations/2014/2014-gerald-loeb-awards	
+WEAK	200	direct	https://liu.edu/George-Polk-Awards/Past-Winners#1998	https://liu.edu/Page-Not-Found.aspx?item=%2fgeorge-polk-awards%2fpast-winners&user=extranet%5cAnonymous&site=liu#1998	
+DEAD	ERR ConnectionError	-	http://sportsillustrated.cnn.com/nfl/news/20130227/nfl-mock-draft-2/	http://sportsillustrated.cnn.com/nfl/news/20130227/nfl-mock-draft-2/	
+DEAD	ERR ConnectionError	-	http://sportsillustrated.cnn.com/2011/writers/tony_pauline/10/24/top.50/1.html	http://sportsillustrated.cnn.com/2011/writers/tony_pauline/10/24/top.50/1.html	
+DEAD	ERR ConnectionError	-	http://sportsillustrated.cnn.com/2012/writers/tony_pauline/11/08/nfl-2013-draft-midseason-top-50/index.html	http://sportsillustrated.cnn.com/2012/writers/tony_pauline/11/08/nfl-2013-draft-midseason-top-50/index.html	
+DEAD	ERR ConnectionError	-	http://sportsillustrated.cnn.com/college-football/news/20130117/manti-teo-girlfriend-hoax-quotes/	http://sportsillustrated.cnn.com/college-football/news/20130117/manti-teo-girlfriend-hoax-quotes/	
+WEAK	200	direct	http://www.latimes.com/sports/college/football/la-sp-high-school-recruiting5-2009feb05,0,4339233.column	https://www.latimes.com/archives/la-xpm-2009-feb-05-sp-high-school-recruiting5-story.html	Te'o
+DEAD	404	-	http://www.tampabay.com/sports/college/qampa-with-st-petersburg-man-who-helped-break-story-of-manti-teos/1270949	http://www.tampabay.com/sports/college/qampa-with-st-petersburg-man-who-helped-break-story-of-manti-teos/1270949	
+DEAD	404	-	http://www.und.com/sports/m-footbl/mtt/teo_manti00.html	http://www.und.com/sports/m-footbl/mtt/teo_manti00.html	
+DEAD	ERR ConnectionError	-	http://cfn.scout.com/2/927274.html	http://cfn.scout.com/2/927274.html	
+DEAD	429	-	http://www.nilesstar.com/2010/11/09/msu%E2%80%99s-jones-nd%E2%80%99s-te%E2%80%99o-on-bednarik-list/	http://www.nilesstar.com/2010/11/09/msu%E2%80%99s-jones-nd%E2%80%99s-te%E2%80%99o-on-bednarik-list/	
+DEAD	402	-	https://www.usatoday.com/story/sports/nfl/chargers/2013/09/07/manti-teo-notre-dame-monday-houston-texans/2780365/	https://www.usatoday.com/story/sports/nfl/chargers/2013/09/07/manti-teo-notre-dame-monday-houston-texans/2780365/	
+WEAK	200	direct	http://www.chargers.com/news/2016/09/05/chargers-announce-2016-team-captains?sf35177348=1	https://www.chargers.com/news/chargers-announce-2016-team-captains-136741?sf35177348=1	Te'o
+WEAK	202	direct	http://www.espn.com/nfl/player/gamelog/_/id/15867/manti-teo	http://www.espn.com/nfl/player/gamelog/_/id/15867/manti-teo	
+DEAD	ERR ConnectionError	-	http://hawaiipreps.honoluluadvertiser.com/article/20090607/SPORTS03/906070364&template=PrepSports/Manti	http://hawaiipreps.honoluluadvertiser.com/article/20090607/SPORTS03/906070364&template=PrepSports/Manti	
+DEAD	402	-	http://www.southbendtribune.com/article/20100925/SPORTS13/100929612/1001/Sports	http://www.southbendtribune.com/article/20100925/SPORTS13/100929612/1001/Sports	
+WEAK	200	direct	http://www.cnn.com/2007/TECH/science/05/02/arctic.ice/	https://www.cnn.com/2007/TECH/science/05/02/arctic.ice/	
+DEAD	ERR ConnectionError	-	http://pubs.giss.nasa.gov/docs/2007/2007_Hansen_etal_2.pdf	http://pubs.giss.nasa.gov/docs/2007/2007_Hansen_etal_2.pdf	
+DEAD	ERR ConnectionError	-	http://pubs.giss.nasa.gov/abstracts/2007/Hansen.html	http://pubs.giss.nasa.gov/abstracts/2007/Hansen.html	
+DEAD	ERR ReadTimeout	-	http://epa.gov/climatechange/endangerment/petitions/volume2.html#2-1-7	http://epa.gov/climatechange/endangerment/petitions/volume2.html#2-1-7	
+DEAD	ERR ConnectionError	-	http://www.climatescience.gov/Library/sap/sap5-2/final-report/default.htm	http://www.climatescience.gov/Library/sap/sap5-2/final-report/default.htm	
+DEAD	ERR ConnectionError	-	http://uc.princeton.edu/main/index.php/component/content/article/3165	http://uc.princeton.edu/main/index.php/component/content/article/3165	
+DEAD	404	-	http://sciencepolicy.colorado.edu/prometheus/archives/science_policy_general/000318chris_landsea_leaves.html	http://sciencepolicy.colorado.edu/prometheus/archives/science_policy_general/000318chris_landsea_leaves.html	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2007ERL.....2b4002H	https://ui.adsabs.harvard.edu/abs/2007ERL.....2b4002H	
+DEAD	404	-	https://www.law.upenn.edu/institutes/regulation/papers/YoheOpenLetter.pdf	https://www.law.upenn.edu/institutes/regulation/papers/YoheOpenLetter.pdf	
+DEAD	ERR ConnectionError	-	http://web.hwr.arizona.edu/~gleonard/2009Dec-FallAGU-Soot-PressConference-Backgrounder-Kargel.pdf	http://web.hwr.arizona.edu/~gleonard/2009Dec-FallAGU-Soot-PressConference-Backgrounder-Kargel.pdf	
+DEAD	405	-	https://ui.adsabs.harvard.edu/abs/2007RSPTA.365.1925H	https://ui.adsabs.harvard.edu/abs/2007RSPTA.365.1925H	
+DEAD	406	-	https://www.newscientist.com/article/dn18420-climate-chief-admits-error-over-himalayan-glaciers.html	https://www.newscientist.com/article/dn18420-climate-chief-admits-error-over-himalayan-glaciers.html	
+DEAD	406	-	https://www.newscientist.com/article/mg16221893.000	https://www.newscientist.com/article/mg16221893.000	
+DEAD	406	-	https://www.newscientist.com/article/mg20527434.300-debate-heats-up-over-ipcc-melting-glaciers-claim.html	https://www.newscientist.com/article/mg20527434.300-debate-heats-up-over-ipcc-melting-glaciers-claim.html	
+OK	200	direct	https://nsarchive2.gwu.edu/NSAEBB/NSAEBB234/index.htm	https://nsarchive2.gwu.edu/NSAEBB/NSAEBB234/index.htm	Curveball|German|intelligence
+OK	200	direct	https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/index.htm	https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/index.htm	Tonkin|August 4
+DEAD	ERR SSLError	-	https://physics.nyu.edu/faculty/sokal/	https://physics.nyu.edu/faculty/sokal/	
+DEAD	ERR SSLError	-	https://physics.nyu.edu/sokal/lingua_franca_v4/lingua_franca_v4.html	https://physics.nyu.edu/sokal/lingua_franca_v4/lingua_franca_v4.html	
+DEAD	404	-	https://www.vox.com/2015/5/27/8671727/chocolate-weight-loss	https://www.vox.com/2015/5/27/8671727/chocolate-weight-loss	
+OK	200	direct	https://dkb.blog/p/bing-ai-cant-be-trusted	https://dkb.blog/p/bing-ai-cant-be-trusted	Bing|Gap|Lululemon
+OK	200	direct	https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php	https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php	AI search|citing|Perplexity
+OK	200	direct	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124	Why Most Published Research Findings Are False|Ioannidis
+DEAD	403	-	https://www.tabletmag.com/sections/arts-letters/articles/jonah-lehrer-bob-dylan	https://www.tabletmag.com/sections/arts-letters/articles/jonah-lehrer-bob-dylan	
+OK	200	direct	https://www.thisamericanlife.org/460/retraction	https://www.thisamericanlife.org/460/retraction	Daisey|Foxconn|retraction
+DEAD	403	-	https://ocean.si.edu/ocean-life/fish/coelacanths	https://ocean.si.edu/ocean-life/fish/coelacanths	
+WEAK	200	direct	https://www.smithsonianmag.com/science-nature/the-ivory-billed-woodpecker-is-it-extinct-or-not-180981059/	https://www.smithsonianmag.com/smart-news/non-travelers-can-now-meet-friends-and-family-at-the-gate-at-this-california-airport-180981059/	
+DEAD	403	-	https://www.poynter.org/ethics-trust/2024/cody-enterprise-wyoming-reporter-ai-fake-quotes/	https://www.poynter.org/ethics-trust/2024/cody-enterprise-wyoming-reporter-ai-fake-quotes/	
+DEAD	404	-	https://www.cjr.org/analysis/jayson-blair-new-york-times.php	https://www.cjr.org/analysis/jayson-blair-new-york-times.php	
+DEAD	404	-	https://www.newyorker.com/magazine/2012/02/06/the-fact-checkers	https://www.newyorker.com/magazine/2012/02/06/the-fact-checkers	
+OK	200	direct	https://en.wikipedia.org/wiki/Zhemao_hoaxes	https://en.wikipedia.org/wiki/Zhemao_hoaxes	Zhemao|Russian|hoax
+OK	200	direct	https://en.wikipedia.org/wiki/Seigenthaler_biography_incident	https://en.wikipedia.org/wiki/Seigenthaler_biography_incident	Seigenthaler|Kennedy|Wikipedia
+OK	200	direct	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/	Reproducibility Project|Arnold|replicat
+OK	200	extra:direct	https://github.com/adbar/trafilatura	https://github.com/adbar/trafilatura	trafilatura
+OK	200	extra:direct	https://github.com/akamhy/waybackpy	https://github.com/akamhy/waybackpy	waybackpy
+OK	200	extra:direct	https://github.com/jjjake/internetarchive	https://github.com/jjjake/internetarchive	internetarchive|archive.org
+OK	200	extra:direct	https://github.com/J535D165/pyalex	https://github.com/J535D165/pyalex	pyalex
+OK	200	extra:direct	https://github.com/sckott/habanero	https://github.com/sckott/habanero	habanero
+OK	200	extra:direct	https://github.com/lukasschwab/arxiv.py	https://github.com/lukasschwab/arxiv.py	arxiv.py
+OK	200	extra:direct	https://github.com/papis/papis	https://github.com/papis/papis	papis|bibliography
+OK	200	extra:direct	https://poppler.freedesktop.org/	https://poppler.freedesktop.org/	Poppler|PDF
+OK	200	extra:direct	https://pdfgrep.org/	https://pdfgrep.org/	pdfgrep|PDF
+OK	200	extra:direct	https://github.com/ocrmypdf/OCRmyPDF	https://github.com/ocrmypdf/OCRmyPDF	OCRmyPDF
+OK	200	extra:direct	https://exiftool.org/	https://exiftool.org/	ExifTool|metadata
+OK	200	extra:direct	https://pandoc.org/	https://pandoc.org/	Pandoc|convert
+OK	200	extra:direct	https://github.com/BurntSushi/ripgrep	https://github.com/BurntSushi/ripgrep	ripgrep
+OK	200	extra:direct	https://github.com/tats/w3m	https://github.com/tats/w3m	w3m|browser
+OK	200	extra:direct	https://jqlang.org/	https://jqlang.org/	jq|JSON
+OK	200	extra:direct	https://github.com/tcort/markdown-link-check	https://github.com/tcort/markdown-link-check	markdown-link-check
+OK	200	extra:direct	https://github.com/CrossRef/rest-api-doc	https://github.com/CrossRef/rest-api-doc	rest-api-doc
+OK	200	extra:direct	https://github.com/jivoi/awesome-osint	https://github.com/jivoi/awesome-osint	awesome-osint
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	fetch|MCP
+OK	200	extra:direct	https://github.com/blazickjp/arxiv-mcp-server	https://github.com/blazickjp/arxiv-mcp-server	arXiv|MCP
+OK	200	extra:direct	https://github.com/Rudra-ravi/wikipedia-mcp	https://github.com/Rudra-ravi/wikipedia-mcp	Wikipedia|MCP
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/memory	https://github.com/modelcontextprotocol/servers/tree/main/src/memory	memory|knowledge graph
+OK	200	extra:github-api	https://api.github.com/repos/J535D165/pyalex	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/J535D165/pyalex/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/sckott/habanero	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/sckott/habanero/contents/README.rst		
+OK	200	extra:github-api	https://api.github.com/repos/CrossRef/rest-api-doc	spdx=NOASSERTION archived=False	licence retenue=CC-BY-4.0
+OK	200	extra:github-contents	https://api.github.com/repos/CrossRef/rest-api-doc/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/lukasschwab/arxiv.py	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/lukasschwab/arxiv.py/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/adbar/trafilatura	spdx=Apache-2.0 archived=False	licence retenue=Apache-2.0
+OK	200	extra:github-contents	https://api.github.com/repos/adbar/trafilatura/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/akamhy/waybackpy	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/akamhy/waybackpy/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/ocrmypdf/OCRmyPDF	spdx=MPL-2.0 archived=False	licence retenue=MPL-2.0
+OK	200	extra:github-contents	https://api.github.com/repos/ocrmypdf/OCRmyPDF/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/BurntSushi/ripgrep	spdx=Unlicense archived=False	licence retenue=Unlicense
+OK	200	extra:github-contents	https://api.github.com/repos/BurntSushi/ripgrep/contents/GUIDE.md		
+OK	200	extra:github-api	https://api.github.com/repos/tcort/markdown-link-check	spdx=ISC archived=False	licence retenue=ISC
+OK	200	extra:github-contents	https://api.github.com/repos/tcort/markdown-link-check/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/jivoi/awesome-osint	spdx=NOASSERTION archived=False	licence retenue=CC-BY-SA-4.0
+OK	200	extra:github-contents	https://api.github.com/repos/jivoi/awesome-osint/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/modelcontextprotocol/servers	spdx=NOASSERTION archived=False	MIT
+OK	200	extra:github-api	https://api.github.com/repos/blazickjp/arxiv-mcp-server	spdx=Apache-2.0 archived=False	Apache-2.0
+OK	200	extra:github-api	https://api.github.com/repos/Rudra-ravi/wikipedia-mcp	spdx=MIT archived=False	MIT
+OK	200	extra:github-api	https://api.github.com/repos/modelcontextprotocol/servers	spdx=NOASSERTION archived=False	MIT / Apache-2.0 (transition de licence du projet)
+OK	200	extra:pypi	https://pypi.org/pypi/trafilatura/json	version=2.3.1 roue=none-any	licence=Apache-2.0
+OK	200	extra:pypi	https://pypi.org/pypi/waybackpy/json	version=3.0.6 roue=none-any	licence=MIT
+OK	200	extra:pypi	https://pypi.org/pypi/internetarchive/json	version=5.12.1 roue=none-any	licence=AGPL-3.0-only
+OK	200	extra:pypi	https://pypi.org/pypi/pyalex/json	version=0.21 roue=none-any	licence=MIT
+OK	200	extra:pypi	https://pypi.org/pypi/habanero/json	version=2.9.2 roue=none-any	licence=Copyright (C) 2025 Scott Chamberlain    
+OK	200	extra:pypi	https://pypi.org/pypi/arxiv/json	version=4.0.2 roue=none-any	licence=MIT
+OK	200	extra:pypi	https://pypi.org/pypi/papis/json	version=0.16.1 roue=none-any	licence=GPL-3.0-or-later
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.gz#poppler-utils	version=24.02.0-1ubuntu9.11	copyright=GPL-2 or GPL-3,Apache-2.0,GPL-2,GPL-3
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#pdfgrep	version=2.2.0-0.1	copyright=Copyright (C) 2010 by Hans-Peter Deifel
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#ocrmypdf	version=15.2.0+dfsg1-1	copyright=MPL-2.0,Expat,AGPL-3+,CC-BY-SA-4.0,CC-BY-SA-2.5,public-domain
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#tesseract-ocr-fra	version=1:4.1.0-2	copyright=Apache-2.0
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#libimage-exiftool-perl	version=12.76+dfsg-1	copyright=Artistic or GPL-1+,GPL-1+,Artistic
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#pandoc	version=3.1.3+ds-2	copyright=GPL-2+,GPL-3+
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#ripgrep	version=14.1.0-1	copyright=Unlicense or MIT,BSD-3-clause,MIT,Unlicense
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.gz#w3m	version=0.5.3+git20230121-2ubuntu5	copyright=w3m,permissive-Str,copyleft-matrix-c,permissive-fm,X11,Unicode-Data-Files
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.gz#jq	version=1.7.1-3ubuntu0.24.04.2	copyright=MIT,CC-BY-3.0,Expat,GPL-2.0+
+OK	200	extra:npm	https://registry.npmjs.org/markdown-link-check	version=3.15.0 engines=None	licence=ISC

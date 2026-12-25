@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-C: Codync (experimental engine, opened in Outlaw's terminal). Brand names stay untranslated. -->
+<resources>
+    <string name="engc_not_installed">未安装 · %1$d MB</string>
+    <string name="engc_no_web">在终端中打开</string>
+    <string name="engc_size">下载 %1$d MB · 安装后约 %2$d MB</string>
+    <string name="engc_untested">未测试</string>
+    <string name="engc_enable">启用 Codync</string>
+    <string name="engc_open">打开 Codync</string>
+    <string name="engc_remove_confirm">卸载 Codync？你的 Codync 机器人和设置会保留在手机上。</string>
+    <string name="engc_install_failed">安装中断。请重试：下载会从中断处继续。</string>
+    <string name="engc_need_project">打开一个项目</string>
+    <string name="engc_busy">Outlaw 正忙</string>
+</resources>

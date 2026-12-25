@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">Key requested</string>
+    <string name="mcpx_vault_card_title">Key for %1$s</string>
+    <string name="mcpx_vault_card_field">Paste the key here</string>
+    <string name="mcpx_vault_card_save">Save to vault</string>
+    <string name="mcpx_vault_card_cancel">Cancel</string>
+    <string name="mcpx_vault_card_oauth">Sign in to %1$s</string>
+    <string name="mcpx_vault_title">Vault</string>
+    <string name="mcpx_vault_empty">No keys</string>
+    <string name="mcpx_vault_remove">Remove</string>
+    <string name="mcpx_vault_section">Saved keys</string>
+    <string name="mcpx_vault_back">Settings</string>
+    <string name="mcpx_vault_card_header_from">Key requested by %1$s</string>
+    <string name="mcpx_vault_remove_confirm_title">Remove “%1$s”?</string>
+    <string name="mcpx_vault_remove_confirm_body">The key is erased from this phone. A server that uses it will have to ask for it again.</string>
+    <string name="mcpx_vault_notif_title">Key requested · %1$s</string>
+    <string name="mcpx_vault_notif_text">%1$s key needed</string>
+    <string name="sec12_vault_card_oauth_unavailable">No sign-in for %1$s here. If it is an MCP server, connect it in Settings › Connectors, then try again.</string>
+</resources>

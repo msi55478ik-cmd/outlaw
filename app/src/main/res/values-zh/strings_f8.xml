@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f8_tier_title">档位</string>
+    <string name="f8_tier_eco">省钱</string>
+    <string name="f8_tier_normal">普通</string>
+    <string name="f8_tier_max">最强</string>
+    <string name="f8_claude_signin">登录</string>
+    <string name="f8_claude_signin_opening">正在打开…</string>
+    <string name="f8_claude_signin_waiting">浏览器已打开</string>
+    <string name="f8_claude_signin_checking">正在验证…</string>
+    <string name="f8_claude_signin_done">已连接</string>
+    <string name="f8_claude_signin_code">代码</string>
+    <string name="f8_claude_signin_send">确认</string>
+    <string name="f8_claude_signin_no_claude">未安装 Claude Code</string>
+    <string name="f8_claude_signin_refused">代码被拒</string>
+    <string name="f8_claude_signin_timeout">已超时</string>
+    <string name="f8_claude_signin_not_saved">令牌未保存</string>
+    <string name="f8_claude_signin_failed">登录失败</string>
+</resources>

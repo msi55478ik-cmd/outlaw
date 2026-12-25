@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">केवल कुछ हिस्से रखें</string>
+    <string name="uxh_allow_hunks">%1$d/%2$d हिस्सों की अनुमति दें</string>
+    <string name="uxh_todo_title">कार्य · %1$d/%2$d</string>
+    <string name="uxh_recap_title">सारांश</string>
+    <string name="uxh_budget_reached">बजट पूरा · जारी रखें?</string>
+    <string name="uxh_budget_continue">जारी रखें</string>
+    <string name="uxh_suggestions_label">सुझाए गए जवाब</string>
+    <string name="uxh_tools_title">प्रोजेक्ट टूल</string>
+    <string name="uxh_tools_cmd">निर्यात, आयात, स्किल, प्लगइन</string>
+    <string name="uxh_skillify">इसकी स्किल बनाएं</string>
+    <string name="uxh_skill_done">स्किल बनी: %1$s</string>
+    <string name="uxh_plugins">रिपॉज़िटरी प्लगइन</string>
+    <string name="uxh_plugin_allow">अनुमति दें</string>
+    <string name="uxh_plugin_revoke">हटाएं</string>
+    <string name="uxh_plugins_none">कोई प्लगइन नहीं</string>
+    <string name="uxh_import_rules">दूसरे एजेंटों के नियम आयात करें</string>
+    <string name="uxh_import_done">%1$d आइटम आयात हुए</string>
+    <string name="uxh_export">आखिरी सत्र निर्यात करें</string>
+    <string name="uxh_import_session">सत्र आयात करें</string>
+    <string name="uxh_export_done">सत्र निर्यात हुआ</string>
+    <string name="uxh_export_none">निर्यात के लिए कोई सत्र नहीं</string>
+    <string name="uxh_import_failed">सत्र फ़ाइल पढ़ी नहीं जा सकी</string>
+    <string name="uxh_close">बंद करें</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">जहाँ रुके थे वहीं से जारी रखो।</string>
+    <string name="uxh_budget_cap">सीमा</string>
+    <string name="uxh_budget_cap_set">सीमा सक्रिय</string>
+    <string name="uxh_budget_cap_title">प्रोजेक्ट की बजट सीमा</string>
+    <string name="uxh_budget_cap_tokens">टोकन (हज़ार)</string>
+    <string name="uxh_budget_cap_cost">लागत ($)</string>
+    <string name="uxh_budget_cap_mb">डेटा (MB)</string>
+    <string name="uxh_budget_cap_save">सहेजें</string>
+    <string name="uxh_specs">स्पेक</string>
+    <string name="uxh_specs_none">कोई स्पेक नहीं</string>
+    <string name="uxh_spec_progress">« %1$s » · %2$s कार्य</string>
+    <string name="uxh_spec_run">कार्य %1$d: %2$s</string>
+</resources>

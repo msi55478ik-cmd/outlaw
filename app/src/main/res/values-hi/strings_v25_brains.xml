@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v25 vrais cerveaux: the agent's Mémoire (what it learned, its invented life, the real cases) and what Outlaw learned on the phone. -->
+<resources>
+    <string name="v25_learned_title">मैंने जो सीखा</string>
+    <string name="v25_learned_none">अभी कुछ नहीं</string>
+    <string name="v25_learning_switch">मेरे कामों से सीखना</string>
+    <string name="v25_lesson_error">सुधारी गई गलती</string>
+    <string name="v25_forget">भूलें</string>
+    <string name="v25_souvenirs_title">यादें</string>
+    <string name="v25_invented_life">काल्पनिक जीवन</string>
+    <string name="v25_souvenir_retained">इससे मेरी सीख</string>
+    <string name="v25_souvenir_unless">सिवाय</string>
+    <string name="v25_real_cases">असली मामले</string>
+    <string name="v25_learned_here">इस फ़ोन पर सीखा</string>
+    <string name="v25_fact_use">%2$s की जगह %1$s</string>
+    <string name="v25_fact_private">%1$s: निजी मान</string>
+    <string name="v25_fact_value">%1$s: %2$s</string>
+    <string name="v25_forget_confirm">यह याद भूल जाएँ?</string>
+    <string name="v25_read_all">पूरा पढ़ें</string>
+    <plurals name="v25_learned_new">
+        <item quantity="one">इस हफ़्ते %d नई</item>
+        <item quantity="other">इस हफ़्ते %d नई</item>
+    </plurals>
+</resources>

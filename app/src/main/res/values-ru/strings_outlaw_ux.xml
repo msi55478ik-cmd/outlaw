@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane H8: run notifications and the budget cap (scope 32, 35). -->
+<resources>
+    <string name="outlaw_run_notif_channel">Завершение задач</string>
+    <string name="outlaw_run_done_verified">Готово · Проверено</string>
+    <string name="outlaw_run_done">Готово</string>
+    <string name="outlaw_run_failed">Ошибка</string>
+    <string name="outlaw_run_parked">Пауза</string>
+    <string name="outlaw_budget_reached">Бюджет исчерпан · продолжить?</string>
+    <string name="outlaw_run_stopped">Остановлено</string>
+</resources>

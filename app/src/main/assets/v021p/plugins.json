@@ -1,0 +1,974 @@
+{
+ "version": 1,
+ "plugins": [
+  {
+   "id": "linear",
+   "preset": "linear",
+   "name": "Linear",
+   "developer": "Linear",
+   "shelf": "productivity",
+   "featured": true,
+   "site": "https://linear.app",
+   "line": {
+    "en": "Issues, projects and cycles",
+    "fr": "Tickets, projets et cycles",
+    "es": "Incidencias, proyectos y ciclos",
+    "ar": "المهام والمشاريع والدورات",
+    "hi": "इश्यू, प्रोजेक्ट और साइकिल",
+    "ru": "Задачи, проекты и циклы",
+    "zh": "议题、项目和周期"
+   },
+   "about": {
+    "en": "Lets the agent read, create and update your Linear issues and projects.",
+    "fr": "L’agent lit, crée et met à jour tes tickets et projets Linear.",
+    "es": "El agente lee, crea y actualiza tus incidencias y proyectos de Linear.",
+    "ar": "يتيح للوكيل قراءة مهامك ومشاريعك في Linear وإنشاؤها وتحديثها.",
+    "hi": "एजेंट आपके Linear इश्यू और प्रोजेक्ट पढ़, बना और अपडेट कर सकता है।",
+    "ru": "Агент читает, создаёт и обновляет ваши задачи и проекты в Linear.",
+    "zh": "让智能体读取、创建和更新你在 Linear 中的议题和项目。"
+   },
+   "prompts": {
+    "en": [
+     "List my open issues for this week",
+     "Create an issue for the login bug"
+    ],
+    "fr": [
+     "Liste mes tickets ouverts de la semaine",
+     "Crée un ticket pour le bug de connexion"
+    ],
+    "es": [
+     "Enumera mis incidencias abiertas de esta semana",
+     "Crea una incidencia para el fallo de inicio de sesión"
+    ],
+    "ar": [
+     "اعرض مهامي المفتوحة لهذا الأسبوع",
+     "أنشئ مهمة لخلل تسجيل الدخول"
+    ],
+    "hi": [
+     "इस हफ़्ते के मेरे खुले इश्यू दिखाओ",
+     "लॉगिन बग के लिए एक इश्यू बनाओ"
+    ],
+    "ru": [
+     "Покажи мои открытые задачи на эту неделю",
+     "Создай задачу про ошибку входа"
+    ],
+    "zh": [
+     "列出我本周未完成的议题",
+     "为登录错误创建一个议题"
+    ]
+   }
+  },
+  {
+   "id": "notion",
+   "preset": "notion",
+   "name": "Notion",
+   "developer": "Notion Labs",
+   "shelf": "productivity",
+   "featured": true,
+   "site": "https://www.notion.so",
+   "line": {
+    "en": "Pages, notes and databases",
+    "fr": "Pages, notes et bases de données",
+    "es": "Páginas, notas y bases de datos",
+    "ar": "الصفحات والملاحظات وقواعد البيانات",
+    "hi": "पेज, नोट्स और डेटाबेस",
+    "ru": "Страницы, заметки и базы данных",
+    "zh": "页面、笔记和数据库"
+   },
+   "about": {
+    "en": "Lets the agent search, read and write your Notion pages and databases.",
+    "fr": "L’agent cherche, lit et écrit dans tes pages et bases Notion.",
+    "es": "El agente busca, lee y escribe en tus páginas y bases de datos de Notion.",
+    "ar": "يتيح للوكيل البحث في صفحات Notion وقواعد بياناتها وقراءتها والكتابة فيها.",
+    "hi": "एजेंट आपके Notion पेज और डेटाबेस खोज, पढ़ और लिख सकता है।",
+    "ru": "Агент ищет, читает и пишет в ваших страницах и базах Notion.",
+    "zh": "让智能体搜索、读取和编写你的 Notion 页面和数据库。"
+   },
+   "prompts": {
+    "en": [
+     "Summarize my meeting notes page",
+     "Add today’s tasks to my to-do database"
+    ],
+    "fr": [
+     "Résume ma page de notes de réunion",
+     "Ajoute les tâches du jour à ma base de tâches"
+    ],
+    "es": [
+     "Resume mi página de notas de reunión",
+     "Añade las tareas de hoy a mi base de tareas"
+    ],
+    "ar": [
+     "لخّص صفحة ملاحظات الاجتماع",
+     "أضف مهام اليوم إلى قاعدة المهام"
+    ],
+    "hi": [
+     "मेरे मीटिंग नोट्स पेज का सार दो",
+     "आज के काम मेरे टू-डू डेटाबेस में जोड़ो"
+    ],
+    "ru": [
+     "Кратко перескажи мою страницу с заметками встречи",
+     "Добавь задачи на сегодня в мою базу дел"
+    ],
+    "zh": [
+     "总结我的会议笔记页面",
+     "把今天的任务加入我的待办数据库"
+    ]
+   }
+  },
+  {
+   "id": "supabase",
+   "preset": "supabase",
+   "name": "Supabase",
+   "developer": "Supabase",
+   "shelf": "dev",
+   "featured": true,
+   "site": "https://supabase.com",
+   "line": {
+    "en": "Postgres database, auth and storage",
+    "fr": "Base Postgres, comptes et stockage",
+    "es": "Base de datos Postgres, autenticación y almacenamiento",
+    "ar": "قاعدة Postgres والمصادقة والتخزين",
+    "hi": "Postgres डेटाबेस, ऑथ और स्टोरेज",
+    "ru": "База Postgres, авторизация и хранилище",
+    "zh": "Postgres 数据库、认证和存储"
+   },
+   "about": {
+    "en": "Lets the agent inspect your Supabase projects, tables and migrations.",
+    "fr": "L’agent consulte tes projets Supabase, leurs tables et leurs migrations.",
+    "es": "El agente consulta tus proyectos de Supabase, sus tablas y migraciones.",
+    "ar": "يتيح للوكيل فحص مشاريع Supabase وجداولها وعمليات الترحيل.",
+    "hi": "एजेंट आपके Supabase प्रोजेक्ट, टेबल और माइग्रेशन देख सकता है।",
+    "ru": "Агент просматривает ваши проекты Supabase, таблицы и миграции.",
+    "zh": "让智能体查看你的 Supabase 项目、数据表和迁移。"
+   },
+   "prompts": {
+    "en": [
+     "Show the tables of my project",
+     "Write a migration that adds a profiles table"
+    ],
+    "fr": [
+     "Montre les tables de mon projet",
+     "Écris une migration qui ajoute une table profils"
+    ],
+    "es": [
+     "Muestra las tablas de mi proyecto",
+     "Escribe una migración que añada una tabla de perfiles"
+    ],
+    "ar": [
+     "اعرض جداول مشروعي",
+     "اكتب ترحيلًا يضيف جدول الملفات الشخصية"
+    ],
+    "hi": [
+     "मेरे प्रोजेक्ट की टेबल दिखाओ",
+     "एक माइग्रेशन लिखो जो profiles टेबल जोड़े"
+    ],
+    "ru": [
+     "Покажи таблицы моего проекта",
+     "Напиши миграцию, добавляющую таблицу профилей"
+    ],
+    "zh": [
+     "显示我项目中的数据表",
+     "写一个添加 profiles 表的迁移"
+    ]
+   }
+  },
+  {
+   "id": "vercel",
+   "preset": "vercel",
+   "name": "Vercel",
+   "developer": "Vercel",
+   "shelf": "hosting",
+   "featured": true,
+   "site": "https://vercel.com",
+   "line": {
+    "en": "Deployments, logs and domains",
+    "fr": "Déploiements, journaux et domaines",
+    "es": "Despliegues, registros y dominios",
+    "ar": "عمليات النشر والسجلات والنطاقات",
+    "hi": "डिप्लॉयमेंट, लॉग और डोमेन",
+    "ru": "Развёртывания, логи и домены",
+    "zh": "部署、日志和域名"
+   },
+   "about": {
+    "en": "Lets the agent check your Vercel deployments and read their logs.",
+    "fr": "L’agent suit tes déploiements Vercel et lit leurs journaux.",
+    "es": "El agente revisa tus despliegues de Vercel y lee sus registros.",
+    "ar": "يتيح للوكيل متابعة عمليات النشر على Vercel وقراءة سجلاتها.",
+    "hi": "एजेंट आपके Vercel डिप्लॉयमेंट देख और उनके लॉग पढ़ सकता है।",
+    "ru": "Агент проверяет ваши развёртывания Vercel и читает их логи.",
+    "zh": "让智能体检查你的 Vercel 部署并读取日志。"
+   },
+   "prompts": {
+    "en": [
+     "Why did my last deployment fail?",
+     "List my projects and their domains"
+    ],
+    "fr": [
+     "Pourquoi mon dernier déploiement a échoué ?",
+     "Liste mes projets et leurs domaines"
+    ],
+    "es": [
+     "¿Por qué falló mi último despliegue?",
+     "Enumera mis proyectos y sus dominios"
+    ],
+    "ar": [
+     "لماذا فشل آخر نشر لي؟",
+     "اعرض مشاريعي ونطاقاتها"
+    ],
+    "hi": [
+     "मेरा पिछला डिप्लॉयमेंट क्यों फ़ेल हुआ?",
+     "मेरे प्रोजेक्ट और उनके डोमेन दिखाओ"
+    ],
+    "ru": [
+     "Почему упало моё последнее развёртывание?",
+     "Покажи мои проекты и их домены"
+    ],
+    "zh": [
+     "我上一次部署为什么失败？",
+     "列出我的项目及其域名"
+    ]
+   }
+  },
+  {
+   "id": "stripe",
+   "preset": "stripe",
+   "name": "Stripe",
+   "developer": "Stripe",
+   "shelf": "dev",
+   "featured": true,
+   "site": "https://stripe.com",
+   "line": {
+    "en": "Payments, customers and products",
+    "fr": "Paiements, clients et produits",
+    "es": "Pagos, clientes y productos",
+    "ar": "المدفوعات والعملاء والمنتجات",
+    "hi": "पेमेंट, ग्राहक और प्रोडक्ट",
+    "ru": "Платежи, клиенты и товары",
+    "zh": "付款、客户和产品"
+   },
+   "about": {
+    "en": "Lets the agent read your Stripe account and prepare products and links. A payment always asks you first.",
+    "fr": "L’agent lit ton compte Stripe et prépare produits et liens. Un paiement te demande toujours avant.",
+    "es": "El agente lee tu cuenta de Stripe y prepara productos y enlaces. Un pago siempre te pregunta antes.",
+    "ar": "يتيح للوكيل قراءة حساب Stripe وتجهيز المنتجات والروابط. أي دفعة تطلب موافقتك دائمًا.",
+    "hi": "एजेंट आपका Stripe खाता पढ़ता है और प्रोडक्ट व लिंक तैयार करता है। कोई भी पेमेंट पहले हमेशा आपसे पूछता है।",
+    "ru": "Агент читает ваш аккаунт Stripe и готовит товары и ссылки. Платёж всегда сначала спрашивает вас.",
+    "zh": "让智能体读取你的 Stripe 账户并准备产品和链接。任何付款都会先征求你的同意。"
+   },
+   "prompts": {
+    "en": [
+     "How much did I earn this month?",
+     "Create a payment link for my e-book"
+    ],
+    "fr": [
+     "Combien j’ai gagné ce mois-ci ?",
+     "Crée un lien de paiement pour mon e-book"
+    ],
+    "es": [
+     "¿Cuánto gané este mes?",
+     "Crea un enlace de pago para mi libro electrónico"
+    ],
+    "ar": [
+     "كم ربحت هذا الشهر؟",
+     "أنشئ رابط دفع لكتابي الإلكتروني"
+    ],
+    "hi": [
+     "इस महीने मैंने कितना कमाया?",
+     "मेरी ई-बुक के लिए पेमेंट लिंक बनाओ"
+    ],
+    "ru": [
+     "Сколько я заработал в этом месяце?",
+     "Создай ссылку на оплату моей электронной книги"
+    ],
+    "zh": [
+     "我这个月赚了多少？",
+     "为我的电子书创建付款链接"
+    ]
+   }
+  },
+  {
+   "id": "canva",
+   "preset": "canva",
+   "name": "Canva",
+   "developer": "Canva",
+   "shelf": "productivity",
+   "featured": true,
+   "site": "https://www.canva.com",
+   "line": {
+    "en": "Designs and presentations",
+    "fr": "Designs et présentations",
+    "es": "Diseños, presentaciones y gráficos",
+    "ar": "التصاميم والعروض والمرئيات",
+    "hi": "डिज़ाइन, प्रेज़ेंटेशन और विज़ुअल",
+    "ru": "Дизайны, презентации и визуалы",
+    "zh": "设计、演示文稿和视觉素材"
+   },
+   "about": {
+    "en": "Lets the agent find your Canva designs and create new ones from a brief.",
+    "fr": "L’agent retrouve tes designs Canva et en crée de nouveaux à partir d’une consigne.",
+    "es": "El agente encuentra tus diseños de Canva y crea otros nuevos a partir de unas indicaciones.",
+    "ar": "يتيح للوكيل العثور على تصاميمك في Canva وإنشاء تصاميم جديدة من وصف.",
+    "hi": "एजेंट आपके Canva डिज़ाइन ढूँढता है और ब्रीफ़ से नए बनाता है।",
+    "ru": "Агент находит ваши дизайны в Canva и создаёт новые по описанию.",
+    "zh": "让智能体查找你的 Canva 设计，并根据要求创建新设计。"
+   },
+   "prompts": {
+    "en": [
+     "Make an Instagram post for my launch",
+     "Find my last presentation"
+    ],
+    "fr": [
+     "Fais un post Instagram pour mon lancement",
+     "Retrouve ma dernière présentation"
+    ],
+    "es": [
+     "Haz una publicación de Instagram para mi lanzamiento",
+     "Encuentra mi última presentación"
+    ],
+    "ar": [
+     "اصنع منشور Instagram لإطلاق مشروعي",
+     "ابحث عن آخر عرض تقديمي لي"
+    ],
+    "hi": [
+     "मेरे लॉन्च के लिए Instagram पोस्ट बनाओ",
+     "मेरा पिछला प्रेज़ेंटेशन ढूँढो"
+    ],
+    "ru": [
+     "Сделай пост в Instagram к моему запуску",
+     "Найди мою последнюю презентацию"
+    ],
+    "zh": [
+     "为我的发布做一条 Instagram 帖子",
+     "找到我最近的演示文稿"
+    ]
+   }
+  },
+  {
+   "id": "sentry",
+   "preset": "sentry",
+   "name": "Sentry",
+   "developer": "Sentry",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://sentry.io",
+   "line": {
+    "en": "Errors and performance",
+    "fr": "Erreurs et performances",
+    "es": "Errores y rendimiento",
+    "ar": "الأخطاء والأداء",
+    "hi": "एरर और परफ़ॉर्मेंस",
+    "ru": "Ошибки и производительность",
+    "zh": "错误和性能"
+   },
+   "about": {
+    "en": "Lets the agent read your Sentry errors and find their cause in the code.",
+    "fr": "L’agent lit tes erreurs Sentry et en cherche la cause dans le code.",
+    "es": "El agente lee tus errores de Sentry y busca su causa en el código.",
+    "ar": "يتيح للوكيل قراءة أخطاء Sentry والبحث عن سببها في الشيفرة.",
+    "hi": "एजेंट आपके Sentry एरर पढ़ता है और कोड में उनकी वजह ढूँढता है।",
+    "ru": "Агент читает ошибки из Sentry и ищет их причину в коде.",
+    "zh": "让智能体读取你的 Sentry 错误并在代码中查找原因。"
+   },
+   "prompts": {
+    "en": [
+     "What are the top errors this week?",
+     "Fix the latest crash"
+    ],
+    "fr": [
+     "Quelles sont les erreurs les plus fréquentes cette semaine ?",
+     "Corrige le dernier plantage"
+    ],
+    "es": [
+     "¿Cuáles son los errores más frecuentes esta semana?",
+     "Corrige el último fallo"
+    ],
+    "ar": [
+     "ما أكثر الأخطاء تكرارًا هذا الأسبوع؟",
+     "أصلح آخر انهيار"
+    ],
+    "hi": [
+     "इस हफ़्ते सबसे ज़्यादा कौन से एरर आए?",
+     "पिछला क्रैश ठीक करो"
+    ],
+    "ru": [
+     "Какие ошибки чаще всего на этой неделе?",
+     "Исправь последний сбой"
+    ],
+    "zh": [
+     "本周最常见的错误是什么？",
+     "修复最近一次崩溃"
+    ]
+   }
+  },
+  {
+   "id": "neon",
+   "preset": "neon",
+   "name": "Neon",
+   "developer": "Neon",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://neon.tech",
+   "line": {
+    "en": "Serverless Postgres",
+    "fr": "Postgres sans serveur",
+    "es": "Postgres sin servidor",
+    "ar": "Postgres بدون خوادم",
+    "hi": "सर्वरलेस Postgres",
+    "ru": "Бессерверный Postgres",
+    "zh": "无服务器 Postgres"
+   },
+   "about": {
+    "en": "Lets the agent manage your Neon databases, branches and queries.",
+    "fr": "L’agent gère tes bases Neon, leurs branches et leurs requêtes.",
+    "es": "El agente gestiona tus bases de datos de Neon, sus ramas y consultas.",
+    "ar": "يتيح للوكيل إدارة قواعد بيانات Neon وفروعها واستعلاماتها.",
+    "hi": "एजेंट आपके Neon डेटाबेस, ब्रांच और क्वेरी संभालता है।",
+    "ru": "Агент управляет вашими базами Neon, ветками и запросами.",
+    "zh": "让智能体管理你的 Neon 数据库、分支和查询。"
+   },
+   "prompts": {
+    "en": [
+     "Create a test branch of my database",
+     "How many rows are in the users table?"
+    ],
+    "fr": [
+     "Crée une branche de test de ma base",
+     "Combien de lignes dans la table users ?"
+    ],
+    "es": [
+     "Crea una rama de prueba de mi base de datos",
+     "¿Cuántas filas tiene la tabla users?"
+    ],
+    "ar": [
+     "أنشئ فرعًا تجريبيًا من قاعدة بياناتي",
+     "كم صفًا في جدول users؟"
+    ],
+    "hi": [
+     "मेरे डेटाबेस की एक टेस्ट ब्रांच बनाओ",
+     "users टेबल में कितनी पंक्तियाँ हैं?"
+    ],
+    "ru": [
+     "Создай тестовую ветку моей базы",
+     "Сколько строк в таблице users?"
+    ],
+    "zh": [
+     "为我的数据库创建一个测试分支",
+     "users 表里有多少行？"
+    ]
+   }
+  },
+  {
+   "id": "context7",
+   "preset": "context7",
+   "name": "Context7",
+   "developer": "Upstash",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://context7.com",
+   "line": {
+    "en": "Up-to-date library docs",
+    "fr": "Docs à jour des bibliothèques",
+    "es": "Documentación actualizada de bibliotecas",
+    "ar": "وثائق محدّثة للمكتبات",
+    "hi": "लाइब्रेरी के ताज़ा डॉक्स",
+    "ru": "Актуальная документация библиотек",
+    "zh": "最新的库文档"
+   },
+   "about": {
+    "en": "Gives the agent the current documentation of the libraries your code uses.",
+    "fr": "Donne à l’agent la documentation actuelle des bibliothèques de ton code.",
+    "es": "Da al agente la documentación actual de las bibliotecas de tu código.",
+    "ar": "يمنح الوكيل الوثائق الحالية للمكتبات التي تستخدمها شيفرتك.",
+    "hi": "एजेंट को आपके कोड की लाइब्रेरी के मौजूदा डॉक्स देता है।",
+    "ru": "Даёт агенту актуальную документацию библиотек вашего кода.",
+    "zh": "为智能体提供你的代码所用库的最新文档。"
+   },
+   "prompts": {
+    "en": [
+     "How do I use the latest Compose navigation?",
+     "Check my code against the current React docs"
+    ],
+    "fr": [
+     "Comment utiliser la dernière navigation Compose ?",
+     "Vérifie mon code avec la doc actuelle de React"
+    ],
+    "es": [
+     "¿Cómo uso la última navegación de Compose?",
+     "Revisa mi código con la documentación actual de React"
+    ],
+    "ar": [
+     "كيف أستخدم أحدث تنقل في Compose؟",
+     "راجع شيفرتي وفق وثائق React الحالية"
+    ],
+    "hi": [
+     "Compose का नया नेविगेशन कैसे इस्तेमाल करूँ?",
+     "मेरे कोड को React के मौजूदा डॉक्स से जाँचो"
+    ],
+    "ru": [
+     "Как пользоваться новой навигацией Compose?",
+     "Проверь мой код по актуальной документации React"
+    ],
+    "zh": [
+     "如何使用最新的 Compose 导航？",
+     "对照当前 React 文档检查我的代码"
+    ]
+   }
+  },
+  {
+   "id": "deepwiki",
+   "preset": "deepwiki",
+   "name": "DeepWiki",
+   "developer": "Cognition",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://deepwiki.com",
+   "line": {
+    "en": "Explains any public repository",
+    "fr": "Explique n’importe quel dépôt public",
+    "es": "Explica cualquier repositorio público",
+    "ar": "يشرح أي مستودع عام",
+    "hi": "किसी भी पब्लिक रिपॉज़िटरी को समझाता है",
+    "ru": "Объясняет любой открытый репозиторий",
+    "zh": "讲解任意公开仓库"
+   },
+   "about": {
+    "en": "Lets the agent ask questions about public GitHub repositories and their architecture.",
+    "fr": "L’agent pose des questions sur les dépôts GitHub publics et leur architecture.",
+    "es": "El agente pregunta sobre repositorios públicos de GitHub y su arquitectura.",
+    "ar": "يتيح للوكيل طرح أسئلة عن مستودعات GitHub العامة وبنيتها.",
+    "hi": "एजेंट पब्लिक GitHub रिपॉज़िटरी और उनकी आर्किटेक्चर के बारे में पूछ सकता है।",
+    "ru": "Агент задаёт вопросы об открытых репозиториях GitHub и их устройстве.",
+    "zh": "让智能体询问公开 GitHub 仓库及其架构。"
+   },
+   "prompts": {
+    "en": [
+     "How is the Ktor repository organized?",
+     "Explain how this library handles caching"
+    ],
+    "fr": [
+     "Comment est organisé le dépôt Ktor ?",
+     "Explique comment cette bibliothèque gère le cache"
+    ],
+    "es": [
+     "¿Cómo está organizado el repositorio de Ktor?",
+     "Explica cómo esta biblioteca gestiona la caché"
+    ],
+    "ar": [
+     "كيف ينتظم مستودع Ktor؟",
+     "اشرح كيف تتعامل هذه المكتبة مع التخزين المؤقت"
+    ],
+    "hi": [
+     "Ktor रिपॉज़िटरी कैसे व्यवस्थित है?",
+     "समझाओ कि यह लाइब्रेरी कैश कैसे संभालती है"
+    ],
+    "ru": [
+     "Как устроен репозиторий Ktor?",
+     "Объясни, как эта библиотека работает с кэшем"
+    ],
+    "zh": [
+     "Ktor 仓库是如何组织的？",
+     "解释这个库如何处理缓存"
+    ]
+   }
+  },
+  {
+   "id": "atlassian",
+   "preset": "atlassian",
+   "name": "Atlassian",
+   "developer": "Atlassian",
+   "shelf": "productivity",
+   "featured": false,
+   "site": "https://www.atlassian.com",
+   "line": {
+    "en": "Jira and Confluence",
+    "fr": "Jira et Confluence",
+    "es": "Jira y Confluence",
+    "ar": "Jira وConfluence",
+    "hi": "Jira और Confluence",
+    "ru": "Jira и Confluence",
+    "zh": "Jira 和 Confluence"
+   },
+   "about": {
+    "en": "Lets the agent read and update your Jira tickets and Confluence pages.",
+    "fr": "L’agent lit et met à jour tes tickets Jira et tes pages Confluence.",
+    "es": "El agente lee y actualiza tus tickets de Jira y tus páginas de Confluence.",
+    "ar": "يتيح للوكيل قراءة تذاكر Jira وصفحات Confluence وتحديثها.",
+    "hi": "एजेंट आपके Jira टिकट और Confluence पेज पढ़ और अपडेट कर सकता है।",
+    "ru": "Агент читает и обновляет ваши задачи в Jira и страницы Confluence.",
+    "zh": "让智能体读取和更新你的 Jira 工单和 Confluence 页面。"
+   },
+   "prompts": {
+    "en": [
+     "What is assigned to me in Jira?",
+     "Write the release notes page in Confluence"
+    ],
+    "fr": [
+     "Qu’est-ce qui m’est assigné dans Jira ?",
+     "Écris la page des notes de version dans Confluence"
+    ],
+    "es": [
+     "¿Qué tengo asignado en Jira?",
+     "Escribe la página de notas de la versión en Confluence"
+    ],
+    "ar": [
+     "ما المهام المسندة إليّ في Jira؟",
+     "اكتب صفحة ملاحظات الإصدار في Confluence"
+    ],
+    "hi": [
+     "Jira में मुझे क्या सौंपा गया है?",
+     "Confluence में रिलीज़ नोट्स पेज लिखो"
+    ],
+    "ru": [
+     "Что назначено мне в Jira?",
+     "Напиши страницу с заметками к выпуску в Confluence"
+    ],
+    "zh": [
+     "Jira 里分配给我的有哪些？",
+     "在 Confluence 中写发布说明页面"
+    ]
+   }
+  },
+  {
+   "id": "asana",
+   "preset": "asana",
+   "name": "Asana",
+   "developer": "Asana",
+   "shelf": "productivity",
+   "featured": false,
+   "site": "https://asana.com",
+   "line": {
+    "en": "Tasks and team projects",
+    "fr": "Tâches et projets d’équipe",
+    "es": "Tareas y proyectos de equipo",
+    "ar": "المهام ومشاريع الفريق",
+    "hi": "टास्क और टीम प्रोजेक्ट",
+    "ru": "Задачи и командные проекты",
+    "zh": "任务和团队项目"
+   },
+   "about": {
+    "en": "Lets the agent follow and update your Asana tasks and projects.",
+    "fr": "L’agent suit et met à jour tes tâches et projets Asana.",
+    "es": "El agente sigue y actualiza tus tareas y proyectos de Asana.",
+    "ar": "يتيح للوكيل متابعة مهامك ومشاريعك في Asana وتحديثها.",
+    "hi": "एजेंट आपके Asana टास्क और प्रोजेक्ट देखता और अपडेट करता है।",
+    "ru": "Агент следит за вашими задачами и проектами в Asana и обновляет их.",
+    "zh": "让智能体跟进和更新你的 Asana 任务和项目。"
+   },
+   "prompts": {
+    "en": [
+     "What is due this week?",
+     "Create a task to call the client tomorrow"
+    ],
+    "fr": [
+     "Qu’est-ce qui arrive à échéance cette semaine ?",
+     "Crée une tâche pour appeler le client demain"
+    ],
+    "es": [
+     "¿Qué vence esta semana?",
+     "Crea una tarea para llamar al cliente mañana"
+    ],
+    "ar": [
+     "ما المستحق هذا الأسبوع؟",
+     "أنشئ مهمة للاتصال بالعميل غدًا"
+    ],
+    "hi": [
+     "इस हफ़्ते क्या ड्यू है?",
+     "कल क्लाइंट को कॉल करने का टास्क बनाओ"
+    ],
+    "ru": [
+     "Что нужно сдать на этой неделе?",
+     "Создай задачу позвонить клиенту завтра"
+    ],
+    "zh": [
+     "本周有哪些任务到期？",
+     "创建一个明天给客户打电话的任务"
+    ]
+   }
+  },
+  {
+   "id": "monday",
+   "preset": "monday",
+   "name": "monday.com",
+   "developer": "monday.com",
+   "shelf": "productivity",
+   "featured": false,
+   "site": "https://monday.com",
+   "line": {
+    "en": "Boards and workflows",
+    "fr": "Tableaux et flux de travail",
+    "es": "Tableros y flujos de trabajo",
+    "ar": "اللوحات وسير العمل",
+    "hi": "बोर्ड और वर्कफ़्लो",
+    "ru": "Доски и рабочие процессы",
+    "zh": "看板和工作流"
+   },
+   "about": {
+    "en": "Lets the agent read and update your monday.com boards and items.",
+    "fr": "L’agent lit et met à jour tes tableaux et éléments monday.com.",
+    "es": "El agente lee y actualiza tus tableros y elementos de monday.com.",
+    "ar": "يتيح للوكيل قراءة لوحات monday.com وعناصرها وتحديثها.",
+    "hi": "एजेंट आपके monday.com बोर्ड और आइटम पढ़ और अपडेट कर सकता है।",
+    "ru": "Агент читает и обновляет ваши доски и элементы monday.com.",
+    "zh": "让智能体读取和更新你的 monday.com 看板和条目。"
+   },
+   "prompts": {
+    "en": [
+     "Which items are stuck on my board?",
+     "Add a row for the new supplier"
+    ],
+    "fr": [
+     "Quels éléments sont bloqués sur mon tableau ?",
+     "Ajoute une ligne pour le nouveau fournisseur"
+    ],
+    "es": [
+     "¿Qué elementos están bloqueados en mi tablero?",
+     "Añade una fila para el nuevo proveedor"
+    ],
+    "ar": [
+     "ما العناصر المتوقفة في لوحتي؟",
+     "أضف صفًا للمورّد الجديد"
+    ],
+    "hi": [
+     "मेरे बोर्ड पर कौन से आइटम अटके हैं?",
+     "नए सप्लायर के लिए एक पंक्ति जोड़ो"
+    ],
+    "ru": [
+     "Какие элементы застряли на моей доске?",
+     "Добавь строку для нового поставщика"
+    ],
+    "zh": [
+     "我的看板上哪些条目卡住了？",
+     "为新供应商添加一行"
+    ]
+   }
+  },
+  {
+   "id": "netlify",
+   "preset": "netlify",
+   "name": "Netlify",
+   "developer": "Netlify",
+   "shelf": "hosting",
+   "featured": false,
+   "site": "https://www.netlify.com",
+   "line": {
+    "en": "Sites, deploys and forms",
+    "fr": "Sites, déploiements et formulaires",
+    "es": "Sitios, despliegues y formularios",
+    "ar": "المواقع وعمليات النشر والنماذج",
+    "hi": "साइट, डिप्लॉय और फ़ॉर्म",
+    "ru": "Сайты, развёртывания и формы",
+    "zh": "站点、部署和表单"
+   },
+   "about": {
+    "en": "Lets the agent deploy your sites on Netlify and follow their builds.",
+    "fr": "L’agent déploie tes sites sur Netlify et suit leurs builds.",
+    "es": "El agente despliega tus sitios en Netlify y sigue sus compilaciones.",
+    "ar": "يتيح للوكيل نشر مواقعك على Netlify ومتابعة بنائها.",
+    "hi": "एजेंट आपकी साइटें Netlify पर डिप्लॉय करता है और उनके बिल्ड देखता है।",
+    "ru": "Агент публикует ваши сайты на Netlify и следит за сборками.",
+    "zh": "让智能体在 Netlify 上部署你的网站并跟踪构建。"
+   },
+   "prompts": {
+    "en": [
+     "Deploy this folder as a new site",
+     "Why did the last build fail?"
+    ],
+    "fr": [
+     "Déploie ce dossier comme un nouveau site",
+     "Pourquoi le dernier build a échoué ?"
+    ],
+    "es": [
+     "Despliega esta carpeta como un sitio nuevo",
+     "¿Por qué falló la última compilación?"
+    ],
+    "ar": [
+     "انشر هذا المجلد كموقع جديد",
+     "لماذا فشل آخر بناء؟"
+    ],
+    "hi": [
+     "इस फ़ोल्डर को नई साइट के रूप में डिप्लॉय करो",
+     "पिछला बिल्ड क्यों फ़ेल हुआ?"
+    ],
+    "ru": [
+     "Опубликуй эту папку как новый сайт",
+     "Почему упала последняя сборка?"
+    ],
+    "zh": [
+     "把这个文件夹部署为新站点",
+     "上一次构建为什么失败？"
+    ]
+   }
+  },
+  {
+   "id": "huggingface",
+   "preset": "huggingface",
+   "name": "Hugging Face",
+   "developer": "Hugging Face",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://huggingface.co",
+   "line": {
+    "en": "Models, datasets and Spaces",
+    "fr": "Modèles, jeux de données et Spaces",
+    "es": "Modelos, conjuntos de datos y Spaces",
+    "ar": "النماذج ومجموعات البيانات وSpaces",
+    "hi": "मॉडल, डेटासेट और Spaces",
+    "ru": "Модели, датасеты и Spaces",
+    "zh": "模型、数据集和 Spaces"
+   },
+   "about": {
+    "en": "Lets the agent search models, datasets and papers on Hugging Face.",
+    "fr": "L’agent cherche des modèles, jeux de données et articles sur Hugging Face.",
+    "es": "El agente busca modelos, conjuntos de datos y artículos en Hugging Face.",
+    "ar": "يتيح للوكيل البحث عن النماذج ومجموعات البيانات والأوراق على Hugging Face.",
+    "hi": "एजेंट Hugging Face पर मॉडल, डेटासेट और पेपर खोज सकता है।",
+    "ru": "Агент ищет модели, датасеты и статьи на Hugging Face.",
+    "zh": "让智能体在 Hugging Face 上搜索模型、数据集和论文。"
+   },
+   "prompts": {
+    "en": [
+     "Find a small speech-to-text model",
+     "Which datasets exist for French reviews?"
+    ],
+    "fr": [
+     "Trouve un petit modèle de transcription vocale",
+     "Quels jeux de données existent pour des avis en français ?"
+    ],
+    "es": [
+     "Encuentra un modelo pequeño de voz a texto",
+     "¿Qué conjuntos de datos hay de reseñas en francés?"
+    ],
+    "ar": [
+     "ابحث عن نموذج صغير لتحويل الكلام إلى نص",
+     "ما مجموعات البيانات المتاحة لمراجعات بالفرنسية؟"
+    ],
+    "hi": [
+     "एक छोटा स्पीच-टू-टेक्स्ट मॉडल ढूँढो",
+     "फ़्रेंच रिव्यू के लिए कौन से डेटासेट हैं?"
+    ],
+    "ru": [
+     "Найди небольшую модель распознавания речи",
+     "Какие есть датасеты с отзывами на французском?"
+    ],
+    "zh": [
+     "找一个小型语音转文字模型",
+     "有哪些法语评论数据集？"
+    ]
+   }
+  },
+  {
+   "id": "postman",
+   "preset": "postman",
+   "name": "Postman",
+   "developer": "Postman",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://www.postman.com/product/mcp-server",
+   "line": {
+    "en": "APIs and collections",
+    "fr": "API et collections",
+    "es": "API y colecciones",
+    "ar": "واجهات API والمجموعات",
+    "hi": "API और कलेक्शन",
+    "ru": "API и коллекции",
+    "zh": "API 与集合"
+   },
+   "about": {
+    "en": "Lets the agent read and run your Postman collections, environments and API specs.",
+    "fr": "L’agent lit et lance tes collections Postman, tes environnements et tes specs d’API.",
+    "es": "El agente lee y ejecuta tus colecciones, entornos y especificaciones de API de Postman.",
+    "ar": "يتيح للوكيل قراءة مجموعات Postman وبيئاتها ومواصفات API وتشغيلها.",
+    "hi": "एजेंट आपके Postman कलेक्शन, एनवायरनमेंट और API स्पेक पढ़ता और चलाता है।",
+    "ru": "Агент читает и запускает ваши коллекции Postman, окружения и спецификации API.",
+    "zh": "让智能体读取并运行你的 Postman 集合、环境和 API 规范。"
+   },
+   "prompts": {
+    "en": [
+     "List my Postman collections",
+     "Run the login request of my API collection"
+    ],
+    "fr": [
+     "Liste mes collections Postman",
+     "Lance la requête de connexion de ma collection d’API"
+    ],
+    "es": [
+     "Enumera mis colecciones de Postman",
+     "Ejecuta la petición de inicio de sesión de mi colección de API"
+    ],
+    "ar": [
+     "اعرض مجموعات Postman الخاصة بي",
+     "شغّل طلب تسجيل الدخول في مجموعة API الخاصة بي"
+    ],
+    "hi": [
+     "मेरे Postman कलेक्शन दिखाओ",
+     "मेरे API कलेक्शन का लॉगिन रिक्वेस्ट चलाओ"
+    ],
+    "ru": [
+     "Покажи мои коллекции Postman",
+     "Запусти запрос входа из моей коллекции API"
+    ],
+    "zh": [
+     "列出我的 Postman 集合",
+     "运行我的 API 集合里的登录请求"
+    ]
+   }
+  },
+  {
+   "id": "appllama",
+   "preset": "appllama",
+   "name": "Appllama",
+   "developer": "Appllama",
+   "shelf": "dev",
+   "featured": false,
+   "site": "https://appllama.io/mcp",
+   "line": {
+    "en": "Screens of top apps",
+    "fr": "Écrans des meilleures applis",
+    "es": "Pantallas de las mejores apps",
+    "ar": "شاشات أفضل التطبيقات",
+    "hi": "टॉप ऐप्स की स्क्रीन",
+    "ru": "Экраны лучших приложений",
+    "zh": "顶级应用的界面"
+   },
+   "about": {
+    "en": "Lets the agent search the screens and flows of top-grossing apps and build from the best ones. Needs an Appllama Pro plan.",
+    "fr": "L’agent cherche les écrans et parcours des applis qui rapportent le plus, et construit à partir des meilleurs. Demande un abonnement Appllama Pro.",
+    "es": "El agente busca pantallas y flujos de las apps que más facturan y construye a partir de los mejores. Requiere un plan Appllama Pro.",
+    "ar": "يتيح للوكيل البحث في شاشات ومسارات التطبيقات الأعلى ربحًا والبناء انطلاقًا من أفضلها. يتطلب اشتراك Appllama Pro.",
+    "hi": "एजेंट सबसे ज़्यादा कमाने वाले ऐप्स की स्क्रीन और फ़्लो खोजता है और सबसे अच्छे से बनाता है। Appllama Pro प्लान चाहिए।",
+    "ru": "Агент ищет экраны и сценарии самых доходных приложений и строит по лучшим из них. Нужен тариф Appllama Pro.",
+    "zh": "让智能体搜索最赚钱应用的界面和流程，并以最好的为蓝本构建。需要 Appllama Pro 套餐。"
+   },
+   "prompts": {
+    "en": [
+     "Show me the best onboarding screens of fitness apps",
+     "Compare three paywalls and redo mine"
+    ],
+    "fr": [
+     "Montre-moi les meilleurs écrans d’accueil d’applis de sport",
+     "Compare trois paywalls et refais le mien"
+    ],
+    "es": [
+     "Muéstrame las mejores pantallas de bienvenida de apps de fitness",
+     "Compara tres paywalls y rehaz el mío"
+    ],
+    "ar": [
+     "أرني أفضل شاشات الترحيب في تطبيقات اللياقة",
+     "قارن بين ثلاث شاشات اشتراك وأعد تصميم شاشتي"
+    ],
+    "hi": [
+     "फ़िटनेस ऐप्स की सबसे अच्छी ऑनबोर्डिंग स्क्रीन दिखाओ",
+     "तीन पेवॉल की तुलना करो और मेरा दोबारा बनाओ"
+    ],
+    "ru": [
+     "Покажи лучшие экраны приветствия фитнес-приложений",
+     "Сравни три пейвола и переделай мой"
+    ],
+    "zh": [
+     "给我看健身应用最好的引导页",
+     "对比三个付费墙，重做我的"
+    ]
+   }
+  }
+ ]
+}

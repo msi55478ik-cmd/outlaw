@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4.1 (FL8): account-refusal card (critic 5 N-M1, N-M2) and the onboarding key CTA. -->
+<resources>
+    <string name="fl8_lead_repeated">الرفض نفسه كما في السابق: باستخدام مفتاح Gemini API يمكنك المتابعة دون انتظار Google.</string>
+    <string name="fl8_how">طريقة الحل</string>
+    <string name="fl8_opens_on">يفتح الرابط على %1$s</string>
+    <string name="fl8_use_key">استخدم مفتاح Gemini API</string>
+    <string name="fl8_verify_key">تحقّق من المفتاح</string>
+    <string name="fl8_key_forget_title">حذف المفتاح؟</string>
+    <string name="fl8_key_forget_body">سيحذفه Outlaw من هذا الهاتف ويعود إلى تسجيل الدخول عبر Google.</string>
+</resources>

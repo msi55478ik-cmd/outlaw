@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H1b: the « Outlaw » native engine (picker entry, key card, typed start failures). -->
+<resources>
+    <string name="outlaw_engine_no_key">لا يوجد مفتاح API لمحرك Outlaw بعد. أضف مفتاح Gemini أو DeepSeek أو Anthropic أو OpenAI أو OpenRouter من الإعدادات ‏←‏ المحركات ‏←‏ Outlaw.</string>
+    <string name="outlaw_engine_refused_key">رفض المزوّد مفتاح API الخاص بك. أعد التحقق منه أو استبدله من الإعدادات ‏←‏ المحركات ‏←‏ Outlaw.</string>
+    <string name="outlaw_engine_no_approvals">الموافقات غير جاهزة (لم يُثبَّت Linux بعد): لا يبدأ محرك Outlaw بدونها.</string>
+    <string name="outlaw_engine_no_workspace">تعذّر العثور على مجلد المشروع.</string>
+    <string name="outlaw_engine_open_keys">أضف مفتاحًا</string>
+    <string name="outlaw_keys_title">مفاتيح API لمحرك Outlaw</string>
+    <string name="outlaw_keys_paste">الصق مفتاح API</string>
+    <string name="outlaw_keys_save">حفظ وتحقق</string>
+    <string name="outlaw_keys_remove">إزالة</string>
+    <string name="outlaw_keys_recheck">إعادة التحقق</string>
+    <string name="outlaw_keys_none">لا يوجد مفتاح بعد.</string>
+    <string name="outlaw_keys_saved_error">لم يُحفَظ المفتاح.</string>
+    <string name="outlaw_keys_status_ok">تم التحقق</string>
+    <string name="outlaw_keys_status_unchecked">لم يُتحقق بعد</string>
+    <string name="outlaw_keys_status_invalid">مرفوض</string>
+    <string name="outlaw_keys_status_no_quota">انتهت الحصة</string>
+    <string name="outlaw_keys_status_unreachable">تعذّر الوصول</string>
+    <string name="outlaw_keys_shared_gemini">مفتاح Gemini مشترك</string>
+</resources>

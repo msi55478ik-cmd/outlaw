@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding V3 (Guest 2026-10-26 11:27Z, il est confus): Bienvenue, IA, Ubuntu, launch. -->
+<resources>
+    <string name="onb3_welcome_title">Bienvenue dans Outlaw</string>
+    <string name="onb3_start">Commencer</string>
+    <string name="onb3_language">Langue : %1$s</string>
+    <string name="onb3_back">Retour</string>
+    <string name="onb3_ai_title">Comment faire marcher l’IA ?</string>
+    <string name="onb3_ai_key_title">Coller une clé API</string>
+    <string name="onb3_recommended">Recommandé</string>
+    <string name="onb3_ai_key_field">Ta clé API</string>
+    <string name="onb3_ai_key_ok">Clé %1$s reconnue</string>
+    <string name="onb3_ai_key_unknown">Ce n’est pas une clé Anthropic (sk-ant-…) ni OpenRouter (sk-or-…).</string>
+    <string name="onb3_ai_account_title">Me connecter avec un compte</string>
+    <string name="onb3_account_claude">Claude</string>
+    <string name="onb3_account_google">Google</string>
+    <string name="onb3_continue">Continuer</string>
+    <string name="onb3_later">Je verrai plus tard</string>
+    <string name="onb3_ubuntu_title">Installer Ubuntu</string>
+    <string name="onb3_ubuntu_size">%1$s à télécharger</string>
+    <string name="onb3_ubuntu_free">%1$s libres sur ce téléphone</string>
+    <string name="onb3_ubuntu_once">Reprend tout seul si le réseau coupe</string>
+    <string name="onb3_ubuntu_low_space">Il reste peu de place : libère de l’espace si l’installation s’arrête.</string>
+    <string name="onb3_ubuntu_install">Installer (%1$s)</string>
+    <string name="onb3_ubuntu_install_plain">Installer</string>
+    <string name="onb3_ubuntu_downloading">Téléchargement…</string>
+    <string name="onb3_ubuntu_unpacking">Installation…</string>
+    <string name="onb3_ubuntu_background">Continuer en arrière-plan</string>
+    <string name="onb3_ubuntu_pause">Mettre en pause</string>
+    <string name="onb3_ubuntu_error_title">L’installation s’est arrêtée</string>
+    <string name="onb3_ubuntu_error_offline">Pas de connexion Internet. Reconnecte-toi, ça reprend là où ça s’est arrêté.</string>
+    <string name="onb3_ubuntu_kept">Les %1$s déjà téléchargés sont gardés.</string>
+    <string name="onb3_ubuntu_paused">En pause, %1$s déjà téléchargés.</string>
+    <string name="onb3_retry">Réessayer</string>
+    <string name="onb3_resume">Reprendre</string>
+    <string name="onb3_connect_title">Connecte ton compte %1$s</string>
+    <string name="onb3_launch_starting">Démarrage…</string>
+    <!-- Round 2 (critic CRITIC_ONB_R1 M2/S1/S2/S3/N2): friendly startup errors, key paste/eye/help, step dots. -->
+    <string name="onb3_err_space">Pas assez de place : il faut %1$s, il reste %2$s. Libère de l’espace, puis réessaie.</string>
+    <string name="onb3_err_space_free">Pas assez de place sur ce téléphone (%1$s libres). Libère de l’espace, puis réessaie.</string>
+    <string name="onb3_err_space_plain">Pas assez de place sur ce téléphone. Libère de l’espace, puis réessaie.</string>
+    <string name="onb3_err_network">La connexion a coupé pendant le téléchargement. Réessaie : ça reprend là où ça s’est arrêté.</string>
+    <string name="onb3_err_server">Le serveur de téléchargement ne répond pas pour l’instant. Réessaie dans quelques minutes.</string>
+    <string name="onb3_err_cert">La connexion sécurisée a été refusée. Vérifie la date et l’heure du téléphone, ou ouvre la page de connexion du Wi-Fi, puis réessaie.</string>
+    <string name="onb3_err_corrupt">Le fichier téléchargé est abîmé. Réessaie pour en récupérer une copie neuve.</string>
+    <string name="onb3_err_other">Un problème inattendu a arrêté l’installation. Réessaie ; si ça recommence, ouvre les détails.</string>
+    <string name="onb3_err_details">Détails</string>
+    <string name="onb3_err_details_hide">Masquer les détails</string>
+    <string name="onb3_err_copy">Copier</string>
+    <string name="onb3_err_copied">Copié</string>
+    <string name="onb3_key_paste">Coller</string>
+    <string name="onb3_key_show">Afficher la clé</string>
+    <string name="onb3_key_hide">Masquer la clé</string>
+    <string name="onb3_key_placeholder">sk-ant-… ou sk-or-…</string>
+    <string name="onb3_key_where">Où trouver une clé ?</string>
+    <string name="onb3_key_where_title">Obtenir une clé API</string>
+    <string name="onb3_key_where_anthropic">Anthropic (Claude)</string>
+    <string name="onb3_key_where_openrouter">OpenRouter (beaucoup de modèles)</string>
+    <string name="onb3_step">Étape %1$d sur %2$d</string>
+    <string name="onb3_dl_left_minutes">encore environ %1$d min</string>
+    <string name="onb3_bg_on">Activée</string>
+    <string name="onb3_bg_off">Désactivée</string>
+</resources>

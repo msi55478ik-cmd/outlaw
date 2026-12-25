@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.3: the team space (Clawboo), streaming dictation. -->
+<resources>
+    <string name="v023_team_title">الفريق</string>
+    <string name="v023_team_needs_you">دورك</string>
+    <string name="v023_team_in_progress">قيد التنفيذ</string>
+    <string name="v023_team_graph">من يفعل ماذا</string>
+    <string name="v023_team_lead">قائد الفريق</string>
+    <string name="v023_team_room">محادثة الفريق</string>
+    <string name="v023_team_room_sub">كل وكلاء الفريق في محادثة واحدة</string>
+    <string name="v023_team_quiet">لا شيء الآن. يظهر هنا الوكيل الذي يعمل أو ينتظرك.</string>
+    <!-- 0.2.3 (8): draft card, routine offer. -->
+    <string name="v023_draft_title">مسودة</string>
+    <string name="v023_draft_to">إلى</string>
+    <string name="v023_draft_send">إرسال</string>
+    <string name="v023_draft_ignore">تجاهل</string>
+    <string name="v023_draft_send_message">أرسل هذه المسودة.</string>
+    <string name="v023_draft_sent">طُلب الإرسال — ستوافق عليه مرة أخرى</string>
+    <string name="v023_draft_ignored">تم تجاهل المسودة</string>
+    <string name="v023_routine_create">إنشاء الروتين</string>
+    <string name="v023_routine_not_now">ليس الآن</string>
+    <string name="v023_routine_created">تم إنشاء الروتين، %1$s</string>
+    <string name="v023_routine_later">ليس الآن — يمكنك طلبه لاحقًا</string>
+    <string name="v023_cadence_daily">كل يوم، %1$s</string>
+    <string name="v023_cadence_weekdays">أيام الأسبوع، %1$s</string>
+    <string name="v023_cadence_weekly">كل %1$s، %2$s</string>
+    <!-- 0.2.3 (9): phone control (Phone Harness). -->
+    <string name="v023_phone_service_label">Outlaw · التحكم في الهاتف</string>
+    <string name="v023_phone_service_description">يسمح لوكلائك بقراءة الشاشة واللمس والكتابة والتمرير عندما تطلب ذلك. كل إجراء يطلب موافقتك أولًا، ولا تُقرأ حقول كلمات المرور أبدًا.</string>
+    <!-- 0.2.3 (9): phone control row. -->
+    <string name="v023_phone_header">الهاتف</string>
+    <string name="v023_phone_control">التحكم في الهاتف</string>
+    <string name="v023_phone_turn_on">تفعيل</string>
+    <!-- 0.2.3 (11): Hermes Bot Mode sheet. -->
+    <string name="v023_mode_review_short">يسأل قبل التصرف</string>
+</resources>

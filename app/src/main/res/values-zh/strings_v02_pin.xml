@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 4: the Aperçu's « Sur l’écran d’accueil ». -->
+    <string name="webapp_pin_home">添加到主屏幕</string>
+    <string name="webapp_pin_unsupported">你的主屏幕不支持快捷方式，或此应用还没有页面</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">引擎和模型</string>
+    <string name="picker_state_in_use">使用中</string>
+    <string name="picker_state_connected">已连接</string>
+    <string name="picker_state_to_connect">未连接</string>
+    <string name="picker_state_blocked">账号被拒绝</string>
+    <string name="picker_state_key_refused">密钥被拒绝</string>
+    <string name="picker_state_not_installed">未安装</string>
+    <string name="picker_state_own_tab">在自己的标签页中打开</string>
+    <string name="picker_connect">登录</string>
+    <string name="picker_install">安装</string>
+    <string name="picker_manage">管理</string>
+    <string name="picker_provider_empty">没有模型</string>
+    <string name="picker_outlaw_add_key">添加密钥</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">可用</string>
+    <string name="picker_key_no_quota">配额已用完</string>
+    <string name="picker_key_unreachable">无法访问</string>
+    <string name="picker_key_unchecked">尚未检查</string>
+    <string name="picker_managed">由 %1$s 管理</string>
+    <string name="picker_provider_discovered">列表读取自提供方。</string>
+    <string name="picker_provider_loading">正在读取提供方的模型…</string>
+    <string name="picker_engine_row">引擎</string>
+    <string name="picker_engine_change">更换引擎</string>
+    <string name="picker_model_change">更换模型</string>
+    <string name="picker_outlaw_manage_keys">管理密钥</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 4: the Aperçu's « Sur l’écran d’accueil ». -->
+    <string name="webapp_pin_home">Añadir a la pantalla de inicio</string>
+    <string name="webapp_pin_unsupported">Tu pantalla de inicio no acepta accesos directos, o la app aún no tiene página</string>
+</resources>

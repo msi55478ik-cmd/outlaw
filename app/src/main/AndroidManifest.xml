@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 0.2.0 AC1: « Jules travaille… » may show as a Live Update on Android 16 (normal permission). -->
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <!-- 0.2.0 AC3: the phone's calendar and contacts, read only after the chat card's « Oui » and asked at that moment;
+         new events and contacts open the system's own screens; an alarm is the clock app's own. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- F4: REQUEST_IGNORE_BATTERY_OPTIMIZATIONS is in src/sideload (not in a Play build: critic F4 S9). -->
+    <!-- H6d (RV-H6b SHOULD 2): re-arm scheduled tasks after a reboot (receiver enabled only while a schedule is armed). -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <!-- 1.0 lane V1: dictation in the composer (asked on the first tap of the mic, never in the background). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <!-- 1.0 lane V1: Android 11+ package visibility for the speech recogniser and the text-to-speech engine. -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <!-- 0.2.0 lot I2: the catalogue's apps only, to suggest their connector (no broad list of apps). -->
+        <package android:name="com.google.android.gm" />
+        <package android:name="com.microsoft.office.outlook" />
+        <package android:name="com.google.android.calendar" />
+        <package android:name="notion.id" />
+        <package android:name="com.github.android" />
+        <package android:name="com.Slack" />
+        <package android:name="org.telegram.messenger" />
+        <package android:name="com.discord" />
+        <package android:name="com.google.android.apps.bard" />
+    </queries>
+
+    <application
+        android:name=".OutlawApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="${appLabel}"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Outlaw"
+        android:usesCleartextTraffic="false"
+        android:enableOnBackInvokedCallback="true"
+        tools:targetApi="33">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Lane N: outlaw://mission/{projectId}/{missionId} focuses a mission (never answers anything). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="outlaw" android:host="mission" />
+            </intent-filter>
+            <!-- 0.2.0 Z5: opening a shared agent file (.outlawagent) adds the agent. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:mimeType="application/vnd.outlaw.agent+json" />
+            </intent-filter>
+            <!-- MCPX-B: outlaw://oauth/callback — the MCP OAuth redirect from the browser (code + state only). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="outlaw" android:host="oauth" />
+            </intent-filter>
+        </activity>
+        <!-- B4.4 gap #7: a link, a text, a photo or a file shared from any app lands in the home composer. The share
+             sheet starts its target in the sender's task: this invisible door hands the share to THE Outlaw (its own
+             task, onNewIntent) instead of opening a second one beside it (code review SHOULD 6). -->
+        <!-- Outlaw 0.2 item 4: a web app made in Outlaw, full screen from its home-screen shortcut (own task per app). -->
+        <activity
+            android:name=".ui.webapp.WebAppActivity"
+            android:exported="true"
+            android:documentLaunchMode="intoExisting"
+            android:taskAffinity=""
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode" />
+        <!-- 0.2.0 AC2: Outlaw can be the phone's assistant (long press on Home): the main agent, in a voice call. -->
+        <activity
+            android:name=".AssistActivity"
+            android:exported="true"
+            android:noHistory="true"
+            android:excludeFromRecents="true"
+            android:label="${appLabel}"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ShareTargetActivity"
+            android:exported="true"
+            android:noHistory="true"
+            android:excludeFromRecents="true"
+            android:label="${appLabel}"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <!-- OUTLAW 0.2.3: « Contrôle du téléphone » (Phone Harness port). Off until the person turns it on in Android's
+             accessibility settings; each read / tap / type is a tool the person approves first. -->
+        <service
+            android:name=".outlaw.connect.PhoneControlService"
+            android:exported="true"
+            android:label="@string/v023_phone_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/phone_control_service" />
+        </service>
+        <service
+            android:name=".runtime.RuntimeExecutionService"
+            android:exported="false"
+            android:stopWithTask="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started local development task" />
+        </service>
+        <service
+            android:name=".runtime.RuntimeSetupService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started installation of the local coding environment" />
+        </service>
+        <service
+            android:name=".runtime.OpenCodeServerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started local OpenCode coding server" />
+        </service>
+        <service
+            android:name=".runtime.mausbot.MausBotServerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started local MausBot server (shown in the app only)" />
+        </service>
+        <service
+            android:name=".runtime.herdr.HerdrService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started local Herdr server keeping the person's coding agents running" />
+        </service>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <!-- H6b HA 73: scheduled tasks of the « Outlaw » engine (AlarmManager). -->
+        <!-- 0.2.5 Buzz B: a room automation's webhook — another app broadcasts the automation's secret token; nothing else is read. -->
+        <receiver
+            android:name=".outlaw.agents.BuzzHookReceiver"
+            android:exported="true"
+            tools:ignore="ExportedReceiver">
+            <intent-filter>
+                <action android:name="com.jarves.mh.outlaw.ROOM_HOOK" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".outlaw.run.ScheduleReceiver"
+            android:exported="false" />
+        <!-- 0.2.6 item 3: a MausBot notification answered from where it is (private). -->
+        <receiver
+            android:name=".runtime.mausbot.MausBotAnswerReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".outlaw.run.ScheduleBootReceiver"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".runtime.AndroidAppInstallReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".hooks.ApprovalActionReceiver"
+            android:exported="false" />
+        <!-- 0.5 lane A (ADR 0007 §3): the notification's Autoriser, after a keyguard dismiss. No UI. -->
+        <activity
+            android:name=".hooks.ApproveUnlockActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+</manifest>

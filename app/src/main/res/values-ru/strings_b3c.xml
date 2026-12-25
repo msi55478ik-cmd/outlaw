@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3c_idle">Ожидает · готов</string>
+    <string name="b3c_working">Работает</string>
+    <string name="b3c_updating">Обновление</string>
+    <string name="b3c_last">Последнее действие · %1$s</string>
+    <string name="b3c_processes">Процессы</string>
+    <string name="b3c_stop_all">Остановить всё</string>
+    <string name="b3c_fullscreen">Во весь экран</string>
+    <string name="b3c_stat_linux">Linux на телефоне</string>
+    <string name="b3c_take_title">Управляете вы</string>
+    <string name="b3c_take_stop">Остановить задачу</string>
+    <string name="b3c_copy">Копировать</string>
+    <string name="b3c_paste">Вставить</string>
+    <string name="b3c_browser">Браузер</string>
+    <plurals name="b3c_commands"><item quantity="one">%1$d команда</item><item quantity="few">%1$d команды</item><item quantity="many">%1$d команд</item><item quantity="other">%1$d команды</item></plurals>
+</resources>

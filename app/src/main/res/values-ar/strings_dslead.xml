@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">تأثيرات الزجاج</string>
+    <string name="ds_glass_effects_on">مفعّلة</string>
+    <string name="ds_glass_effects_reduced">مخفّضة</string>
+    <string name="ds_glass_reason_power_save">موفّر البطارية</string>
+    <string name="ds_glass_reason_thermal">الهاتف ساخن</string>
+    <string name="ds_glass_reason_contrast">نص عالي التباين</string>
+    <string name="ds_glass_reason_teinte">تم اختيار الزجاج الملوّن</string>
+    <string name="ds_glass_reason_old_android">إصدار أندرويد قديم جدًا للتمويه</string>
+    <string name="ds_glass_reason_jank">تم رصد تقطّع</string>
+    <string name="ds_glass_reason_setting">إعدادك</string>
+    <string name="ds_glass_reason_battery">البطارية أقل من ٥٠٪</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">الوضع «كامل» غير متاح على هذا الهاتف</string>
+</resources>

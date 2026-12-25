@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX-B S4 (chat-first): attach a conversation to a project or to nothing. -->
+<resources>
+    <string name="uxb_attach_title">Asociar a un proyecto</string>
+    <string name="uxb_attach_none">Sin proyecto</string>
+    <string name="uxb_attach_none_hint">Chat libre</string>
+    <string name="uxb_attach_busy">Conversación ocupada</string>
+    <string name="uxb_attach_asking">Conversación ocupada</string>
+    <string name="uxb_attach_failed">No se pudo mover este chat. No se perdió nada.</string>
+    <string name="uxb_attach_selected">Seleccionado</string>
+    <string name="uxb_chat_moving">Esta conversación se está moviendo. Vuelve a intentarlo en un momento.</string>
+    <string name="uxb_attach_queued">Conversación ocupada</string>
+    <string name="uxb_attach_files_kept">La conversación se movió, pero sus archivos adjuntos se quedaron en el lugar anterior.</string>
+</resources>

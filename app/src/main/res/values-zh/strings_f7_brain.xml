@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F7 « Cerveau d’expert »: agent page rows, pack picker, Vécu list. -->
+<resources>
+    <string name="f7_brain_title">大脑</string>
+    <string name="f7_brain_none">无</string>
+    <string name="f7_pack_analyste_donnees">数据分析师</string>
+    <string name="f7_pack_android_kotlin">Android 开发者</string>
+    <string name="f7_pack_audit_securite">安全审计员</string>
+    <string name="f7_pack_chef_produit">产品经理</string>
+    <string name="f7_pack_chercheur">研究员</string>
+    <string name="f7_pack_debogueur">调试员</string>
+    <string name="f7_pack_designer_ui">UI 设计师</string>
+    <string name="f7_pack_developpeur_fullstack">全栈开发者</string>
+    <string name="f7_pack_redacteur">写作者</string>
+    <string name="f7_pack_relecteur_code">代码审查员</string>
+    <string name="f7_pack_retro_ingenierie">互操作性分析师</string>
+    <!-- B4.3: each agent's toolbox (Outils, Repos) on its Cerveau page and the approval card's words. -->
+    <string name="f43_tools">工具</string>
+    <string name="f43_repos">参考资料</string>
+    <string name="f43_install">安装</string>
+    <string name="f43_update">更新</string>
+    <string name="f43_clone">克隆</string>
+    <string name="f43_installed">已安装</string>
+    <string name="f43_failed">失败</string>
+    <string name="f43_ask_install">为 %2$s 安装 %1$s</string>
+    <string name="f43_ask_clone">为 %2$s 克隆 %1$s</string>
+    <string name="f43_agent_retro_name">逆向工程</string>
+    <string name="f43_agent_retro_role">用 radare2、jadx、apktool、capa 和 YARA 分析你获准分析的 APK、二进制文件、格式和协议。仅限防御用途。</string>
+</resources>

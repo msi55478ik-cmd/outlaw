@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">वैश्विक मेमोरी और स्किल्स</string>
+    <string name="hm_title">मेमोरी और स्किल्स</string>
+    <string name="hm_back">वापस</string>
+    <string name="hm_mem_section">मेमोरी</string>
+    <string name="hm_mem_agent">एजेंट के नोट्स</string>
+    <string name="hm_mem_user">आपकी प्रोफ़ाइल</string>
+    <string name="hm_usage">%1$d / %2$d अक्षर</string>
+    <string name="hm_entries">प्रविष्टियाँ: %1$d</string>
+    <string name="hm_skills_section">स्किल्स</string>
+    <string name="hm_skills_empty">कोई स्किल नहीं</string>
+    <string name="hm_badge_agent">एजेंट द्वारा बनाया</string>
+    <plurals name="hm_uses">
+        <item quantity="one">%1$d बार उपयोग</item>
+        <item quantity="other">%1$d बार उपयोग</item>
+    </plurals>
+    <string name="hm_curator_section">सफ़ाई</string>
+    <string name="hm_curator_run">सफ़ाई सुझाएँ</string>
+    <string name="hm_curator_none">सफ़ाई के लिए कुछ नहीं।</string>
+    <string name="hm_prune">“%1$s” हटाएँ</string>
+    <string name="hm_merge">“%1$s” हटाएँ (“%2$s” की डुप्लिकेट)</string>
+    <string name="hm_edit_title">संपादित करें: %1$s</string>
+    <string name="hm_edit_hint">हर § पर एक प्रविष्टि</string>
+    <string name="hm_save">सहेजें</string>
+    <string name="hm_cancel">रद्द करें</string>
+    <string name="hm_confirm">हटाएँ</string>
+    <string name="hm_confirm_title">सफ़ाई की पुष्टि करें</string>
+    <string name="hm_confirm_body">फ़ाइल %1$s हटा दी जाएगी। यह स्थायी है।</string>
+    <string name="hm_merge_reason">%1$d%% समान</string>
+    <string name="hm_apply_failed">हटाना विफल रहा: फ़ाइल नहीं हटाई जा सकी। कुछ नहीं बदला।</string>
+    <string name="hm_preview_failed">यह सफ़ाई तैयार नहीं हो सकी (%1$s)। कुछ भी नहीं हटाया जाएगा।</string>
+    <string name="hm_err_unsafe_path">असुरक्षित पथ</string>
+    <string name="hm_err_missing_file">फ़ाइल नहीं मिली</string>
+</resources>

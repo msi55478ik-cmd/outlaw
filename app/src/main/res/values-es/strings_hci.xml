@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the Outlaw fork. -->
+<resources>
+    <string name="hci_antigravity_sign_in_for_models">Inicio de sesión de Google requerido</string>
+    <string name="hci_models_loading">Cargando tus modelos…</string>
+    <string name="hci_models_not_loaded">Modelos no cargados</string>
+    <string name="hci_models_retry">Reintentar</string>
+    <string name="hci_agy_auto_updated">Antigravity volvió a la versión estable</string>
+    <string name="hci_opencode_title">OpenCode Web</string>
+    <string name="hci_opencode_install_title">Añadir OpenCode a este proyecto</string>
+    <string name="hci_opencode_install_action">Descargar OpenCode</string>
+    <string name="hci_opencode_install_failed">No se pudo instalar OpenCode. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="hci_opencode_not_installed">OpenCode aún no está instalado.</string>
+    <string name="hci_opencode_starting">Iniciando OpenCode…</string>
+    <string name="hci_opencode_start_failed">OpenCode no se inició.</string>
+    <string name="hci_opencode_reload">Recargar</string>
+    <string name="hci_opencode_stop">Detener OpenCode</string>
+    <string name="hci_opencode_channel">OpenCode Web</string>
+    <string name="hci_opencode_running_title">OpenCode está en ejecución</string>
+    <string name="hci_opencode_running_text">Servidor local de tu proyecto, accesible solo desde este teléfono.</string>
+    <string name="hci_opencode_settings_title">OpenCode Web</string>
+    <string name="hci_opencode_settings_missing">No instalado · unos 60 MB</string>
+    <string name="hci_opencode_update_available">Actualizar</string>
+    <string name="hci_opencode_remove">Quitar</string>
+    <string name="hci_size_progress">%1$.1f / %2$.1f MB</string>
+    <string name="hci_opencode_stopped">OpenCode está detenido.</string>
+    <string name="hci_opencode_start">Iniciar OpenCode</string>
+    <string name="hci_opencode_paused_memory">OpenCode en pausa</string>
+    <string name="hci_agy_code_rejected">Google rechazó este código (caducado o ya usado). Toca «Reconectar con Google» y pega el nuevo código.</string>
+    <string name="hci_agy_login_no_confirmation">Antigravity no confirmó el inicio de sesión en 3 minutos. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="hci_agy_session_expired">Antigravity indica que tu sesión de Google terminó. Vuelve a iniciar sesión.</string>
+    <string name="hci_diag_title">Registro de inicio de sesión</string>
+    <string name="hci_diag_open">Ver registro de inicio de sesión</string>
+    <string name="hci_diag_empty">Registro vacío</string>
+    <string name="hci_diag_copy">Copiar</string>
+    <string name="hci_diag_copied">Registro copiado</string>
+    <string name="hci_close">Cerrar</string>
+    <string name="hci_composer_signin_needed">Inicia sesión con Google para enviar solicitudes a Antigravity.</string>
+    <string name="hci_composer_signin_checking">Comprobando tu sesión de Google…</string>
+    <string name="hci_agy_credential_not_saved">Google aceptó el inicio de sesión, pero Antigravity no lo guardó en este teléfono. Toca «Reconectar con Google». Si vuelve a pasar, envía el registro de inicio de sesión.</string>
+    <string name="chat_run_plan_prompt">Adelante, ejecuta el plan que propusiste.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 (Guest 2026-10-25): mascots, drawer, memory and skills. -->
+<resources>
+    <string name="v2b2_agent_default_role" formatted="true">%1$s، %2$s</string>
+    <string name="v2b2_agent_tpl_design_name">مصمم</string>
+    <string name="v2b2_agent_tpl_design_role">يعتني بالواجهة: النماذج والألوان والمسافات وإمكانية الوصول.</string>
+    <string name="v2b2_agent_tpl_research_name">باحث</string>
+    <string name="v2b2_agent_tpl_research_role">يبحث في التوثيق والشيفرة والويب ويلخص مع المصادر.</string>
+    <string name="v2b2_agent_tpl_docs_name">التوثيق</string>
+    <string name="v2b2_agent_tpl_docs_role">يكتب ملف README والأدلة وملاحظات الإصدار ويحدّثها.</string>
+    <string name="v2b2_agents_mascot">التميمة</string>
+    <string name="v2b2_agents_no_mascot">بلا تميمة</string>
+    <string name="v2b2_agents_fallback">لون ورمز (بلا تميمة)</string>
+    <string name="v2b2_memory_skills">الذاكرة والمهارات</string>
+</resources>

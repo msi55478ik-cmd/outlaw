@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">Outlaw</string>
+
+    <!-- Navigation / Bottom Tabs -->
+    <string name="tab_projects">Проекты</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_chat">Чат</string>
+    <string name="tab_files">Файлы</string>
+    <string name="tab_terminal">Терминал</string>
+    <string name="tab_preview">Превью</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_remove">Убрать</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_back">Назад</string>
+    <string name="action_next">Далее</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_test">Проверить</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_appearance">Внешний вид</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_tools">Инструменты разработки</string>
+    <string name="settings_runtime">Среда Linux</string>
+    <string name="settings_privacy">Политика конфиденциальности</string>
+
+    <!-- Theme Modes -->
+    <string name="theme_dark">Темная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_system">Авто</string>
+
+    <!-- Language Selector -->
+    <string name="language_choose_title">Выберите язык</string>
+    <string name="language_system_default">По умолчанию в системе</string>
+
+    <!-- Developer Tools -->
+    <string name="tools_included">Включено</string>
+    <string name="tools_installing">Установка…</string>
+    <string name="tools_removing">Удаление…</string>
+    <string name="tools_remove_dialog_title">Удалить %1$s?</string>
+    <string name="tools_remove_dialog_desc">Это удалит цепочку инструментов и ее кэш для освобождения места.</string>
+
+    <!-- Linux Runtime -->
+    <string name="runtime_architecture">Архитектура</string>
+    <string name="runtime_active_agent">Активный агент</string>
+    <string name="runtime_installed_agents">Установленные агенты</string>
+    <string name="runtime_clear_history">Очистить историю терминала</string>
+    <string name="runtime_history_cleared">История терминала очищена</string>
+    <string name="runtime_advanced_reliability">Расширенная надежность среды</string>
+
+    <!-- Provider & Connection -->
+    <string name="provider_active_connection">Активное подключение</string>
+    <string name="provider_label">Провайдер</string>
+    <string name="provider_base_url">Базовый URL</string>
+    <string name="provider_model_id">ID модели</string>
+    <string name="provider_api_keys">Ключи API</string>
+    <string name="provider_add_key">Добавить ключ</string>
+    <string name="provider_key_name">Название ключа</string>
+    <string name="provider_api_key">Ключ API</string>
+    <string name="provider_testing">Тестирование…</string>
+
+    <!-- Projects -->
+
+    <!-- Chat / Workspace -->
+    <string name="chat_send">Отправить</string>
+    <string name="chat_stop">Остановить</string>
+
+    <!-- Agent -->
+    <string name="agent_google_signin">Войти через Google</string>
+
+    <!-- Background & Runtime Onboarding -->
+    <string name="bg_setup_title">Подготовка к надежной настройке</string>
+    <string name="bg_step_notifications">Уведомления</string>
+    <string name="bg_step_background">Фоновый режим</string>
+    <string name="bg_step_task_protection">Защита задач</string>
+    <string name="bg_status_required">Обязательно</string>
+    <string name="bg_status_next">Далее</string>
+    <string name="bg_status_granted">Разрешено</string>
+    <string name="bg_notifications_title">Уведомления о задачах</string>
+    <string name="bg_notifications_allow">Разрешить уведомления</string>
+    <string name="bg_notifications_settings">Открыть настройки уведомлений</string>
+    <string name="bg_notifications_skip">Продолжить без уведомлений</string>
+    <string name="bg_reliability_title">Надежность в фоне</string>
+    <string name="bg_reliability_desc">Работа при блокировке</string>
+    <string name="bg_reliability_settings">Открыть настройки батареи</string>
+    <string name="bg_reliability_skip">Продолжить без исключения батареи</string>
+    <string name="bg_protection_title">Защита задач</string>
+    <string name="bg_protection_desc">Не даёт CPU уснуть</string>
+    <string name="bg_protection_enable">Включить и завершить</string>
+
+
+    <!-- Setup and Runtime Installation Screens -->
+    <string name="setup_time_minutes">%1$d–%2$d минут</string>
+    <string name="setup_live_terminal">Терминал установки в реальном времени</string>
+    <string name="startup_msg_setting_up">Настройка рабочей области</string>
+    <string name="startup_msg_preparing_tools">Подготовка инструментов разработки</string>
+    <string name="startup_msg_almost_ready">Почти готово</string>
+
+    <!-- Runtime Installer Dynamic Progress Messages -->
+    <string name="runtime_msg_downloading_bundle">Загрузка пакета %1$s</string>
+    <string name="runtime_msg_loading_bundle">Загрузка пакета %1$s</string>
+    <string name="runtime_msg_preparing_runtime">Подготовка приватной среды разработки</string>
+    <string name="runtime_msg_verifying_unpacking">Проверка и распаковка среды %1$s</string>
+    <string name="runtime_msg_tools_installed">Инструменты %1$s установлены</string>
+    <string name="runtime_msg_checking_files">Проверка файлов приватной среды</string>
+    <string name="runtime_msg_preparing_bridge">Подготовка моста среды Android</string>
+    <string name="runtime_msg_runtime_ready">Приватная среда готова</string>
+    <string name="runtime_msg_setup_complete">Настройка завершена</string>
+    <string name="runtime_msg_resuming_setup">Возобновление настройки Outlaw</string>
+    <string name="runtime_msg_downloading_generic">Загрузка %1$s</string>
+    <string name="runtime_msg_installing_generic">Установка %1$s</string>
+    <string name="theme_toggle">Сменить тему</string>
+    <string name="provider_title_claude">Подписка Claude</string><string name="provider_title_anthropic">Anthropic API</string><string name="provider_title_openrouter">OpenRouter</string><string name="provider_title_deepseek">DeepSeek</string><string name="provider_title_kimi">Kimi</string><string name="provider_title_opencode">OpenCode Zen</string><string name="provider_title_nvidia">NVIDIA NIM</string><string name="provider_title_custom">Свой API</string><string name="provider_gateway_protocol">Протокол шлюза</string><string name="provider_available_models">Доступные модели</string><string name="provider_refresh_models">Обновить модели</string>
+    <string name="provider_fixed_by">Задано провайдером %1$s</string><string name="provider_find_models">Найти доступные модели</string><string name="provider_available_models_count">Доступные модели (%1$d)</string><string name="provider_checking">Проверка</string>
+    <string name="provider_claude_token">Токен настройки Claude</string>
+    <string name="agent_choose_title">Выберите агента</string><string name="agent_recommended">Рекомендуется</string><string name="agent_title_claude">Claude Code</string><string name="agent_title_deepseek">DeepSeek Harness</string><string name="agent_title_antigravity">Antigravity CLI</string><string name="projects_hero_title">Разрабатывайте на телефоне</string><string name="projects_quick_project">Быстрый проект</string><string name="projects_new_project">Новый проект</string><string name="projects_bring_existing">Добавить существующий проект</string><string name="projects_import_expanded">Импортируйте файлы или клонируйте полную историю Git</string><string name="projects_import_sources">ZIP-файл, репозиторий Git или GitHub</string><string name="projects_your_projects">Ваши проекты</string><string name="projects_empty_title">Нет проектов</string>    <string name="agent_screen_title">ИИ-агент</string><string name="agent_provider_title">Провайдер ИИ</string><string name="agent_custom_api_settings">Настройки своего API</string><string name="agent_endpoint_protocol">Эндпоинт и протокол</string><string name="agent_model_access">Модель и доступ</string><string name="agent_discovering">Поиск…</string><string name="agent_discover_models">Найти модели</string><string name="agent_models_count">Моделей: %1$d</string><string name="agent_ai_model">Модель ИИ</string><string name="agent_subscription_token">Токен подписки</string><string name="agent_credentials">Учётные данные</string><string name="agent_test_connection">Проверить подключение</string><string name="agent_runtime_updates">Обновления среды</string><string name="agent_check_updates">Проверить обновления</string>    <string name="projects_importing">Импорт…</string><string name="projects_zip_file">ZIP-файл</string><string name="projects_cloning">Клонирование…</string><string name="projects_git_url">URL Git</string><string name="projects_github_account">GitHub · @%1$s</string><string name="projects_connect_github">Подключить GitHub</string><string name="projects_browse_repositories">Просмотр публичных и приватных репозиториев</string><string name="projects_sign_in_repositories">Войдите для доступа к репозиториям</string>
+    <string name="agent_installing_binary">Установка…</string><string name="workspace_files">Файлы</string><string name="workspace_no_files">Файлов пока нет</string><string name="workspace_project_terminal">Терминал проекта</string><string name="workspace_preview_url">URL предпросмотра</string><string name="workspace_preview_not_running">Предпросмотр не запущен</string>    <string name="agent_connection_verified">Подключение к %1$s проверено.</string><string name="agent_status_verified">Проверено</string>
+    <string name="chat_take_photo">Сделать фото</string><string name="chat_choose_files">Выбрать файлы</string><string name="chat_camera_unavailable">Нет доступного приложения камеры</string>
+    <string name="export_busy">Остановите задачу, терминал, сборку или сохранение перед экспортом.</string><string name="export_success">%1$s экспортирован</string><string name="export_failed">Ошибка экспорта: %1$s</string><string name="unknown_error">Неизвестная ошибка</string><string name="file_saved">Файл сохранён</string><string name="file_save_failed">Не удалось сохранить файл</string><string name="select_files">Выбрать файлы</string><string name="select_all">Выбрать всё</string><string name="export_project_zip">Экспортировать проект в ZIP</string><string name="creating_zip">Создание ZIP…</string><string name="download_zip">Скачать ZIP</string><string name="unsaved_changes">Несохранённые изменения</string><string name="unsaved_changes_description">Сохранить изменения перед выходом?</string><string name="save">Сохранить</string><string name="discard">Отбросить</string><string name="keep_editing">Продолжить редактирование</string><string name="file_changed_title">Файл изменён</string><string name="file_changed_description">Файл изменился вне редактора. Перезагрузите его, чтобы не перезаписать новые изменения.</string><string name="reload">Перезагрузить</string><string name="cancel">Отмена</string><string name="close_file">Закрыть файл</string><string name="save_file">Сохранить файл</string><string name="copy_file_contents">Копировать содержимое</string><string name="edit_file">Редактировать файл</string><string name="no_content">Нет содержимого</string><string name="file_could_not_read">Не удалось прочитать файл.</string><string name="file_binary_description">Двоичные файлы нельзя просматривать или редактировать.</string><string name="file_invalid_utf8_description">Можно редактировать только корректные текстовые файлы UTF-8.</string><string name="file_unsafe_description">Этот защищённый или небезопасный путь нельзя открыть.</string><string name="file_too_large_description">Просмотр, только чтение</string><string name="undo">Отменить</string><string name="redo">Повторить</string><string name="find_in_file">Найти в файле</string><string name="find">Найти</string><string name="previous_match">Предыдущее совпадение</string><string name="next_match">Следующее совпадение</string><string name="unsaved">Не сохранено</string><string name="saved">Сохранено</string>
+<string name="android_build_tab">Сборка</string><string name="android_logcat_tab">Logcat</string><string name="android_health_tab">Проверка</string><string name="close">Закрыть</string><string name="refresh">Обновить</string><string name="more_options">Другие параметры</string><string name="force_rebuild">Принудительная сборка</string><string name="clean_project">Очистить проект</string><string name="build_progress">Ход сборки</string><string name="android_stage_idle">Готово</string><string name="android_stage_preparing">Подготовка</string><string name="android_stage_resolving">Зависимости</string><string name="android_stage_compiling">Компиляция</string><string name="android_stage_resources">Ресурсы</string><string name="android_stage_packaging">Упаковка</string><string name="android_stage_finding_apk">Поиск APK</string><string name="android_stage_installing">Установка</string><string name="android_stage_launching">Запуск</string><string name="android_stage_complete">Завершено</string><string name="android_stage_failed">Ошибка</string><string name="android_stage_cancelling">Отмена</string><string name="android_stage_cancelled">Отменено</string><string name="android_tools_required">Для сборки необходимы инструменты разработки Android.</string><string name="install_android_tools">Установить инструменты Android</string><string name="build">Собрать</string><string name="install">Установить</string><string name="run">Запустить</string><string name="build_and_run">Собрать и запустить</string><string name="cancel_operation">Отменить операцию</string><string name="build_issues">Проблемы сборки</string><string name="unknown_package">Неизвестный пакет</string><string name="installed">Установлено</string><string name="not_installed">Не установлено</string><string name="stale_apk_warning">Исходники изменились после создания APK.</string><string name="apk_version_info">мин. SDK %1$s · целевой SDK %2$s</string><string name="share">Поделиться</string><string name="save_copy">Сохранить копию</string><string name="copy_path">Копировать путь</string><string name="app_info">О приложении</string><string name="uninstall">Удалить</string><string name="show_build_details">Показать подробности</string><string name="hide_build_details">Скрыть подробности</string><string name="copy_log">Копировать журнал</string><string name="logcat_access_required">Требуется доступ к Logcat</string><string name="logcat_access_description">Один раз выдайте разрешение журналов через ADB и обновите экран.</string><string name="copy_command">Копировать команду</string><string name="search_logs">Поиск в журналах</string><string name="pause">Пауза</string><string name="resume">Продолжить</string><string name="clear">Очистить</string><string name="project_health">Состояние проекта</string><string name="fix">Исправить</string>
+<string name="android_screen_title">Android</string><string name="android_ready_to_build">Готово к сборке</string><string name="android_ready_to_rebuild">Готово к пересборке</string><string name="android_ready_to_run">Готово к запуску</string><string name="android_ready_to_install">Готово к установке</string><string name="android_build_failed_title">Сборка не удалась</string><string name="android_source_changed_short">Код изменён</string><string name="android_build_current_installed">Актуально · установлено</string><string name="android_build_current_not_installed">Сборка актуальна · Готова к установке</string><string name="run_app">Запустить приложение</string><string name="android_build_again">Собрать снова</string><string name="android_build_output">Вывод сборки</string><string name="android_view">Открыть</string><string name="android_completed_in">Завершено за %1$s</string><string name="android_build_in_progress">Выполняется %1$s</string><string name="android_no_build_yet">Нет сборки</string><string name="android_no_build_output">Вывода сборки пока нет.</string>
+<string name="project_type">Тип проекта</string><string name="project_type_general">Обычный</string><string name="project_type_compose">Compose</string><string name="project_type_xml">XML</string><string name="android_estimated_remaining">Осталось около %1$s</string><string name="android_finishing_build">Завершение сборки…</string><string name="android_estimating_build">Оценка времени сборки…</string><string name="android_usually_takes">Обычно около %1$s</string>
+<string name="diagnostics_title">Диагностика разработчика</string><string name="diagnostics_refresh">Обновить диагностику</string><string name="diagnostics_memory">Память</string><string name="diagnostics_app_memory">Память приложения</string><string name="diagnostics_java_heap">Куча Java</string><string name="diagnostics_processes">Активные процессы</string><string name="diagnostics_no_processes">Процессы разработки не запущены</string><string name="diagnostics_stop_inactive">Остановить неактивные процессы</string><string name="diagnostics_buffers">Буферы приложения</string><string name="diagnostics_messages">Сообщения чата</string><string name="diagnostics_live_activity">Строки активности</string><string name="diagnostics_terminal_buffer">Текст терминала</string><string name="diagnostics_build_log">Журнал сборки</string><string name="diagnostics_logcat_lines">Строки журнала</string><string name="diagnostics_file_entries">Загруженные файлы</string><string name="diagnostics_runtime_cache">Кэш вывода среды</string><string name="diagnostics_cached_output">Кэшированный вывод</string><string name="diagnostics_clear_cache">Очистить временный вывод</string><string name="diagnostics_cache_disabled">Идёт задача</string><string name="diagnostics_recent_exit">Недавняя проблема</string><string name="diagnostics_no_recent_exit">Недавних сбоев и ANR нет</string><string name="diagnostics_inactive_stopped">Неактивные процессы остановлены</string><string name="diagnostics_cache_busy">Дождитесь завершения активной работы</string><string name="diagnostics_cache_cleared">Временный вывод очищен</string>
+    <string name="run_detail_resuming">Возобновление после перезапуска</string>
+    <string name="run_detail_interrupted_by_restart">Прервано перезапуском</string>
+    <string name="run_detail_engine_unavailable">Движок недоступен</string>
+    <string name="run_detail_resume_impossible">Не удалось возобновить после перезапуска Outlaw</string>
+    <string name="run_detail_cancelled">Отменено</string>
+    <string name="run_detail_stopped">Остановлено</string>
+    <string name="run_detail_interrupted">Прервано</string>
+    <string name="run_detail_park_refused">Отклонено: нет ответа за 10 мин</string>
+    <!-- H6b autonomy (R2) -->
+    <string name="run_detail_queued">В очереди</string>
+    <string name="run_wait_previous">ждёт предыдущую задачу</string>
+    <string name="run_wait_network">ждёт сеть</string>
+    <string name="run_wait_wifi">ждёт Wi-Fi</string>
+    <string name="run_wait_charging">ждёт зарядку</string>
+    <string name="run_wait_battery">батарея разряжена</string>
+    <string name="run_wait_thermal">телефон перегрет</string>
+    <string name="run_detail_previous_failed">Отменено: предыдущая задача не прошла</string>
+    <string name="run_detail_waiting_network">Ожидание сети</string>
+    <string name="run_detail_paused_network">Пауза · сеть</string>
+    <string name="run_detail_emergency_stop">Экстренная остановка</string>
+    <string name="run_detail_undelivered">Не доставлено сообщений: %1$d</string>
+    <string name="run_stop_all_label">Остановить всё (экстренно)</string>
+    <string name="autonomy_title">Автономность</string>
+    <string name="autonomy_power_low">Батарея разряжена</string>
+    <string name="autonomy_power_hot">Телефон перегрет</string>
+    <string name="autonomy_schedules">Запланированные задачи</string>
+    <string name="autonomy_schedules_empty">Нет расписаний</string>
+    <string name="autonomy_schedule_next">Следующий запуск: %1$s</string>
+    <string name="autonomy_schedule_failed_off">Отключено после неудачных запусков: %1$d</string>
+    <string name="autonomy_schedule_retrying">Запуск не удался %1$d× — повтор</string>
+    <string name="autonomy_schedule_remove">Удалить</string>
+    <string name="autonomy_repeat_once">Один раз</string>
+    <string name="autonomy_repeat_hourly">Каждый час</string>
+    <string name="autonomy_repeat_daily">Каждый день</string>
+    <string name="autonomy_repeat_weekdays">По будням</string>
+    <string name="autonomy_repeat_weekly">Каждую неделю</string>
+    <!-- S2: Outlaw first run + project sheet -->
+    <string name="firstrun_step">Шаг %1$d из %2$d</string>
+    <string name="firstrun_language_title">Ваш язык</string>
+    <string name="firstrun_language_body">Outlaw использует его везде: экраны, уведомления и ответы агента.</string>
+    <string name="firstrun_continue">Продолжить</string>
+    <string name="firstrun_later">Позже</string>
+    <string name="firstrun_engine_title">Ваш движок</string>
+    <string name="firstrun_engine_recommended">Рекомендуется</string>
+    <string name="firstrun_runtime_title">Linux на вашем телефоне</string>
+    <string name="firstrun_runtime_body">Свой Linux, один раз</string>
+    <string name="firstrun_runtime_size">Около %1$s для загрузки</string>
+    <string name="firstrun_runtime_start">Скачать</string>
+    <string name="firstrun_runtime_resume">Продолжить загрузку</string>
+    <string name="firstrun_runtime_bytes">%1$s из %2$s</string>
+    <string name="firstrun_runtime_weak">Слабая сеть</string>
+    <string name="firstrun_runtime_interrupted">Пауза · сохранено %1$s</string>
+    <string name="firstrun_runtime_stopped">Загрузка остановилась. Ничего не потеряно: попробуйте снова.</string>
+    <string name="firstrun_runtime_installing">Установка…</string>
+    <string name="firstrun_signin_title">Подключить %1$s</string>
+    <string name="firstrun_project_title">Ваш первый проект</string>
+    <string name="projsheet_name">Название</string>
+    <string name="projsheet_source">Начать с</string>
+    <string name="projsheet_source_new">Новый</string>
+    <string name="projsheet_source_folder">Папка</string>
+    <string name="projsheet_source_git">Клон Git</string>
+    <string name="projsheet_source_zip">Zip-архив</string>
+    <string name="projsheet_git_url">URL репозитория</string>
+    <string name="projsheet_pick_folder">Выбрать папку</string>
+    <string name="projsheet_pick_zip">Выбрать zip</string>
+    <string name="projsheet_path">Папка проекта</string>
+    <string name="projsheet_engine">Движок</string>
+    <string name="projsheet_mode">Подтверждения</string>
+    <string name="projsheet_mode_demander">Спрашивать</string>
+    <string name="projsheet_mode_plan">План</string>
+    <string name="projsheet_mode_auto">Авто</string>
+    <string name="projsheet_mode_demander_hint">Спрашивает перед действием</string>
+    <string name="projsheet_mode_plan_hint">Планирует, потом спрашивает</string>
+    <string name="projsheet_mode_auto_hint">Действует без вопросов</string>
+    <string name="projsheet_create">Создать проект</string>
+    <string name="projsheet_error_name">Назовите проект</string>
+    <string name="projsheet_error_url">Введите адрес https:// или git@</string>
+    <string name="projsheet_error_pick">Сначала выберите, что импортировать</string>
+    <string name="projsheet_copying">Копирование папки…</string>
+    <string name="projsheet_folder_failed">Не удалось скопировать папку: %1$s</string>
+    <string name="projsheet_folder_too_large">Папка слишком большая для копирования (больше %1$s).</string>
+    <string name="projsheet_folder_too_deep">Папка слишком глубокая для копирования (больше %1$d уровней).</string>
+    <string name="projsheet_folder_empty">Пустая папка</string>
+    <string name="projsheet_folder_imported">Проект %1$s импортирован</string>
+    <!-- S4 Réglages -->
+    <string name="s4_sec_engines">Движки</string>
+    <string name="s4_engines_row">Движки</string>
+    <string name="s4_sec_projects">Проекты и подтверждения</string>
+    <string name="s4_approvals_row">Подтверждения по проектам</string>
+    <string name="s4_approvals_title">Проекты и подтверждения</string>
+    <string name="s4_approvals_none">Проектов пока нет</string>
+    <string name="s4_mode_demander">Спрашивать</string>
+    <string name="s4_mode_plan">План</string>
+    <string name="s4_mode_auto">Авто</string>
+    <string name="s4_sec_appearance_language">Оформление и язык</string>
+    <string name="s4_sec_updates">Обновления</string>
+    <string name="s4_update_check">Проверить обновления</string>
+    <string name="s4_update_checking">Проверка…</string>
+    <string name="s4_update_check_failed">Сервер обновлений недоступен. Проверьте подключение и повторите попытку.</string>
+    <string name="s4_update_uptodate">Актуально</string>
+    <string name="s4_update_install">Установить обновление</string>
+    <string name="s4_update_downloading">Загрузка… %1$s из %2$s</string>
+    <string name="s4_update_downloading_unknown">Загрузка…</string>
+    <string name="s4_update_installing">Открываем установщик…</string>
+    <string name="s4_update_permission">Разрешите Outlaw устанавливать приложения в настройках Android и нажмите снова.</string>
+    <string name="s4_sec_advanced">Дополнительно</string>
+    <string name="s4_approvals_page_title">Подтверждения</string>
+    <string name="s4_approvals_section_modes">Режим по проектам</string>
+    <!-- FX111b: DEV11 item 2, private-address refusal; %3$s = settings_title -->
+    <string name="mcp_refused_private" formatted="true">%1$s указывает на частный или локальный адрес (%2$s); такой адрес может использовать только сервер, который вы сами добавили в разделе «%3$s»</string>
+    <string name="uxa_image_open">Открыть изображение</string>
+    <string name="uxa_image_unavailable">Изображение недоступно</string>
+    <string name="uxv1_engine_download">%1$d МБ · ~%2$d мин по 4G</string>
+    <string name="uxv1_tab_discussions">Главная</string>
+    <string name="uxv1_tab_agents">Агенты</string>
+    <string name="uxv1_hub_engines">Движки</string>
+    <string name="uxv1_hub_engine_active">Используется</string>
+    <string name="uxv1_hub_interfaces">Веб-интерфейсы</string>
+    <string name="uxv1_hub_dsh_web">DeepSeek Harness</string>
+    <string name="uxv1_hub_opencode_web">OpenCode</string>
+    <string name="uxv1_hub_web_install_first">Сначала установи</string>
+    <string name="uxv1_hub_memory">Память и навыки</string>
+    <string name="uxv1_hub_hermes">Память проекта</string>
+    <string name="uxv1_hub_memory_global">Глобальная память</string>
+    <string name="uxv1_hub_self">Самоулучшение</string>
+    <string name="uxv1_web_need_project_title">Сначала открой проект</string>
+    <string name="uxv1_web_need_project_body">Открой проект</string>
+    <string name="uxv1_dsh_not_installed_title">DeepSeek Harness не установлен</string>
+    <string name="uxv1_dsh_not_installed_body">Не установлен · 28 МБ</string>
+    <string name="uxv1_dsh_not_auto_title">Переключи проект на «Свободный»</string>
+    <string name="uxv1_dsh_failed_title">DeepSeek Harness не запустился</string>
+    <string name="uxv1_dsh_failed_body">Его сервер остановился или запускался слишком долго. Попробуй ещё раз; в подробностях — последние строки.</string>
+    <string name="uxv1_dsh_starting">DeepSeek Harness запускается…</string>
+    <string name="uxv1_dsh_starting_body">Запуск…</string>
+    <string name="uxv1_dsh_running">Работает · %1$s</string>
+    <string name="uxv1_web_reload">Обновить</string>
+    <string name="uxv1_web_stop">Остановить</string>
+    <string name="uxv1_welcome_title">Добро пожаловать в Outlaw</string>
+    <string name="uxv1_welcome_body">Твоя мастерская кода — в телефоне.</string>
+    <string name="uxv1_dl_stop">Остановить загрузку</string>
+    <string name="uxv1_dl_estimate">≈ %1$d мин</string>
+    <string name="uxv1_dl_speed">%1$s/с</string>
+    <string name="uxv1_dl_left_seconds">меньше минуты</string>
+    <string name="uxv1_dl_left_minutes">осталось ~%1$d мин</string>
+    <!-- v23-int: F2's remote-MCP on-state still uses it (F3 had dropped it as dead) -->
+    <string name="uxv1_mcp_status_on">Вкл.</string>
+    <string name="v23_dsh_project_mode">Режим проекта</string>
+</resources>

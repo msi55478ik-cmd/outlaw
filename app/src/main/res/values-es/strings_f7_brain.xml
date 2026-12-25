@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F7 « Cerveau d’expert »: agent page rows, pack picker, Vécu list. -->
+<resources>
+    <string name="f7_brain_title">Cerebro</string>
+    <string name="f7_brain_none">Ninguno</string>
+    <string name="f7_pack_analyste_donnees">Analista de datos</string>
+    <string name="f7_pack_android_kotlin">Desarrollador Android</string>
+    <string name="f7_pack_audit_securite">Auditor de seguridad</string>
+    <string name="f7_pack_chef_produit">Jefe de producto</string>
+    <string name="f7_pack_chercheur">Investigador</string>
+    <string name="f7_pack_debogueur">Depurador</string>
+    <string name="f7_pack_designer_ui">Diseñador UI</string>
+    <string name="f7_pack_developpeur_fullstack">Desarrollador full-stack</string>
+    <string name="f7_pack_redacteur">Redactor</string>
+    <string name="f7_pack_relecteur_code">Revisor de código</string>
+    <string name="f7_pack_retro_ingenierie">Analista de interoperabilidad</string>
+    <!-- B4.3: each agent's toolbox (Outils, Repos) on its Cerveau page and the approval card's words. -->
+    <string name="f43_tools">Herramientas</string>
+    <string name="f43_repos">Referencias</string>
+    <string name="f43_install">Instalar</string>
+    <string name="f43_update">Actualizar</string>
+    <string name="f43_clone">Clonar</string>
+    <string name="f43_installed">Instalado</string>
+    <string name="f43_failed">Error</string>
+    <string name="f43_ask_install">Instalar %1$s para %2$s</string>
+    <string name="f43_ask_clone">Clonar %1$s para %2$s</string>
+    <string name="f43_agent_retro_name">Ingeniería inversa</string>
+    <string name="f43_agent_retro_role">Analiza los APK, binarios, formatos y protocolos que tienes derecho a estudiar, con radare2, jadx, apktool, capa y YARA. Solo defensivo.</string>
+</resources>

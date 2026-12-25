@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">Доступные</string>
+    <string name="b3p_tab_connected">Подключённые</string>
+    <string name="b3p_sec_web">В интернете</string>
+    <string name="b3p_web">Поиск в интернете</string>
+    <string name="b3p_weather">Погода</string>
+    <string name="b3p_maps">Карты</string>
+    <string name="b3p_on">Включено</string>
+    <string name="b3p_builtin">Встроено · всегда включено</string>
+    <string name="b3p_examples">Попробуйте попросить</string>
+    <string name="b3p_consent">Доступ даётся один раз, здесь. Дальше ваши агенты читают %1$s без повторных вопросов; отправка или любые изменения всегда требуют вашего согласия.</string>
+    <string name="b3p_copied">Скопировано — вставьте в чат</string>
+    <string name="b3p_d_mail">Читать, разбирать и писать письма</string>
+    <string name="b3p_d_calendar">Смотреть ближайшие события</string>
+    <string name="b3p_d_notion">Искать по страницам и заметкам</string>
+    <string name="b3p_d_github">Репозитории, задачи и pull requests</string>
+    <string name="b3p_d_slack">Писать в ваши каналы</string>
+    <string name="b3p_d_telegram">Написать вам, когда готово</string>
+    <string name="b3p_d_discord">Публиковать на вашем сервере</string>
+    <string name="b3p_d_ai">Ещё одна модель для агентов</string>
+    <string name="b3p_d_composio">Сотни приложений в одном подключении</string>
+    <string name="b3p_d_web">Искать и читать страницы</string>
+    <string name="b3p_d_weather">Прогноз для любого города</string>
+    <string name="b3p_d_maps">Найти место и его адрес</string>
+    <string name="b3p_ex_mail_1">Кратко перескажи непрочитанные письма за сегодня</string>
+    <string name="b3p_ex_mail_2">Найди последний полученный счёт</string>
+    <string name="b3p_ex_mail_3">Набросай вежливый ответ на последнее письмо</string>
+    <string name="b3p_ex_calendar_1">Что у меня на этой неделе?</string>
+    <string name="b3p_ex_calendar_2">Я свободен завтра днём?</string>
+    <string name="b3p_ex_calendar_3">Перечисли мои встречи в понедельник</string>
+    <string name="b3p_ex_notion_1">Найди мои заметки о запуске</string>
+    <string name="b3p_ex_notion_2">Кратко перескажи страницу с планом</string>
+    <string name="b3p_ex_notion_3">На каких страницах упоминается бюджет?</string>
+    <string name="b3p_ex_github_1">Перечисли открытые задачи в моём репозитории</string>
+    <string name="b3p_ex_github_2">Что изменилось в последнем pull request?</string>
+    <string name="b3p_ex_github_3">Создай задачу про ошибку входа</string>
+    <string name="b3p_ex_slack_1">Опубликуй заметки о выпуске в #general</string>
+    <string name="b3p_ex_slack_2">Скажи команде, что сборка готова</string>
+    <string name="b3p_ex_slack_3">Поделись итогами дня в #updates</string>
+    <string name="b3p_ex_telegram_1">Напиши мне, когда тесты пройдут</string>
+    <string name="b3p_ex_telegram_2">Пришли мне итоги дня</string>
+    <string name="b3p_ex_telegram_3">Сообщи, если сайт упадёт</string>
+    <string name="b3p_ex_discord_1">Объяви о новой версии на сервере</string>
+    <string name="b3p_ex_discord_2">Опубликуй список изменений</string>
+    <string name="b3p_ex_discord_3">Поделись скриншотом нового экрана</string>
+    <string name="b3p_ex_web_1">Какая последняя версия Kotlin?</string>
+    <string name="b3p_ex_web_2">Сравни три лучших недорогих телефона</string>
+    <string name="b3p_ex_web_3">Перескажи мне эту статью</string>
+    <string name="b3p_ex_weather_1">Будет ли завтра дождь в Абиджане?</string>
+    <string name="b3p_ex_weather_2">Погода в Париже на выходных</string>
+    <string name="b3p_ex_weather_3">Нужна ли сегодня вечером куртка?</string>
+    <string name="b3p_ex_maps_1">Где ближайшая аптека к Кокоди?</string>
+    <string name="b3p_ex_maps_2">Найди адрес Лувра</string>
+    <string name="b3p_ex_maps_3">Покажи, где этот ресторан</string>
+</resources>

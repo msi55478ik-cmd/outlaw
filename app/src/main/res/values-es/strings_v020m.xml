@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v020m_soul">Alma</string>
+    <string name="v020m_read_line">Se lee al inicio de cada conversación · se ordena cada día</string>
+    <string name="v020m_list">Lista</string>
+    <string name="v020m_graph">Grafo</string>
+    <string name="v020m_forget">Olvidar</string>
+    <string name="v020m_forget_ask">¿Olvidar esta nota?</string>
+    <string name="v020m_forget_note">Olvidar: %1$s</string>
+    <string name="v020m_soul_empty">Aún sin escribir</string>
+    <string name="v020m_dot">%1$s: %2$s</string>
+    <string name="v020m_kind_person">Persona</string>
+    <string name="v020m_kind_project">Proyecto</string>
+    <string name="v020m_kind_preference">Preferencia</string>
+    <string name="v020m_kind_note">Nota</string>
+    <string name="v020m_kind_group">Tema</string>
+    <string name="v020m_all">Toda su memoria</string>
+    <string name="v020m_see_all">Ver todo (%1$d)</string>
+</resources>

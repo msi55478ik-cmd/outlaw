@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021t_worked">工作了 %1$s</string>
+    <string name="v021t_open">已展开</string>
+    <string name="v021t_closed">已收起</string>
+    <string name="v021t_waits_for_you">等你确认</string>
+    <string name="v021t_progress_working">已思考 %1$s</string>
+    <string name="v021t_progress_done">回复已就绪</string>
+    <string name="v021t_progress_cancelled">已取消</string>
+    <string name="v021t_progress_failed">失败</string>
+    <string name="v021t_tasks_title">任务</string>
+    <string name="v021t_tasks_count">%1$d / %2$d</string>
+    <string name="v021t_task_done">已完成</string>
+    <string name="v021t_task_todo">待完成</string>
+    <string name="v021t_tasks_progress">任务：已完成 %1$d / %2$d</string>
+    <string name="v021t_tasks_progress_bare">任务：已完成 %1$d</string>
+    <string name="v021t_report_title">工作报告</string>
+    <string name="v021t_report_changes">改了什么</string>
+    <string name="v021t_report_files">文件</string>
+    <string name="v021t_report_media">截图</string>
+    <string name="v021t_open_named">打开 %1$s</string>
+    <string name="v021t_plan_title">计划</string>
+    <string name="v021t_plan_open">阅读计划</string>
+    <string name="v021t_plan_continued">已按计划继续</string>
+    <string name="v021t_plan_reviewed">意见已发送</string>
+    <string name="v021t_close">关闭</string>
+    <string name="v021t_plan_continue_message">按这个计划继续。</string>
+    <string name="v021t_plan_review_message">继续之前，这是我对计划的意见：</string>
+    <string name="v021t_plan_hint">长按一段即可评论</string>
+    <string name="v021t_plan_comment">评论</string>
+    <string name="v021t_plan_review">修改意见</string>
+    <string name="v021t_plan_continue">继续</string>
+    <string name="v021t_quote">“%1$s”</string>
+    <string name="v021t_plan_comment_hint">你对这一段的意见</string>
+    <string name="v021t_plan_comment_save">添加</string>
+    <string name="v021t_cancel">取消</string>
+    <string name="v021t_sub_research">调研</string>
+    <string name="v021t_sub_browser">浏览器</string>
+    <string name="v021t_sub_self">助手</string>
+    <string name="v021t_sub_running">进行中</string>
+    <string name="v021t_sub_waiting">等你确认</string>
+    <string name="v021t_sub_done">已完成</string>
+    <string name="v021t_sub_stopped">已停止</string>
+    <string name="v021t_sub_open">打开 %1$s 的对话</string>
+    <string name="v021t_sub_stop_named">停止 %1$s</string>
+    <string name="v021t_sub_stop">停止</string>
+    <string name="v021t_back">返回</string>
+    <string name="v021t_sub_starting">%1$s 正在开始…</string>
+    <string name="v021t_sub_input">写给 %1$s</string>
+    <string name="v021t_sub_send">发送给 %1$s</string>
+    <string name="v021t_step_read">读取</string>
+    <string name="v021t_step_command">命令</string>
+    <string name="v021t_step_edit">修改</string>
+    <string name="v021t_step_search">搜索</string>
+    <string name="v021t_step_other">步骤</string>
+    <string name="v021t_sub_wrote">你写给了 %1$s</string>
+    <string name="v021t_sub_stop_message">现在停止助手 @%1$s。</string>
+    <plurals name="v021t_reads">
+        <item quantity="other">%d 次读取</item>
+    </plurals>
+    <plurals name="v021t_commands">
+        <item quantity="other">%d 条命令</item>
+    </plurals>
+    <plurals name="v021t_edits">
+        <item quantity="other">%d 处修改</item>
+    </plurals>
+    <plurals name="v021t_comments">
+        <item quantity="other">%d 条评论</item>
+    </plurals>
+</resources>

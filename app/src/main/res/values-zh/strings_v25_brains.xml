@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v25 vrais cerveaux: the agent's Mémoire (what it learned, its invented life, the real cases) and what Outlaw learned on the phone. -->
+<resources>
+    <string name="v25_learned_title">我学到的</string>
+    <string name="v25_learned_none">暂无</string>
+    <string name="v25_learning_switch">从我的任务中学习</string>
+    <string name="v25_lesson_error">已改正的错误</string>
+    <string name="v25_forget">忘记</string>
+    <string name="v25_souvenirs_title">回忆</string>
+    <string name="v25_invented_life">虚构经历</string>
+    <string name="v25_souvenir_retained">我的收获</string>
+    <string name="v25_souvenir_unless">例外</string>
+    <string name="v25_real_cases">真实案例</string>
+    <string name="v25_learned_here">在这部手机上学到的</string>
+    <string name="v25_fact_use">用 %1$s 代替 %2$s</string>
+    <string name="v25_fact_private">%1$s：私密值</string>
+    <string name="v25_fact_value">%1$s：%2$s</string>
+    <string name="v25_forget_confirm">忘记这条回忆？</string>
+    <string name="v25_read_all">阅读全部</string>
+    <plurals name="v25_learned_new">
+        <item quantity="other">本周新增 %d 条</item>
+    </plurals>
+</resources>

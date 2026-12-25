@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4.1 (FL8): account-refusal card (critic 5 N-M1, N-M2) and the onboarding key CTA. -->
+<resources>
+    <string name="fl8_lead_repeated">El mismo rechazo que antes: con una clave API de Gemini sigues sin esperar a Google.</string>
+    <string name="fl8_how">Cómo hacerlo</string>
+    <string name="fl8_opens_on">El enlace se abre en %1$s</string>
+    <string name="fl8_use_key">Usar una clave API de Gemini</string>
+    <string name="fl8_verify_key">Verificar la clave</string>
+    <string name="fl8_key_forget_title">¿Borrar la clave?</string>
+    <string name="fl8_key_forget_body">Outlaw la borra de este teléfono y vuelve al inicio de sesión con Google.</string>
+</resources>

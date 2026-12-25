@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">Global memory &amp; skills</string>
+    <string name="hm_title">Memory &amp; skills</string>
+    <string name="hm_back">Back</string>
+    <string name="hm_mem_section">Memory</string>
+    <string name="hm_mem_agent">Agent notes</string>
+    <string name="hm_mem_user">Your profile</string>
+    <string name="hm_usage">%1$d / %2$d chars</string>
+    <string name="hm_entries">Entries: %1$d</string>
+    <string name="hm_skills_section">Skills</string>
+    <string name="hm_skills_empty">No skills</string>
+    <string name="hm_badge_agent">Made by the agent</string>
+    <plurals name="hm_uses">
+        <item quantity="one">%1$d use</item>
+        <item quantity="other">%1$d uses</item>
+    </plurals>
+    <string name="hm_curator_section">Clean-up</string>
+    <string name="hm_curator_run">Suggest a clean-up</string>
+    <string name="hm_curator_none">Nothing to clean up.</string>
+    <string name="hm_prune">Delete “%1$s”</string>
+    <string name="hm_merge">Delete “%1$s” (duplicate of “%2$s”)</string>
+    <string name="hm_edit_title">Edit %1$s</string>
+    <string name="hm_edit_hint">One entry per §</string>
+    <string name="hm_save">Save</string>
+    <string name="hm_cancel">Cancel</string>
+    <string name="hm_confirm">Delete</string>
+    <string name="hm_confirm_title">Confirm the clean-up</string>
+    <string name="hm_confirm_body">The file %1$s will be deleted. This cannot be undone.</string>
+    <string name="hm_merge_reason">%1$d%% in common</string>
+    <string name="hm_apply_failed">The deletion failed: the file could not be removed. Nothing changed.</string>
+    <string name="hm_preview_failed">This clean-up can’t be prepared (%1$s). Nothing will be deleted.</string>
+    <string name="hm_err_unsafe_path">unsafe path</string>
+    <string name="hm_err_missing_file">file not found</string>
+</resources>

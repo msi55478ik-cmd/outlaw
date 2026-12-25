@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated. -->
+<resources>
+    <string name="engm_section_header">محركات تجريبية</string>
+    <string name="engm_badge">تجريبي</string>
+    <string name="engm_off">متوقف</string>
+    <string name="engm_not_installed">غير مثبت — ≈ %1$d م.ب</string>
+    <string name="engm_installing">جارٍ التثبيت — %1$d٪</string>
+    <string name="engm_size">≈ %1$d م.ب للتنزيل — ≈ %2$d م.ب بعد التثبيت</string>
+    <string name="engm_enable">تفعيل MausBot</string>
+    <string name="engm_install">تثبيت</string>
+    <string name="engm_cancel">إلغاء</string>
+    <string name="engm_open">فتح MausBot</string>
+    <string name="engm_remove">إلغاء التثبيت</string>
+    <string name="engm_openbot">فتح OpenBot</string>
+    <string name="engm_openbot_sub">حاسوب أو VPS</string>
+    <string name="engm_starting">جارٍ تشغيل MausBot…</string>
+    <string name="engm_stopped">MausBot متوقف.</string>
+    <string name="engm_start">تشغيل</string>
+    <string name="engm_stop">إيقاف</string>
+    <string name="engm_retry">إعادة المحاولة</string>
+    <string name="engm_reinstall">إعادة التثبيت</string>
+    <string name="engm_fail_port">المنفذ 8799 مستخدم من تطبيق آخر: يبقى MausBot متوقفًا للأمان.</string>
+    <string name="engm_fail_locked">تعذّر قفل MausBot لـ Outlaw وحده: يبقى متوقفًا للأمان.</string>
+    <string name="engm_fail_timeout">لم يستجب MausBot في الوقت المحدد.</string>
+    <string name="engm_fail_exited">توقف MausBot أثناء التشغيل.</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot يعمل</string>
+    <string name="engm_install_failed">توقف التثبيت. أعد المحاولة: يستأنف التنزيل من حيث توقف.</string>
+    <string name="engm_fail_patch">ملفات MausBot لا تطابق النسخة المقفلة التي تحقق منها Outlaw: يبقى متوقفًا للأمان. أعد تثبيت MausBot لاستعادة النسخة التي تم التحقق منها.</string>
+    <string name="engm_fail_orphan">ما زال MausBot يرد على المنفذ 8799 بعد الإيقاف. أعد تشغيل الهاتف إذا استمر ذلك.</string>
+    <string name="engm_remove_keeps_data">تبقى محادثات MausBot على الهاتف بعد إزالة التثبيت.</string>
+</resources>

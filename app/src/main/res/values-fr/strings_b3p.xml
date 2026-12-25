@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">Disponible</string>
+    <string name="b3p_tab_connected">Connectés</string>
+    <string name="b3p_sec_web">Sur le web</string>
+    <string name="b3p_web">Recherche web</string>
+    <string name="b3p_weather">Météo</string>
+    <string name="b3p_maps">Cartes</string>
+    <string name="b3p_on">Actif</string>
+    <string name="b3p_builtin">Intégré · toujours actif</string>
+    <string name="b3p_examples">Exemples à essayer</string>
+    <string name="b3p_consent">Tu donnes l’accès une seule fois, ici. Tes agents lisent ensuite %1$s sans redemander ; envoyer ou modifier quoi que ce soit te sera toujours demandé.</string>
+    <string name="b3p_copied">Copié — colle-le dans une discussion</string>
+    <string name="b3p_d_mail">Lire, trier et rédiger tes e-mails</string>
+    <string name="b3p_d_calendar">Voir tes prochains rendez-vous</string>
+    <string name="b3p_d_notion">Chercher dans tes pages et notes</string>
+    <string name="b3p_d_github">Dépôts, tickets et pull requests</string>
+    <string name="b3p_d_slack">Écrire dans tes canaux</string>
+    <string name="b3p_d_telegram">T’envoyer un message quand c’est fini</string>
+    <string name="b3p_d_discord">Publier sur ton serveur</string>
+    <string name="b3p_d_ai">Un autre modèle pour tes agents</string>
+    <string name="b3p_d_composio">Des centaines d’applis en une connexion</string>
+    <string name="b3p_d_web">Chercher et lire des pages</string>
+    <string name="b3p_d_weather">Prévisions pour n’importe quelle ville</string>
+    <string name="b3p_d_maps">Trouver un lieu et son adresse</string>
+    <string name="b3p_ex_mail_1">Résume mes e-mails non lus d’aujourd’hui</string>
+    <string name="b3p_ex_mail_2">Retrouve la dernière facture que j’ai reçue</string>
+    <string name="b3p_ex_mail_3">Prépare une réponse polie au dernier e-mail</string>
+    <string name="b3p_ex_calendar_1">Qu’est-ce que j’ai cette semaine ?</string>
+    <string name="b3p_ex_calendar_2">Suis-je libre demain après-midi ?</string>
+    <string name="b3p_ex_calendar_3">Liste mes réunions de lundi</string>
+    <string name="b3p_ex_notion_1">Trouve mes notes sur le lancement</string>
+    <string name="b3p_ex_notion_2">Résume ma page de feuille de route</string>
+    <string name="b3p_ex_notion_3">Quelles pages parlent du budget ?</string>
+    <string name="b3p_ex_github_1">Liste les tickets ouverts de mon dépôt</string>
+    <string name="b3p_ex_github_2">Qu’a changé la dernière pull request ?</string>
+    <string name="b3p_ex_github_3">Ouvre un ticket pour le bug de connexion</string>
+    <string name="b3p_ex_slack_1">Publie les notes de version dans #general</string>
+    <string name="b3p_ex_slack_2">Dis à l’équipe que la version est prête</string>
+    <string name="b3p_ex_slack_3">Partage le résumé du jour dans #updates</string>
+    <string name="b3p_ex_telegram_1">Écris-moi quand les tests passent</string>
+    <string name="b3p_ex_telegram_2">Envoie-moi le résumé du jour</string>
+    <string name="b3p_ex_telegram_3">Préviens-moi si le site tombe</string>
+    <string name="b3p_ex_discord_1">Annonce la nouvelle version sur le serveur</string>
+    <string name="b3p_ex_discord_2">Publie le journal des modifications</string>
+    <string name="b3p_ex_discord_3">Partage la capture du nouvel écran</string>
+    <string name="b3p_ex_web_1">Quelle est la dernière version de Kotlin ?</string>
+    <string name="b3p_ex_web_2">Compare les trois meilleurs téléphones pas chers</string>
+    <string name="b3p_ex_web_3">Résume-moi cet article</string>
+    <string name="b3p_ex_weather_1">Va-t-il pleuvoir à Abidjan demain ?</string>
+    <string name="b3p_ex_weather_2">La météo à Paris ce week-end</string>
+    <string name="b3p_ex_weather_3">Faut-il une veste ce soir ?</string>
+    <string name="b3p_ex_maps_1">Où est la pharmacie la plus proche de Cocody ?</string>
+    <string name="b3p_ex_maps_2">Trouve l’adresse du Louvre</string>
+    <string name="b3p_ex_maps_3">Montre-moi où est ce restaurant</string>
+</resources>

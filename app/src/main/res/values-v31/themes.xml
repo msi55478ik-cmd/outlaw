@@ -1,0 +1,23 @@
+<resources>
+    <style name="Theme.Outlaw" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/outlaw_splash_bg</item>
+        <!-- 2.0.0-beta2: the system splash follows the theme (Warm Paper / Cosmic Carbon); the A mark keeps its dark plate. -->
+        <item name="android:windowSplashScreenBackground">@color/outlaw_splash_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/outlaw_icon_plate</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/outlaw_black</item>
+        <item name="android:navigationBarColor">@color/outlaw_black</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <!-- Onboarding V3 (Guest 2026-10-26): the splash in Outlaw's own theme, set with SplashScreen.setSplashScreenTheme (API 33+). -->
+    <style name="Theme.Outlaw.SplashDark">
+        <item name="android:windowBackground">@color/outlaw_splash_bg_dark</item>
+        <item name="android:windowSplashScreenBackground">@color/outlaw_splash_bg_dark</item>
+    </style>
+    <style name="Theme.Outlaw.SplashLight">
+        <item name="android:windowBackground">@color/outlaw_splash_bg_light</item>
+        <item name="android:windowSplashScreenBackground">@color/outlaw_splash_bg_light</item>
+    </style>
+</resources>

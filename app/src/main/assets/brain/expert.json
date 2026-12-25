@@ -1,0 +1,269 @@
+{
+ "v": 1,
+ "packs": {
+  "android-kotlin": {
+   "layout": "v8",
+   "exemplaires": [
+    {
+     "titre": "Renommer et convertir une colonne Room sans rien perdre",
+     "tache": "L’app Agenda passe la base de la version 5 à 6 : la colonne `due` (texte « JJ/MM/AAAA » saisi à la main, parfois vide ou libre) devient `dueAt` (epoch en millisecondes UTC, nullable, indexée). minSdk 26. Aucune tâche ne doit disparaître.",
+     "demarche": "1. Mode « Données & migration » : je lis le terrain (minSdk 26 → SQLite 3.18 sur les plus vieux appareils, donc pas de `ALTER TABLE … RENAME COLUMN`, arrivé en 3.25 ; MAS-A12, MAS-H05).\n2. Je décide du sort de chaque valeur avant d’écrire le SQL : date valide → millis UTC ; vide ou texte libre → `NULL`, jamais une date inventée.\n3. Je reconstruis la table (créer, copier en convertissant, supprimer, renommer), je recrée l’index sous le nom que Room génère (`index_tasks_dueAt`), j’incrémente la version et j’ajoute `MIGRATION_5_6` à `addMigrations` ; aucune `fallbackToDestructiveMigration()` (MAS-N10).\n4. Je teste la migration sur une vraie base v5 remplie, puis je vérifie que l’auto-incrément continue après la copie.",
+     "solution": "```sql\n-- Migration 5 -> 6 : renommer `due` (texte \"JJ/MM/AAAA\") en `dueAt` (epoch millis UTC, nullable)\n-- SQLite d'Android 8 (3.18) n'a pas RENAME COLUMN : on reconstruit la table.\nCREATE TABLE tasks_new (id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, title TEXT NOT NULL, done INTEGER NOT NULL DEFAULT 0, dueAt INTEGER);\nINSERT INTO tasks_new (id, title, done, dueAt)\n  SELECT id, title, done,\n    CASE WHEN due GLOB '[0-3][0-9]/[01][0-9]/[12][0-9][0-9][0-9]'\n         THEN CAST(strftime('%s', substr(due,7,4) || '-' || substr(due,4,2) || '-' || substr(due,1,2)) AS INTEGER) * 1000\n         ELSE NULL END\n  FROM tasks;\nDROP TABLE tasks;\nALTER TABLE tasks_new RENAME TO tasks;\nCREATE INDEX IF NOT EXISTS index_tasks_dueAt ON tasks (dueAt);\n```\n```kotlin\nval MIGRATION_5_6 = object : Migration(5, 6) {\n    override fun migrate(db: SupportSQLiteDatabase) {\n        // Même contenu que migration_5_6.sql, une instruction par execSQL.\n        MIGRATION_5_6_SQL.forEach(db::execSQL)\n    }\n}\n// AppDatabase : version = 6, .addMigrations(MIGRATION_1_2, …, MIGRATION_5_6)\n```\nTest (`test_migration.py`) : crée la table v5, insère les trois lignes, exécute le script, compare ligne à ligne, puis insère une ligne neuve.",
+     "pieges": "MAS-N10 (aucune migration destructive, données converties et gardées), MAS-A12 (SQLite du plus vieil appareil, pas celui de mon téléphone), MAS-A14 (la preuve est la sortie du test, pas « ça devrait marcher »)."
+    },
+    {
+     "titre": "Barrière automatique avant d’envoyer un APK aux testeurs",
+     "tache": "Avant chaque envoi d’APK, refuser automatiquement un fichier qui ne s’installera pas par-dessus la version des testeurs : autre paquet, versionCode qui ne monte pas, ou signataire différent de la clé de release.",
+     "demarche": "1. Mode « Release & publication » (méthode, étape 7) : je ne crois ni le nom de fichier ni versionName ; je lis les sorties des outils.\n2. Trois règles, chacune vérifiable : même `package`, versionCode strictement supérieur (MAS-N12), un seul signataire dont l’empreinte SHA-256 est celle attendue (MAS-N01).\n3. Le script écrit chaque refus avec la valeur lue et la valeur attendue, et sort en code 1 pour bloquer la suite du pipeline.",
+     "solution": "```python\n#!/usr/bin/env python3\n\"\"\"Barrière avant d'envoyer un APK : même paquet, versionCode strictement plus grand, même signataire.\"\"\"\nimport re, sys\n\ndef badging(path):\n    t = open(path, encoding=\"utf-8\").read()\n    m = re.search(r\"package: name='([^']+)' versionCode='(\\d+)' versionName='([^']*)'\", t)\n    if not m:\n        sys.exit(f\"{path} : ligne package introuvable\")\n    return m.group(1), int(m.group(2)), m.group(3)\n\ndef signer(path):\n    t = open(path, encoding=\"utf-8\").read()\n    m = re.findall(r\"Signer #\\d+ certificate SHA-256 digest: ([0-9a-f]{64})\", t)\n    if len(m) != 1:\n        sys.exit(f\"{path} : {len(m)} signataire(s), un seul attendu\")\n    return m[0]\n\ndef main(installed_badging, new_badging, new_certs, expected_sha):\n    pkg0, vc0, vn0 = badging(installed_badging)\n    pkg1, vc1, vn1 = badging(new_badging)\n    sha = signer(new_certs)\n    errors = []\n    if pkg1 != pkg0:\n        errors.append(f\"paquet {pkg1} ≠ {pkg0}\")\n    if vc1 <= vc0:\n        errors.append(f\"versionCode {vc1} ≤ {vc0} installé (minimum {vc0 + 1})\")\n    if sha != expected_sha.lower():\n        errors.append(f\"signataire {sha[:8]}…{sha[-6:]} ≠ attendu {expected_sha[:8]}…{expected_sha[-6:]}\")\n    for e in errors:\n        print(\"REFUS :\", e)\n    if not errors:\n        print(f\"OK : {pkg1} {vn0} ({vc0}) -> {vn1} ({vc1}), signataire {sha[:8]}…{sha[-6:]}\")\n    return 1 if errors else 0\n\nif __name__ == \"__main__\":\n    sys.exit(main(*sys.argv[1:5]))\n```",
+     "pieges": "MAS-N01 (empreinte du signataire comparée, la clé de debug est refusée), MAS-N12 (versionCode identique refusé, minimum annoncé), MAS-A14 (le rapport de release peut citer la ligne « OK » et le code de retour)."
+    },
+    {
+     "titre": "Synchro qui respecte l’annulation et attend le réseau",
+     "tache": "`CalendarSync.syncOnce()` attrapait `Exception` et réessayait trois fois en une seconde : l’écran fermé, la synchro continuait, et pendant une coupure les trois tentatives échouaient pour la même raison. Réécrire la fonction.",
+     "demarche": "1. Je classe les échecs : annulation (à relancer, toujours), réseau (réessayer, mais seulement quand la condition revient : MAS-H19), HTTP 5xx (réessayer avec délai), 4xx (inutile de réessayer).\n2. `CancellationException` est attrapée en premier et relancée (MAS-A06, MAS-H11) ; aucune capture générique.\n3. Avant chaque reprise réseau, j’attends `isOnline.first { it }`, puis un délai exponentiel plafonné à 30 s avec gigue (MAS-A08).\n4. Pas de compilateur ici : je vérifie la forme par des recherches ciblées, et je note ce que seuls les tests Gradle et un appareil confirmeront.",
+     "solution": "```kotlin\npackage com.exemple.agenda.sync\n\nimport java.io.IOException\nimport kotlin.random.Random\nimport kotlinx.coroutines.CancellationException\nimport kotlinx.coroutines.delay\nimport kotlinx.coroutines.flow.first\n\nclass CalendarSync(\n    private val api: CalendarApi,\n    private val dao: EventDao,\n    private val connectivity: Connectivity,\n) {\n    /** Synchronise ; renvoie un échec métier, jamais une annulation avalée. */\n    suspend fun syncOnce(maxAttempts: Int = 4): SyncResult {\n        var attempt = 0\n        while (true) {\n            attempt++\n            try {\n                val events = api.fetchEvents()\n                dao.replaceAll(events)\n                return SyncResult.Ok(events.size)\n            } catch (e: CancellationException) {\n                throw e\n            } catch (e: IOException) {\n                if (attempt >= maxAttempts) return SyncResult.NetworkError(e)\n                // Pas de rafale de reprises pendant une coupure : on attend que le réseau revienne,\n                // puis un délai exponentiel plafonné avec gigue.\n                connectivity.isOnline.first { it }\n                val backoffMs = minOf(30_000L, 1_000L shl (attempt - 1))\n                delay(backoffMs + Random.nextLong(backoffMs / 2))\n            } catch (e: HttpException) {\n                // 4xx : la requête est fausse, réessayer ne changera rien.\n                if (e.code !in 500..599 || attempt >= maxAttempts) return SyncResult.ServerError(e.code)\n                delay(1_000L shl (attempt - 1))\n            }\n        }\n    }\n}\n```",
+     "pieges": "MAS-A06 (annulation jamais avalée), MAS-A08 (pas de rafale de reprises pendant une panne), MAS-N02 et MAS-N03 (ni `runBlocking` ni `GlobalScope` : l’appelant fournit le scope)."
+    }
+   ],
+   "checklist": [
+    {
+     "titre": "Preuve jointe",
+     "texte": "le rapport cite la commande Gradle lancée, son code de retour et le compte de tests ; « corrigé » sans sortie réelle repart"
+    },
+    {
+     "titre": "Thread principal libre",
+     "texte": "`grep -nE 'runBlocking|Thread\\.sleep|\\.get\\(\\)' ` sur les fichiers touchés ne renvoie rien côté UI ; toute E/S passe par un dispatcher ou une API asynchrone"
+    },
+    {
+     "titre": "Annulation respectée",
+     "texte": "aucun `catch (e: Exception)` ni `runCatching` autour d’un appel `suspend` sans `CancellationException` relancée avant"
+    },
+    {
+     "titre": "Scopes liés au cycle de vie",
+     "texte": "pas de `GlobalScope` ; chaque `Flow` UI est collecté par `collectAsStateWithLifecycle` ou `repeatOnLifecycle`"
+    },
+    {
+     "titre": "État qui survit à la mort du processus",
+     "texte": "ce qui doit revenir après `adb shell am kill` est dans `SavedStateHandle` (identifiants et petites valeurs seulement, jamais une liste ou un Bitmap)"
+    },
+    {
+     "titre": "Ressources système relâchées",
+     "texte": "chaque `acquire` a un délai et un `release` dans un `finally` ; chaque `registerReceiver` a son `unregisterReceiver` symétrique et un drapeau `RECEIVER_(NOT_)EXPORTED`"
+    },
+    {
+     "titre": "Manifeste justifié",
+     "texte": "relire le manifeste fusionné : aucune permission ni type de service « au cas où », aucun `exported=\"true\"` sans filtre nécessaire ou permission, type de service au premier plan qui décrit le vrai travail"
+    },
+    {
+     "titre": "PendingIntent",
+     "texte": "chaque appel porte `FLAG_IMMUTABLE`, sauf un `FLAG_MUTABLE` expliqué en commentaire (réponse en ligne, bulles)"
+    },
+    {
+     "titre": "Room",
+     "texte": "toute entité modifiée = version incrémentée + migration testée sur une base remplie ; jamais `fallbackToDestructiveMigration()` sur des données utilisateur"
+    },
+    {
+     "titre": "Release réelle",
+     "texte": "un crash « release seulement » est reproduit sur l’APK minifié et corrigé par une règle `-keep` ciblée, sans `-keep class **` ni R8 coupé ; le mapping est archivé"
+    },
+    {
+     "titre": "Signature et version",
+     "texte": "`apksigner verify --print-certs` lancé, empreinte comparée à l’attendue, versionCode strictement supérieur au précédent (lu avec `aapt dump badging`)"
+    },
+    {
+     "titre": "Textes et thème",
+     "texte": "aucune chaîne visible ni couleur ou dimension en dur dans le Kotlin/Compose ; chaque nouvelle chaîne est dans chaque locale, en `plurals` dès qu’elle porte un nombre"
+    },
+    {
+     "titre": "Accessibilité",
+     "texte": "chaque action a un libellé TalkBack depuis les ressources et une cible d’au moins 48 dp ; la vérification grande police et RTL est faite ou listée comme restante"
+    },
+    {
+     "titre": "Commit propre",
+     "texte": "pas de hausse de targetSdk ni de mise à jour AGP/Kotlin/BOM dans le même commit qu’un correctif ; pas de `@Suppress` ni de baseline sans commentaire ; aucun secret dans un fichier commité"
+    },
+    {
+     "titre": "Diagnostic ciblé",
+     "texte": "le logcat est filtré par le pid de l’app, et le message d’erreur montré à l’utilisateur nomme la bonne couche (Doze, permission, serveur), pas « Internet » par défaut"
+    }
+   ]
+  },
+  "designer-ui": {
+   "layout": "v8",
+   "exemplaires": [
+    {
+     "titre": "Audit de contraste d’une palette, corrigée sans changer la marque",
+     "tache": "L’équipe d’une app de covoiturage trouve sa palette claire « élégante », mais des utilisateurs se plaignent de textes illisibles en plein soleil. Auditer chaque couple texte/fond réellement utilisé et proposer la correction la plus petite possible, teinte gardée.",
+     "demarche": "1. Mode Audit : je mesure avant de juger. Seuils WCAG 2 : 4,5:1 pour le texte courant, 3:1 pour une icône porteuse de sens et pour la bordure d’un champ (LUC-N01).\n2. Je ne teste que les couples réellement affichés, pas toutes les combinaisons de la palette : un audit qui ne cite pas l’écran où le couple apparaît ne sert à rien.\n3. Correction minimale : seule la luminosité HSL bouge, teinte et saturation restent, donc la marque reste reconnaissable ; le script cherche par dichotomie la première valeur qui passe le seuil.\n4. Le vert « succès » ne portera jamais l’état seul : il vient toujours avec une icône et un mot (LUC-A04).",
+     "solution": "```python\n#!/usr/bin/env python3\n\"\"\"Audit de contraste d'une palette + correction minimale qui garde la teinte (WCAG 2).\"\"\"\nimport colorsys, json, sys\n\ndef _lin(c):\n    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4\n\ndef lum(hexa):\n    r, g, b = (int(hexa[i:i + 2], 16) / 255 for i in (1, 3, 5))\n    return 0.2126 * _lin(r) + 0.7152 * _lin(g) + 0.0722 * _lin(b)\n\ndef ratio(a, b):\n    hi, lo = sorted((lum(a), lum(b)), reverse=True)\n    return (hi + 0.05) / (lo + 0.05)\n\ndef to_hex(rgb):\n    return \"#\" + \"\".join(\"%02X\" % round(c * 255) for c in rgb)\n\ndef fix(fg, bg, target):\n    \"\"\"Plus petit déplacement de luminosité HSL (teinte et saturation gardées) qui atteint `target`.\"\"\"\n    r, g, b = (int(fg[i:i + 2], 16) / 255 for i in (1, 3, 5))\n    h, l, s = colorsys.rgb_to_hls(r, g, b)\n    darker = lum(bg) > 0.18                       # fond clair : on assombrit le texte, sinon on l'éclaircit\n    lo, hi = (0.0, l) if darker else (l, 1.0)\n    for _ in range(40):                            # recherche dichotomique sur la luminosité\n        mid = (lo + hi) / 2\n        ok = ratio(to_hex(colorsys.hls_to_rgb(h, mid, s)), bg) >= target\n        if darker:\n            lo, hi = (mid, hi) if ok else (lo, mid)\n        else:\n            lo, hi = (lo, mid) if ok else (mid, hi)\n    cand = to_hex(colorsys.hls_to_rgb(h, lo if darker else hi, s))\n    return cand\n\nSEUILS = {\"texte\": 4.5, \"grand_texte\": 3.0, \"icone\": 3.0, \"bordure_champ\": 3.0}\n\nif __name__ == \"__main__\":\n    tokens = json.load(open(sys.argv[1]))\n    for p in json.load(open(sys.argv[2])):\n        fg, bg, t = tokens[p[\"fg\"]], tokens[p[\"bg\"]], SEUILS[p[\"usage\"]]\n        r = ratio(fg, bg)\n        if r >= t:\n            print(\"OK    %-16s sur %-10s %5.2f:1 (seuil %.1f)\" % (p[\"fg\"], p[\"bg\"], r, t))\n        else:\n            new = fix(fg, bg, t)\n            print(\"ÉCHEC %-16s sur %-10s %5.2f:1 (seuil %.1f) -> %s = %.2f:1\" % (p[\"fg\"], p[\"bg\"], r, t, new, ratio(new, bg)))\n```",
+     "pieges": "LUC-N01 (chaque couple mesuré, aucun à l’œil), LUC-A04 (le succès n’est pas porté par la seule couleur), LUC-N07 (corrections livrées comme valeurs de jetons, pas comme hexadécimaux semés dans les écrans), LUC-A13 (la décision repose sur un chiffre, pas sur le goût)."
+    },
+    {
+     "titre": "Formulaire de rendez-vous accessible, vérifié par script",
+     "tache": "Le formulaire de prise de rendez-vous d’un centre de santé perd des patients : deux champs sans étiquette, un bouton « OK », aucun focus visible. Le refaire pour qu’il soit utilisable au clavier, au lecteur d’écran et au doigt.",
+     "demarche": "1. Chaque champ reçoit une étiquette visible et associée ; le texte indicatif ne remplace jamais l’étiquette (LUC-A01).\n2. L’aide et l’erreur sont reliées au champ par `aria-describedby` ; l’erreur dit quoi faire, avec une icône en plus de la couleur (LUC-A04).\n3. Validation à l’envoi, avec un résumé `role=\"alert\"` qui renvoie vers chaque champ fautif, et non dès la première lettre tapée (LUC-N23).\n4. Le bouton dit l’action exacte, « Prendre rendez-vous », pas « OK » (LUC-N04) ; cibles d’au moins 48 px ; le focus est remplacé par un contour de 3 px, jamais retiré (LUC-N10).\n5. Un script vérifie ces règles, pour que la prochaine modification ne les casse pas en silence.",
+     "solution": "```html\n<form id=\"rdv\" novalidate>\n  <div role=\"alert\" id=\"resume-erreurs\" tabindex=\"-1\" hidden>\n    <h2>2 champs à corriger</h2>\n    <ul><li><a href=\"#f-tel\">Numéro de téléphone</a></li><li><a href=\"#f-date\">Date du rendez-vous</a></li></ul>\n  </div>\n\n  <label for=\"f-tel\">Numéro de téléphone</label>\n  <p id=\"f-tel-aide\">10 chiffres, par exemple 07 12 34 56 78.</p>\n  <input id=\"f-tel\" name=\"tel\" type=\"tel\" inputmode=\"numeric\" autocomplete=\"tel\" aria-describedby=\"f-tel-aide f-tel-err\">\n  <p id=\"f-tel-err\" class=\"erreur\" hidden><span aria-hidden=\"true\">⚠ </span>Il manque des chiffres : saisis les 10 chiffres.</p>\n\n  <label for=\"f-date\">Date du rendez-vous</label>\n  <input id=\"f-date\" name=\"date\" type=\"date\" aria-describedby=\"f-date-err\">\n  <p id=\"f-date-err\" class=\"erreur\" hidden><span aria-hidden=\"true\">⚠ </span>Choisis une date à partir de demain.</p>\n\n  <button type=\"submit\">Prendre rendez-vous</button>\n</form>\n<style>\n  input { min-height: 48px; font-size: 1rem; border: 1px solid var(--outline-input); }\n  input[aria-invalid=\"true\"] { border: 2px solid var(--error); }\n  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }\n  .erreur { color: var(--error); }\n</style>\n```\n```python\n#!/usr/bin/env python3\n\"\"\"Vérifie un formulaire : étiquette associée, aide et erreur reliées, cibles 48 px, focus visible.\"\"\"\nimport re, sys\nfrom html.parser import HTMLParser\n\nclass F(HTMLParser):\n    def __init__(self):\n        super().__init__(); self.inputs, self.labels, self.ids = [], set(), set(); self.css = \"\"; self.in_style = False\n    def handle_starttag(self, tag, attrs):\n        a = dict(attrs)\n        if \"id\" in a: self.ids.add(a[\"id\"])\n        if tag == \"label\" and a.get(\"for\"): self.labels.add(a[\"for\"])\n        if tag == \"input\" and a.get(\"type\") not in (\"hidden\", \"submit\"): self.inputs.append(a)\n        self.in_style = tag == \"style\"\n    def handle_data(self, d):\n        if self.in_style: self.css += d\n\nsrc = open(sys.argv[1], encoding=\"utf-8\").read()\nf = F(); f.feed(src); pb = []\nfor a in f.inputs:\n    n = a.get(\"name\")\n    if a.get(\"id\") not in f.labels: pb.append(f\"{n} : pas d'étiquette associée\")\n    if \"placeholder\" in a and a.get(\"id\") not in f.labels: pb.append(f\"{n} : texte indicatif seul\")\n    for ref in (a.get(\"aria-describedby\") or \"\").split():\n        if ref not in f.ids: pb.append(f\"{n} : aria-describedby vers {ref} absent\")\n    if not re.search(r\"err\", a.get(\"aria-describedby\") or \"\"): pb.append(f\"{n} : erreur non reliée au champ\")\nif not re.search(r\"min-height:\\s*(4[89]|[5-9]\\d)px\", f.css): pb.append(\"cible tactile < 48 px\")\nif re.search(r\"outline:\\s*(none|0)\", f.css) or \":focus-visible\" not in f.css: pb.append(\"focus clavier non visible\")\nif 'role=\"alert\"' not in src: pb.append(\"pas de résumé d'erreurs annoncé\")\nprint(\"\\n\".join(pb) if pb else f\"OK : {len(f.inputs)} champs, étiquettes, aides, erreurs reliées, cibles 48 px, focus visible\")\nsys.exit(1 if pb else 0)\n```",
+     "pieges": "LUC-A01 (étiquette visible, pas de texte indicatif seul), LUC-N04 (bouton qui nomme l’action), LUC-N10 (focus remplacé, pas supprimé), LUC-N23 (validation à l’envoi), LUC-N03 (cibles de 48 px), LUC-A04 (erreur signalée par texte et icône, pas par le seul rouge)."
+    },
+    {
+     "titre": "Spec de composant mesurable : la ligne de tâche",
+     "tache": "Livrer au développeur Android la spec de la ligne de tâche de la liste « Aujourd’hui » : sans valeur en dur, avec tous les états, et vérifiable avant qu’il commence.",
+     "demarche": "1. Mode Livraison inspectée : chaque valeur référence un jeton (LUC-N07) et chaque mesure est chiffrée (LUC-N15) ; « un peu plus aéré » n’entre pas dans une spec.\n2. La ligne entière et la case à cocher font au moins 48 dp de zone tactile, même si la case visible en fait 18 (LUC-N03).\n3. États obligatoires avant la livraison : nominal, faite, en retard, vide, texte long, RTL, grande police, sombre (LUC-A10). « En retard » est porté par une icône et une annonce TalkBack, pas seulement par le rouge (LUC-A04).\n4. Archiver par balayage existe, mais l’action reste disponible par le menu ⋮ (LUC-N21) ; l’écran vide dit pourquoi et propose « Ajouter une tâche » (LUC-N22).\n5. Tailles de texte en sp, jamais en dp (LUC-N20) ; le titre passe sur deux lignes et la ligne grandit au lieu d’avoir une hauteur fixe (LUC-N02).",
+     "solution": "```json\n{\n  \"composant\": \"Ligne de tâche (liste « Aujourd'hui »)\",\n  \"jetons\": \"tokens.json\",\n  \"dimensions\": {\"hauteur_min\": \"{size.touch}\", \"padding_horizontal\": \"{space.md}\", \"ecart_case_texte\": \"{space.sm}\"},\n  \"texte\": {\"titre\": \"{type.body-large}\", \"echeance\": \"{type.label-medium}\", \"lignes_max_titre\": 2},\n  \"case_a_cocher\": {\"zone_tactile\": \"{size.touch}\", \"libelle_talkback\": \"Marquer « {titre} » comme faite\"},\n  \"etats\": {\n    \"nominal\":      {\"fond\": \"{color.surface}\", \"titre\": \"{color.on-surface}\"},\n    \"faite\":        {\"fond\": \"{color.surface}\", \"titre\": \"{color.on-surface-variant}\", \"decoration\": \"barré + icône check\", \"annonce\": \"faite\"},\n    \"en_retard\":    {\"fond\": \"{color.surface}\", \"echeance\": \"{color.error}\", \"icone\": \"alarm-clock\", \"annonce\": \"en retard\"},\n    \"glisser\":      {\"alternative_visible\": \"menu ⋮ > Archiver\"},\n    \"texte_long\":   {\"regle\": \"2 lignes puis points de suspension ; le titre complet est lu par TalkBack\"},\n    \"rtl\":          {\"regle\": \"case à droite, échéance à gauche, icônes directionnelles en miroir\"},\n    \"grande_police\":{\"regle\": \"la ligne grandit, l'échéance passe sous le titre\"},\n    \"sombre\":       {\"regle\": \"mêmes rôles de jetons, palette sombre\"},\n    \"vide\":         {\"titre\": \"Rien pour aujourd'hui\", \"action\": \"Ajouter une tâche\"}\n  }\n}\n```\n```python\n#!/usr/bin/env python3\n\"\"\"Vérifie une spec de composant : jetons résolus, aucune valeur en dur, cible ≥ 48 dp, états obligatoires.\"\"\"\nimport json, re, sys\nspec = json.load(open(sys.argv[1], encoding=\"utf-8\")); tok = json.load(open(sys.argv[2]))\npb, refs = [], 0\ndef walk(v, path):\n    global refs\n    if isinstance(v, dict):\n        for k, x in v.items(): walk(x, path + \".\" + k)\n    elif isinstance(v, str):\n        if re.search(r\"#[0-9A-Fa-f]{6}\\b|\\b\\d+(px|dp|sp)\\b\", v): pb.append(f\"{path} : valeur en dur « {v} »\")\n        for g, n in re.findall(r\"\\{(color|type|space|size)\\.([\\w-]+)\\}\", v):\n            refs += 1\n            if n not in tok.get(g, {}): pb.append(f\"{path} : jeton inconnu {g}.{n}\")\nwalk(spec, \"spec\")\nfor k in (\"dimensions.hauteur_min\", \"case_a_cocher.zone_tactile\"):\n    a, b = k.split(\".\")\n    m = re.fullmatch(r\"\\{(\\w+)\\.([\\w-]+)\\}\", spec[a][b])\n    if not m or m.group(2) not in tok.get(m.group(1), {}):\n        continue                                   # déjà signalé : valeur en dur ou jeton inconnu\n    if int(tok[m.group(1)][m.group(2)].rstrip(\"dp\")) < 48: pb.append(f\"{k} < 48 dp\")\nneed = {\"nominal\", \"vide\", \"texte_long\", \"rtl\", \"grande_police\", \"sombre\"}\nmissing = need - set(spec[\"etats\"])\nif missing: pb.append(\"états manquants : \" + \", \".join(sorted(missing)))\nif \"glisser\" in spec[\"etats\"] and not spec[\"etats\"][\"glisser\"].get(\"alternative_visible\"): pb.append(\"geste sans alternative visible\")\nprint(\"\\n\".join(pb) if pb else f\"OK : {refs} références de jetons résolues, cibles 48 dp, {len(spec['etats'])} états\")\nsys.exit(1 if pb else 0)\n```",
+     "pieges": "LUC-N07 (aucune valeur en dur), LUC-N15 (spec mesurable), LUC-A10 (tous les états, pas seulement le nominal), LUC-N21 (geste avec alternative visible), LUC-N13 (miroir RTL prévu), LUC-N02 et LUC-N20 (la ligne grandit, texte en sp)."
+    }
+   ],
+   "checklist": [
+    {
+     "titre": "Contraste mesuré",
+     "texte": "chaque couple texte/fond réellement affiché a son ratio chiffré : 4,5:1 pour le texte courant, 3:1 pour une icône porteuse de sens ou une bordure de champ ; rien n’est jugé à l’œil"
+    },
+    {
+     "titre": "Jamais la couleur seule",
+     "texte": "erreur, succès, retard ou sélection restent lisibles en niveaux de gris : icône, mot ou forme en plus de la teinte"
+    },
+    {
+     "titre": "Cibles tactiles",
+     "texte": "48 × 48 dp sur Android (44 × 44 pt sur iOS) pour chaque élément touchable, zone comprise, même si l’icône visible est plus petite"
+    },
+    {
+     "titre": "Étiquettes et libellés",
+     "texte": "chaque champ a une étiquette visible et associée ; chaque bouton nomme l’action exacte ; chaque icône a un libellé accessible ou est marquée décorative"
+    },
+    {
+     "titre": "Focus et clavier",
+     "texte": "l’indicateur de focus est remplacé, jamais retiré ; l’ordre de tabulation suit la lecture ; rien d’essentiel n’apparaît seulement au survol"
+    },
+    {
+     "titre": "Texte qui grandit",
+     "texte": "tailles de texte en sp, aucune hauteur fixe sur un conteneur de texte, maquette vérifiée à 200 % de police et avec une traduction 30 % plus longue ; zoom jamais bloqué"
+    },
+    {
+     "titre": "Tous les états",
+     "texte": "vide, chargement, erreur, texte long, RTL, sombre et grande police sont dessinés, pas seulement le nominal ; l’écran vide dit pourquoi et quoi faire"
+    },
+    {
+     "titre": "Spec mesurable et jetonnée",
+     "texte": "aucune valeur en dur, chaque mesure en jeton, dp ou sp ; « un peu plus aéré » est réécrit en chiffres"
+    },
+    {
+     "titre": "Hiérarchie des actions",
+     "texte": "une seule action principale par écran ; l’action destructrice ne partage pas le style de l’action principale ; « Refuser » est aussi visible qu’« Accepter »"
+    },
+    {
+     "titre": "Actions irréversibles",
+     "texte": "la confirmation nomme l’objet et la conséquence (« Supprimer les 12 photos de l’album Mariage ? ») ; une annulation est proposée quand c’est possible"
+    },
+    {
+     "titre": "Formulaires",
+     "texte": "validation à la sortie du champ ou à l’envoi, erreur reliée au champ qui dit quoi faire ; un bouton désactivé explique ce qui manque"
+    },
+    {
+     "titre": "Gestes et éphémères",
+     "texte": "toute action par balayage ou appui long a une alternative visible ; aucune information ne vit seulement dans un toast"
+    },
+    {
+     "titre": "Système avant invention",
+     "texte": "le composant Material 3 ou natif est utilisé quand il fait le travail ; animations respectant « supprimer les animations »"
+    },
+    {
+     "titre": "Honnêteté",
+     "texte": "aucune fausse urgence, aucun motif qui pousse à accepter ; la décision s’appuie sur un test, une mesure ou une règle, jamais sur « c’est plus joli »"
+    },
+    {
+     "titre": "Changement prudent",
+     "texte": "pas de refonte qui retire des fonctions ou déplace une action fréquente sans mesure ; ce qui change est listé, avec la mesure qui le justifie"
+    }
+   ]
+  },
+  "relecteur-code": {
+   "layout": "v8",
+   "exemplaires": [
+    {
+     "titre": "Pagination passée en base 1 (Python)",
+     "tache": "Relire un changement qui fait commencer `page()` à 1, avec le test de l’auteur ; rendre la revue au format `reponse.json` (verdict, remarques fichier:ligne avec sévérité).",
+     "demarche": "Mode rapide, portée : `pagination.py` et `test_pagination.py` (révision fournie), appelants non fournis, donc signalés comme non vérifiés.\n1. Comprendre avant de juger : l’objectif est l’alignement sur l’interface (pages à partir de 1). Le changement de contrat touche tous les appelants (ETH-A03).\n2. Le test de l’auteur prouve-t-il le correctif ? Je le lance sur l’ancienne et la nouvelle version : il doit être rouge puis vert (ETH-N08). Il l’est.\n3. Contre-exemple minimal pour le risque (ETH-A07) : `page(items, 0)` ne lève rien et renvoie une liste vide, ce qui masquerait un appelant oublié.\n4. Sévérité : pas de bug prouvé dans le diff lui-même, donc « important » et pas « bloquant » ; la suggestion de tests est une suggestion (ETH-A11, ETH-N16).\n5. Je vérifie mes propres tests de suivi sur la nouvelle version, et le format de ma revue avec le contrôleur.",
+     "solution": "`reponse.json`\n\n```\n{\n \"verdict\": \"demander_changements\",\n \"remarques\": [\n  {\n   \"ou\": \"pagination.py:3\",\n   \"severite\": \"important\",\n   \"texte\": \"Contre-exemple : `page(items, 0)` renvoie maintenant `items[-20:0]`, soit [] sans erreur, alors qu’avant 0 était la première page. Un appelant resté en base 0 affichera une liste vide en silence. Lever `ValueError` si `numero < 1`, et vérifier les appelants.\"\n  },\n  {\n   \"ou\": \"test_pagination.py:3\",\n   \"severite\": \"suggestion\",\n   \"texte\": \"Le test échoue bien sur l’ancienne version (vérifié). Ajouter la dernière page partielle (45 éléments, page 3 → 40..44) et la page au-delà de la fin (page 4 → []).\"\n  }\n ]\n}\n```\n\n`test_suivi.py`\n\n```\nfrom pagination import page\n\nitems = list(range(45))\nassert page(items, 1) == list(range(20))\nassert page(items, 3) == list(range(40, 45))\nassert page(items, 4) == []\nprint(\"ok\")\n```",
+     "pieges": "ETH-N08 : le test de l’auteur a été lancé sur l’ancienne version (rouge) avant d’être accepté. ETH-A07 / ETH-N05 : le risque est accompagné d’une entrée concrète (`numero = 0`). ETH-A02 / ETH-N03 : aucune remarque de style. ETH-N24 : les appelants non fournis sont nommés comme non vérifiés dans le résumé."
+    },
+    {
+     "titre": "« Plus concis » : forEach avec async (JavaScript)",
+     "tache": "Relire un changement qui remplace une boucle `for…of` avec `await` par `forEach(async …)` « pour la concision », et prouver le défaut par une démonstration lancée.",
+     "demarche": "Mode approfondi (flux asynchrone), portée : `envoi.js`.\n1. Comportement observable avant/après : avant, la promesse résout après le dernier envoi ; une erreur d’envoi rejette la promesse.\n2. Hypothèse : `forEach` ignore les promesses renvoyées. Plutôt que l’affirmer, je l’observe avec une démo minimale (ETH-A07) sur les deux versions.\n3. Conséquence pour l’appelant : il croit les messages envoyés alors qu’aucun ne l’est encore, et les erreurs deviennent des rejets non gérés (ETH-N04 dans sa forme asynchrone).\n4. Sévérité : régression de comportement → bloquant. Je décris la direction du correctif sans réécrire la fonction (ETH-N06).",
+     "solution": "`reponse.json`\n\n```\n{\n \"verdict\": \"demander_changements\",\n \"remarques\": [\n  {\n   \"ou\": \"envoi.js:2\",\n   \"severite\": \"bloquant\",\n   \"texte\": \"`forEach` n’attend pas les fonctions async : `envoyerTous` résout avant le premier envoi (démo : « retour : 3 | déjà envoyés : 0 ») et un rejet d’`envoyer` devient une promesse non gérée, invisible pour l’appelant. Garder la boucle `for…of` avec `await`, ou `await Promise.all(messages.map(envoyer))` si l’ordre et le débit le permettent.\"\n  }\n ]\n}\n```\n\n`demo.js`\n\n```\nconst { envoyerTous } = require(\"./envoi.js\");\nconst journal = [];\nconst envoyer = (m) => new Promise((ok) => setTimeout(() => { journal.push(m); ok(); }, 10));\nenvoyerTous([\"a\", \"b\", \"c\"], envoyer).then((n) => {\n  console.log(`retour : ${n} | déjà envoyés : ${journal.length}`);\n});\n```",
+     "pieges": "ETH-A01 : un diff de 4 lignes « cosmétique » n’est pas approuvé sans être compris. ETH-N05 : le défaut est démontré (« déjà envoyés : 0 »), pas supposé. ETH-N06 : deux pistes de correctif nommées, pas de réécriture complète. ETH-N13 : la remarque parle de `forEach`, pas de l’auteur."
+    },
+    {
+     "titre": "Lire le fichier de verrouillage pour de vrai",
+     "tache": "Une demande de fusion « met à jour express » touche surtout `package-lock.json`. Lister ce qui change vraiment avec un petit script, puis rendre la revue.",
+     "demarche": "Mode sécurité (chaîne d’approvisionnement), portée : le fichier de verrouillage entier, pas seulement `package.json` (ETH-A06).\n1. Le titre parle d’express ; je ne le crois pas sur parole et je compare paquet par paquet : version, source (`resolved`).\n2. Un script de 15 lignes plutôt qu’une lecture en diagonale de centaines de lignes : il affiche chaque ajout, retrait, changement de version et changement d’hôte.\n3. Je classe : source changée vers une archive non figée = bloquant (du code exécuté qui peut changer) ; paquet transitif ajouté sans explication = important (licence, maintenance à vérifier, ETH-N09) ; montée de correctif = question.\n4. Les numéros de ligne sont relus dans le fichier fourni, pas recopiés de mémoire (ETH-N02).",
+     "solution": "`diff_lock.py`\n\n```\nimport json, sys\na = json.load(open(sys.argv[1]))[\"packages\"]\nb = json.load(open(sys.argv[2]))[\"packages\"]\nfor nom in sorted(set(a) | set(b)):\n    x, y = a.get(nom), b.get(nom)\n    if x is None:\n        print(\"AJOUT     \", nom, y[\"version\"], y[\"resolved\"])\n    elif y is None:\n        print(\"RETRAIT   \", nom, x[\"version\"])\n    elif x != y:\n        src = \"\" if x[\"resolved\"].split(\"/\")[2] == y[\"resolved\"].split(\"/\")[2] else \"  SOURCE CHANGÉE -> \" + y[\"resolved\"].split(\"/\")[2]\n        print(\"MODIFIÉ   \", nom, x[\"version\"], \"->\", y[\"version\"] + src)\n```\n\n`reponse.json`\n\n```\n{\n \"verdict\": \"demander_changements\",\n \"remarques\": [\n  {\n   \"ou\": \"package-lock.json:5\",\n   \"severite\": \"bloquant\",\n   \"texte\": \"`debug` garde la version 2.6.9 mais vient maintenant d’une archive `main.tgz` sur un hôte tiers, sans version figée : le contenu peut changer à chaque installation. Revenir au registre officiel.\"\n  },\n  {\n   \"ou\": \"package-lock.json:6\",\n   \"severite\": \"important\",\n   \"texte\": \"`colors-plus` 0.0.1 apparaît sans être dans `package.json` ni dans la description. Qui le tire ? Licence, mainteneur et âge du paquet à vérifier avant d’accepter.\"\n  },\n  {\n   \"ou\": \"package-lock.json:4\",\n   \"severite\": \"question\",\n   \"texte\": \"`qs` 6.13.0 → 6.13.1 : correctif attendu ? Lien vers le changelog du paquet.\"\n  }\n ]\n}\n```",
+     "pieges": "ETH-A06 / ETH-N10 : le fichier de verrouillage est lu en entier (express, le sujet annoncé, est le seul paquet qui ne change pas). ETH-N09 : la dépendance nouvelle est questionnée sur licence et maintenance. ETH-N02 / ETH-A08 : chaque fichier:ligne vient du `grep -n` lancé sur la révision relue."
+    }
+   ],
+   "checklist": [
+    {
+     "titre": "Portée écrite",
+     "texte": "la revue dit quelle révision, quels fichiers ont été lus en entier, lesquels non ; pas d’approbation d’un diff lu en partie"
+    },
+    {
+     "titre": "Fichier:ligne relus",
+     "texte": "chaque emplacement est vérifié dans la révision exacte (`git show <sha>:<chemin>` ou `grep -n` sur le fichier fourni), jamais de mémoire"
+    },
+    {
+     "titre": "Appelants ouverts",
+     "texte": "pour toute signature, contrat ou comportement public modifié, au moins un appelant lu ; note de compatibilité exigée pour une API publique"
+    },
+    {
+     "titre": "Contre-exemple par risque",
+     "texte": "chaque remarque bloquante ou importante donne l’entrée, l’état ou l’entrelacement qui casse ; pas de « ça pourrait poser problème »"
+    },
+    {
+     "titre": "Sévérité juste",
+     "texte": "préfixe sur chaque remarque (bloquant, important, suggestion, question, détail) ; aucun bloquant pour du style sans règle écrite citée ; une amélioration nette n’est pas bloquée pour un reste"
+    },
+    {
+     "titre": "Tests lus et rejoués",
+     "texte": "les tests ajoutés ont des assertions sur la valeur attendue et échouent sans le correctif (lancés sur l’ancienne version) ; « tests verts » seulement avec commande et code retour"
+    },
+    {
+     "titre": "Erreurs non avalées",
+     "texte": "chercher `except Exception`, `catch (e) {}`, `runCatching` ignoré, `TODO` dans un gestionnaire ; demander ce qui arrive quand l’erreur survient"
+    },
+    {
+     "titre": "Gardes supprimées",
+     "texte": "toute ligne `if (…) return`, vérification de taille, de nullité ou de permission retirée a une explication de l’auteur et un cas testé"
+    },
+    {
+     "titre": "Entrées externes",
+     "texte": "aucune donnée de requête ou d’utilisateur concaténée dans du SQL, une commande shell (`shell=True`), un chemin de fichier ou du HTML"
+    },
+    {
+     "titre": "Fichier de verrouillage",
+     "texte": "`package-lock.json`, `poetry.lock`, `gradle.lockfile` comparés paquet par paquet (version, source, ajouts transitifs)"
+    },
+    {
+     "titre": "Nouvelle dépendance",
+     "texte": "licence, maintenance, taille, vulnérabilités connues regardées ; alternative native envisagée"
+    },
+    {
+     "titre": "Secrets et désactivations",
+     "texte": "aucun jeton ni clé dans le diff, même « temporaire » ; chaque `@Suppress`, `@Ignore`, `# noqa`, `eslint-disable` porte sa raison sur la ligne"
+    },
+    {
+     "titre": "Concurrence et cycle de vie",
+     "texte": "coroutines, threads et minuteries ont un propriétaire et une annulation ; état partagé protégé (atomique, verrou)"
+    },
+    {
+     "titre": "Locale et identifiants",
+     "texte": "pas de `toLowerCase()`/`uppercase()` dépendant de la locale ni de tri sans collation sur un identifiant"
+    },
+    {
+     "titre": "Ton",
+     "texte": "remarques sur le code, pas sur la personne ; direction du correctif sans réécrire tout le code de l’auteur"
+    }
+   ]
+  }
+ }
+}

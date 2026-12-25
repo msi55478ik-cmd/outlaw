@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F7 « Cerveau d’expert »: agent page rows, pack picker, Vécu list. -->
+<resources>
+    <string name="f7_brain_title">Brain</string>
+    <string name="f7_brain_none">None</string>
+    <string name="f7_pack_analyste_donnees">Data analyst</string>
+    <string name="f7_pack_android_kotlin">Android developer</string>
+    <string name="f7_pack_audit_securite">Security auditor</string>
+    <string name="f7_pack_chef_produit">Product manager</string>
+    <string name="f7_pack_chercheur">Researcher</string>
+    <string name="f7_pack_debogueur">Debugger</string>
+    <string name="f7_pack_designer_ui">UI/UX designer</string>
+    <string name="f7_pack_developpeur_fullstack">Full-stack developer</string>
+    <string name="f7_pack_redacteur">Writer</string>
+    <string name="f7_pack_relecteur_code">Code reviewer</string>
+    <string name="f7_pack_retro_ingenierie">Interoperability analyst</string>
+    <!-- B4.3: each agent's toolbox (Outils, Repos) on its Cerveau page and the approval card's words. -->
+    <string name="f43_tools">Tools</string>
+    <string name="f43_repos">References</string>
+    <string name="f43_install">Install</string>
+    <string name="f43_update">Update</string>
+    <string name="f43_clone">Clone</string>
+    <string name="f43_installed">Installed</string>
+    <string name="f43_failed">Failed</string>
+    <string name="f43_ask_install">Install %1$s for %2$s</string>
+    <string name="f43_ask_clone">Clone %1$s for %2$s</string>
+    <string name="f43_agent_retro_name">Reverse engineering</string>
+    <string name="f43_agent_retro_role">Analyzes the APKs, binaries, formats and protocols you are allowed to study, with radare2, jadx, apktool, capa and YARA. Defensive only.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v020m_soul">Душа</string>
+    <string name="v020m_read_line">Читается в начале каждого разговора · упорядочивается каждый день</string>
+    <string name="v020m_list">Список</string>
+    <string name="v020m_graph">Граф</string>
+    <string name="v020m_forget">Забыть</string>
+    <string name="v020m_forget_ask">Забыть эту заметку?</string>
+    <string name="v020m_forget_note">Забыть: %1$s</string>
+    <string name="v020m_soul_empty">Пока не написано</string>
+    <string name="v020m_dot">%1$s: %2$s</string>
+    <string name="v020m_kind_person">Человек</string>
+    <string name="v020m_kind_project">Проект</string>
+    <string name="v020m_kind_preference">Предпочтение</string>
+    <string name="v020m_kind_note">Заметка</string>
+    <string name="v020m_kind_group">Тема</string>
+    <string name="v020m_all">Вся его память</string>
+    <string name="v020m_see_all">Показать все (%1$d)</string>
+</resources>

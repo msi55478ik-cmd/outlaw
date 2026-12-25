@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">手机网络中断了连接。请重试，或切换 Wi-Fi/4G。</string>
+    <string name="v21_verify_key_refused">命令里不要放密钥：它会以明文保存。请把它放进保险箱，并从环境变量读取。</string>
+    <string name="v21_stop_still_winding_down">已停止的任务仍在关闭中。请稍后再试。</string>
+</resources>

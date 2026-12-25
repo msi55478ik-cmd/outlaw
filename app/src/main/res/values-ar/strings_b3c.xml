@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3c_idle">في وضع الراحة · جاهز</string>
+    <string name="b3c_working">يعمل</string>
+    <string name="b3c_updating">يتم التحديث</string>
+    <string name="b3c_last">آخر إجراء — %1$s</string>
+    <string name="b3c_processes">العمليات</string>
+    <string name="b3c_stop_all">إيقاف الكل</string>
+    <string name="b3c_fullscreen">ملء الشاشة</string>
+    <string name="b3c_stat_linux">لينكس على الهاتف</string>
+    <string name="b3c_take_title">أنت من يقرر</string>
+    <string name="b3c_take_stop">إيقاف المهمة</string>
+    <string name="b3c_copy">نسخ</string>
+    <string name="b3c_paste">لصق</string>
+    <string name="b3c_browser">المتصفح</string>
+    <plurals name="b3c_commands"><item quantity="zero">%1$d أوامر</item><item quantity="one">%1$d أمر</item><item quantity="two">%1$d أمران</item><item quantity="few">%1$d أوامر</item><item quantity="many">%1$d أمرًا</item><item quantity="other">%1$d أمر</item></plurals>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F7 « Cerveau d’expert »: agent page rows, pack picker, Vécu list. -->
+<resources>
+    <string name="f7_brain_title">الدماغ</string>
+    <string name="f7_brain_none">بلا</string>
+    <string name="f7_pack_analyste_donnees">محلل بيانات</string>
+    <string name="f7_pack_android_kotlin">مطوّر أندرويد</string>
+    <string name="f7_pack_audit_securite">مدقق أمان</string>
+    <string name="f7_pack_chef_produit">مدير منتج</string>
+    <string name="f7_pack_chercheur">باحث</string>
+    <string name="f7_pack_debogueur">مصحّح أخطاء</string>
+    <string name="f7_pack_designer_ui">مصمم واجهات</string>
+    <string name="f7_pack_developpeur_fullstack">مطوّر شامل</string>
+    <string name="f7_pack_redacteur">كاتب</string>
+    <string name="f7_pack_relecteur_code">مراجع شيفرة</string>
+    <string name="f7_pack_retro_ingenierie">محلل توافق</string>
+    <!-- B4.3: each agent's toolbox (Outils, Repos) on its Cerveau page and the approval card's words. -->
+    <string name="f43_tools">الأدوات</string>
+    <string name="f43_repos">مراجع</string>
+    <string name="f43_install">تثبيت</string>
+    <string name="f43_update">تحديث</string>
+    <string name="f43_clone">استنساخ</string>
+    <string name="f43_installed">مثبّت</string>
+    <string name="f43_failed">فشل</string>
+    <string name="f43_ask_install">تثبيت %1$s لـ %2$s</string>
+    <string name="f43_ask_clone">استنساخ %1$s لـ %2$s</string>
+    <string name="f43_agent_retro_name">الهندسة العكسية</string>
+    <string name="f43_agent_retro_role">يحلّل ملفات APK والملفات الثنائية والصيغ والبروتوكولات التي يحق لك دراستها، باستخدام radare2 وjadx وapktool وcapa وYARA. دفاعي فقط.</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.1, lane V (résultats) : plein écran, lecteur PDF, export PDF, navigateur intégré, commenter une capture, graphiques. -->
+<resources>
+    <string name="v021v_full_screen">Plein écran</string>
+    <string name="v021v_export_pdf">Exporter en PDF</string>
+    <string name="v021v_share">Partager</string>
+    <string name="v021v_close">Fermer</string>
+    <string name="v021v_reply_title">Réponse</string>
+    <string name="v021v_pdf_page">Page %1$d sur %2$d</string>
+    <string name="v021v_pdf_unreadable">Ce PDF ne s’ouvre pas ici.</string>
+    <string name="v021v_open_with">Ouvrir avec une autre app</string>
+    <string name="v021v_web_back">Page précédente</string>
+    <string name="v021v_web_forward">Page suivante</string>
+    <string name="v021v_web_reload">Recharger</string>
+    <string name="v021v_web_open_out">Ouvrir dans le navigateur</string>
+    <string name="v021v_web_secure">Connexion sécurisée</string>
+    <string name="v021v_web_not_secure">Connexion non sécurisée</string>
+    <string name="v021v_web_loading">Chargement…</string>
+    <string name="v021v_web_cite">Citer</string>
+    <string name="v021v_web_cite_empty">Sélectionne d’abord un passage</string>
+    <string name="v021v_comment">Commenter</string>
+    <string name="v021v_comment_hint">Fais glisser pour entourer une zone</string>
+    <string name="v021v_comment_note_hint">Ta remarque sur cette zone</string>
+    <string name="v021v_comment_add">Ajouter à la saisie</string>
+    <string name="v021v_comment_cancel">Annuler</string>
+    <string name="v021v_zone_tl">en haut à gauche</string>
+    <string name="v021v_zone_tc">en haut au centre</string>
+    <string name="v021v_zone_tr">en haut à droite</string>
+    <string name="v021v_zone_ml">au milieu à gauche</string>
+    <string name="v021v_zone_c">au centre</string>
+    <string name="v021v_zone_mr">au milieu à droite</string>
+    <string name="v021v_zone_bl">en bas à gauche</string>
+    <string name="v021v_zone_bc">en bas au centre</string>
+    <string name="v021v_zone_br">en bas à droite</string>
+    <string name="v021v_quote_image">Sur la capture, zone %1$s : %2$s</string>
+    <string name="v021v_quote_image_named">Sur la capture %1$s, zone %2$s : %3$s</string>
+    <string name="v021v_quote_page">Sur la page %1$s : « %2$s »</string>
+    <string name="v021v_chart_bar">Graphique en barres</string>
+    <string name="v021v_chart_line">Graphique en courbe</string>
+    <string name="v021v_chart_pie">Graphique en secteurs</string>
+    <string name="v021v_chart_a11y">%1$s : %2$s. %3$s</string>
+    <string name="v021v_chart_open">Ouvrir le graphique en plein écran</string>
+    <string name="v021v_export_failed">L’export n’a pas marché. Réessaie.</string>
+    <string name="v021v_pdf_title">Réponse</string>
+    <string name="v021v_web_page_a11y">Page web : %1$s</string>
+    <string name="v021v_quote_whole">Sur la capture : %1$s</string>
+    <string name="v021v_quote_whole_named">Sur la capture %1$s : %2$s</string>
+</resources>

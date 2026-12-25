@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H1b: the « Outlaw » native engine (picker entry, key card, typed start failures). -->
+<resources>
+    <string name="outlaw_engine_no_key">Outlaw 引擎还没有 API 密钥。请在 设置 › 引擎 › Outlaw 中添加 Gemini、DeepSeek、Anthropic、OpenAI 或 OpenRouter 密钥。</string>
+    <string name="outlaw_engine_refused_key">服务商拒绝了你的 API 密钥。请在 设置 › 引擎 › Outlaw 中重新验证或更换。</string>
+    <string name="outlaw_engine_no_approvals">审批尚未就绪（Linux 还没安装）：没有审批，Outlaw 引擎不会启动。</string>
+    <string name="outlaw_engine_no_workspace">找不到项目文件夹。</string>
+    <string name="outlaw_engine_open_keys">添加密钥</string>
+    <string name="outlaw_keys_title">Outlaw 引擎的 API 密钥</string>
+    <string name="outlaw_keys_paste">粘贴你的 API 密钥</string>
+    <string name="outlaw_keys_save">保存并检查</string>
+    <string name="outlaw_keys_remove">移除</string>
+    <string name="outlaw_keys_recheck">重新验证</string>
+    <string name="outlaw_keys_none">还没有密钥。</string>
+    <string name="outlaw_keys_saved_error">密钥未保存。</string>
+    <string name="outlaw_keys_status_ok">已验证</string>
+    <string name="outlaw_keys_status_unchecked">尚未验证</string>
+    <string name="outlaw_keys_status_invalid">被拒绝</string>
+    <string name="outlaw_keys_status_no_quota">额度用完</string>
+    <string name="outlaw_keys_status_unreachable">无法连接</string>
+    <string name="outlaw_keys_shared_gemini">共享的 Gemini 密钥</string>
+</resources>

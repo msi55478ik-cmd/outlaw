@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 B: the approval card (ChatGPT / Claude / Gemini style). -->
+<resources>
+    <string name="v022b_ap_pay">الدفع ببطاقتك؟</string>
+    <string name="v022b_ap_send_mail">إرسال بريد إلى %1$s؟</string>
+    <string name="v022b_ap_send_via">إرسال رسالة عبر %1$s؟</string>
+    <string name="v022b_ap_send">إرسال رسالة؟</string>
+    <string name="v022b_ap_secret">استخدام أحد مفاتيحك؟</string>
+    <string name="v022b_ap_delete_folder">حذف المجلد %1$s؟</string>
+    <string name="v022b_ap_delete">حذف %1$s؟</string>
+    <string name="v022b_ap_write_outside">تعديل ملف خارج المشروع؟</string>
+    <string name="v022b_ap_edit">تعديل %1$s؟</string>
+    <string name="v022b_ap_read_phone">فتح ملف من هاتفك؟</string>
+    <string name="v022b_ap_phone_data">الوصول إلى بيانات هاتفك؟</string>
+    <string name="v022b_ap_upload">إرسال ملف إلى %1$s؟</string>
+    <string name="v022b_ap_network_host">إرسال بيانات إلى %1$s؟</string>
+    <string name="v022b_ap_network">الاتصال بالإنترنت؟</string>
+    <string name="v022b_ap_push">نشر الشيفرة على الإنترنت؟</string>
+    <string name="v022b_ap_install">تثبيت %1$s؟</string>
+    <string name="v022b_ap_system">تعديل نظام لينكس؟</string>
+    <string name="v022b_ap_command">تشغيل %1$s؟</string>
+    <string name="v022b_ap_ssh">تشغيل أمر على %1$s؟</string>
+    <string name="v022b_ap_app">التصرف في %1$s؟</string>
+    <string name="v022b_ap_browser">فتح المتصفح؟</string>
+    <string name="v022b_ap_kill">إيقاف برنامج؟</string>
+    <string name="v022b_ap_git_undo">التراجع عن تغييرات Git؟</string>
+    <string name="v022b_ap_protected">تعديل تعليمات الوكيل؟</string>
+    <string name="v022b_ap_memory">تذكُّر شيء عنك؟</string>
+    <string name="v022b_ap_other">متابعة هذا الإجراء؟</string>
+    <string name="v022b_ap_sensitive">حسّاس</string>
+    <string name="v022b_ap_details">التفاصيل ‏←‏ </string>
+    <string name="v022b_ap_hide">إخفاء</string>
+    <string name="v022b_ap_allow">السماح مرة واحدة</string>
+    <string name="v022b_ap_refuse">رفض</string>
+    <string name="v022b_ap_always">السماح دائمًا</string>
+    <string name="v022b_ap_allowed">تم السماح — %1$s</string>
+    <string name="v022b_ap_refused">تم الرفض — %1$s</string>
+    <plurals name="v022b_ap_delete_outside">
+        <item quantity="zero">حذف %1$d ملف خارج المشروع؟</item>
+        <item quantity="one">حذف ملف واحد خارج المشروع؟</item>
+        <item quantity="two">حذف ملفين خارج المشروع؟</item>
+        <item quantity="few">حذف %1$d ملفات خارج المشروع؟</item>
+        <item quantity="many">حذف %1$d ملفًا خارج المشروع؟</item>
+        <item quantity="other">حذف %1$d ملف خارج المشروع؟</item>
+    </plurals>
+    <string name="v022b_ui_validate">تأكيد</string>
+    <string name="v022b_ui_validate_n">تأكيد (%1$d)</string>
+    <string name="v022b_ui_copy">نسخ</string>
+    <string name="v022b_ui_copied">تم النسخ</string>
+    <string name="v022b_ui_pick_date">اختر تاريخًا</string>
+    <string name="v022b_ui_pick_time">اختر وقتًا</string>
+</resources>

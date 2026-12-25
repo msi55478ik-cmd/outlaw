@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="one">%d acción</item>
+        <item quantity="many">%d acciones</item>
+        <item quantity="other">%d acciones</item>
+    </plurals>
+    <string name="chatfix_group_open">desplegado</string>
+    <string name="chatfix_group_closed">plegado</string>
+    <string name="chatfix_group_show">mostrar los pasos</string>
+    <string name="chatfix_group_hide">ocultar los pasos</string>
+    <string name="chatfix_tool_subagent">Subagente</string>
+    <string name="chatfix_tool_subagents">Subagentes</string>
+    <string name="chatfix_tool_task">Tarea</string>
+    <string name="chatfix_fail_refused">Rechazado: esta acción no estaba permitida.</string>
+    <string name="chatfix_fail_permission">El sistema denegó el acceso.</string>
+    <string name="chatfix_fail_not_found">Archivo o carpeta no encontrado.</string>
+    <string name="chatfix_fail_command_not_found">Comando no encontrado en Linux.</string>
+    <string name="chatfix_fail_timeout">Tardó demasiado: se detuvo al llegar al límite.</string>
+    <string name="chatfix_fail_no_space">No queda espacio suficiente en el teléfono.</string>
+    <string name="chatfix_fail_network">Sin red, o no se puede contactar con el servidor.</string>
+    <string name="chatfix_fail_killed">Detenido por el sistema (memoria o cancelación).</string>
+    <string name="chatfix_fail_task_gone">Esa tarea ya había terminado.</string>
+    <string name="chatfix_fail_exit_code" formatted="true">El comando falló (código %1$d).</string>
+    <string name="chatfix_fail_unknown">Falló. El motivo está en los detalles.</string>
+    <string name="chatfix_action_list">lista</string>
+    <string name="chatfix_action_status">estado</string>
+    <string name="chatfix_action_stop">detener</string>
+</resources>

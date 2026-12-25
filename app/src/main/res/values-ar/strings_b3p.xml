@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">المتاحة</string>
+    <string name="b3p_tab_connected">المتصلة</string>
+    <string name="b3p_sec_web">على الويب</string>
+    <string name="b3p_web">البحث في الويب</string>
+    <string name="b3p_weather">الطقس</string>
+    <string name="b3p_maps">الخرائط</string>
+    <string name="b3p_on">مفعّل</string>
+    <string name="b3p_builtin">مدمج · مفعّل دائمًا</string>
+    <string name="b3p_examples">جرّب أن تطلب</string>
+    <string name="b3p_consent">تمنح الإذن مرة واحدة هنا. بعدها يقرأ وكلاؤك %1$s دون أن يسألوا مجددًا، أما الإرسال أو أي تعديل فيُطلب منك دائمًا.</string>
+    <string name="b3p_copied">تم النسخ — الصقه في محادثة</string>
+    <string name="b3p_d_mail">قراءة بريدك وفرزه وكتابة المسودات</string>
+    <string name="b3p_d_calendar">عرض مواعيدك القادمة</string>
+    <string name="b3p_d_notion">البحث في صفحاتك وملاحظاتك</string>
+    <string name="b3p_d_github">المستودعات والمشكلات وطلبات الدمج</string>
+    <string name="b3p_d_slack">النشر في قنواتك</string>
+    <string name="b3p_d_telegram">إرسال رسالة إليك عند الانتهاء</string>
+    <string name="b3p_d_discord">النشر على خادمك</string>
+    <string name="b3p_d_ai">نموذج آخر لوكلائك</string>
+    <string name="b3p_d_composio">مئات التطبيقات في اتصال واحد</string>
+    <string name="b3p_d_web">البحث وقراءة الصفحات</string>
+    <string name="b3p_d_weather">توقعات الطقس لأي مدينة</string>
+    <string name="b3p_d_maps">العثور على مكان وعنوانه</string>
+    <string name="b3p_ex_mail_1">لخّص رسائلي غير المقروءة اليوم</string>
+    <string name="b3p_ex_mail_2">ابحث عن آخر فاتورة وصلتني</string>
+    <string name="b3p_ex_mail_3">اكتب مسودة رد مهذب على آخر رسالة</string>
+    <string name="b3p_ex_calendar_1">ما مواعيدي هذا الأسبوع؟</string>
+    <string name="b3p_ex_calendar_2">هل أنا متفرغ غدًا بعد الظهر؟</string>
+    <string name="b3p_ex_calendar_3">اعرض اجتماعاتي يوم الاثنين</string>
+    <string name="b3p_ex_notion_1">ابحث عن ملاحظاتي حول الإطلاق</string>
+    <string name="b3p_ex_notion_2">لخّص صفحة خارطة الطريق</string>
+    <string name="b3p_ex_notion_3">ما الصفحات التي تذكر الميزانية؟</string>
+    <string name="b3p_ex_github_1">اعرض المشكلات المفتوحة في مستودعي</string>
+    <string name="b3p_ex_github_2">ما الذي تغيّر في آخر طلب دمج؟</string>
+    <string name="b3p_ex_github_3">افتح مشكلة لخطأ تسجيل الدخول</string>
+    <string name="b3p_ex_slack_1">انشر ملاحظات الإصدار في ‎#general</string>
+    <string name="b3p_ex_slack_2">أخبر الفريق أن النسخة جاهزة</string>
+    <string name="b3p_ex_slack_3">شارك ملخص اليوم في ‎#updates</string>
+    <string name="b3p_ex_telegram_1">راسلني عندما تنجح الاختبارات</string>
+    <string name="b3p_ex_telegram_2">أرسل لي ملخص اليوم</string>
+    <string name="b3p_ex_telegram_3">نبّهني إذا توقف الموقع</string>
+    <string name="b3p_ex_discord_1">أعلن عن النسخة الجديدة على الخادم</string>
+    <string name="b3p_ex_discord_2">انشر سجل التغييرات</string>
+    <string name="b3p_ex_discord_3">شارك لقطة الشاشة الجديدة</string>
+    <string name="b3p_ex_web_1">ما أحدث إصدار من Kotlin؟</string>
+    <string name="b3p_ex_web_2">قارن بين أفضل ثلاثة هواتف اقتصادية</string>
+    <string name="b3p_ex_web_3">لخّص لي هذا المقال</string>
+    <string name="b3p_ex_weather_1">هل ستمطر في أبيدجان غدًا؟</string>
+    <string name="b3p_ex_weather_2">الطقس في باريس نهاية هذا الأسبوع</string>
+    <string name="b3p_ex_weather_3">هل أحتاج سترة الليلة؟</string>
+    <string name="b3p_ex_maps_1">أين أقرب صيدلية إلى كوكودي؟</string>
+    <string name="b3p_ex_maps_2">ابحث عن عنوان متحف اللوفر</string>
+    <string name="b3p_ex_maps_3">أرني أين يقع هذا المطعم</string>
+</resources>

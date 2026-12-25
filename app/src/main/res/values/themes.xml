@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.Outlaw" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/outlaw_black</item>
+        <item name="android:navigationBarColor">@color/outlaw_black</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <!-- Onboarding V3: names for SplashScreen.setSplashScreenTheme (only applied on API 33+; values-v31 adds the splash colours). -->
+    <style name="Theme.Outlaw.SplashDark">
+        <item name="android:windowBackground">@color/outlaw_splash_bg_dark</item>
+    </style>
+    <style name="Theme.Outlaw.SplashLight">
+        <item name="android:windowBackground">@color/outlaw_splash_bg_light</item>
+    </style>
+</resources>

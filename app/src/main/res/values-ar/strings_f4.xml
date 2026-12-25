@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">إعادة ضبط لينكس</string>
+    <string name="f4_lx_reset_confirm_title">إعادة ضبط لينكس؟</string>
+    <string name="f4_lx_reset_confirm_body">يُمسح أوبونتو ثم يُثبَّت من جديد. يُحذف كل ما في لينكس خارج مشاريعك: المحركات وتسجيلات دخولها والحزم والإعدادات وملفات المجلد الشخصي في لينكس. تبقى مشاريعك كما هي.</string>
+    <string name="f4_lx_reset_confirm_action">إعادة الضبط</string>
+    <string name="f4_lx_reset_cancel">إلغاء</string>
+    <string name="f4_lx_reset_counting">جارٍ التحضير…</string>
+    <string name="f4_lx_reset_running">جارٍ مسح لينكس… %1$d٪</string>
+    <string name="f4_lx_reset_busy">أوقف ما يعمل أولًا.</string>
+    <string name="f4_lx_reset_refused">لم تتم إعادة ضبط لينكس (%1$s). لم يُمسح أي شيء.</string>
+    <string name="f4_lx_reset_partial">مُسح لينكس جزئيًا فقط (%1$d٪). أعد الضبط مرة أخرى للإكمال.</string>
+    <string name="f4_ok">حسنًا</string>
+    <string name="f4_si_bench">المقياس %1$d٪ ‏←‏ %2$d٪ (التدريب %3$d٪ ‏←‏ %4$d٪)</string>
+    <string name="f4_si_touches_tests">يمس الاختبارات أو النتيجة</string>
+    <string name="f4_si_validate">اعتماد التحسين: %1$s</string>
+    <string name="f4_hm_skill_delete">حذف</string>
+    <string name="f4_hm_skill_delete_title">حذف المهارة « %1$s »؟</string>
+    <string name="f4_hm_skill_delete_body">يُمسح ملفها. لا يمكن التراجع عن ذلك.</string>
+    <string name="f4_hm_skill_save_failed">لم تُحفظ المهارة.</string>
+    <string name="f4_hm_skill_delete_failed">لم تُحذف المهارة.</string>
+    <string name="f4_hm_skill_too_long">طويلة جدًا: %1$d حرفًا كحد أقصى.</string>
+    <string name="f4_hm_skill_unreadable">لا يمكن فتح هذه المهارة.</string>
+    <string name="f4_hm_load_failed">تعذرت قراءة الذاكرة والمهارات.</string>
+    <string name="f4_hm_retry">إعادة المحاولة</string>
+    <string name="f4_hm_curate_failed">تعذر على المنسق قراءة المهارات.</string>
+    <string name="f4_proj_engine_to_install">%1$s — يحتاج إلى تثبيت</string>
+    <string name="f4_lx_why_link">مجلد لينكس رابط</string>
+    <string name="f4_lx_why_unreadable">تتعذر قراءة مجلد لينكس</string>
+    <string name="f4_lx_why_overlap">مجلد محفوظ موجود داخل لينكس</string>
+    <string name="f4_lx_why_move">تعذر نقل مجلد لينكس</string>
+    <string name="f4_si_busy">هناك اختبار قيد التشغيل بالفعل</string>
+    <string name="f4_si_gone">هذا الاقتراح لم يعد في الانتظار</string>
+    <string name="f4_picker_auto">تلقائي</string>
+    <string name="f4_picker_no_key">لا يوجد مفتاح</string>
+    <string name="f4_lx_why_outside">مجلد Linux ليس داخل مجلد التطبيق</string>
+    <string name="f4_lx_why_running">تعذّر إيقاف بعض عمليات Linux</string>
+</resources>

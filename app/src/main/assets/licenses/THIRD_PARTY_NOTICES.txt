@@ -1,0 +1,475 @@
+THIRD-PARTY NOTICES — Outlaw
+============================
+
+Outlaw (ci.outlaw.harness) includes code ported or adapted from the open-source projects below. Each entry names the
+source, the commit it was read at, the files in Outlaw that carry it, and the licence. This file ships in the app as
+assets/licenses/THIRD_PARTY_NOTICES.txt beside the full licence texts it names (assets/licenses/Apache-2.0.txt,
+codex-NOTICE.txt, opencode-MIT.txt). The in-app licences screen must list these entries too (open item for the settings
+lane before the release). Outlaw's own code is MIT (see LICENSE); PRoot is GPL-2.0-or-later and ships as a separate executable.
+
+-------------------------------------------------------------------------------
+OpenAI Codex CLI — apply_patch (V4A patch format, parser and context seeking)
+  Source:  https://github.com/openai/codex  (codex-rs/apply-patch/src/parser.rs, seek_sequence.rs, lib.rs)
+  Commit:  16e578dd1dda (read 2026-10-15)
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/tool/fs/ApplyPatch.kt (ported to Kotlin; deletes refused,
+             all-or-nothing application, project-confined paths)
+  Licence: Apache License 2.0 — Copyright 2025 OpenAI. Full text: assets/licenses/Apache-2.0.txt
+  NOTICE:  The Codex repository's NOTICE file (reproduced verbatim below, also assets/licenses/codex-NOTICE.txt):
+           | OpenAI Codex
+           | Copyright 2025 OpenAI
+           | 
+           | This project includes code derived from [Ratatui](https://github.com/ratatui/ratatui), licensed under the MIT license.
+           | Copyright (c) 2016-2022 Florian Dehau
+           | Copyright (c) 2023-2025 The Ratatui Developers
+
+-------------------------------------------------------------------------------
+OpenAI Codex — skills, AGENTS.md rules, model instructions, review rules, bundled skills (beta 4.7)
+  Source:  https://github.com/openai/codex  (main, read 2026-10-31 from the codeload tarball)
+  Taken:   codex-rs/skills/src/parser.rs and the agents/openai.yaml policy (SKILL.md front matter rules)
+           -> app/src/main/java/com/jarves/mh/outlaw/ux/SkillFrontMatter.kt (ported to Kotlin);
+           codex-rs/ext/skills/src/host_roots.rs, loader/ (skill roots .agents/skills, .codex/skills, ~/.agents/skills,
+           scan depth 6, 2 000 folders), catalog_prompt.rs (« How to use skills », adapted), fragments.rs and
+           skills/src/mentions.rs (the <skill> block, $name mentions) -> .../outlaw/ux/RepoExtensions.kt, SkillMentions.kt;
+           codex-rs/core/src/agents_md.rs (AGENTS.override.md) and the AGENTS.md spec of
+           codex-rs/protocol/src/prompts/base_instructions/default.md -> .../outlaw/context/OutlawMemoryFile.kt;
+           codex-rs/core/gpt-5.2-codex_prompt.md -> app/src/main/assets/outlaw/prompts/codex.md (adapted to Outlaw's
+           tools and the phone; changes stated in its header);
+           codex-rs/prompts/templates/review/rubric.md and the review-agent skill -> the « /review » prompt (French);
+           codex-rs/core/src/tools/handlers/view_image.rs (behaviour) -> .../outlaw/tool/fs/ViewImageTool.kt (rewritten);
+           codex-rs/skills/src/assets/samples/{review-agent, skill-creator, skill-installer} -> shipped (skill-creator
+           and skill-installer with a short Outlaw note and plainer wording at the top of SKILL.md) in
+           app/src/main/assets/outlaw/skills/system/ with their own LICENSE.txt / license.txt (review-agent, which has
+           none of its own, carries the repository's LICENSE).
+  Licence: Apache License 2.0 — Copyright 2025 OpenAI. Full text: assets/licenses/Apache-2.0.txt
+  NOTICE:  as reproduced in the entry above (assets/licenses/codex-NOTICE.txt).
+
+-------------------------------------------------------------------------------
+Microsoft TokenEconomizer — micro-skills, tool pruning, failure-loop guard (beta 4.7)
+  Source:  https://github.com/microsoft/TokenEconomizer  (main, read 2026-10-31; paper arXiv 2610.22732)
+  Taken:   tokeneconomizer/loopguard/state.py, rules.py, envelope.py -> .../outlaw/economy/SpiralGuard.kt;
+           tokeneconomizer/microskills/observe.py, envfacts.py (FormRepair, EnvValue), lifecycle.py
+           -> .../outlaw/economy/MicroSkills.kt; tokeneconomizer/toolprune/stage.py, tools.py
+           -> .../outlaw/economy/TokenEconomizer.kt. Ported to Kotlin and changed for Outlaw: no paid model judge (the
+           repository's own no-judge fallback), per Outlaw project, learned facts kept in the app's files (never in the
+           project) and added to the run's context, a hidden tool stays one call away and keeps its approvals.
+  Licence: Apache License 2.0 — Copyright the TokenEconomizer authors (github.com/microsoft/TokenEconomizer). Full text: assets/licenses/Apache-2.0.txt
+  NOTICE:  the repository ships no NOTICE file.
+
+-------------------------------------------------------------------------------
+OpenCode — edit matcher cascade and wildcard permission rules (design adapted, re-written in Kotlin)
+  Source:  https://github.com/sst/opencode  (packages/core/src/tool/plugin/edit.ts, packages/core/src/permission.ts,
+           packages/core/src/util/wildcard.ts)
+  Commit:  13263f30eda5 (read 2026-10-16)
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/tool/fs/EditMatcher.kt, .../tool/PermissionRules.kt
+  Licence: MIT — Copyright (c) 2025 opencode. Full text: assets/licenses/opencode-MIT.txt
+
+-------------------------------------------------------------------------------
+Gemini CLI — shell command splitting for rules, tool shapes (replace / write_file / run_shell_command)
+  Source:  https://github.com/google-gemini/gemini-cli  (packages/core/src/utils/shell-utils.ts, packages/core/src/tools/edit.ts)
+  Commit:  debf423248af (read 2026-10-15)
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/tool/PermissionRules.kt (ShellSplit), .../tool/fs/EditTools.kt
+  Licence: Apache License 2.0 — Copyright 2025 Google LLC. Full text: assets/licenses/Apache-2.0.txt
+
+-------------------------------------------------------------------------------
+MCP Kotlin SDK — client handshake, pagination and transport shapes (followed, not vendored)
+  Source:  https://github.com/modelcontextprotocol/kotlin-sdk  (kotlin-sdk-client/.../client/Client.kt,
+           StdioClientTransport.kt, StreamableHttpClientTransport.kt)
+  Commit:  b78de5ce071c (read 2026-10-15)
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/tool/mcp/McpClient.kt, McpStdio.kt, McpHttp.kt
+  Licence: Apache License 2.0 (previously MIT). Full text: assets/licenses/Apache-2.0.txt
+
+-------------------------------------------------------------------------------
+Aider — lint after each edit (idea: run the file's fast checker and return its first lines to the model)
+  Source:  https://github.com/Aider-AI/aider  (aider/linter.py)
+  Commit:  5dc9490bb35f
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/tool/fs/PostEditCheck.kt (behaviour only, no code copied)
+  Licence: Apache License 2.0
+
+-------------------------------------------------------------------------------
+Hermes Agent — bounded memory, self-improving skills, session search (behaviour ported, lane HM1)
+  Source:  https://github.com/NousResearch/hermes-agent  (docs: user-guide/features/memory, skills; read 2026-10-17)
+  In Outlaw: app/src/main/java/com/jarves/mh/outlaw/hermes/ (ported to Kotlin: MEMORY.md/USER.md with fixed char
+             budgets, frozen session snapshot, injection/exfiltration/invisible-Unicode scan on every write; agent
+             skill_create/skill_patch/skill_delete — each behind « Demander », never auto-approved — and a curator that
+             only proposes; SQLite FTS4 session search)
+  Licence: MIT — Copyright (c) 2025 Nous Research. Full text:
+           | MIT License
+           |
+           | Copyright (c) 2025 Nous Research
+           |
+           | Permission is hereby granted, free of charge, to any person obtaining a copy
+           | of this software and associated documentation files (the "Software"), to deal
+           | in the Software without restriction, including without limitation the rights
+           | to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+           | copies of the Software, and to permit persons to whom the Software is
+           | furnished to do so, subject to the following conditions:
+           |
+           | The above copyright notice and this permission notice shall be included in all
+           | copies or substantial portions of the Software.
+           |
+           | THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+           | IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+           | FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+           | AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+           | LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+           | OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+           | SOFTWARE.
+
+
+--------------------------------------------------------------------------------
+Model Context Protocol reference servers (tool surfaces of Outlaw's built-in MCP servers)
+https://github.com/modelcontextprotocol/servers — MIT License (and Apache-2.0 for newer contributions)
+Outlaw's built-in « Fichiers », « Git », « Web », « Mémoire », « Réflexion pas à pas », « Heure » and « SQLite »
+servers re-implement the documented tool names and argument shapes in Kotlin; no source code was copied.
+Copyright (c) 2024 Anthropic, PBC and the Model Context Protocol contributors.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and
+this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+OpenMausBot (MausBot) 0.1.144 — optional « expérimental » engine, NOT bundled
+  Source:  https://github.com/milind-soni/OpenMausBot  (npm: openmausbot 0.1.144; licence re-checked Nov 7 2026: Apache-2.0)
+  In Outlaw: downloaded on demand from registry.npmjs.org (sha256-pinned) into the Ubuntu runtime when the person installs it;
+           app/src/main/java/com/jarves/mh/runtime/mausbot/. Outlaw never enables its enterprise/ layer (no licence key).
+  Licence: Apache-2.0 (enterprise/ under the OpenMausBot Enterprise License, unused).
+
+Herdr 0.9.5 — optional « expérimental » runtime for coding agents, NOT bundled
+  Source:  https://github.com/herdrdev/herdr  (release v0.9.5, herdr-linux-aarch64, sha256 17d7536f…897c; licence checked Nov 7 2026: Apache-2.0)
+  In Outlaw: downloaded on demand (sha256-pinned) into the Ubuntu runtime when the person installs it, run as `herdr server`;
+           app/src/main/java/com/jarves/mh/runtime/herdr/, outlaw/herdr/, ui/herdr/ (Outlaw's own Agents panel over Herdr's socket API).
+           0.2.6: its one-worktree-per-agent model (worktree.create: a checkout and an `outlaw/<name>` branch per agent) is
+           made with git itself in the project's Linux space: outlaw/agents/AgentCopies.kt, ui/myagents/AgentCopies026.kt.
+  Licence: Apache-2.0.
+
+Codync (codync-host) 2.20.0 — optional « expérimental » engine, NOT bundled
+  Source:  https://github.com/leepokai/Codync  (release v2.20.0, codync-host-linux-arm64.tar.gz, sha256 fd640150f4d28990d42b904c65854946ed46adebbfb3cec88719f00f59401a6e)
+  Use:     downloaded on demand into the Ubuntu PRoot only when the person enables and installs it; only the codync-host
+           binary and its LICENSE are extracted (codync-screen and cua-driver are never installed). Started on 127.0.0.1 only.
+  Licence: Apache-2.0 (Apache-2.0.txt); NOTICE in codync-NOTICE.txt. Copyright 2026 Po Kai Lee and the Codync contributors.
+
+Node.js 24.22.0 — runtime for MausBot, NOT bundled
+  Source:  https://nodejs.org/dist/v24.22.0/node-v24.22.0-linux-arm64.tar.gz (sha256-pinned), downloaded on demand with MausBot
+  Licence: MIT and the third-party licences listed in Node.js's own LICENSE file.
+
+OpenBot — not bundled, not installed: « Ouvrir OpenBot » only opens https://openbot.run/app in the browser.
+
+-----------------------------------------------------
+Logos (engine and provider rows) — LOGOS-1, fetched 2026-10-18
+-----------------------------------------------------
+Trademarks and logos belong to their respective owners. They are used only to identify the engine or provider the user
+picks (nominative use), unmodified (vectors converted path for path to Android VectorDrawable; a single-colour mark is only
+tinted to the text colour), and no endorsement by, or affiliation with, any owner is implied.
+
+Logo: Outlaw
+  Source: the app's own launcher mark (res/drawable/ic_launcher_foreground.xml on ic_launcher_background), no third-party source
+  Terms: Outlaw's own mark (MIT, see LICENSE)
+  Files: res/drawable/logo_outlaw.xml
+
+Logo: Claude
+  Source: https://claude.ai/favicon.svg
+  Terms: Claude and the Claude mark are trademarks of Anthropic, PBC; also used for the « Anthropic » key provider (Anthropic keys serve Claude)
+  Files: res/drawable/logo_claude.xml
+
+Logo: Google Antigravity
+  Source: https://antigravity.google/favicon.svg (gzip-served; its light and dark variants from its own CSS), rendered 120 px by rsvg-convert — gradient, mask and blur are not VectorDrawable-expressible
+  Terms: Antigravity is a trademark of Google LLC
+  Files: res/drawable-nodpi/logo_antigravity_light.png, logo_antigravity_dark.png
+
+Logo: DeepSeek
+  Source: https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V2/main/figures/logo.svg (official deepseek-ai repo; the whale symbol path of the lockup, unmodified, without the wordmark)
+  Terms: DeepSeek and its logo are trademarks of Hangzhou DeepSeek Artificial Intelligence Co., Ltd.; repo code MIT
+  Files: res/drawable/logo_deepseek.xml
+
+Logo: OpenCode
+  Source: https://raw.githubusercontent.com/sst/opencode/dev/packages/identity/mark.svg and mark-light.svg (official sst/opencode repo; its own dark and light variants)
+  Terms: OpenCode repository MIT (assets/licenses/opencode-MIT.txt); the name and mark belong to their owners
+  Files: res/drawable/logo_opencode_light.xml, logo_opencode_dark.xml
+
+Logo: Cursor
+  Source: https://cursor.com/favicon.svg (brand assets page https://cursor.com/brand)
+  Terms: Cursor is a trademark of Anysphere, Inc.
+  Files: res/drawable/logo_cursor.xml
+
+Logo: GitHub Copilot
+  Source: https://raw.githubusercontent.com/primer/octicons/main/icons/copilot-24.svg (GitHub's own Octicons)
+  Terms: Octicons MIT (c) GitHub, Inc.; GitHub Copilot is a trademark of GitHub, Inc.
+  Files: res/drawable/logo_copilot.xml
+
+Logo: Gemini
+  Source: https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg (Google's own CDN, the sparkle served by gemini.google.com), rendered 120 px by rsvg-convert — its elliptical radial gradient is not VectorDrawable-expressible
+  Terms: Gemini is a trademark of Google LLC
+  Files: res/drawable-nodpi/logo_gemini.png
+
+Logo: OpenAI
+  Source: https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/agents_sdk/deployment_manager/frontend/src/openai-logomark.svg (official openai org repo; openai.com/brand refuses automated fetches)
+  Terms: OpenAI and the OpenAI logo are trademarks of OpenAI; repo MIT
+  Files: res/drawable/logo_openai.xml
+
+Logo: OpenRouter
+  Source: https://openrouter.ai/brand/v2/openrouter-glyph-light.svg and openrouter-glyph-dark.svg (OpenRouter's own brand path, its light and dark variants)
+  Terms: OpenRouter is a trademark of OpenRouter, Inc.
+  Files: res/drawable/logo_openrouter_light.xml, logo_openrouter_dark.xml
+
+Logo: Meta
+  Source: https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg (Meta's own static CDN, the Meta lockup; the infinity symbol paths of the lockup, unmodified, without the wordmark), rendered 120 px by rsvg-convert — its linear gradients are kept as drawn; used for the « Meta (Muse) » key provider (mcpx), fetched 2026-10-19
+  Terms: Meta and the Meta logo are trademarks of Meta Platforms, Inc.
+  Files: res/drawable-nodpi/logo_meta.png
+
+Logo: MausBot
+  Source: https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/public/app-icon.svg (the official OpenMausBot repo's own app icon, sha256 795ff4327fd42c8c9a9256e48f073229b68a4d59caf6214230bc89b87f9a7aba; the mark is itself a square tile), rendered 120 px by rsvg-convert — its gradient and clip are not VectorDrawable-expressible; used for the experimental « MausBot » engine row (engm), fetched 2026-10-19
+  Terms: OpenMausBot repository Apache-2.0; the MausBot / OpenMausBot name and mark belong to their owners
+  Files: res/drawable-nodpi/logo_mausbot.png
+
+Logo: OpenBot
+  Source: https://openbot.run/icon-512x512.png (OpenBot's own site, the 512 px icon its web manifest https://openbot.run/site.webmanifest lists, sha256 b8ae0badc552633e16acbeae8d9eba4392d9ba994534cca84f447ae1b4fd658f; the mark is itself a square tile), downscaled to 120 px (Lanczos), unmodified otherwise; used for the « Ouvrir OpenBot » link row (engm), fetched 2026-10-19
+  Terms: the OpenBot name and mark belong to their owners
+  Files: res/drawable-nodpi/logo_openbot.png
+
+Logo: Ubuntu
+  Source: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ubuntu.svg (Simple Icons, CC0-1.0 path data; brand colour #E95420 from Simple Icons' data, guidelines https://design.ubuntu.com/brand), path unmodified, white on an Ubuntu-orange tile; used for the drawer's « Linux » tile (the app runs Ubuntu in PRoot), fetched 2026-10-25
+  Terms: Ubuntu and the Circle of Friends are trademarks of Canonical Ltd., marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_ubuntu.xml
+
+Logo: Gmail
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/gmail.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 a537f5d85d9a27efa3a5d6086e8df6072ee93f76b4d176639a5e483f74b74b9f; brand colour #EA4335 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « E-mail » connector (Gmail preset) (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Gmail is a trademark of Google LLC, marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_gmail.xml
+
+Logo: GitHub
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/github.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 3bf8cceead820aec50d4ee825a3fd02c5a1cd6665cc9cf4cbf3d9c8861a204bb; brand colour #181717 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « GitHub » connector (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: GitHub is a trademark of GitHub, Inc., marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_github.xml
+
+Logo: Notion
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/notion.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 b17d2a2b592a06252efef522d5205f0c7a958f748d40df1011ed081417e42f85; brand colour #000000 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Notion » connector (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Notion is a trademark of Notion Labs, Inc., marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_notion.xml
+
+Logo: Telegram
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/telegram.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 147fd8f8923e7e5f463fe98c0eb9913bead6b2ae59935728cda141002ec8a7c9; brand colour #26A5E4 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Telegram » connector (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Telegram is a trademark of Telegram FZ-LLC, marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_telegram.xml
+
+Logo: Discord
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/discord.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 1d364b72c9eaf1fe37d17ca88cd8fb541308dc0f3b09e2ab3b824f380b3493d5; brand colour #5865F2 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Discord » connector (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Discord is a trademark of Discord Inc., marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_discord.xml
+
+Logo: Google Calendar
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/googlecalendar.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 39b434d3264d123629a12509e9f5bdf57bf9e5ed9a6eafffb714cff5f05f032f; brand colour #4285F4 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Google Calendar » connector (ICS) (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Google Calendar is a trademark of Google LLC, marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_googlecalendar.xml
+
+Logo: Model Context Protocol
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/modelcontextprotocol.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 4796bc576053cf2ae4724ea1813d9f4ec05bc671154abdd80a18b790613c7d81; brand colour #000000 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Ajouter un serveur MCP » connector and the Plugins section (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Model Context Protocol is an open protocol (modelcontextprotocol.io); its mark belongs to its owners, marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_modelcontextprotocol.xml
+
+Logo: Google Drive
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/googledrive.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 7e678aba9e463140ec8603f0e6cc78bb80f6caf9cd3ee73335026a90729a1a40; brand colour #4285F4 from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Google Drive » connector row (« Bientôt ») (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Google Drive is a trademark of Google LLC, marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_googledrive.xml
+
+Logo: Dropbox
+  Source: https://cdn.jsdelivr.net/npm/simple-icons@16.35.0/icons/dropbox.svg (Simple Icons 16.35.0, CC0-1.0 path data, sha256 1c9ea4ac8e318f3f6a598568df1a38ece03b7bc52a3a72d48c9e760340d7aeec; brand colour #0061FF from Simple Icons' data), path unmodified, white on a brand-colour tile; used for the « Dropbox » connector row (« Bientôt ») (Connecteurs, 2.0.0-beta2), fetched 2026-10-25
+  Terms: Dropbox is a trademark of Dropbox, Inc., marques de leurs propriétaires respectifs, utilisées pour identification
+  Files: res/drawable/logo_si_dropbox.xml
+
+Not shown (no CC0 mark available): Slack and Microsoft Outlook were removed from Simple Icons at their owners' request (absent from 16.35.0); their connector rows use a neutral Lucide glyph, and Groq and Composio have no Simple Icons entry (same treatment).
+
+Letter badge (no official mark): OpenAI-compatible — a protocol, not a brand.
+
+----------------------------------------------
+Intégrations (informational — nothing below is bundled in the APK; these run on the person's own PC or are remote services)
+mcp-for-blender (ex blender-mcp) — https://github.com/ahujasid/blender-mcp — MIT License, Copyright (c) Siddharth Ahuja.
+mcp-proxy — https://github.com/sparfenyuk/mcp-proxy — MIT License, Copyright (c) Sergey Parfenyuk.
+Outlaw's « Blender (PC) » sheet only shows the commands that install and start them on the PC.
+Higgsfield (https://higgsfield.ai) is a remote service reached through its MCP server and OAuth sign-in; its Terms apply.
+
+Rakazo (https://github.com/elie222/rakazo) — Apache License 2.0.
+Outlaw ships NO Rakazo code: the optional « Rakazo (serveur distant) » engine only opens the web app of a Rakazo server
+that the person runs themselves (reachable from the Internet over https: their own server, VPS or tunnel) in an in-app WebView.
+
+-------------------------------------------------------------------------------
+RRSI — recursive self-improvement of an agent loop (algorithm ported to Kotlin, Atelier level 1)
+  Source:  https://github.com/google-research/rrsi  (commit be50316e)
+  In Outlaw: app/src/main/java/com/jarves/mh/atelier/rrsi/ (ported to Kotlin: the edit history with yields and the
+             pruning of components that stopped paying, the deterministic layer of the edit critic, the noise floor
+             S* − delta with its bootstrap calibration, the relative cost rule, the round selection and the edit budget
+             schedule). Every edit still goes through « Demander » and stays undoable; the invariants are never edited.
+  Licence: Apache License 2.0 — Copyright 2026 The rrsi Authors (Google LLC). Full text: assets/licenses/Apache-2.0.txt.
+           Changes: rewritten in Kotlin, the LLM critic layer and the benchmark runner are not ported.
+-------------------------------------------------------------------------------
+Components shipped in the APK or downloaded by it (G3, ARCH-H 2026-10-21)
+-------------------------------------------------------------------------------
+Each Linux bundle the app installs has a « Bundle: » entry below (ArchHNoticesCoverageTest checks every bundle of the
+installer against this list). Ubuntu packages inside a bundle each keep their own licence (https://packages.ubuntu.com/).
+
+Bundle: Core — the Linux base (Ubuntu 24.04 LTS for new installs; Ubuntu 20.04 kept for existing installs)
+  Contents: Ubuntu packages (Git 2.43 GPL-2.0, curl MIT-style, apt GPL-2.0+, coreutils GPL-3.0+…), Node.js (MIT and the
+  licences listed in Node.js's own LICENSE file).
+  Runs under PRoot (GPL-2.0-or-later, assets/licenses/proot-GPL-2.0.txt) with talloc (LGPL-3.0-or-later, below).
+Bundle: Claude Code — Claude Code CLI by Anthropic, PBC. © Anthropic, PBC. All rights reserved; use is subject to
+  Anthropic's own terms. It is not covered by Outlaw's licence.
+Bundle: Python — CPython and pip. Python Software Foundation License Version 2 (PSF-2.0); pip MIT.
+Bundle: Android — tools to build Android apps on the phone: Gradle (Apache-2.0), OpenJDK (GPL-2.0 with the Classpath
+  Exception), Android SDK build-tools and platform (Android Software Development Kit License Agreement).
+Bundle: DeepSeek Harness — the dsh CLI, installed with npm inside Linux under the licence its authors publish with the
+  npm package.
+Bundle: DeepSeek Harness web interface — @deepseek-ai/dsh-web-app and @deepseek-ai/dsh-web-frontend 0.1.2-rc.1 (MIT,
+  part of the same dsh npm install, not modified), run inside Linux on 127.0.0.1 and shown in Outlaw's WebView.
+Download: GitHub CLI (gh) — https://github.com/cli/cli — MIT License, Copyright (c) 2019 GitHub Inc.
+
+talloc — hierarchical memory allocator used by PRoot (vendored in third_party/talloc)
+  Licence: LGPL-3.0-or-later. Full texts: assets/licenses/talloc-LGPL-3.0-or-later.txt, lgpl-3.0.txt and gpl-3.0.txt.
+  Copyright (C) Andrew Tridgell 2004, (C) Stefan Metzmacher 2006.
+
+PRoot — https://github.com/termux/proot — GPL-2.0-or-later (assets/licenses/proot-GPL-2.0.txt), built from the termux tree
+  with Outlaw's patches (scripts/proot-patches). Written offer: the complete corresponding source of PRoot and talloc
+  for an Outlaw version is the file outlaw-<version>-source.zip published beside that version's APK on
+  https://outlaw.sites.tab.bot/ ; it is made by scripts/make-source-zip.sh.
+
+Library: zstd-jni — https://github.com/luben/zstd-jni — BSD-2-Clause, with zstd (BSD-3-Clause, Meta Platforms, Inc.)
+  Copyright (c) 2015-present, Luben Karavelov. All rights reserved.
+  Redistribution and use in source and binary forms, with or without modification, are permitted provided that the
+  following conditions are met: 1. Redistributions of source code must retain the above copyright notice, this list
+  of conditions and the following disclaimer. 2. Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided
+  with the distribution.
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+  INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+  DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE.
+Library: Apache Commons Compress — https://commons.apache.org/compress/ — Apache-2.0 (assets/licenses/Apache-2.0.txt).
+  Copyright The Apache Software Foundation.
+Library: Haze — https://github.com/chrisbanes/haze — Apache-2.0, Copyright Chris Banes.
+Library: Backdrop — https://github.com/Kyant0/AndroidLiquidGlass — Apache-2.0, Copyright Kyant.
+Library: Material Icons (androidx.compose.material:material-icons-extended) — Apache-2.0, Copyright Google LLC.
+Library: Lucide — https://lucide.dev — ISC License. Icon paths copied into OutlawIcons.kt and IosIcons.kt.
+  Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other
+  copyright (c) for Lucide are held by Lucide Contributors 2022.
+  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+  granted, provided that the above copyright notice and this permission notice appear in all copies.
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+  INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+  AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+  PERFORMANCE OF THIS SOFTWARE.
+Library: Feather (the origin of part of Lucide) — https://github.com/feathericons/feather — MIT License.
+  Copyright (c) 2013-2023 Cole Bemis
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+  documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+  persons to whom the Software is furnished to do so, subject to the following conditions:
+  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+  Software.
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+  WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+  OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Library: Jetpack Compose and AndroidX — Apache-2.0, Copyright The Android Open Source Project.
+Library: Kotlin, kotlinx.coroutines, kotlinx.serialization — Apache-2.0, Copyright JetBrains s.r.o.
+Library: Mermaid 11.4.1 — https://github.com/mermaid-js/mermaid — MIT License (assets/licenses/mermaid-MIT.txt).
+  Copyright (c) 2014 - 2022 Knut Sveidqvist. Bundled unmodified as assets/mermaid/mermaid.min.js to draw ```mermaid
+  diagrams offline in the chat. The minified bundle includes its own dependencies under their licences: d3 (ISC,
+  Copyright Mike Bostock), DOMPurify (Apache-2.0 or MPL-2.0, Copyright Cure53), dagre / dagre-d3-es (MIT), khroma (MIT),
+  lodash-es (MIT, Copyright OpenJS Foundation), dayjs (MIT), cytoscape (MIT), katex (MIT), marked (MIT),
+  roughjs (MIT), stylis (MIT), uuid (MIT).
+
+v2e (2.0.0-beta2) — two engines installed inside Ubuntu at the person's request; marques de leurs propriétaires respectifs,
+utilisées pour identification (trademarks of their respective owners, used for identification; nominative use, no endorsement).
+
+Logo: Hermes Agent
+  Source: https://raw.githubusercontent.com/NousResearch/hermes-agent/v0.22.5/assets/icon-master.svg (the project's own app icon)
+  Terms: Hermes Agent repository MIT License, Copyright (c) 2025 Nous Research; the name and mark belong to their owners
+  (marques de leurs propriétaires respectifs, utilisées pour identification). Converted: the nested viewBox and the path
+  transform baked into one VectorDrawable path, relative commands in whole units of the 1024 grid.
+  Files: res/drawable/logo_hermes_agent.xml
+
+Logo: OpenClaw
+  Source: https://raw.githubusercontent.com/openclaw/openclaw/main/apps/linux/src-tauri/icons/icon.svg (the project's own static mascot icon)
+  Terms: OpenClaw repository MIT License, Copyright (c) 2026 OpenClaw Foundation; the name and mark belong to their owners
+  (marques de leurs propriétaires respectifs, utilisées pour identification). Paths unmodified; circles written as arcs; the
+  SVG's per-shape gradient set on each shape's own box.
+  Files: res/drawable/logo_openclaw.xml
+
+Software (not bundled; downloaded into the Linux guest only when the person installs the engine):
+  Hermes Agent v0.22.5 — https://github.com/NousResearch/hermes-agent — MIT License, Copyright (c) 2025 Nous Research.
+  OpenClaw 2026.10.7 — https://github.com/openclaw/openclaw (npm « openclaw ») — MIT License, Copyright (c) 2026 OpenClaw Foundation.
+  Node.js v24.22.1 (OpenClaw's own runtime) — https://nodejs.org — MIT License, Copyright Node.js contributors.
+
+Outlaw « Cerveau » expert packs (app/src/main/assets/brain): our own summaries with source links as attribution; see app/src/main/assets/brain/NOTICE.txt and the per-case licence table docs/third_party/brain_sources.tsv.
+
+OUTLAW 0.2.3 — ported code (Compose rewrites; layouts and behaviour adapted, attribution kept here):
+  CopilotKit — https://github.com/CopilotKit/CopilotKit — MIT License, Copyright (c) Atai Barkai / CopilotKit.
+    Generative-UI catalogue (table, citations / sources, returned file, choice question) and human-in-the-loop flow,
+    rewritten in Kotlin / Compose: outlaw/agents/GenUi023.kt, ui/myagents/GenUiCards023.kt.
+  Clawboo — https://github.com/clawboo/clawboo — MIT License, Copyright (c) Clawboo contributors.
+    Team graph (leader → specialists), shared room and the board « Needs you / In progress », rewritten in Compose:
+    ui/myagents/TeamScreen023.kt.
+  Phone Harness — https://github.com/ShawnPana/phone-harness — MIT License, Copyright (c) Shawn Pana.
+    Phone-control verbs (read the screen, tap, type, scroll, back / home) re-implemented on the phone itself with
+    Android's accessibility service instead of adb: outlaw/connect/PhoneControl.kt, PhoneControlService.kt.
+
+OUTLAW 0.2.4 — ported code:
+  Buzz — https://github.com/block/buzz — Apache License 2.0, Copyright Block, Inc.
+    Group-room agent loop from crates/buzz-acp (queue.rs per-scope event queue and oldest-pending batch flush, steer merge
+    framing « new message arrived while you were working », lib.rs / pool.rs 👀 seen and 💬 working lifecycle reactions and
+    typing while a turn runs, config.rs RespondTo gate, ignore-self and 12-message context, base_prompt.md communication
+    patterns: reply to a person who asked, silence otherwise, no bare acknowledgements, @Name addressing) and the built-in
+    personas' occasional-emoji voice (desktop/src-tauri/src/managed_agents/personas.rs: Fizz, Honey, Pollen/Bumble),
+    rewritten in Kotlin: outlaw/agents/BuzzRoom.kt. Changes: one room per group chat, an agent-chain budget so the room
+    rests until the person speaks again, French wording. License text: third_party/buzz/LICENSE.
+
+OUTLAW 0.2.5 — libraries and ported code:
+  latex (huarangmeng) — https://github.com/huarangmeng/latex — MIT License, Copyright (c) huarangmeng.
+    io.github.huarangmeng:latex-renderer and latex-fonts-katex 1.6.3 (Compose math renderer with the KaTeX fonts, which
+    are under the SIL Open Font License 1.1): formulas in chats are drawn by it (ui/math/MathRender.kt).
+  A2UI — https://github.com/a2ui-project/a2ui — Apache License 2.0, Copyright Google LLC. The v0.9 protocol
+    (createSurface / updateComponents with a flat list linked by id / updateDataModel / deleteSurface, data binding by
+    path) read from specification/v0_9; our own Kotlin parser and Compose catalogue (outlaw/genui/A2ui.kt,
+    ui/genui/A2uiSurfaceView.kt). No code copied. Catalogue shape also modelled on json-render
+    (https://github.com/vercel-labs/json-render, Apache License 2.0, Copyright Vercel, Inc.).
+  OpenUI — https://github.com/thesysdev/openui — MIT License, Copyright (c) 2011-2024 Thesys Inc.
+    0.2.6: OpenUI Lang 1.0 (lexer, statement and expression grammar, evaluation, entry, references, streaming with implicit
+    closing) ported to Kotlin from packages/lang-core/src/parser and spec/language.md: outlaw/genui/OpenUi.kt. Its
+    dashboard component signatures (Card, Stack, TextContent, BarChart, LineChart, AreaChart, PieChart, Series, Table, Col,
+    Select, SelectItem, Tag, Callout, Button) from packages/react-ui/src/genui-lib, drawn by our Compose catalogue. The
+    spec's conformance fixtures (spec/fixtures/1.0) are copied unchanged, with their LICENSE, under
+    app/src/test/resources/openui/fixtures.
+  Astryx — https://github.com/meta/astryx — MIT License, Copyright (c) 2026 Meta Platforms, Inc.
+    0.2.6: the structure, states and accessibility rules of the dashboard components (Card, Table, Badge as our Tag,
+    Banner as our Callout, Button, Selector, the charts' bar mark, grid, axis and legend) read from
+    packages/core/src (component docs and StyleX styles), packages/core/src/theme/tokens.stylex.ts (spacing scale,
+    element sizes, radii, border, focus outline) and docs/design (control rhythm), and rewritten for Compose:
+    ui/genui/AstryxSpec026.kt, ui/genui/OpenUiParts026.kt. Its CLI/MCP idea (component docs handed to an agent) gives
+    the agent's compact component catalogue, outlaw/genui/OpenUiCatalog.kt and assets/outlaw/openui-catalog.md.
+    No code copied; our colours are ours.
+  flawless-ui-ux — https://github.com/smokeeaasd/flawless-ui-ux — MIT License, Copyright (c) 2026 smokeeaasd.
+    0.2.6: version 1.0.0 (commit 82d9355) shipped unmodified, with its LICENSE, as a built-in skill for the agents in
+    Outlaw's Linux (assets/outlaw/skills/builtin/flawless-ui-ux/), copied into each engine's skill folder at start
+    (runtime/BuiltinUiSkill.kt). Its review rules are also the checklist Outlaw's own screens are looked at with.
+  Paperclip — https://github.com/paperclipai/paperclip — MIT License, Copyright (c) Paperclip contributors.
+    Its team model read from the README and docs.paperclip.ing (a shared goal, tickets with threaded comments and states,
+    work handed to agents, a check on work that stopped), rewritten in Kotlin and merged into Équipe:
+    outlaw/team/TeamWork.kt, ui/myagents/TeamWork025.kt. No code copied.
+    0.2.6: ported from server/src/services/issue-execution-policy.ts (Copyright (c) 2025 Paperclip AI, MIT): the cap on
+    agent-to-agent back-and-forths (DEFAULT_MAX_REVIEW_ROUNDS = 3, reset when the person speaks, then handed to the
+    person) and an agent never waking itself — rewritten in Kotlin: outlaw/agents/AgentRelay.kt, used by the group rooms.
+  Vosk — https://github.com/alphacep/vosk-api — Apache License 2.0, Copyright Alpha Cephei Inc.
+    com.alphacephei:vosk-android 0.3.75 (with JNA 5.18.1, https://github.com/java-native-access/jna, used under the
+    Apache License 2.0 of its Apache-2.0 / LGPL-2.1 dual licence): 100 % local dictation in the composer
+    (ui/voice/LocalDictation.kt). Its small models are downloaded on demand, sha256-pinned, from alphacephei.com (Apache
+    License 2.0; Arabic: Linagora's Tunisian model, Apache License 2.0); none is bundled.
+
+--------------------------------------------------------------------------------
+Noto Emoji — images (app/src/main/res/drawable-nodpi/v027_emoji_*.png)
+https://github.com/googlefonts/noto-emoji (2D/png/72: emoji_u1f440, emoji_u1f4ac, emoji_u270b, emoji_u2705, emoji_u274c)
+Copyright 2013 Google LLC. Images licensed under the Apache License, Version 2.0.
+Used unmodified for the agent status reactions (0.2.7).
+
+
+Noto Sans Arabic (variable), res/font/noto_sans_arabic_variable.ttf — the Arabic UI face (design loop r7).
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic). SIL Open Font License 1.1: licenses/NotoSansArabic-OFL.txt.

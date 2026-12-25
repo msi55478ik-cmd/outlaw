@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1: chat reconnections, offline, composer, messaging. -->
+    <plurals name="o11_reconnected">
+        <item quantity="zero">أُعيد الاتصال تلقائيًا (%d انقطاع)</item>
+        <item quantity="one">أُعيد الاتصال تلقائيًا (انقطاع واحد)</item>
+        <item quantity="two">أُعيد الاتصال تلقائيًا (انقطاعان)</item>
+        <item quantity="few">أُعيد الاتصال تلقائيًا (%d انقطاعات)</item>
+        <item quantity="many">أُعيد الاتصال تلقائيًا (%d انقطاعًا)</item>
+        <item quantity="other">أُعيد الاتصال تلقائيًا (%d انقطاع)</item>
+    </plurals>
+    <string name="o11_offline_resuming">غير متصل — سأتابع فور عودة الشبكة</string>
+    <string name="o11_typing">يكتب…</string>
+    <string name="o11_reply">رد</string>
+    <string name="o11_reply_to_you">أنت</string>
+    <string name="o11_reply_to_agent">الوكيل</string>
+    <string name="o11_reply_cancel">إلغاء الرد</string>
+</resources>

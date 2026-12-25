@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-B: MCP OAuth (Higgsfield) and Blender (PC) -->
+<resources>
+    <string name="mcpxb_oauth_connected_as">Подключено · %1$s</string>
+    <string name="mcpxb_oauth_connected">Подключено</string>
+    <string name="mcpxb_oauth_disconnected">Не подключено</string>
+    <string name="mcpxb_oauth_reauth">Войдите снова</string>
+    <string name="mcpxb_oauth_unavailable">Вход пока недоступен</string>
+    <string name="mcpxb_oauth_connecting">Подключение…</string>
+    <string name="mcpxb_oauth_account">Аккаунт</string>
+    <string name="mcpxb_oauth_server">Сервер</string>
+    <string name="mcpxb_oauth_connect">Войти</string>
+    <string name="mcpxb_oauth_reconnect">Войти снова</string>
+    <string name="mcpxb_oauth_retry">Повторить</string>
+    <string name="mcpxb_oauth_disconnect">Выйти</string>
+    <string name="mcpxb_oauth_close">Закрыть</string>
+    <string name="mcpxb_oauth_failed">Вход не завершён. Попробуйте ещё раз.</string>
+    <string name="mcpxb_oauth_unavailable_note">Higgsfield пока не принимает вход Outlaw. Ничего не сохранено.</string>
+    <string name="mcpxb_oauth_ask">Каждый вызов %1$s требует вашего согласия.</string>
+    <string name="mcpxb_blender_title">Blender (ПК)</string>
+    <string name="mcpxb_blender_not_set">нужен адрес</string>
+    <string name="mcpxb_blender_section_address">Адрес ПК</string>
+    <string name="mcpxb_blender_host">Хост</string>
+    <string name="mcpxb_blender_port">Порт</string>
+    <string name="mcpxb_blender_address_footnote">Адрес Tailscale · 100.x.y.z</string>
+    <string name="mcpxb_blender_test">Проверить подключение</string>
+    <string name="mcpxb_blender_testing">Проверка…</string>
+    <string name="mcpxb_blender_test_ok">Подключено · инструментов: %1$d</string>
+    <string name="mcpxb_blender_test_failed">Нет ответа: проверьте, что мост запущен на ПК, а телефон в той же сети.</string>
+    <string name="mcpxb_blender_section_howto">Как подключить Blender</string>
+    <string name="mcpxb_blender_step1">Модуль MCP › Connect</string>
+    <string name="mcpxb_blender_step2">Запусти мост</string>
+    <string name="mcpxb_blender_step_tailscale">Только Tailscale, никогда Wi-Fi</string>
+    <string name="mcpxb_blender_step3">Адрес Tailscale</string>
+    <string name="mcpxb_blender_safe_mode">Blender может выполнять код Python на вашем ПК. Никогда не запускайте мост на 0.0.0.0 и не открывайте его в Wi-Fi: любой в этой сети сможет пользоваться им без вашего согласия. Оставьте BLENDER_MCP_SAFE_MODE=1, открывайте его только через Tailscale (или SSH-туннель) и выключайте « Blender (ПК) », когда он не нужен.</string>
+    <string name="mcpxb_copy">Копировать</string>
+</resources>

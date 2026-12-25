@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HF126 SEC-DSH -->
+    <string name="md_reason_dsh_auto_only">DeepSeek Harness действует, не спрашивая, поэтому работает только в проектах в режиме «Auto». Переключите проект в «Auto» или выберите другой движок.</string>
+    <string name="engine_state_auto_only">Только Auto</string>
+</resources>

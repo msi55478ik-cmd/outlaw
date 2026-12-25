@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #3 (lane v021): steps sheet, search cards, engine page, agents list, audit 3. -->
+<resources>
+    <string name="v022c_step_subagent">وكيل فرعي — %1$s</string>
+    <string name="v022c_step_subagent_plain">وكيل فرعي</string>
+    <string name="v022c_step_memory">تم تحديث الذاكرة</string>
+    <string name="v022c_search_running">جارٍ البحث…</string>
+    <string name="v022c_search_done_title">البحث</string>
+    <string name="v022c_searched">بحث</string>
+    <plurals name="v022c_lines">
+        <item quantity="zero">%1$s سطرًا</item>
+        <item quantity="one">%1$s سطر</item>
+        <item quantity="two">%1$s سطرًا</item>
+        <item quantity="few">%1$s سطرًا</item>
+        <item quantity="many">%1$s سطرًا</item>
+        <item quantity="other">%1$s سطرًا</item>
+    </plurals>
+    <plurals name="v022c_searched_sources">
+        <item quantity="zero">بحث — %1$d مصادر</item>
+        <item quantity="one">بحث — %1$d مصدر</item>
+        <item quantity="two">بحث — %1$d مصادر</item>
+        <item quantity="few">بحث — %1$d مصادر</item>
+        <item quantity="many">بحث — %1$d مصادر</item>
+        <item quantity="other">بحث — %1$d مصادر</item>
+    </plurals>
+    <plurals name="v022c_more_sources">
+        <item quantity="zero">+%1$d مصادر</item>
+        <item quantity="one">+%1$d مصدر</item>
+        <item quantity="two">+%1$d مصادر</item>
+        <item quantity="few">+%1$d مصادر</item>
+        <item quantity="many">+%1$d مصادر</item>
+        <item quantity="other">+%1$d مصادر</item>
+    </plurals>
+</resources>

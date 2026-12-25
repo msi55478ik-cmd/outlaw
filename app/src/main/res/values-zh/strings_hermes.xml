@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">全局记忆与技能</string>
+    <string name="hm_title">记忆与技能</string>
+    <string name="hm_back">返回</string>
+    <string name="hm_mem_section">记忆</string>
+    <string name="hm_mem_agent">智能体笔记</string>
+    <string name="hm_mem_user">你的资料</string>
+    <string name="hm_usage">%1$d / %2$d 字符</string>
+    <string name="hm_entries">条目：%1$d</string>
+    <string name="hm_skills_section">技能</string>
+    <string name="hm_skills_empty">没有技能</string>
+    <string name="hm_badge_agent">由智能体创建</string>
+    <plurals name="hm_uses">
+        <item quantity="other">使用 %1$d 次</item>
+    </plurals>
+    <string name="hm_curator_section">清理</string>
+    <string name="hm_curator_run">建议清理</string>
+    <string name="hm_curator_none">没有需要清理的内容。</string>
+    <string name="hm_prune">删除“%1$s”</string>
+    <string name="hm_merge">删除“%1$s”（与“%2$s”重复）</string>
+    <string name="hm_edit_title">编辑：%1$s</string>
+    <string name="hm_edit_hint">每个 § 一条</string>
+    <string name="hm_save">保存</string>
+    <string name="hm_cancel">取消</string>
+    <string name="hm_confirm">删除</string>
+    <string name="hm_confirm_title">确认清理</string>
+    <string name="hm_confirm_body">文件 %1$s 将被删除，且无法恢复。</string>
+    <string name="hm_merge_reason">%1$d%% 相同</string>
+    <string name="hm_apply_failed">删除失败：文件未能删除，没有任何更改。</string>
+    <string name="hm_preview_failed">无法准备此清理（%1$s），不会删除任何内容。</string>
+    <string name="hm_err_unsafe_path">路径不安全</string>
+    <string name="hm_err_missing_file">找不到文件</string>
+</resources>

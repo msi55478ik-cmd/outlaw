@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">बिना जाँचे पूरा करें</string>
+    <string name="outlaw_run_restore_best">सबसे अच्छे बिंदु पर लौटें</string>
+    <string name="outlaw_run_best_none">इस मिशन के लिए लौटाने को कोई सबसे अच्छा बिंदु नहीं है।</string>
+    <string name="outlaw_run_best_restored">सबसे अच्छा बिंदु लौटाया गया (%1$d फ़ाइलें)।</string>
+    <string name="outlaw_selfimprove_no_linux">Linux इंस्टॉल नहीं है: बेंच नहीं चल सकता।</string>
+    <string name="outlaw_selfimprove_outcome_off">स्व-सुधार बंद है</string>
+    <string name="outlaw_selfimprove_outcome_refused">अस्वीकृत (%1$s)</string>
+    <string name="outlaw_selfimprove_outcome_tampered">खारिज: %1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">बेहतर नहीं (बेंच %1$s → %2$s)</string>
+    <string name="outlaw_selfimprove_outcome_declined">स्वीकृत नहीं</string>
+    <string name="outlaw_selfimprove_outcome_kept">रखा गया</string>
+    <string name="outlaw_selfimprove_outcome_stale">फिर से जाँचना</string>
+    <string name="outlaw_keys_checking">जाँच हो रही है…</string>
+    <string name="outlaw_run_steering_back">आपका न पढ़ा गया संदेश लिखने के बॉक्स में वापस आ गया।</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">आपके काम के दौरान Outlaw फिर से शुरू हुआ। ठीक वहीं से जारी रखें जहाँ आपने छोड़ा था। अगर कोई अनुमति बाकी थी, तो वह नहीं दी गई: उसे फिर से माँगें।</string>
+</resources>

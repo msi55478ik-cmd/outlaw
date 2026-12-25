@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AGYCUT 1.4.1: an Antigravity reply that stopped early is resumed, never a silent stop -->
+    <string name="agycut_resume_prompt">Continúa la tarea exactamente donde te detuviste: revisa el resultado del último paso si hace falta, no rehagas lo que ya está hecho y termina.</string>
+    <!-- AGYCUT2 1.4.2: agy refused a tool by itself (headless print mode cannot ask) -->
+    <string name="agycut2_stop_denied">Antigravity rechazó esta acción por sí mismo: en segundo plano no puede preguntarte. Los detalles están en el registro.</string>
+    <!-- AGYCUT2 1.4.2: Réglages › Approbations, Mode strict -->
+</resources>

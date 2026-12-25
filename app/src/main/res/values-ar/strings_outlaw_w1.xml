@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">إنهاء دون تحقق</string>
+    <string name="outlaw_run_restore_best">العودة إلى أفضل نقطة</string>
+    <string name="outlaw_run_best_none">لا توجد أفضل نقطة لاستعادتها لهذه المهمة.</string>
+    <string name="outlaw_run_best_restored">تمت استعادة أفضل نقطة (%1$d ملفات).</string>
+    <string name="outlaw_selfimprove_no_linux">Linux غير مثبت: لا يمكن تشغيل منصة القياس.</string>
+    <string name="outlaw_selfimprove_outcome_off">التحسين الذاتي متوقف</string>
+    <string name="outlaw_selfimprove_outcome_refused">مرفوض (%1$s)</string>
+    <string name="outlaw_selfimprove_outcome_tampered">مستبعد: %1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">ليس أفضل (المنصة %1$s ‏←‏ %2$s)</string>
+    <string name="outlaw_selfimprove_outcome_declined">غير معتمد</string>
+    <string name="outlaw_selfimprove_outcome_kept">محفوظ</string>
+    <string name="outlaw_selfimprove_outcome_stale">لإعادة الاختبار</string>
+    <string name="outlaw_keys_checking">جارٍ التحقق…</string>
+    <string name="outlaw_run_steering_back">عادت رسالتك غير المقروءة إلى مربع الكتابة.</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">أُعيد تشغيل Outlaw أثناء مهمتك. تابع تمامًا من حيث توقفت. إذا كان هناك إذن معلّق، فإنه لم يُمنح: اطلبه مرة أخرى.</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-B: MCP OAuth (Higgsfield) and Blender (PC) -->
+<resources>
+    <string name="mcpxb_oauth_connected_as">Connected · %1$s</string>
+    <string name="mcpxb_oauth_connected">Connected</string>
+    <string name="mcpxb_oauth_disconnected">Not connected</string>
+    <string name="mcpxb_oauth_reauth">Sign in again</string>
+    <string name="mcpxb_oauth_unavailable">Sign-in unavailable for now</string>
+    <string name="mcpxb_oauth_connecting">Connecting…</string>
+    <string name="mcpxb_oauth_account">Account</string>
+    <string name="mcpxb_oauth_server">Server</string>
+    <string name="mcpxb_oauth_connect">Sign in</string>
+    <string name="mcpxb_oauth_reconnect">Sign in again</string>
+    <string name="mcpxb_oauth_retry">Try again</string>
+    <string name="mcpxb_oauth_disconnect">Sign out</string>
+    <string name="mcpxb_oauth_close">Close</string>
+    <string name="mcpxb_oauth_failed">Sign-in did not finish. Try again.</string>
+    <string name="mcpxb_oauth_unavailable_note">Higgsfield does not accept Outlaw’s sign-in yet. Nothing was saved.</string>
+    <string name="mcpxb_oauth_ask">Every %1$s call asks for your approval.</string>
+    <string name="mcpxb_blender_title">Blender (PC)</string>
+    <string name="mcpxb_blender_not_set">address needed</string>
+    <string name="mcpxb_blender_section_address">PC address</string>
+    <string name="mcpxb_blender_host">Host</string>
+    <string name="mcpxb_blender_port">Port</string>
+    <string name="mcpxb_blender_address_footnote">Tailscale address · 100.x.y.z</string>
+    <string name="mcpxb_blender_test">Test the connection</string>
+    <string name="mcpxb_blender_testing">Testing…</string>
+    <string name="mcpxb_blender_test_ok">Connected · tools: %1$d</string>
+    <string name="mcpxb_blender_test_failed">No answer: check that the bridge is running on the PC and that the phone is on the same network.</string>
+    <string name="mcpxb_blender_section_howto">How to connect Blender</string>
+    <string name="mcpxb_blender_step1">MCP add-on › Connect</string>
+    <string name="mcpxb_blender_step2">Start the bridge</string>
+    <string name="mcpxb_blender_step_tailscale">Tailscale only, never Wi-Fi</string>
+    <string name="mcpxb_blender_step3">Tailscale address</string>
+    <string name="mcpxb_blender_safe_mode">Blender can run Python code on your PC. Never start the bridge on 0.0.0.0 or open it to the Wi-Fi: anyone on that network could use it without asking you. Keep BLENDER_MCP_SAFE_MODE=1, share it only through Tailscale (or an SSH tunnel) and switch « Blender (PC) » off when you are not using it.</string>
+    <string name="mcpxb_copy">Copy</string>
+</resources>

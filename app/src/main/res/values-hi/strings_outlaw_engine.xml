@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H1b: the « Outlaw » native engine (picker entry, key card, typed start failures). -->
+<resources>
+    <string name="outlaw_engine_no_key">Outlaw इंजन के लिए अभी कोई API कुंजी नहीं है। सेटिंग्स › इंजन › Outlaw में Gemini, DeepSeek, Anthropic, OpenAI या OpenRouter कुंजी जोड़ें।</string>
+    <string name="outlaw_engine_refused_key">प्रदाता ने आपकी API कुंजी अस्वीकार कर दी। सेटिंग्स › इंजन › Outlaw में इसे फिर से जाँचें या बदलें।</string>
+    <string name="outlaw_engine_no_approvals">अनुमतियाँ तैयार नहीं हैं (Linux अभी इंस्टॉल नहीं है): इनके बिना Outlaw इंजन शुरू नहीं होता।</string>
+    <string name="outlaw_engine_no_workspace">प्रोजेक्ट फ़ोल्डर नहीं मिला।</string>
+    <string name="outlaw_engine_open_keys">कुंजी जोड़ें</string>
+    <string name="outlaw_keys_title">Outlaw इंजन की API कुंजियाँ</string>
+    <string name="outlaw_keys_paste">अपनी API कुंजी पेस्ट करें</string>
+    <string name="outlaw_keys_save">सहेजें और जाँचें</string>
+    <string name="outlaw_keys_remove">हटाएँ</string>
+    <string name="outlaw_keys_recheck">फिर से जाँचें</string>
+    <string name="outlaw_keys_none">अभी कोई कुंजी नहीं।</string>
+    <string name="outlaw_keys_saved_error">कुंजी सहेजी नहीं गई।</string>
+    <string name="outlaw_keys_status_ok">जाँची गई</string>
+    <string name="outlaw_keys_status_unchecked">अभी जाँची नहीं गई</string>
+    <string name="outlaw_keys_status_invalid">अस्वीकृत</string>
+    <string name="outlaw_keys_status_no_quota">कोटा खत्म</string>
+    <string name="outlaw_keys_status_unreachable">पहुँच से बाहर</string>
+    <string name="outlaw_keys_shared_gemini">साझा Gemini कुंजी</string>
+</resources>

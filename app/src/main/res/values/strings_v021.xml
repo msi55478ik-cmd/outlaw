@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">Sends when this step ends</string>
+    <string name="v021_send_now">Send now</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">Revert to previous version</string>
+    <string name="v021_update_all">Update all</string>
+    <string name="v021_rolled_back">%1$s is back to its previous version</string>
+    <string name="v021_rollback_failed">%1$s could not go back; the current version is kept</string>
+    <string name="v021_auto_chip_a11y">%1$s mode is on: actions run without asking. Tap to turn it off</string>
+    <string name="v021_cmd_grill">Asks you questions until the idea is clear</string>
+    <string name="v021_cmd_schedule">Runs a task on a schedule</string>
+    <string name="v021_cmd_btw">A side question, without stopping the work</string>
+    <string name="v021_cmd_compact">Summarizes the conversation and continues</string>
+    <string name="v021_btw_title">Side question</string>
+    <string name="v021_btw_after_step">I’ll answer when the current step ends</string>
+    <string name="v021_btw_thinking">Looking…</string>
+    <string name="v021_btw_none">No answer came. Ask again in a moment.</string>
+    <string name="v021_btw_note">Not added to the conversation</string>
+    <string name="v021_btw_close">Close</string>
+    <string name="v021_shield_a11y">Approvals: %1$s. Tap to change</string>
+    <string name="v021_level_plan">Plan</string>
+    <string name="v021_hint_prudent">Asks before each action</string>
+    <string name="v021_hint_auto">Safe actions run; risky ones still ask</string>
+    <string name="v021_hint_plan">Writes a plan, changes nothing</string>
+    <string name="v021_recommended_option">%1$s · recommended</string>
+    <string name="v021_running_one">1 task running</string>
+    <string name="v021_running_many">%1$d tasks running</string>
+    <string name="v021_expanded">expanded</string>
+    <string name="v021_collapsed">collapsed</string>
+    <string name="v021_stop">Stop</string>
+    <string name="v021_stop_named">Stop: %1$s</string>
+    <string name="v021_running_summary">Summarizing the conversation</string>
+    <string name="v021_running_review">Second read of the answer</string>
+</resources>

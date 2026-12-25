@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2f (2.0.0-beta2): media in and out of the chat. -->
+<resources>
+    <string name="media_b2_record_video">تصوير فيديو</string>
+</resources>

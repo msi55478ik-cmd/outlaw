@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- H1b: the « Outlaw » native engine (picker entry, key card, typed start failures). -->
+<resources>
+    <string name="agent_title_outlaw" translatable="false">Outlaw</string>
+    <string name="outlaw_engine_no_key">No API key for the Outlaw engine yet. Add a Gemini, DeepSeek, Anthropic, OpenAI or OpenRouter key in Settings › Engines › Outlaw.</string>
+    <string name="outlaw_engine_refused_key">The provider refused your API key. Check it again or replace it in Settings › Engines › Outlaw.</string>
+    <string name="outlaw_engine_no_approvals">Approvals are not ready (Linux is not installed yet): the Outlaw engine does not start without them.</string>
+    <string name="outlaw_engine_no_workspace">The project folder could not be found.</string>
+    <string name="outlaw_engine_open_keys">Add a key</string>
+    <string name="outlaw_keys_title">Outlaw engine API keys</string>
+    <string name="outlaw_keys_paste">Paste your API key</string>
+    <string name="outlaw_keys_save">Save and check</string>
+    <string name="outlaw_keys_remove">Remove</string>
+    <string name="outlaw_keys_recheck">Check again</string>
+    <string name="outlaw_keys_none">No key yet.</string>
+    <string name="outlaw_keys_saved_error">The key was not saved.</string>
+    <string name="outlaw_keys_status_ok">checked</string>
+    <string name="outlaw_keys_status_unchecked">not checked yet</string>
+    <string name="outlaw_keys_status_invalid">refused</string>
+    <string name="outlaw_keys_status_no_quota">no quota left</string>
+    <string name="outlaw_keys_status_unreachable">unreachable</string>
+    <string name="outlaw_keys_shared_gemini">Shared Gemini key</string>
+</resources>

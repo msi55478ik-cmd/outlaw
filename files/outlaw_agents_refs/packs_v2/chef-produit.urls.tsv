@@ -1,0 +1,156 @@
+verdict	statut	via	url	mots_trouves	retenu
+OK	200	direct	https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever	New Coke|1985	oui
+OK	200	direct	https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/	Google+|API	oui
+OK	200	direct	https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/	Tay|coordinated attack	oui
+OK	200	direct	https://googleblog.blogspot.com/2010/08/update-on-google-wave.html	Wave|user adoption	oui
+OK	200	direct	https://unity.com/blog/unity-is-canceling-the-runtime-fee	Runtime Fee|cancel	oui
+OK	200	direct	https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use	Terms of Use|content	oui
+OK	200	direct	https://blogs.windows.com/windowsexperience/2024/06/07/update-on-the-recall-preview-feature-for-copilot-pcs/	Recall|opt-in	oui
+OK	200	direct	https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/	image generation|people	oui
+DEAD	429	-	https://www.gao.gov/products/gao-15-238		non
+OK	200	direct	https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html	Zillow Offers|wind down	oui
+OK	200	direct	https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/	Stadia|refund	oui
+DEAD	ERR SSLError	-	http://web.archive.org/web/20120103170403/http://blog.netflix.com/2011/09/explanation-and-some-reflections.html		non
+DEAD	ERR SSLError	-	http://web.archive.org/web/20231208161246/https://blog.twitter.com/en_us/topics/product/2021/goodbye-fleets		non
+OK	200	direct	https://news.samsung.com/global/samsung-electronics-announces-cause-of-galaxy-note7-incidents-in-press-conference	battery|Note7	oui
+DEAD	429	-	https://medium.com/@stewart/we-dont-sell-saddles-here-4c59524d650d		non
+OK	200	direct	https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/	Dropbox|video|minimal	oui
+OK	200	direct	https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/	40%|very disappointed	oui
+OK	200	direct	https://www.allthingsdistributed.com/2006/11/working_backwards.html	press release|FAQ|backwards	oui
+OK	200	direct	https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/	HEART	oui
+OK	200	direct	https://stopdesign.com/archive/2009/03/20/goodbye-google.html	41 shades|blue	oui
+OK	200	direct	https://hbr.org/2017/09/the-surprising-power-of-online-experiments	Bing|12%|headline	oui
+OK	200	direct	https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/	Obama|60 million|splash	oui
+OK	200	direct	https://googleblog.blogspot.com/2013/03/a-second-spring-of-cleaning.html	Google Reader|July 1	oui
+WEAK	200	direct	https://www.apple.com/letter-from-tim-cook-on-maps/		non
+WEAK	200	direct	https://support.apple.com/keyboard-service-program-for-mac-notebooks	service	non
+DEAD	ERR SSLError	-	https://www.sec.gov/news/press-release/2018-41		non
+OK	200	direct	https://hbswk.hbs.edu/item/clay-christensens-milkshake-marketing	milkshake|job	oui
+OK	200	direct	https://basecamp.com/shapeup/1.2-chapter-03	appetite|fixed time	oui
+OK	200	direct	https://spectrum.ieee.org/who-killed-the-virtual-case-file	Virtual Case File|SAIC	oui
+DEAD	ERR SSLError	-	https://about.instagram.com/blog/announcements/giving-people-more-control		non
+DEAD	ERR SSLError	-	https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429		non
+DEAD	ERR SSLError	-	https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-%E2%80%93-Learning-from-our-first-week		non
+WEAK	200	direct	https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do	Moffatt	non
+OK	200	direct	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	Strava|heatmap|bases	non
+DEAD	ERR SSLError	-	https://www.ftc.gov/news-events/news/press-releases/2018/02/paypal-settles-ftc-charges-venmo-failed-disclose-information-consumers-about-their-ability-transfer		non
+DEAD	ERR SSLError	-	https://www.ftc.gov/news-events/news/press-releases/2011/03/ftc-charges-deceptive-privacy-practices-googles-rollout-its-buzz-social-network		non
+OK	200	direct	https://www.apple.com/iphone-battery-and-performance/	battery|performance	non
+OK	200	direct	https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/	RICE|Reach|Confidence	oui
+OK	200	direct	https://www.producttalk.org/opportunity-solution-trees/	opportunity solution tree|outcome	oui
+OK	200	direct	https://www.svpg.com/four-big-risks/	value risk|usability|feasibility	oui
+OK	200	direct	https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/	plans|pricing	oui
+OK	200	direct	https://hbr.org/2020/03/building-a-culture-of-experimentation	Booking.com|experiment	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Juicero	Juicero|squeeze|Bloomberg	oui
+OK	200	direct	https://archive.nytimes.com/mediadecoder.blogs.nytimes.com/2010/10/12/gap-inc-puts-gap-back-in-logo/	Gap|logo|blue	oui
+OK	200	direct	https://arstechnica.com/gadgets/2025/01/sonos-ceo-behind-disastrous-app-exits-with-1-9-million-severance/	Sonos|app|Spence	oui
+OK	200	direct	https://www.wired.com/2007/12/facebook-ceo-apologizes-lets-users-turn-off-beacon/	Beacon|Zuckerberg|opt	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Webvan	Webvan|bankrupt|expansion	oui
+DEAD	429	-	https://www.fiercepharma.com/marketing/eli-lilly-hit-new-twitter-blue-fake-account-forced-apologize-over-free-insulin-tweet		non
+DEAD	429	-	https://www.geekwire.com/2014/amazon-takes-170m-loss-fire-phone/		non
+OK	200	direct	https://en.wikipedia.org/wiki/Microsoft_Kin	Kin|48 days|Verizon	oui
+OK	200	direct	https://www.theverge.com/2018/2/21/17037100/snapchat-update-redesign-petition-response	petition|redesign|1.2 million	oui
+DEAD	404	-	https://www.theatlantic.com/technology/2012/12/instagram-apology-terms-of-service/320349/		non
+OK	200	direct	https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi/	Quibi|shut|mobile	oui
+OK	200	direct	https://oig.hhs.gov/reports/all/2014/an-overview-of-60-contracts-that-contributed-to-the-development-and-operation-of-the-federal-marketplace/	contracts|marketplace|CMS	oui
+DEAD	429	-	https://www.washingtonpost.com/politics/private-consultants-warned-of-risks-before-healthcaregovs-oct-1-launch/2013/11/18/9d2db5f4-5096-11e3-9fe0-fd2ca728e67c_story.html		non
+OK	200	direct	https://www.engadget.com/2011/10/10/netflix-backtracks-on-qwikster-will-keep-dvds-and-streaming-und/	Qwikster|DVD	oui
+OK	200	direct	https://mediadecoder.blogs.nytimes.com/2011/10/10/netflix-abandons-plan-to-rent-dvds-on-qwikster/	Qwikster|DVD	non
+OK	200	direct	https://www.theverge.com/2023/6/8/23754183/apollo-reddit-app-shutting-down-api	Apollo|June 30|API	oui
+OK	200	direct	https://arstechnica.com/gadgets/2025/02/truly-a-middle-finger-humane-bricking-700-ai-pins-with-limited-refunds/	Humane|HP|AI Pin	oui
+OK	200	direct	https://www.cnbc.com/2018/03/14/theranos-ceo-holmes-and-former-president-balwani-charged-with-massive-fraud.html	Theranos|Holmes|fraud	oui
+OK	200	direct	https://www.theguardian.com/technology/2012/sep/28/apple-maps-tim-cook-apology	Maps|Cook|sorry	oui
+DEAD	429	-	https://time.com/3669927/google-glass-explorer-program-ends/		non
+OK	200	direct	https://techcrunch.com/2006/09/06/facebook-users-revolt-facebook-replies/	News Feed|privacy	oui
+OK	200	direct	https://www.cnet.com/news/amazon-takes-170m-charge-on-fire-phone/	Fire Phone|170	oui
+OK	200	direct	https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf	MCAS|assumptions|alerts	oui
+OK	200	direct	http://www.cbc.ca/news/canada/ottawa/phoenix-ottawa-timeline-1.3691812	Phoenix|pay	oui
+OK	200	direct	http://www.cbc.ca/news/business/target-s-launch-into-canada-a-multifacted-failure-1.2901789	Target|Canada	oui
+OK	200	direct	https://www.theguardian.com/technology/pda/2010/aug/31/digg-redesign-revolt	Digg|redesign|Reddit	oui
+DEAD	429	-	https://www.transportation.gov/briefing-room/dot-penalizes-southwest-airlines-140-million-2022-holiday-meltdown		non
+OK	200	direct	https://www.cnet.com/tech/tech-industry/microsoft-tool-clippy-gets-pink-slip/	Clippy|Office	oui
+OK	200	direct	https://arstechnica.com/gadgets/2014/04/future-windows-8-1-update-will-finally-bring-back-the-start-menu/	Start menu|Windows 8.1	non
+OK	200	direct	https://www.theverge.com/2013/9/29/4782384/first-windows-8-1-ad-start-button	Start button|Windows 8.1	oui
+OK	200	direct	https://spectrum.ieee.org/how-ibm-watson-overpromised-and-underdelivered-on-ai-health-care	Watson|MD Anderson|oncology	oui
+OK	200	direct	https://www.theguardian.com/technology/2016/sep/30/pokemon-go-traffic-google	Pokémon|traffic|50	oui
+OK	200	direct	https://arstechnica.com/tech-policy/2022/11/twitter-quietly-drops-8-paid-verification-tricking-people-not-ok-musk-says/	Twitter Blue|verification|impersonat	oui
+OK	200	direct	https://www.cnet.com/news/instagram-apologizes-to-users-we-wont-sell-your-photos/	Instagram|sell|photos	oui
+OK	200	direct	https://www.businessinsider.com/twitter-shutting-vine-down-2016-10	Vine|shut	oui
+OK	200	direct	https://www.theverge.com/2016/10/28/13456208/why-vine-died-twitter-shutdown	Vine|creators	non
+OK	200	direct	https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/	5 users|usability	oui
+OK	200	direct	https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/	watch|users|say	oui
+OK	200	direct	https://paulgraham.com/ds.html	Airbnb|scale|recruit	oui
+OK	200	direct	https://paulgraham.com/aord.html	default alive|growth	non
+OK	200	direct	https://pmarchive.com/guide_to_startups_part4.html	product/market fit|market	non
+OK	200	direct	https://a16z.com/good-product-manager-bad-product-manager/	Good product managers|Bad product managers	non
+DEAD	429	-	https://www.cpsc.gov/Recalls/2021/Peloton-Recalls-Tread-Treadmills-Due-to-Risk-of-Injury-or-Death-to-Children-and-Pets		non
+DEAD	404	-	https://googleblog.blogspot.com/2010/02/millions-of-buzz-users-and-improvements.html		non
+OK	200	direct	https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know	Air Canada|chatbot|Moffatt	oui
+OK	200	direct	https://www.theguardian.com/technology/2017/sep/01/juicero-silicon-valley-shutting-down	Juicero|shut	non
+DEAD	429	-	https://www.nytimes.com/2020/12/18/technology/cyberpunk-2077-refund.html		non
+OK	200	direct	https://www.wired.com/story/cyberpunk-2077-bugs-reviews-nda/	Cyberpunk|bugs|review	oui
+OK	200	direct	https://www.latimes.com/business/technology/story/2020-02-04/clinton-campaign-vets-behind-2020-iowa-caucus-app-snafu	Iowa|app|Shadow	oui
+DEAD	429	-	https://www.nytimes.com/2020/02/03/us/politics/iowa-caucus-app.html		non
+OK	200	direct	https://www.zdnet.com/article/nest-to-deliberately-brick-old-smart-hubs/	Revolv|Nest|brick	oui
+OK	200	direct	https://www.vox.com/recode/2021/6/23/22545534/peloton-tread-membership-now-required-recall	Peloton|Tread|membership	oui
+OK	200	direct	https://www.businessinsider.com/most-metaverse-users-dont-even-make-it-a-month-wsj-2022-10	Horizon Worlds|month|users	oui
+OK	200	direct	https://www.cnbc.com/2023/03/15/google-discontinues-google-glass-enterprise-end-to-early-ar-project.html	Glass|Enterprise|discontinu	oui
+OK	200	coordinateur	https://en.wikipedia.org/wiki/Twitter	https://en.wikipedia.org/wiki/Twitter	restauration v1 MIA-13
+extra:OK	200	extra	https://pandoc.org/	pandoc	oui
+extra:OK	200	extra	https://github.com/wireservice/csvkit	csvkit	oui
+extra:OK	200	extra	https://duckdb.org/	duckdb	oui
+extra:OK	200	extra	https://www.sqlite.org/	SQLite	oui
+extra:OK	200	extra	https://jqlang.org/	jq	oui
+extra:OK	200	extra	https://www.visidata.org/	visidata	oui
+extra:OK	200	extra	https://miller.readthedocs.io/	miller	oui
+extra:OK	200	extra	https://cli.github.com/	GitHub CLI	oui
+extra:OK	200	extra	https://www.statsmodels.org/stable/index.html	statsmodels	oui
+extra:OK	200	extra	https://scipy.org/	scipy	oui
+extra:OK	200	extra	https://datasette.io/	datasette	oui
+extra:OK	200	extra	https://vale.sh/	vale	oui
+extra:OK	200	extra	https://github.com/DavidAnson/markdownlint-cli2	markdownlint-cli2	oui
+extra:OK	200	extra	https://taskwarrior.org/	taskwarrior	oui
+extra:OK	200	extra	http://www.gnuplot.info/	gnuplot	oui
+extra:OK	200	extra	https://github.com/dend/awesome-product-management	awesome-product-management	oui
+extra:OK	200	extra	https://github.com/github/spec-kit	spec-kit	oui
+extra:OK	200	extra	https://github.com/open-feature/spec	spec	oui
+extra:OK	200	extra	https://github.com/menkesu/awesome-pm-skills	awesome-pm-skills	oui
+extra:OK	200	extra	https://github.com/phuryn/pm-brain	pm-brain	oui
+extra:OK	200	extra	https://github.com/duckdb/duckdb	duckdb	oui
+extra:OK	200	extra	https://github.com/statsmodels/statsmodels	statsmodels	oui
+extra:OK	200	extra	https://github.com/github/github-mcp-server	mcp	oui
+extra:OK	200	extra	https://linear.app/docs/mcp	mcp	oui
+extra:OK	200	extra	https://github.com/makenotion/notion-mcp-server	mcp	oui
+extra:OK	200	extra	https://github.com/growthbook/growthbook-mcp	mcp	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	pandoc 3.1.3+ds-2 arm64; licence GPL-2+ (https://changelogs.ubuntu.com/changelogs/pool/universe/p/pandoc/pandoc_3.1.3+ds-2/copyright)	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/csvkit/json	csvkit 2.2.0; roue pure Python; licence MIT License	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/duckdb/json	duckdb 2.0.0; roue aarch64; licence MIT License	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.gz	sqlite3 3.45.1-1ubuntu2.8 arm64; licence public-domain (https://changelogs.ubuntu.com/changelogs/pool/main/s/sqlite3/sqlite3_3.45.1-1ubuntu2.8/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.gz	jq 1.7.1-3ubuntu0.24.04.2 arm64; licence MIT (https://changelogs.ubuntu.com/changelogs/pool/main/j/jq/jq_1.7.1-3ubuntu0.24.04.2/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	visidata 3.0.2-1 arm64; licence GPL-3+ (https://changelogs.ubuntu.com/changelogs/pool/universe/v/visidata/visidata_3.0.2-1/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.gz	miller 6.11.0-1ubuntu0.3 arm64; licence BSD-2-Clause-Miller (https://changelogs.ubuntu.com/changelogs/pool/universe/m/miller/miller_6.11.0-1ubuntu0.3/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.gz	gh 2.45.0-1ubuntu0.3 arm64; licence Expat (https://changelogs.ubuntu.com/changelogs/pool/universe/g/gh/gh_2.45.0-1ubuntu0.3/copyright)	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/statsmodels/json	statsmodels 0.15.0; roue aarch64; licence BSD-3-Clause	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/scipy/json	scipy 1.18.1; roue aarch64; licence BSD License	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/datasette/json	datasette 0.65.5; roue pure Python; licence Apache License, Version 2.0	oui
+extra:PKG-OK	200	extra	https://github.com/errata-ai/vale/releases/tag/v3.25.1	asset vale_3.25.1_Linux_arm64.tar.gz; licence MIT (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://registry.npmjs.org/markdownlint-cli2	markdownlint-cli2 0.24.0; JS pur; licence MIT	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	taskwarrior 2.6.2+dfsg-1build2 arm64; licence MIT (https://changelogs.ubuntu.com/changelogs/pool/universe/t/task/task_2.6.2+dfsg-1build2/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	gnuplot-nox 6.0.0+dfsg1-1ubuntu3 arm64; licence other (https://changelogs.ubuntu.com/changelogs/pool/universe/g/gnuplot/gnuplot_6.0.0+dfsg1-1ubuntu3/copyright)	oui
+extra:REPO-OK	200	extra	https://github.com/dend/awesome-product-management	licence CC0-1.0; archived=False; lire_dabord https://github.com/dend/awesome-product-management/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/github/spec-kit	licence MIT; archived=False; lire_dabord https://github.com/github/spec-kit/blob/HEAD/spec-driven.md	oui
+extra:REPO-OK	200	extra	https://github.com/open-feature/spec	licence Apache-2.0; archived=False; lire_dabord https://github.com/open-feature/spec/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/menkesu/awesome-pm-skills	licence MIT; archived=False; lire_dabord https://github.com/menkesu/awesome-pm-skills/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/phuryn/pm-brain	licence MIT; archived=False; lire_dabord https://github.com/phuryn/pm-brain/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/duckdb/duckdb	licence MIT; archived=False; lire_dabord https://github.com/duckdb/duckdb/blob/HEAD/README.md	oui
+extra:MCP-OK	200	extra	https://github.com/github/github-mcp-server/releases/tag/v2.0.3	github/github-mcp-server v2.0.3; github-mcp-server_Linux_arm64.tar.gz; licence MIT	oui
+extra:MCP-OK	200	extra	https://registry.npmjs.org/mcp-remote	mcp-remote 0.15.2; JS pur; licence MIT	oui
+extra:MCP-OK	200	extra	https://registry.npmjs.org/@notionhq/notion-mcp-server	@notionhq/notion-mcp-server 2.6.0; JS pur; licence MIT	oui
+extra:MCP-OK	200	extra	https://registry.npmjs.org/@growthbook/mcp	@growthbook/mcp 2.2.0; JS pur; licence MIT	oui
+extra:REPO-OK	200	extra	https://github.com/statsmodels/statsmodels	licence BSD-3-Clause; archived=False; lire_dabord https://github.com/statsmodels/statsmodels/blob/HEAD/README.md	oui
+extra:REPO-RETIRE	200	extra	https://github.com/yuhenobi/awesome-product-manager	aucune licence	non
+extra:REPO-RETIRE	200	extra	https://github.com/rianvdm/pm-resources	aucune licence	non
+extra:REPO-RETIRE	200	extra	https://github.com/architecture-decision-record/architecture-decision-record	CC BY-NC-SA	non
+extra:REPO-RETIRE	200	extra	https://github.com/growthbook/growthbook	licence mixte MIT + Enterprise	non
+extra:REPO-RETIRE	200	extra	https://github.com/PostHog/posthog	licence mixte MIT + ee/	non
+extra:REPO-RETIRE	200	extra	https://github.com/Unleash/unleash	AGPL-3.0	non

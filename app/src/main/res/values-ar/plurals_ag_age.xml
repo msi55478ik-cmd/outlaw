@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Critic R3 N1: how old saved /usage rows are. The number sits in an LTR isolate (U+2066…U+2069). -->
+<resources>
+    <plurals name="ag_report_age_minutes">
+        <item quantity="zero">منذ &#x2066;%d&#x2069; دقيقة</item>
+        <item quantity="one">منذ دقيقة</item>
+        <item quantity="two">منذ دقيقتين</item>
+        <item quantity="few">منذ &#x2066;%d&#x2069; دقائق</item>
+        <item quantity="many">منذ &#x2066;%d&#x2069; دقيقة</item>
+        <item quantity="other">منذ &#x2066;%d&#x2069; دقيقة</item>
+    </plurals>
+    <plurals name="ag_report_age_hours">
+        <item quantity="zero">منذ &#x2066;%d&#x2069; ساعة</item>
+        <item quantity="one">منذ ساعة</item>
+        <item quantity="two">منذ ساعتين</item>
+        <item quantity="few">منذ &#x2066;%d&#x2069; ساعات</item>
+        <item quantity="many">منذ &#x2066;%d&#x2069; ساعة</item>
+        <item quantity="other">منذ &#x2066;%d&#x2069; ساعة</item>
+    </plurals>
+    <plurals name="ag_report_age_days">
+        <item quantity="zero">منذ &#x2066;%d&#x2069; يوم</item>
+        <item quantity="one">منذ يوم</item>
+        <item quantity="two">منذ يومين</item>
+        <item quantity="few">منذ &#x2066;%d&#x2069; أيام</item>
+        <item quantity="many">منذ &#x2066;%d&#x2069; يومًا</item>
+        <item quantity="other">منذ &#x2066;%d&#x2069; يوم</item>
+    </plurals>
+</resources>

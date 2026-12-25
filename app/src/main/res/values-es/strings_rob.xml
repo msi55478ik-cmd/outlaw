@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">salida demasiado larga</string>
+    <string name="rob_storage_full_banner">Almacenamiento lleno: la conversación ya no se guarda. Libera espacio para continuar.</string>
+    <string name="rob_storage_full_new_chat">Almacenamiento lleno: no se pudo crear una conversación. Libera espacio y vuelve a intentarlo.</string>
+    <string name="rob_chat_damaged">Conversación dañada: no se pudo leer. Se guardó una copia de seguridad en la app.</string>
+    <string name="rob_build_failed_hint">Corrige el error de abajo y vuelve a compilar.</string>
+    <string name="rob_build_failed_reason">Motivo del fallo</string>
+    <string name="rob_storage_full_new_project">Almacenamiento lleno: no se pudo crear el proyecto. Libera espacio y vuelve a intentarlo.</string>
+    <string name="rob_storage_full_move">Almacenamiento lleno: no se pudo mover esta conversación. Libera espacio y vuelve a intentarlo.</string>
+    <string name="rob_storage_full_delete_chat">Almacenamiento lleno: la conversación no se eliminó. Libera espacio y vuelve a intentarlo.</string>
+</resources>

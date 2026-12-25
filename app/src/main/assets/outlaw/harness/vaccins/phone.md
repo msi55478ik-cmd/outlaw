@@ -1,0 +1,3 @@
+- Inside the phone's Linux, the project lives under /workspace/<project>; paths outside it are not the person's files.
+- Package installs (apt, pip, npm -g) use mobile data and storage: install only what the task needs.
+- REA (MCP server `rea`), when installed: prefer analyze-javascript-application, decode-android-resources and inspect-android-package; its Ghidra/IDA/Hopper/JADX tools need engines this ARM64 phone does not have.

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="one">%d действие</item>
+        <item quantity="few">%d действия</item>
+        <item quantity="many">%d действий</item>
+        <item quantity="other">%d действия</item>
+    </plurals>
+    <string name="chatfix_group_open">развёрнуто</string>
+    <string name="chatfix_group_closed">свёрнуто</string>
+    <string name="chatfix_group_show">показать шаги</string>
+    <string name="chatfix_group_hide">скрыть шаги</string>
+    <string name="chatfix_tool_subagent">Субагент</string>
+    <string name="chatfix_tool_subagents">Субагенты</string>
+    <string name="chatfix_tool_task">Задача</string>
+    <string name="chatfix_fail_refused">Отклонено: это действие не было разрешено.</string>
+    <string name="chatfix_fail_permission">Система отказала в доступе.</string>
+    <string name="chatfix_fail_not_found">Файл или папка не найдены.</string>
+    <string name="chatfix_fail_command_not_found">Команда не найдена в Linux.</string>
+    <string name="chatfix_fail_timeout">Слишком долго: остановлено по истечении времени.</string>
+    <string name="chatfix_fail_no_space">На телефоне не хватает места.</string>
+    <string name="chatfix_fail_network">Нет сети, или сервер недоступен.</string>
+    <string name="chatfix_fail_killed">Остановлено системой (память или отмена).</string>
+    <string name="chatfix_fail_task_gone">Эта задача уже завершилась.</string>
+    <string name="chatfix_fail_exit_code" formatted="true">Команда завершилась с ошибкой (код %1$d).</string>
+    <string name="chatfix_fail_unknown">Ошибка. Причина — в подробностях.</string>
+    <string name="chatfix_action_list">список</string>
+    <string name="chatfix_action_status">статус</string>
+    <string name="chatfix_action_stop">остановка</string>
+</resources>

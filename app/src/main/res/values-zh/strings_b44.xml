@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B4.4: batch A (cost, share), C (expiring grants), D (Interface intelligente). -->
+<resources>
+    <string name="b44_gauge_cd_cost">费用 %1$s</string>
+    <string name="b44_share_title">分享</string>
+    <string name="b44_share_text">文本</string>
+    <string name="b44_share_markdown">Markdown</string>
+    <string name="b44_share_pdf">PDF</string>
+    <string name="b44_share_you">你</string>
+    <string name="b44_share_speaker">%1$s：</string>
+    <string name="b44_share_failed">无法分享对话</string>
+    <string name="b44_ui_building">正在准备界面…</string>
+    <string name="b44_ui_sent">已发送</string>
+    <string name="b44_ui_send">发送</string>
+    <string name="b44_ui_chart_cd">图表 %1$s：%2$s</string>
+    <string name="b44_ui_step_done">已完成</string>
+    <string name="b44_ui_step_active">进行中</string>
+    <string name="b44_ui_step_todo">待办</string>
+    <string name="b44_ui_yes">是</string>
+    <string name="b44_ui_no">否</string>
+    <string name="b44_ui_field_value">%1$s：%2$s</string>
+    <string name="b44_ui_chart_unit">单位：%1$s</string>
+    <string name="b44_ui_chart_cd_untitled">图表：%1$s</string>
+    <string name="b44_share_untitled">对话</string>
+    <plurals name="b44_grant_days_left">
+        <item quantity="other">还剩 %d 天</item>
+    </plurals>
+    <string name="b44_mausbot_signing_in">正在登录 MausBot…</string>
+    <string name="b44_mausbot_signin_failed">无法登录 MausBot。</string>
+</resources>

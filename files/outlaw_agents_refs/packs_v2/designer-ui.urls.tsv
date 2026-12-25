@@ -1,0 +1,175 @@
+verdict	status	via	url	final_url	hits	kept
+OK	200	direct	https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf	https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf	Hawaii|missile|false alert	yes
+OK	200	direct	https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR1901.pdf	https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR1901.pdf	John S McCain|touch	yes
+OK	200	direct	https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident	https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident	Three Mile Island|valve	yes
+DEAD	429	-	https://www.ftc.gov/news-events/news/press-releases/2023/06/ftc-takes-action-against-amazon-enrolling-consumers-amazon-prime-without-consent-sabotaging-their	https://www.ftc.gov/news-events/news/press-releases/2023/06/ftc-takes-action-against-amazon-enrolling-consumers-amazon-prime-without-consent-sabotaging-their		no
+DEAD	429	-	https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making	https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-finalizes-order-requiring-fortnite-maker-epic-games-pay-245-million-tricking-users-making		no
+OK	200	direct	https://www.nomosparis.com/the-cnil-sanctions-google-and-facebook-for-not-allowing-users-to-easily-refuse-cookies/	https://www.nomosparis.com/the-cnil-sanctions-google-and-facebook-for-not-allowing-users-to-easily-refuse-cookies/	CNIL|cookies|refuse	yes
+OK	200	direct	https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf	https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf	Domino|screen	yes
+OK	200	direct	https://github.com/OneBusAway/onebusaway-android/issues/1393	https://github.com/OneBusAway/onebusaway-android/issues/1393	48dp|touch	yes
+OK	200	direct	https://github.com/alphagov/govuk-frontend/issues/3682	https://github.com/alphagov/govuk-frontend/issues/3682	pagination|current page	yes
+OK	200	direct	https://github.com/localsend/localsend/issues/3614	https://github.com/localsend/localsend/issues/3614	RTL|icon	yes
+OK	200	direct	https://github.com/jitsi/jitsi-meet/issues/17216	https://github.com/jitsi/jitsi-meet/issues/17216	contrast|disabled	yes
+OK	200	direct	https://github.com/ionic-team/ionic-framework/issues/18592	https://github.com/ionic-team/ionic-framework/issues/18592	font size|text	yes
+OK	200	direct	https://github.com/jaegertracing/jaeger-ui/issues/3499	https://github.com/jaegertracing/jaeger-ui/issues/3499	dark|warning	yes
+OK	200	direct	https://github.com/shoelace-style/shoelace/issues/220	https://github.com/shoelace-style/shoelace/issues/220	icon|label	yes
+OK	200	direct	https://github.com/storybookjs/storybook/issues/33025	https://github.com/storybookjs/storybook/issues/33025	focus|outline	yes
+OK	200	direct	https://github.com/halogenica/beautifulhugo/issues/459	https://github.com/halogenica/beautifulhugo/issues/459	dark|code	yes
+OK	200	direct	https://github.com/home-assistant/android/issues/6230	https://github.com/home-assistant/android/issues/6230	label|button	yes
+OK	200	direct	https://en.community.sonos.com/product-updates/update-on-the-sonos-app-from-patrick-spence-6900501	https://en.community.sonos.com/product-updates/update-on-the-sonos-app-from-patrick-spence-6900501	Sonos|app	yes
+OK	200	direct	https://baymard.com/blog/checkout-flow-average-form-fields	https://baymard.com/research-articles/checkout-flow-average-form-fields	form fields|checkout	yes
+OK	200	direct	https://baymard.com/lists/cart-abandonment-rate	https://baymard.com/lists/cart-abandonment-rate	abandonment|70	yes
+OK	200	direct	https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/	https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/	F-shaped|eyetracking	yes
+OK	200	direct	https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/	https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/	flat|signifiers	yes
+OK	200	direct	https://www.nngroup.com/articles/hamburger-menus/	https://www.nngroup.com/articles/hamburger-menus/	hamburger|discoverability	yes
+OK	200	direct	https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/	https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/	one thing per page	yes
+OK	200	direct	https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/	https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/	posters|accessibility	yes
+OK	200	direct	https://en.wikipedia.org/wiki/Butterfly_ballot	https://en.wikipedia.org/wiki/Butterfly_ballot	Palm Beach|Buchanan	yes
+WEAK	200	direct	https://web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf	https://web.stanford.edu/class/archive/cs/cs240/cs240.1236/old//sp2014/readings/therac-25.pdf		no
+OK	200	direct	https://www.deceptive.design/types	https://deceptive.design/types/	deceptive|pattern	no
+OK	200	direct	https://en.wikipedia.org/wiki/National_Federation_of_the_Blind_v._Target_Corp.	https://en.wikipedia.org/wiki/National_Federation_of_the_Blind_v._Target_Corp.	Target|blind	yes
+DEAD	429	-	https://airbnb.design/building-a-visual-language/	https://airbnb.design/building-a-visual-language/		no
+OK	200	direct	https://blog.duolingo.com/how-duolingo-streak-builds-habit/	https://blog.duolingo.com/how-duolingo-streak-builds-habit/	streak|habit	yes
+OK	200	direct	https://articles.centercentre.com/three_hund_million_button/	https://articles.centercentre.com/three_hund_million_button/	300 million|register	yes
+OK	200	direct	https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/	https://www.optimizely.com/field-notes/articles/how-obama-raised-60-million-by-running-a-simple-experiment	60 million|splash	yes
+WEAK	200	direct	https://www.apple.com/letter-from-tim-cook-on-maps/	https://www.apple.com/		no
+DEAD	429	-	https://www.theverge.com/2022/7/28/23282609/instagram-rollback-tiktok-feed-recommendations	https://www.theverge.com/2022/7/28/23282609/instagram-rollback-tiktok-feed-recommendations		no
+OK	200	direct	https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds	https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds	touchscreen|buttons	yes
+DEAD	429	-	https://www.w3.org/International/questions/qa-personal-names	https://www.w3.org/International/questions/qa-personal-names		no
+DEAD	429	-	https://www.w3.org/International/articles/article-text-size.en	https://www.w3.org/International/articles/article-text-size.en		no
+OK	200	direct	https://webaim.org/projects/million/	https://webaim.org/projects/million/	WCAG|low contrast	yes
+DEAD	429	-	https://www.bbc.com/news/business-26923385	https://www.bbc.com/news/business-26923385		no
+DEAD	429	-	https://www.theverge.com/2018/2/22/17041444/snapchat-redesign-kylie-jenner-stock-drop	https://www.theverge.com/2018/2/22/17041444/snapchat-redesign-kylie-jenner-stock-drop		no
+OK	200	direct	https://en.wikipedia.org/wiki/Digg	https://en.wikipedia.org/wiki/Digg	Digg|v4	yes
+OK	200	direct	https://www.nngroup.com/articles/ten-usability-heuristics/	https://www.nngroup.com/articles/ten-usability-heuristics/	heuristics	no
+OK	200	direct	https://www.smashingmagazine.com/2011/11/extensive-guide-web-form-usability/	https://www.smashingmagazine.com/2011/11/extensive-guide-web-form-usability/	form|label	yes
+OK	200	direct	https://adrianroselli.com/2020/01/defining-toast-messages.html	https://adrianroselli.com/2020/01/defining-toast-messages.html	toast|WCAG	yes
+OK	200	direct	https://www.a11yproject.com/posts/never-use-maximum-scale/	https://www.a11yproject.com/posts/never-use-maximum-scale/	maximum-scale|zoom	yes
+DEAD	429	-	https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html	https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html		no
+DEAD	429	-	https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html	https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html		no
+WEAK	200	direct	https://m3.material.io/foundations/designing/structure	https://m3.material.io/foundations/designing/structure		no
+WEAK	200	direct	https://developer.apple.com/design/human-interface-guidelines/accessibility	https://developer.apple.com/design/human-interface-guidelines/accessibility		no
+DEAD	404	-	https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Opinion.pdf	https://www.nysd.uscourts.gov/sites/default/files/2021-02/20cv6539%20Opinion.pdf		no
+OK	200	direct	https://www.theregister.com/2019/04/23/hertz_accenture_lawsuit/	https://www.theregister.com/software/2019/04/23/accenture-sued-over-website-redesign-so-bad-it-hertz-car-hire-biz-demands-32m-for-defective-cyber-revamp/393782	Hertz|Accenture	yes
+OK	200	direct	https://oig.hhs.gov/oei/reports/oei-06-14-00350.asp	https://oig.hhs.gov/reports/all/2016/healthcaregov-case-study-of-cms-management-of-the-federal-marketplace/	HealthCare.gov	yes
+OK	200	direct	https://stopdesign.com/archive/2009/03/20/goodbye-google.html	https://stopdesign.com/journal/2009/03/20/goodbye-google.html	41 shades|blue	yes
+OK	200	direct	https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe	https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe	hotel|pressure selling	yes
+OK	200	direct	https://arxiv.org/abs/2001.02479	https://arxiv.org/abs/2001.02479	Dark Patterns after the GDPR|consent	yes
+OK	200	direct	https://arxiv.org/abs/1907.07032	https://arxiv.org/abs/1907.07032	Dark Patterns at Scale|11K	yes
+OK	200	direct	https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/akhawe	https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/akhawe	Warningland|warnings	yes
+OK	200	direct	https://research.google/pubs/improving-ssl-warnings-comprehension-and-adherence/	https://research.google/pubs/improving-ssl-warnings-comprehension-and-adherence/	SSL|warnings	yes
+OK	200	direct	https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html	https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html	not secure|Chrome 68	yes
+OK	200	direct	https://blog.chromium.org/2023/05/an-update-on-lock-icon.html	https://blog.chromium.org/2023/05/an-update-on-lock-icon.html	lock icon|tune	yes
+OK	200	direct	https://www.nao.org.uk/reports/investigation-into-verify/	https://www.nao.org.uk/reports/investigation-into-verify/	Verify	no
+OK	200	direct	https://blog.youtube/news-and-events/update-to-youtube/	https://blog.youtube/news-and-events/update-to-youtube/	dislike|count	no
+OK	200	direct	https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/	https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/	PDF|HTML	yes
+OK	200	direct	https://www.gov.uk/service-manual/design/writing-for-user-interfaces	https://www.gov.uk/service-manual/design/writing-for-user-interfaces	user interface|plain	no
+OK	200	direct	https://baymard.com/blog/inline-form-validation	https://baymard.com/research-articles/inline-form-validation	inline validation	yes
+OK	200	direct	https://adrianroselli.com/2019/02/uncanny-a11y.html	https://adrianroselli.com/2019/02/uncanny-a11y.html	accessibility	no
+DEAD	429	-	https://bea.aero/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf	https://bea.aero/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf		no
+OK	200	direct	https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1401.pdf	https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1401.pdf	Asiana|autothrottle	yes
+WEAK	200	direct	https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1044-7	https://link.springer.com/article/10.1186/s13059-016-1044-7		no
+OK	200	direct	https://www.lukew.com/ff/entry.asp?1653	https://www.lukew.com/ff/1653/mobile-design-details-hide-show-passwords	password|show	yes
+OK	200	direct	https://www.lukew.com/ff/entry.asp?504	https://www.lukew.com/ff/504/top-right-or-left-aligned-form-labels	label	yes
+DEAD	429	-	https://techcrunch.com/2022/07/28/instagram-is-reversing-some-of-its-tiktok-like-changes/	https://techcrunch.com/2022/07/28/instagram-is-reversing-some-of-its-tiktok-like-changes/		no
+DEAD	429	-	https://decisions.civilresolutionbc.ca/crt/sc/en/item/525448/index.do	https://decisions.civilresolutionbc.ca/crt/sc/en/item/525448/index.do		no
+OK	200	direct	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	Strava|heatmap	yes
+OK	200	direct	https://publicbydefault.fyi/	https://publicbydefault.fyi/	Venmo|public	yes
+DEAD	429	-	https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations	https://www.ftc.gov/news-events/news/press-releases/2022/12/fortnite-video-game-maker-epic-games-pay-more-half-billion-dollars-over-ftc-allegations		no
+DEAD	404	-	https://www.ftc.gov/legal-library/browse/cases-proceedings/192-3203-epic-games-inc-matter	https://www.ftc.gov/legal-library/browse/cases-proceedings/192-3203-epic-games-inc-matter		no
+OK	200	direct	https://web.dev/case-studies/vodafone	https://web.dev/case-studies/vodafone	Vodafone|LCP|8%	yes
+OK	200	direct	https://web.dev/case-studies/yahoo-japan-news	https://web.dev/case-studies/yahoo-japan-news	Yahoo|CLS	yes
+OK	200	direct	https://web.dev/case-studies/economic-times-cwv	https://web.dev/case-studies/economic-times-cwv	Economic Times|CLS	yes
+OK	200	direct	https://webaim.org/projects/screenreadersurvey10/	https://webaim.org/projects/screenreadersurvey10/	screen reader|survey	yes
+OK	200	direct	https://inclusive-components.design/menus-menu-buttons/	https://inclusive-components.design/menus-menu-buttons/	menu|aria	yes
+OK	200	direct	https://inclusive-components.design/toggle-button/	https://inclusive-components.design/toggle-button/	toggle|aria-pressed	yes
+OK	200	direct	https://inclusive-components.design/tooltips-toggletips/	https://inclusive-components.design/tooltips-toggletips/	tooltip|toggletip	yes
+DEAD	429	-	https://media.ca11.uscourts.gov/opinions/pub/files/201711270.pdf	https://media.ca11.uscourts.gov/opinions/pub/files/201711270.pdf		no
+WEAK	200	direct	https://www.ismp.org/recommendations/tall-man-letters-list	https://home.ecri.org/blogs/guidance-insights-tools		no
+OK	200	direct	https://www.ismp.org/recommendations/error-prone-abbreviations-list	https://home.ecri.org/blogs/guidance-insights-tools/list-of-error-prone-abbreviations	abbreviations	no
+OK	200	direct	https://www.brennancenter.org/our-work/research-reports/better-ballots	https://www.brennancenter.org/our-work/research-reports/better-ballots	ballot|design	yes
+DEAD	429	-	https://www.cnbc.com/2018/02/22/snap-shares-fall-after-kylie-jenner-tweet.html	https://www.cnbc.com/2018/02/22/snap-shares-fall-after-kylie-jenner-tweet.html		no
+OK	200	direct	https://blog.zoom.us/a-message-to-our-users/	https://www.zoom.com/en/blog/a-message-to-our-users/	Zoom|waiting room|password	yes
+OK	200	direct	https://www.apple.com/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking/	https://www.apple.com/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking/	AirTag|unwanted tracking	yes
+OK	200	direct	https://www.a11yproject.com/posts/how-to-hide-content/	https://www.a11yproject.com/posts/how-to-hide-content/	hide|screen reader	yes
+OK	200	direct	https://lawsofux.com/fittss-law/	https://lawsofux.com/fittss-law/	Fitts	no
+OK	200	coordinateur	https://en.wikipedia.org/wiki/Amazon_Prime	https://en.wikipedia.org/wiki/Amazon_Prime	restauration v1 LUC-04
+OK	200	coordinateur	https://en.wikipedia.org/wiki/Epic_Games	https://en.wikipedia.org/wiki/Epic_Games	restauration v1 LUC-05
+OK	200	extra:direct	https://imagemagick.org/	https://imagemagick.org/	ImageMagick|image	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	imagemagick 8:6.9.12.98+dfsg1-5.2build2 arch=arm64	licence=ImageMagick (copyright Ubuntu)	yes
+OK	200	extra:direct	https://pngquant.org/	https://pngquant.org/	pngquant|PNG	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	pngquant 2.18.0-1build2 arch=arm64	licence=BSD-2-Clause (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/optipng	https://launchpad.net/ubuntu/noble/+package/optipng	optipng|PNG	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.xz	optipng 0.7.8+ds-1build2 arch=arm64	licence=Zlib (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/oxipng/oxipng	https://github.com/oxipng/oxipng	oxipng|PNG	yes
+OK	200	extra:crates	https://crates.io/api/v1/crates/oxipng	oxipng	licence=MIT ; release aarch64 vérifiée	yes
+OK	200	extra:direct	https://developers.google.com/speed/webp/docs/cwebp	https://developers.google.com/speed/webp/docs/cwebp	cwebp|WebP	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	webp 1.3.2-0.4build3 arch=arm64	licence=BSD-3-Clause (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/librsvg2-bin	https://launchpad.net/ubuntu/noble/+package/librsvg2-bin	librsvg2-bin|SVG	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.xz	librsvg2-bin 2.58.0+dfsg-1ubuntu0.1 arch=arm64	licence=LGPL-2.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://exiftool.org/	https://exiftool.org/	ExifTool|metadata	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	libimage-exiftool-perl 12.76+dfsg-1 arch=all	licence=Artistic-1.0 OR GPL-1.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/ffmpeg	https://launchpad.net/ubuntu/noble/+package/ffmpeg	ffmpeg|video	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	ffmpeg 7:6.1.1-3ubuntu5 arch=arm64	licence=LGPL-2.1-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://www.lcdf.org/gifsicle/	https://www.lcdf.org/gifsicle/	Gifsicle|GIF	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	gifsicle 1.94-1 arch=arm64	licence=GPL-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/potrace	https://launchpad.net/ubuntu/noble/+package/potrace	potrace|bitmap	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	potrace 1.16-2build1 arch=arm64	licence=GPL-2.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/fonttools/fonttools	https://github.com/fonttools/fonttools	fonttools	yes
+OK	200	extra:pypi	https://pypi.org/pypi/fonttools/json	fonttools	licence=MIT	yes
+OK	200	extra:direct	https://github.com/google/woff2	https://github.com/google/woff2	woff2|font	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	woff2 1.0.2-2build1 arch=arm64	licence=MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/svg/svgo	https://github.com/svg/svgo	svgo	yes
+OK	200	extra:npm	https://registry.npmjs.org/svgo	svgo	licence=MIT	yes
+OK	200	extra:direct	https://styledictionary.com/	https://styledictionary.com/	Style Dictionary|tokens	yes
+OK	200	extra:npm	https://registry.npmjs.org/style-dictionary	style-dictionary	licence=Apache-2.0	yes
+OK	200	extra:direct	https://stylelint.io/	https://stylelint.io/	Stylelint|CSS	yes
+OK	200	extra:npm	https://registry.npmjs.org/stylelint	stylelint	licence=MIT	yes
+OK	200	extra:direct	https://facelessuser.github.io/coloraide/	https://facelessuser.github.io/coloraide/	ColorAide|color	yes
+OK	200	extra:pypi	https://pypi.org/pypi/coloraide/json	coloraide	licence=MIT	yes
+OK	200	extra:direct	https://github.com/material-foundation/material-color-utilities	https://github.com/material-foundation/material-color-utilities	material-color-utilities	yes
+OK	200	extra:npm	https://registry.npmjs.org/@material/material-color-utilities	@material/material-color-utilities	licence=Apache-2.0	yes
+OK	200	extra:direct	https://github.com/sharkdp/pastel	https://github.com/sharkdp/pastel	pastel|color	yes
+OK	200	extra:crates	https://crates.io/api/v1/crates/pastel	pastel	licence=MIT OR Apache-2.0 ; release aarch64 vérifiée	yes
+OK	200	extra:direct	https://github.com/material-foundation/material-color-utilities	https://github.com/material-foundation/material-color-utilities	material-color-utilities	yes
+OK	200	extra:github-api	https://api.github.com/repos/material-foundation/material-color-utilities	https://github.com/material-foundation/material-color-utilities	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/material-foundation/material-color-utilities/main/concepts/color_spaces.md	concepts/color_spaces.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/google/material-design-icons	https://github.com/google/material-design-icons	material-design-icons	yes
+OK	200	extra:github-api	https://api.github.com/repos/google/material-design-icons	https://github.com/google/material-design-icons	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/google/material-design-icons/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/adobe/leonardo	https://github.com/adobe/leonardo	leonardo	yes
+OK	200	extra:github-api	https://api.github.com/repos/adobe/leonardo	https://github.com/adobe/leonardo	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/adobe/leonardo/main/packages/contrast-colors/README.md	packages/contrast-colors/README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/alphagov/govuk-design-system	https://github.com/alphagov/govuk-design-system	govuk-design-system	yes
+OK	200	extra:github-api	https://api.github.com/repos/alphagov/govuk-design-system	https://github.com/alphagov/govuk-design-system	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/alphagov/govuk-design-system/main/src/components	src/components	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/a11yproject/a11yproject.com	https://github.com/a11yproject/a11yproject.com	a11yproject.com	yes
+OK	200	extra:github-api	https://api.github.com/repos/a11yproject/a11yproject.com	https://github.com/a11yproject/a11yproject.com	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/a11yproject/a11yproject.com/main/src/checklist.njk	src/checklist.njk	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/style-dictionary/style-dictionary	https://github.com/style-dictionary/style-dictionary	style-dictionary	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/style-dictionary/style-dictionary	https://github.com/style-dictionary/style-dictionary	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/style-dictionary/style-dictionary/main/docs	docs	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/dequelabs/axe-core	https://github.com/dequelabs/axe-core	axe-core	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/dequelabs/axe-core	https://github.com/dequelabs/axe-core	spdx=MPL-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/dequelabs/axe-core/develop/doc/rule-descriptions.md	doc/rule-descriptions.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/rsms/inter	https://github.com/rsms/inter	inter	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/rsms/inter	https://github.com/rsms/inter	spdx=OFL-1.1 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/rsms/inter/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/carbon-design-system/carbon	https://github.com/carbon-design-system/carbon	carbon	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/carbon-design-system/carbon	https://github.com/carbon-design-system/carbon	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/carbon-design-system/carbon/main/packages/colors	packages/colors	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/facelessuser/coloraide	https://github.com/facelessuser/coloraide	coloraide	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/facelessuser/coloraide	https://github.com/facelessuser/coloraide	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/facelessuser/coloraide/main/docs/src/markdown/contrast.md	docs/src/markdown/contrast.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/svg/svgo	https://github.com/svg/svgo	svgo	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/svg/svgo	https://github.com/svg/svgo	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/svg/svgo/main/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/fonttools/fonttools	https://github.com/fonttools/fonttools	fonttools	yes
+OK	200	extra:github-html(repo JSON embarqué ; API limitée)	https://api.github.com/repos/fonttools/fonttools	https://github.com/fonttools/fonttools	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/fonttools/fonttools/main/Lib/fontTools/subset/__init__.py	Lib/fontTools/subset/__init__.py	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/GLips/Figma-Context-MCP	https://github.com/GLips/Figma-Context-MCP	Figma-Context-MCP|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/figma-developer-mcp	figma-developer-mcp	licence=MIT	yes
+OK	200	extra:direct	https://github.com/upstash/context7	https://github.com/upstash/context7	context7|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@upstash/context7-mcp	@upstash/context7-mcp	licence=MIT	yes
+OK	200	extra:direct	https://github.com/microsoft/playwright-mcp	https://github.com/microsoft/playwright-mcp	playwright-mcp|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@playwright/mcp	@playwright/mcp	licence=Apache-2.0	yes

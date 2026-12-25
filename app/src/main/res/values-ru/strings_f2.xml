@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F2 lane (beta 4): Connecteurs › Applications locales, the built-in tools' row (audit B #10). -->
+<resources>
+    <string name="f2_local_builtin_title">Встроенные инструменты</string>
+    <string name="f2_local_builtin_line">Веб-поиск, память, время…</string>
+    <!-- F2 (audit B #13): the confirm before a connector key, mailbox, MCP server or custom connector is erased. -->
+    <string name="f2_confirm_disconnect_title">Отключить «%1$s»?</string>
+    <string name="f2_confirm_delete_title">Удалить «%1$s»?</string>
+    <string name="f2_confirm_key_body">Его ключ будет стёрт с этого телефона.</string>
+    <string name="f2_confirm_mail_body">Пароль будет стёрт с этого телефона, и агенты больше не будут читать этот ящик.</string>
+    <string name="f2_confirm_mcp_body">Сервер будет удалён вместе с ключом, если он есть. Агенты больше не будут его использовать.</string>
+    <!-- r5: OpenRouter accepted the key but this phone could not store it. -->
+    <string name="f2_key_not_saved">Ключ не сохранён</string>
+</resources>

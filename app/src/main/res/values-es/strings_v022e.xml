@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">Escribe el comando que se ejecuta tras cada cambio.</string>
+    <string name="v022e_signin_retry">Reintentar</string>
+    <string name="v022e_signin_back">Volver</string>
+    <string name="v022e_signin_why_refused">El código no fue aceptado. Caduca rápido: vuelve a empezar y pega el nuevo.</string>
+    <string name="v022e_signin_why_no_claude">Claude Code aún no está instalado. Instálalo y vuelve a intentarlo.</string>
+    <string name="v022e_signin_why_timeout">El inicio de sesión tardó demasiado. Inténtalo de nuevo cuando quieras.</string>
+    <string name="v022e_signin_why_not_saved">Iniciaste sesión, pero no se pudo guardar. Inténtalo de nuevo.</string>
+    <string name="v022e_signin_why_failed">No se pudo iniciar sesión. Inténtalo de nuevo en un momento.</string>
+    <string name="v022e_not_installed">No instalado</string>
+    <string name="v022e_stopped">Detenido</string>
+</resources>

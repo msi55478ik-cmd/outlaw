@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 B: the approval card (ChatGPT / Claude / Gemini style). -->
+<resources>
+    <string name="v022b_ap_pay">Payer avec ta carte ?</string>
+    <string name="v022b_ap_send_mail">Envoyer un e-mail à %1$s ?</string>
+    <string name="v022b_ap_send_via">Envoyer un message avec %1$s ?</string>
+    <string name="v022b_ap_send">Envoyer un message ?</string>
+    <string name="v022b_ap_secret">Utiliser une de tes clés ?</string>
+    <string name="v022b_ap_delete_folder">Supprimer le dossier %1$s ?</string>
+    <string name="v022b_ap_delete">Supprimer %1$s ?</string>
+    <string name="v022b_ap_write_outside">Modifier un fichier hors du projet ?</string>
+    <string name="v022b_ap_edit">Modifier %1$s ?</string>
+    <string name="v022b_ap_read_phone">Ouvrir un fichier de ton téléphone ?</string>
+    <string name="v022b_ap_phone_data">Accéder aux données de ton téléphone ?</string>
+    <string name="v022b_ap_upload">Envoyer un fichier à %1$s ?</string>
+    <string name="v022b_ap_network_host">Envoyer des données à %1$s ?</string>
+    <string name="v022b_ap_network">Se connecter à Internet ?</string>
+    <string name="v022b_ap_push">Publier le code en ligne ?</string>
+    <string name="v022b_ap_install">Installer %1$s ?</string>
+    <string name="v022b_ap_system">Modifier le système Linux ?</string>
+    <string name="v022b_ap_command">Lancer %1$s ?</string>
+    <string name="v022b_ap_ssh">Lancer une commande sur %1$s ?</string>
+    <string name="v022b_ap_app">Agir dans %1$s ?</string>
+    <string name="v022b_ap_browser">Ouvrir le navigateur ?</string>
+    <string name="v022b_ap_kill">Arrêter un programme ?</string>
+    <string name="v022b_ap_git_undo">Annuler des changements Git ?</string>
+    <string name="v022b_ap_protected">Modifier les consignes de l’agent ?</string>
+    <string name="v022b_ap_memory">Retenir quelque chose sur toi ?</string>
+    <string name="v022b_ap_other">Continuer cette action ?</string>
+    <string name="v022b_ap_sensitive">Sensible</string>
+    <string name="v022b_ap_details">Détails ›</string>
+    <string name="v022b_ap_hide">Masquer</string>
+    <string name="v022b_ap_allow">Autoriser une fois</string>
+    <string name="v022b_ap_refuse">Refuser</string>
+    <string name="v022b_ap_always">Toujours autoriser</string>
+    <string name="v022b_ap_allowed">Autorisé · %1$s</string>
+    <string name="v022b_ap_refused">Refusé · %1$s</string>
+    <plurals name="v022b_ap_delete_outside">
+        <item quantity="one">Supprimer %1$d fichier hors du projet ?</item>
+        <item quantity="many">Supprimer %1$d fichiers hors du projet ?</item>
+        <item quantity="other">Supprimer %1$d fichiers hors du projet ?</item>
+    </plurals>
+    <string name="v022b_ui_validate">Valider</string>
+    <string name="v022b_ui_validate_n">Valider (%1$d)</string>
+    <string name="v022b_ui_copy">Copier</string>
+    <string name="v022b_ui_copied">Copié</string>
+    <string name="v022b_ui_pick_date">Choisir une date</string>
+    <string name="v022b_ui_pick_time">Choisir une heure</string>
+</resources>

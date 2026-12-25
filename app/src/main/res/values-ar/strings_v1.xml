@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane V1: French voice input, voice commands, read-aloud (FINAL_SCOPE 18, MASTER_SPEC 6.6). -->
+<resources>
+    <string name="v1_mic_start">إملاء</string>
+    <string name="v1_mic_stop">إيقاف الإملاء</string>
+    <string name="v1_mic_unavailable">الإملاء غير متاح</string>
+    <string name="v1_listening">أستمع…</string>
+    <string name="v1_heard">«%1$s»: %2$s</string>
+    <string name="v1_did_allow">سُمح مرة واحدة</string>
+    <string name="v1_did_deny">رُفض</string>
+    <string name="v1_did_stop">جارٍ الإيقاف</string>
+    <string name="v1_did_resume">استئناف</string>
+    <string name="v1_nothing_no_card">لا يوجد طلب على الشاشة، لم يُفعل شيء</string>
+    <string name="v1_nothing_card_changed">تغيّر الطلب أثناء حديثك، لم يُفعل شيء: المس البطاقة</string>
+    <string name="v1_nothing_several_cards">عدة طلبات على الشاشة، لم يُفعل شيء: المس البطاقة الصحيحة</string>
+    <string name="v1_nothing_no_run">لا شيء قيد التشغيل</string>
+    <string name="v1_nothing_no_resume">لا شيء لاستئنافه</string>
+    <string name="v1_err_no_match">لم أفهم. المس الميكروفون وحاول مجددًا.</string>
+    <string name="v1_err_network">الشبكة بطيئة جدًا للإملاء. ثبّت الصوت دون اتصال في إعدادات أندرويد للإملاء بلا شبكة.</string>
+    <string name="v1_err_busy">خدمة الكلام مشغولة. حاول بعد لحظة.</string>
+    <string name="v1_err_audio">تعذّر استخدام الميكروفون.</string>
+    <string name="v1_err_language">هذه اللغة غير متاحة للإملاء على هذا الهاتف.</string>
+    <string name="v1_err_other">توقف الإملاء.</string>
+    <string name="v1_no_recognizer">لا توجد خدمة للتعرف على الكلام في هذا الهاتف، لذا الإملاء غير متاح.</string>
+    <string name="v1_mic_denied">الإملاء يحتاج إلى الميكروفون.</string>
+    <string name="v1_mic_denied_forever">الميكروفون محظور. اسمح به في إعدادات التطبيق للإملاء.</string>
+    <string name="v1_open_settings">الإعدادات</string>
+    <string name="v1_mic_rationale_title">الميكروفون للإملاء</string>
+    <string name="v1_mic_rationale_body">لا يستمع Outlaw إلا أثناء تشغيل زر الميكروفون. يذهب صوتك إلى خدمة التعرف على الكلام في هذا الهاتف (دون اتصال إن كان صوتها مثبتًا). عندما تظهر بطاقة طلب يمكنك أيضًا قول «autorise» أو «refuse» أو «stop» أو «reprends»: وهذا مثل لمس الزر تمامًا.</string>
+    <string name="v1_mic_rationale_continue">متابعة</string>
+    <string name="v1_mic_rationale_later">ليس الآن</string>
+    <string name="v1_read_aloud">قراءة بصوت عالٍ</string>
+    <string name="v1_read_stop">إيقاف القراءة</string>
+    <string name="v1_read_unavailable">لا يوجد صوت لتحويل النص إلى كلام في هذا الهاتف.</string>
+    <string name="v1_install_speech">تثبيت</string>
+</resources>

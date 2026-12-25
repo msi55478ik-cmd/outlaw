@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). -->
+<resources>
+    <string name="a_header">Outlaw спрашивает</string>
+    <string name="a_title_shell">Выполнить эту команду в %1$s?</string>
+    <string name="a_title_network">Открыть %1$s?</string>
+    <string name="a_title_trust">Доверять этому проекту?</string>
+    <string name="a_title_mcp">Использовать %1$s через мобильные данные?</string>
+    <string name="a_title_expired">Запрос истёк</string>
+    <string name="a_expired_app_killed">Outlaw закрылся, пока агент ждал. Ничего не разрешено.</string>
+    <string name="a_expired_agent_stopped">Агент остановился до твоего ответа. Ничего не разрешено.</string>
+    <string name="a_allow">Разрешить</string>
+    <string name="a_refuse">Отказать</string>
+    <string name="a_trust">Доверять</string>
+    <string name="a_resume">Продолжить</string>
+    <string name="a_reply">Ответить</string>
+    <string name="a_always">Разрешить %1$s на 7 дней в этом проекте</string>
+    <string name="a_always_confirm_title">Разрешить %1$s на 7 дней?</string>
+    <string name="a_always_confirm_body">Агент сможет повторять это в этом проекте, не спрашивая. Убрать можно в Настройки → Подтверждения.</string>
+    <string name="a_cancel">Отмена</string>
+    <string name="a_see_all">Показать всё</string>
+    <string name="a_trust_body">Он сможет запускать свои настройки:</string>
+    <string name="a_trust_body_none">Сам он ничего не запускает. Агент будет в нём работать.</string>
+    <string name="a_mcp_body">Интернет по мобильной сети</string>
+    <string name="a_andon_hint">Твой ответ</string>
+    <string name="a_andon_timeout_note">Без ответа за 10 мин агент выберет самый осторожный вариант и скажет об этом.</string>
+    <string name="a_done_allowed">Разрешено · %1$s</string>
+    <string name="a_done_refused">Отказано · %1$s</string>
+    <string name="a_done_answered">Отвечено · %1$s</string>
+    <string name="a_auto_scope">В режиме Auto агент действует, не спрашивая.</string>
+    <string name="a_channel_name">Запросы агентов</string>
+    <string name="a_channel_desc">Когда агент ждёт твоего согласия или ответа.</string>
+    <string name="a_notif_title">%1$s спрашивает</string>
+    <string name="a_notif_private">Агент ждёт твоего ответа</string>
+    <string name="a_perm_card">Включи уведомления, чтобы отвечать с экрана блокировки</string>
+    <string name="a_perm_turn_on">Включить</string>
+    <string name="a_perm_open_settings">Открыть настройки</string>
+    <plurals name="a_title_edit">
+        <item quantity="one">Изменить %1$d файл в %2$s?</item>
+        <item quantity="few">Изменить %1$d файла в %2$s?</item>
+        <item quantity="many">Изменить %1$d файлов в %2$s?</item>
+        <item quantity="other">Изменить %1$d файла в %2$s?</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="one">Удалить %1$d файл в %2$s?</item>
+        <item quantity="few">Удалить %1$d файла в %2$s?</item>
+        <item quantity="many">Удалить %1$d файлов в %2$s?</item>
+        <item quantity="other">Удалить %1$d файла в %2$s?</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="one">+%1$d строка</item>
+        <item quantity="few">+%1$d строки</item>
+        <item quantity="many">+%1$d строк</item>
+        <item quantity="other">+%1$d строки</item>
+    </plurals>
+    <string name="a_mig_title">Режим «Спрашивать» включён</string>
+    <string name="a_mig_agy_kept_value">Antigravity · режим не изменён</string>
+    <string name="a_mig_restore">Вернуть Auto</string>
+    <string name="a_mig_restore_all">Вернуть Auto везде</string>
+    <string name="a_mig_ok">Понятно</string>
+</resources>

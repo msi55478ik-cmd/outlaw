@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspb_engines_all">Tous les moteurs</string>
+    <string name="dspb_more">Plus</string>
+    <string name="dspb_update_badge">Mise à jour</string>
+    <string name="dspb_linux">Linux</string>
+    <string name="dspb_linux_update_available">Mise à jour disponible</string>
+    <string name="dspb_set_sec_agent">Agent</string>
+    <string name="dspb_set_sec_automation">Automatisation</string>
+    <string name="dspb_set_sec_developer">Développeur</string>
+    <string name="dspb_set_lang_auto">Automatique</string>
+    <string name="dspb_engine_version">Version</string>
+</resources>

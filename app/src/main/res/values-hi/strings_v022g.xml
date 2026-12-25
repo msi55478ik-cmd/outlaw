@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 integration: the agent page (x-refs/a-agents/sesame-profile-01/02.jpg) — ⋯ menu and Sesame's empty cards. -->
+<resources>
+    <string name="v022g_more">और</string>
+    <string name="v022g_empty_activity_title">अभी कोई कार्य नहीं</string>
+    <string name="v022g_empty_activity">अपने एजेंट से कुछ माँगें, उसके कार्य यहाँ दिखेंगे।</string>
+    <string name="v022g_empty_scheduled_title">कुछ भी शेड्यूल नहीं</string>
+    <string name="v022g_empty_scheduled">रोज़ का सारांश या साप्ताहिक जाँच माँगें, वह यहाँ दिखेगी।</string>
+</resources>

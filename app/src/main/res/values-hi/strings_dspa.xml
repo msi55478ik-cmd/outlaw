@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspa_hermes_empty_title">कोई प्रोजेक्ट खुला नहीं</string>
+    <string name="dspa_hermes_pick">प्रोजेक्ट चुनें</string>
+    <string name="dspa_projects_add">प्रोजेक्ट जोड़ें</string>
+    <string name="dspa_projects_search">खोजें</string>
+    <string name="dspa_projects_no_match">कोई मिलता प्रोजेक्ट नहीं</string>
+    <string name="dspa_projects_create">बनाएं</string>
+    <string name="dspa_projects_import">आयात करें</string>
+</resources>

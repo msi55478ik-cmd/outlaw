@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="workspaces" path="workspaces/" />
+    <files-path name="updates" path="updates/" />
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="bugreports" path="bugreports/" />
+    <!-- OBSIDIAN media bridge: a cache copy of a chat image/video the person saves, shares or opens. -->
+    <cache-path name="share" path="share/" />
+    <!-- B4.4 gap #10: a conversation shared as text, Markdown or PDF. -->
+    <cache-path name="conversation-export" path="conversation-export/" />
+</paths>

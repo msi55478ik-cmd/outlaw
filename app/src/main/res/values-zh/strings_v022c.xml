@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #3 (lane v021): steps sheet, search cards, engine page, agents list, audit 3. -->
+<resources>
+    <string name="v022c_step_subagent">子代理 · %1$s</string>
+    <string name="v022c_step_subagent_plain">子代理</string>
+    <string name="v022c_step_memory">记忆已更新</string>
+    <string name="v022c_search_running">正在搜索…</string>
+    <string name="v022c_search_done_title">搜索</string>
+    <string name="v022c_searched">已搜索</string>
+    <plurals name="v022c_lines">
+        <item quantity="other">%1$s 行</item>
+    </plurals>
+    <plurals name="v022c_searched_sources">
+        <item quantity="other">已搜索 · %1$d 个来源</item>
+    </plurals>
+    <plurals name="v022c_more_sources">
+        <item quantity="other">+%1$d 个来源</item>
+    </plurals>
+</resources>

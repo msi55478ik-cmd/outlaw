@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.1, lane V (résultats) : plein écran, lecteur PDF, export PDF, navigateur intégré, commenter une capture, graphiques. -->
+<resources>
+    <string name="v021v_full_screen">Во весь экран</string>
+    <string name="v021v_export_pdf">Экспорт в PDF</string>
+    <string name="v021v_share">Поделиться</string>
+    <string name="v021v_close">Закрыть</string>
+    <string name="v021v_reply_title">Ответ</string>
+    <string name="v021v_pdf_page">Страница %1$d из %2$d</string>
+    <string name="v021v_pdf_unreadable">Этот PDF нельзя открыть здесь.</string>
+    <string name="v021v_open_with">Открыть в другом приложении</string>
+    <string name="v021v_web_back">Назад</string>
+    <string name="v021v_web_forward">Вперёд</string>
+    <string name="v021v_web_reload">Обновить</string>
+    <string name="v021v_web_open_out">Открыть в браузере</string>
+    <string name="v021v_web_secure">Безопасное соединение</string>
+    <string name="v021v_web_not_secure">Небезопасное соединение</string>
+    <string name="v021v_web_loading">Загрузка…</string>
+    <string name="v021v_web_cite">Цитировать</string>
+    <string name="v021v_web_cite_empty">Сначала выделите фрагмент</string>
+    <string name="v021v_comment">Комментировать</string>
+    <string name="v021v_comment_hint">Проведите, чтобы выделить область</string>
+    <string name="v021v_comment_note_hint">Ваш комментарий к этой области</string>
+    <string name="v021v_comment_add">Добавить в сообщение</string>
+    <string name="v021v_comment_cancel">Отмена</string>
+    <string name="v021v_zone_tl">слева вверху</string>
+    <string name="v021v_zone_tc">вверху по центру</string>
+    <string name="v021v_zone_tr">справа вверху</string>
+    <string name="v021v_zone_ml">слева посередине</string>
+    <string name="v021v_zone_c">в центре</string>
+    <string name="v021v_zone_mr">справа посередине</string>
+    <string name="v021v_zone_bl">слева внизу</string>
+    <string name="v021v_zone_bc">внизу по центру</string>
+    <string name="v021v_zone_br">справа внизу</string>
+    <string name="v021v_quote_image">На скриншоте, область %1$s: %2$s</string>
+    <string name="v021v_quote_image_named">На скриншоте %1$s, область %2$s: %3$s</string>
+    <string name="v021v_quote_page">На странице %1$s: «%2$s»</string>
+    <string name="v021v_chart_bar">Столбчатая диаграмма</string>
+    <string name="v021v_chart_line">Линейный график</string>
+    <string name="v021v_chart_pie">Круговая диаграмма</string>
+    <string name="v021v_chart_a11y">%1$s: %2$s. %3$s</string>
+    <string name="v021v_chart_open">Открыть диаграмму во весь экран</string>
+    <string name="v021v_export_failed">Экспорт не удался. Попробуйте ещё раз.</string>
+    <string name="v021v_pdf_title">Ответ</string>
+    <string name="v021v_web_page_a11y">Веб-страница: %1$s</string>
+    <string name="v021v_quote_whole">На скриншоте: %1$s</string>
+    <string name="v021v_quote_whole_named">На скриншоте %1$s: %2$s</string>
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021t_worked">Trabajó %1$s</string>
+    <string name="v021t_open">abierto</string>
+    <string name="v021t_closed">cerrado</string>
+    <string name="v021t_waits_for_you">te espera</string>
+    <string name="v021t_progress_working">Pensando desde hace %1$s</string>
+    <string name="v021t_progress_done">Respuesta lista</string>
+    <string name="v021t_progress_cancelled">Cancelado</string>
+    <string name="v021t_progress_failed">Error</string>
+    <string name="v021t_tasks_title">Tareas</string>
+    <string name="v021t_tasks_count">%1$d de %2$d</string>
+    <string name="v021t_task_done">hecha</string>
+    <string name="v021t_task_todo">pendiente</string>
+    <string name="v021t_tasks_progress">Tareas: %1$d de %2$d hechas</string>
+    <string name="v021t_tasks_progress_bare">Tareas: %1$d hechas</string>
+    <string name="v021t_report_title">Informe</string>
+    <string name="v021t_report_changes">Qué cambió</string>
+    <string name="v021t_report_files">Archivos</string>
+    <string name="v021t_report_media">Capturas</string>
+    <string name="v021t_open_named">Abrir %1$s</string>
+    <string name="v021t_plan_title">Plan</string>
+    <string name="v021t_plan_open">Leer el plan</string>
+    <string name="v021t_plan_continued">Continuó con el plan</string>
+    <string name="v021t_plan_reviewed">Comentarios enviados</string>
+    <string name="v021t_close">Cerrar</string>
+    <string name="v021t_plan_continue_message">Continúa con este plan.</string>
+    <string name="v021t_plan_review_message">Antes de continuar, estos son mis comentarios sobre el plan:</string>
+    <string name="v021t_plan_hint">Mantén pulsado un pasaje para comentarlo</string>
+    <string name="v021t_plan_comment">Comentar</string>
+    <string name="v021t_plan_review">Revisar</string>
+    <string name="v021t_plan_continue">Continuar</string>
+    <string name="v021t_quote">«%1$s»</string>
+    <string name="v021t_plan_comment_hint">Tu nota sobre este pasaje</string>
+    <string name="v021t_plan_comment_save">Añadir</string>
+    <string name="v021t_cancel">Cancelar</string>
+    <string name="v021t_sub_research">Búsqueda</string>
+    <string name="v021t_sub_browser">Navegador</string>
+    <string name="v021t_sub_self">Ayudante</string>
+    <string name="v021t_sub_running">En curso</string>
+    <string name="v021t_sub_waiting">Te espera</string>
+    <string name="v021t_sub_done">Terminado</string>
+    <string name="v021t_sub_stopped">Detenido</string>
+    <string name="v021t_sub_open">Abrir el hilo de %1$s</string>
+    <string name="v021t_sub_stop_named">Detener %1$s</string>
+    <string name="v021t_sub_stop">Detener</string>
+    <string name="v021t_back">Atrás</string>
+    <string name="v021t_sub_starting">%1$s está empezando…</string>
+    <string name="v021t_sub_input">Escribir a %1$s</string>
+    <string name="v021t_sub_send">Enviar a %1$s</string>
+    <string name="v021t_step_read">Lectura</string>
+    <string name="v021t_step_command">Comando</string>
+    <string name="v021t_step_edit">Edición</string>
+    <string name="v021t_step_search">Búsqueda</string>
+    <string name="v021t_step_other">Paso</string>
+    <string name="v021t_sub_wrote">Escribiste a %1$s</string>
+    <string name="v021t_sub_stop_message">Detén ahora al ayudante @%1$s.</string>
+    <plurals name="v021t_reads">
+        <item quantity="one">%d lectura</item>
+        <item quantity="other">%d lecturas</item>
+    </plurals>
+    <plurals name="v021t_commands">
+        <item quantity="one">%d comando</item>
+        <item quantity="other">%d comandos</item>
+    </plurals>
+    <plurals name="v021t_edits">
+        <item quantity="one">%d edición</item>
+        <item quantity="other">%d ediciones</item>
+    </plurals>
+    <plurals name="v021t_comments">
+        <item quantity="one">%d comentario</item>
+        <item quantity="other">%d comentarios</item>
+    </plurals>
+</resources>

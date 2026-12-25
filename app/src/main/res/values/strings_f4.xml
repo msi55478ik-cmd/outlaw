@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">Reset Linux</string>
+    <string name="f4_lx_reset_confirm_title">Reset Linux?</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu is erased and installed again. Everything in Linux outside your projects is deleted: engines, their sign-ins, packages, settings and files in the Linux home. Your projects are kept.</string>
+    <string name="f4_lx_reset_confirm_action">Reset</string>
+    <string name="f4_lx_reset_cancel">Cancel</string>
+    <string name="f4_lx_reset_counting">Preparing…</string>
+    <string name="f4_lx_reset_running">Erasing Linux… %1$d%%</string>
+    <string name="f4_lx_reset_busy">Stop what is running first.</string>
+    <string name="f4_lx_reset_refused">Linux was not reset (%1$s). Nothing was erased.</string>
+    <string name="f4_lx_reset_partial">Linux was only partly erased (%1$d%%). Reset again to finish.</string>
+    <string name="f4_ok">OK</string>
+    <string name="f4_si_bench">bench %1$d%% → %2$d%% (training %3$d%% → %4$d%%)</string>
+    <string name="f4_si_touches_tests">touches the tests or the score</string>
+    <string name="f4_si_validate">Approve the improvement: %1$s</string>
+    <string name="f4_hm_skill_delete">Delete</string>
+    <string name="f4_hm_skill_delete_title">Delete the skill “%1$s”?</string>
+    <string name="f4_hm_skill_delete_body">Its file is erased. This can’t be undone.</string>
+    <string name="f4_hm_skill_save_failed">The skill wasn’t saved.</string>
+    <string name="f4_hm_skill_delete_failed">The skill wasn’t deleted.</string>
+    <string name="f4_hm_skill_too_long">Too long: %1$d characters at most.</string>
+    <string name="f4_hm_skill_unreadable">This skill can’t be opened.</string>
+    <string name="f4_hm_load_failed">Memory and skills couldn’t be read.</string>
+    <string name="f4_hm_retry">Try again</string>
+    <string name="f4_hm_curate_failed">The curator couldn’t read the skills.</string>
+    <string name="f4_proj_engine_to_install">%1$s · to install</string>
+    <string name="f4_lx_why_link">the Linux folder is a link</string>
+    <string name="f4_lx_why_unreadable">the Linux folder can’t be read</string>
+    <string name="f4_lx_why_overlap">a kept folder is inside Linux</string>
+    <string name="f4_lx_why_move">the Linux folder couldn’t be moved</string>
+    <string name="f4_si_busy">a test is already running</string>
+    <string name="f4_si_gone">this proposal is no longer waiting</string>
+    <string name="f4_picker_auto">Auto</string>
+    <string name="f4_picker_no_key">No key</string>
+    <string name="f4_lx_why_outside">the Linux folder is not inside the app’s folder</string>
+    <string name="f4_lx_why_running">some Linux processes could not be stopped</string>
+</resources>

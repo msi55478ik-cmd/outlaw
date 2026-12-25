@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6 lane L6: ACP engines (Cursor, GitHub Copilot CLI). ar/hi/ru/zh carry the English text until translated. -->
+<resources>
+    <string name="agent_title_cursor">Cursor CLI</string>
+    <string name="agent_title_copilot">GitHub Copilot CLI</string>
+    <string name="acp_auth_title">%1$s में साइन इन करें</string>
+    <string name="acp_auth_start_login">साइन इन करें</string>
+    <string name="acp_auth_open_link">साइन-इन पेज खोलें</string>
+    <string name="acp_auth_code">कोड: %1$s</string>
+    <string name="acp_auth_signed_in">साइन इन हो गया</string>
+    <string name="acp_auth_failed">साइन-इन पूरा नहीं हुआ। फिर से कोशिश करें।</string>
+    <string name="acp_auth_token_cursor">Cursor API कुंजी</string>
+    <string name="acp_auth_token_copilot">GitHub टोकन</string>
+    <string name="acp_auth_save_token">कुंजी सहेजें</string>
+    <string name="acp_auth_forget_token">सहेजी गई कुंजी हटाएँ</string>
+    <string name="acp_auth_preview_note">पूर्वावलोकन</string>
+    <string name="acp_stopped_unasked">%1$s ने बिना पूछे “%2$s” चलाया, इसलिए टर्न रोक दिया गया।</string>
+</resources>

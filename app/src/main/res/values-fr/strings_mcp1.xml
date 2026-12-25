@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">Intégrés</string>
+    <string name="mcp1_section_online">En ligne</string>
+    <string name="mcp1_section_mine">Mes serveurs</string>
+    <string name="mcp1_fs">Fichiers</string>
+    <string name="mcp1_fetch">Page web</string>
+    <string name="mcp1_memory">Mémoire</string>
+    <string name="mcp1_thinking">Réflexion pas à pas</string>
+    <string name="mcp1_time">Heure</string>
+    <string name="mcp1_search">Recherche web</string>
+    <string name="mcp1_search_key_missing">Clé requise</string>
+    <string name="mcp1_key_set">Clé enregistrée</string>
+    <string name="mcp1_key_missing">Jeton requis</string>
+    <string name="mcp1_github_readonly">Lecture seule</string>
+    <string name="mcp1_key_title">Clé %1$s</string>
+    <string name="mcp1_key_hint">Colle ta clé</string>
+    <string name="mcp1_save">Enregistrer</string>
+    <string name="mcp1_remove">Retirer la clé</string>
+    <string name="mcp1_cancel">Annuler</string>
+    <string name="mcp1_search_title">Moteur de recherche web</string>
+    <string name="mcp1_no_key">Aucune clé nécessaire</string>
+</resources>

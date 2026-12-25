@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #4 (lane v021): engine page, audit 3, polish, design system. -->
+<resources>
+    <string name="v022d_version">संस्करण</string>
+    <string name="v022d_up_to_date">अप टू डेट</string>
+    <string name="v022d_check">जाँचें</string>
+    <string name="v022d_update">अपडेट करें</string>
+    <string name="v022d_add_my_key">मेरी कुंजी जोड़ें</string>
+    <string name="v022d_ctrl_c">रोकें (Ctrl+C)</string>
+</resources>

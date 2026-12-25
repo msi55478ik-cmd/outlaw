@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane V1: French voice input, voice commands, read-aloud (FINAL_SCOPE 18, MASTER_SPEC 6.6). -->
+<resources>
+    <string name="v1_mic_start">Dictate</string>
+    <string name="v1_mic_stop">Stop dictation</string>
+    <string name="v1_mic_unavailable">Dictation unavailable</string>
+    <string name="v1_listening">Listening…</string>
+    <string name="v1_heard">“%1$s”: %2$s</string>
+    <string name="v1_did_allow">allowed once</string>
+    <string name="v1_did_deny">refused</string>
+    <string name="v1_did_stop">stopping</string>
+    <string name="v1_did_resume">resuming</string>
+    <string name="v1_nothing_no_card">no request on screen, nothing done</string>
+    <string name="v1_nothing_card_changed">the request changed while you spoke, nothing done: tap the card</string>
+    <string name="v1_nothing_several_cards">several requests on screen, nothing done: tap the right card</string>
+    <string name="v1_nothing_no_run">nothing is running</string>
+    <string name="v1_nothing_no_resume">nothing to resume</string>
+    <string name="v1_err_no_match">Didn’t catch that. Tap the mic and try again.</string>
+    <string name="v1_err_network">Network too slow for dictation. Install the offline voice in Android settings to dictate without network.</string>
+    <string name="v1_err_busy">The speech service is busy. Try again in a moment.</string>
+    <string name="v1_err_audio">The microphone could not be used.</string>
+    <string name="v1_err_language">This language is not available for dictation on this phone.</string>
+    <string name="v1_err_other">Dictation stopped.</string>
+    <string name="v1_no_recognizer">No speech recognition service on this phone. Install Speech Services by Google to dictate.</string>
+    <string name="v1_mic_denied">Dictation needs the microphone.</string>
+    <string name="v1_mic_denied_forever">Microphone blocked. Allow it in the app’s settings to dictate.</string>
+    <string name="v1_open_settings">Settings</string>
+    <string name="v1_mic_rationale_title">Microphone for dictation</string>
+    <string name="v1_mic_rationale_body">Outlaw listens only while the mic button is on. Your voice goes to this phone’s speech recognition (offline when its voice is installed). While a request card is on screen you can also say “allow”, “refuse”, “stop” or “resume”: it does exactly what tapping that button does.</string>
+    <string name="v1_mic_rationale_continue">Continue</string>
+    <string name="v1_mic_rationale_later">Not now</string>
+    <string name="v1_read_aloud">Read aloud</string>
+    <string name="v1_read_stop">Stop reading</string>
+    <string name="v1_read_unavailable">No text-to-speech voice on this phone.</string>
+    <string name="v1_install_speech">Install</string>
+</resources>

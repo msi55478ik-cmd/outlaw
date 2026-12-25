@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 2.0 (Guest 2026-10-25): Apple-grade redesign, Agents space, action cards -->
+    <string name="v2_agents_title">Agents</string>
+    <string name="v2_agents_back">Outlaw</string>
+    <string name="v2_agents_tab_chat">Chat</string>
+    <string name="v2_agents_tab_tasks">Tasks</string>
+    <string name="v2_agents_footer">Each agent keeps its own memory and works in the background. Its tools still ask as usual.</string>
+    <string name="v2_agents_running">Working</string>
+    <string name="v2_agents_running_bg">Running</string>
+    <string name="v2_agents_idle">Resting</string>
+    <string name="v2_agents_empty_title">Your agents</string>
+    <string name="v2_agents_create_first">Create an agent</string>
+    <string name="v2_agents_no_task">No tasks</string>
+    <string name="v2_agents_running_header">In progress</string>
+    <string name="v2_agents_done_header">Earlier</string>
+    <string name="v2_agent_tpl_review_name">Reviewer</string>
+    <string name="v2_agent_tpl_review_role">Reviews each change, finds bugs and risky edits, proposes fixes.</string>
+    <string name="v2_agent_tpl_tests_name">Tester</string>
+    <string name="v2_agent_tpl_tests_role">Writes and runs the tests, says what fails and why.</string>
+    <string name="v2_agent_tpl_watch_name">Watcher</string>
+    <string name="v2_agent_tpl_watch_role">Watches builds and dependencies, warns before anything breaks.</string>
+    <string name="v2_agent_name_hint">Agent name</string>
+    <string name="v2_agents_create_title">New agent</string>
+    <string name="v2_agents_templates">Start from</string>
+    <string name="v2_agents_identity">Identity</string>
+    <string name="v2_agent_name_label">Name</string>
+    <string name="v2_agent_role_label">Role</string>
+    <string name="v2_agent_role_hint">Role</string>
+    <string name="v2_agents_look">Avatar</string>
+    <string name="v2_agents_create_button">Create the agent</string>
+    <string name="v2_agent_task_hint">A task for %1$s</string>
+    <string name="v2_agent_memory">Memory</string>
+    <string name="v2_agent_memory_empty">Nothing yet</string>
+    <string name="v2_agent_memory_save">Save the memory</string>
+    <string name="v2_agent_delete">Delete the agent</string>
+    <string name="v2_agent_send">Give the task</string>
+    <string name="v2_action_proposed">Proposed by the agent</string>
+    <string name="v2_action_to">To: %1$s</string>
+    <string name="v2_action_later">Not now</string>
+    <string name="v2_action_send">Send</string>
+    <string name="v2_action_sent">Approved, the agent goes on</string>
+    <string name="v2_action_postponed">Put aside for later</string>
+    <string name="v2_memory_note_title">To remember</string>
+    <string name="v2_action_go">Approved: %1$s. Go ahead.</string>
+</resources>

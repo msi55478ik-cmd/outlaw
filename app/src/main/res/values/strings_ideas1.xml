@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDEAS-1b: the five « 1.0 » items (C85-R1). -->
+<resources>
+    <string name="ideas_idle_compaction">Compact when idle</string>
+    <string name="ideas_idle_compaction_body">Wi-Fi or charging</string>
+    <string name="ideas_idle_compacted">Conversation compacted while idle (Wi-Fi or charging)</string>
+    <string name="ideas_sched_run_line">%1$s&#160;· %2$s&#160;· %3$s&#160;mode</string>
+    <string name="ideas_sched_launched">launched</string>
+    <string name="ideas_sched_delivered">result delivered</string>
+    <string name="ideas_sched_failed">failed</string>
+    <string name="ideas_sched_interrupted_relaunched">interrupted · run again</string>
+    <string name="ideas_sched_interrupted">interrupted</string>
+    <string name="ideas_mode_ask">Ask</string>
+    <string name="ideas_mode_plan">Plan</string>
+    <string name="ideas_mode_auto">Auto</string>
+    <string name="ideas_shell_detach">Run in background</string>
+    <string name="ideas_loaded_title">What the agent loaded</string>
+    <string name="ideas_loaded_rules">Rules</string>
+    <string name="ideas_loaded_skills">Skills</string>
+    <string name="ideas_loaded_agents">Agents</string>
+    <string name="ideas_loaded_hooks">Automatic rules</string>
+    <string name="ideas_loaded_plugins">Plugins</string>
+    <string name="ideas_loaded_mcp">Project MCP servers</string>
+    <string name="ideas_loaded_empty">Nothing loaded</string>
+    <string name="ideas_loaded_not_approved">not approved</string>
+</resources>

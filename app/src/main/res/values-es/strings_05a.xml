@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). -->
+<resources>
+    <string name="a_header">Outlaw te pregunta</string>
+    <string name="a_title_shell">¿Ejecutar este comando en %1$s?</string>
+    <string name="a_title_network">¿Abrir %1$s?</string>
+    <string name="a_title_trust">¿Confiar en este proyecto?</string>
+    <string name="a_title_mcp">¿Usar %1$s con datos móviles?</string>
+    <string name="a_title_expired">Solicitud caducada</string>
+    <string name="a_expired_app_killed">Outlaw se cerró mientras el agente esperaba. No se autorizó nada.</string>
+    <string name="a_expired_agent_stopped">El agente se detuvo antes de tu respuesta. No se autorizó nada.</string>
+    <string name="a_allow">Permitir</string>
+    <string name="a_refuse">Rechazar</string>
+    <string name="a_trust">Confiar</string>
+    <string name="a_resume">Reanudar</string>
+    <string name="a_reply">Responder</string>
+    <string name="a_always">Permitir %1$s durante 7 días en este proyecto</string>
+    <string name="a_always_confirm_title">¿Permitir %1$s durante 7 días?</string>
+    <string name="a_always_confirm_body">El agente podrá repetirlo en este proyecto sin preguntarte. Puedes quitarlo en Ajustes → Aprobaciones.</string>
+    <string name="a_cancel">Cancelar</string>
+    <string name="a_see_all">Ver todo</string>
+    <string name="a_trust_body">Podrá ejecutar su propia configuración:</string>
+    <string name="a_trust_body_none">No ejecuta nada por sí solo. El agente trabajará en él.</string>
+    <string name="a_mcp_body">Internet con datos móviles</string>
+    <string name="a_andon_hint">Tu respuesta</string>
+    <string name="a_andon_timeout_note">Sin respuesta en 10 min, el agente elige la opción más prudente y lo dice.</string>
+    <string name="a_done_allowed">Permitido · %1$s</string>
+    <string name="a_done_refused">Rechazado · %1$s</string>
+    <string name="a_done_answered">Respondido · %1$s</string>
+    <string name="a_auto_scope">En modo Auto, el agente actúa sin preguntarte.</string>
+    <string name="a_channel_name">Solicitudes de los agentes</string>
+    <string name="a_channel_desc">Cuando un agente espera tu permiso o tu respuesta.</string>
+    <string name="a_notif_title">%1$s te pregunta</string>
+    <string name="a_notif_private">Un agente espera tu respuesta</string>
+    <string name="a_perm_card">Activa las notificaciones para responder desde la pantalla de bloqueo</string>
+    <string name="a_perm_turn_on">Activar</string>
+    <string name="a_perm_open_settings">Abrir ajustes</string>
+    <plurals name="a_title_edit">
+        <item quantity="one">¿Modificar %1$d archivo en %2$s?</item>
+        <item quantity="other">¿Modificar %1$d archivos en %2$s?</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="one">¿Eliminar %1$d archivo en %2$s?</item>
+        <item quantity="other">¿Eliminar %1$d archivos en %2$s?</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="one">+%1$d línea</item>
+        <item quantity="other">+%1$d líneas</item>
+    </plurals>
+    <string name="a_mig_title">Modo Preguntar activado</string>
+    <string name="a_mig_agy_kept_value">Antigravity · modo sin cambios</string>
+    <string name="a_mig_restore">Volver a Auto</string>
+    <string name="a_mig_restore_all">Volver a Auto en todos</string>
+    <string name="a_mig_ok">Entendido</string>
+</resources>

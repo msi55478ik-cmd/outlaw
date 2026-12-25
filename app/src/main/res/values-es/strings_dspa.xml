@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspa_hermes_empty_title">Ningún proyecto abierto</string>
+    <string name="dspa_hermes_pick">Elegir un proyecto</string>
+    <string name="dspa_projects_add">Añadir un proyecto</string>
+    <string name="dspa_projects_search">Buscar</string>
+    <string name="dspa_projects_no_match">Ningún proyecto coincide</string>
+    <string name="dspa_projects_create">Crear</string>
+    <string name="dspa_projects_import">Importar</string>
+</resources>

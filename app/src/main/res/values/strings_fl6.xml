@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Gemini API key</string>
+    <string name="fl6_key_field_label">Gemini API key</string>
+    <string name="fl6_key_field_placeholder">Paste your key (AIza…)</string>
+    <string name="fl6_key_get">Get a key</string>
+    <string name="fl6_key_verify">Check</string>
+    <string name="fl6_key_verifying">Checking the key…</string>
+    <string name="fl6_key_ok">Key OK</string>
+    <string name="fl6_key_saved">Key saved ····%1$s</string>
+    <string name="fl6_key_active_title">Gemini API key</string>
+    <string name="fl6_key_active_sub">Gemini only</string>
+    <string name="fl6_key_use_google">Back to Google sign-in</string>
+    <string name="fl6_key_forget">Delete the key</string>
+    <string name="fl6_key_hint_shape">This doesn’t look like a Gemini key (it starts with AIza).</string>
+    <string name="fl6_key_show_details">Show details</string>
+    <string name="fl6_key_error_empty">Paste your key first.</string>
+    <string name="fl6_key_error_busy">Wait for the current task to finish, then check.</string>
+    <string name="fl6_key_error_invalid">Google rejects this key. Check it or create a new one.</string>
+    <string name="fl6_key_error_permission">This key has no access to the Gemini API. Create a key in AI Studio.</string>
+    <string name="fl6_key_error_quota">The key’s quota is used up. Try again later or use another key.</string>
+    <string name="fl6_key_error_region">The Gemini API is not available in your region.</string>
+    <string name="fl6_key_error_network">No connection to Google. Check your network and try again.</string>
+    <string name="fl6_key_error_timeout">No answer in 30 s. Try again (slow network?).</string>
+    <string name="fl6_key_error_old_agy">This Antigravity version doesn’t support keys. Update it.</string>
+    <string name="fl6_key_error_unknown">The check failed. See the details.</string>
+</resources>

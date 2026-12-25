@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">متوقف</string>
+    <string name="engr_no_server">لا يوجد خادم</string>
+    <string name="engr_enable">تفعيل \u2066Rakazo\u2069</string>
+    <string name="engr_url_label">عنوان الخادم (\u2066https\u2069)</string>
+    <string name="engr_test">اختبار</string>
+    <string name="engr_open">فتح \u2066Rakazo\u2069</string>
+    <string name="engr_forget">نسيان هذا الخادم</string>
+    <string name="engr_forget_note">يحذف من الهاتف العنوان وبيانات تسجيل الدخول المحفوظة لهذا الخادم.</string>
+    <string name="engr_docs">تثبيت خادم \u2066Rakazo\u2069 (الدليل الرسمي، بالإنجليزية)</string>
+    <string name="engr_testing">جارٍ الاختبار…</string>
+    <string name="engr_ok">تم · الخادم متاح، حُفظ العنوان (\u2066HTTP %1$d\u2069)</string>
+    <string name="engr_ok_login">تم · حُفظ العنوان، الخادم يطلب تسجيل الدخول (\u2066HTTP %1$d\u2069)</string>
+    <string name="engr_err_https">مرفوض: تُقبل عناوين \u2066https://\u2069 فقط.</string>
+    <string name="engr_err_invalid">هذا العنوان غير صالح.</string>
+    <string name="engr_err_unresolvable">الخادم غير موجود: تحقق من العنوان.</string>
+    <string name="engr_err_private">مرفوض: هذا العنوان على شبكة خاصة أو محلية. يلزم عنوان \u2066https\u2069 متاح من الإنترنت (اسم نطاق أو نفق).</string>
+    <string name="engr_err_http">ردّ الخادم بـ \u2066HTTP %1$d\u2069.</string>
+    <string name="engr_err_tls">تعذّر الاتصال الآمن (الشهادة مرفوضة).</string>
+    <string name="engr_err_unreachable">تعذّر الوصول إلى الخادم: تأكد أنه يعمل ومتاح من الإنترنت.</string>
+</resources>

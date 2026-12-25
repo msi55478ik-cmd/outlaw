@@ -1,0 +1,278 @@
+<resources>
+    <string name="app_name">Outlaw</string>
+
+    <!-- Navigation / Bottom Tabs -->
+    <string name="tab_projects">المشاريع</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_chat">المحادثة</string>
+    <string name="tab_files">الملفات</string>
+    <string name="tab_terminal">الطرفية</string>
+    <string name="tab_preview">معاينة</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_remove">إزالة</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_next">التالي</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_test">اختبار</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_tools">أدوات المطور</string>
+    <string name="settings_runtime">بيئة تشغيل لينكس</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+
+    <!-- Theme Modes -->
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_system">تلقائي</string>
+
+    <!-- Language Selector -->
+    <string name="language_choose_title">اختر اللغة</string>
+    <string name="language_system_default">افتراضي النظام</string>
+
+    <!-- Developer Tools -->
+    <string name="tools_included">مضمن</string>
+    <string name="tools_installing">جارٍ التثبيت…</string>
+    <string name="tools_removing">جارٍ الإزالة…</string>
+    <string name="tools_remove_dialog_title">إزالة %1$s؟</string>
+    <string name="tools_remove_dialog_desc">سيؤدي هذا إلى إزالة سلسلة الأدوات وملفاتها المؤقتة لتوفير المساحة.</string>
+
+    <!-- Linux Runtime -->
+    <string name="runtime_architecture">المعمارية</string>
+    <string name="runtime_active_agent">الوكيل النشط</string>
+    <string name="runtime_installed_agents">الوكلاء المثبتون</string>
+    <string name="runtime_clear_history">مسح سجل الطرفية</string>
+    <string name="runtime_history_cleared">تم مسح سجل الطرفية</string>
+    <string name="runtime_advanced_reliability">موثوقية التشغيل المتقدمة</string>
+
+    <!-- Provider & Connection -->
+    <string name="provider_active_connection">الاتصال النشط</string>
+    <string name="provider_label">المزود</string>
+    <string name="provider_base_url">الرابط الأساسي</string>
+    <string name="provider_model_id">معرف النموذج</string>
+    <string name="provider_api_keys">مفاتيح API</string>
+    <string name="provider_add_key">إضافة مفتاح</string>
+    <string name="provider_key_name">اسم المفتاح</string>
+    <string name="provider_api_key">مفتاح API</string>
+    <string name="provider_testing">جارٍ الاختبار…</string>
+
+    <!-- Projects -->
+
+    <!-- Chat / Workspace -->
+    <string name="chat_send">إرسال</string>
+    <string name="chat_stop">إيقاف</string>
+
+    <!-- Agent -->
+    <string name="agent_google_signin">تسجيل الدخول عبر Google</string>
+
+    <!-- Background & Runtime Onboarding -->
+    <string name="bg_setup_title">الاستعداد للإعداد الموثوق</string>
+    <string name="bg_step_notifications">الإشعارات</string>
+    <string name="bg_step_background">الخلفية</string>
+    <string name="bg_step_task_protection">حماية المهام</string>
+    <string name="bg_status_required">مطلوب</string>
+    <string name="bg_status_next">التالي</string>
+    <string name="bg_status_granted">ممنوح</string>
+    <string name="bg_notifications_title">إشعارات المهام</string>
+    <string name="bg_notifications_allow">السماح بالإشعارات</string>
+    <string name="bg_notifications_settings">فتح إعدادات الإشعارات</string>
+    <string name="bg_notifications_skip">المتابعة بدون إشعارات</string>
+    <string name="bg_reliability_title">موثوقية الخلفية</string>
+    <string name="bg_reliability_desc">يستمر عند القفل</string>
+    <string name="bg_reliability_settings">فتح إعدادات البطارية</string>
+    <string name="bg_reliability_skip">المتابعة بدون استثناء البطارية</string>
+    <string name="bg_protection_title">حماية المهام</string>
+    <string name="bg_protection_desc">يُبقي المعالج نشطًا</string>
+    <string name="bg_protection_enable">تفعيل وإنهاء</string>
+
+
+    <!-- Setup and Runtime Installation Screens -->
+    <string name="setup_time_minutes">%1$d–%2$d دقائق</string>
+    <string name="setup_live_terminal">محطة الإعداد المباشرة</string>
+    <string name="startup_msg_setting_up">جارٍ إعداد مساحة العمل الخاصة بك</string>
+    <string name="startup_msg_preparing_tools">جارٍ تجهيز أدوات البرمجة الخاصة بك</string>
+    <string name="startup_msg_almost_ready">على وشك الانتهاء</string>
+
+    <!-- Runtime Installer Dynamic Progress Messages -->
+    <string name="runtime_msg_downloading_bundle">جارٍ تنزيل حزمة %1$s</string>
+    <string name="runtime_msg_loading_bundle">جارٍ تحميل حزمة %1$s</string>
+    <string name="runtime_msg_preparing_runtime">جارٍ تجهيز بيئة التطوير الخاصة</string>
+    <string name="runtime_msg_verifying_unpacking">جارٍ التحقق من بيئة تشغيل %1$s واستخراجها</string>
+    <string name="runtime_msg_tools_installed">تم تثبيت أدوات %1$s</string>
+    <string name="runtime_msg_checking_files">جارٍ فحص ملفات بيئة التشغيل الخاصة</string>
+    <string name="runtime_msg_preparing_bridge">جارٍ تجهيز جسر بيئة تشغيل Android</string>
+    <string name="runtime_msg_runtime_ready">بيئة التشغيل الخاصة جاهزة</string>
+    <string name="runtime_msg_setup_complete">اكتمل الإعداد</string>
+    <string name="runtime_msg_resuming_setup">استئناف إعداد Outlaw</string>
+    <string name="runtime_msg_downloading_generic">جارٍ تنزيل %1$s</string>
+    <string name="runtime_msg_installing_generic">جارٍ تثبيت %1$s</string>
+    <string name="theme_toggle">تبديل المظهر</string>
+    <string name="provider_title_claude">اشتراك Claude</string><string name="provider_title_anthropic">واجهة Anthropic API</string><string name="provider_title_openrouter">OpenRouter</string><string name="provider_title_deepseek">DeepSeek</string><string name="provider_title_kimi">Kimi</string><string name="provider_title_opencode">OpenCode Zen</string><string name="provider_title_nvidia">NVIDIA NIM</string><string name="provider_title_custom">واجهة API مخصصة</string>
+<string name="provider_gateway_protocol">بروتوكول البوابة</string><string name="provider_available_models">النماذج المتاحة</string><string name="provider_refresh_models">تحديث النماذج</string>
+    <string name="provider_fixed_by">مثبت بواسطة %1$s</string><string name="provider_find_models">البحث عن النماذج المتاحة</string><string name="provider_available_models_count">النماذج المتاحة (%1$d)</string><string name="provider_checking">جارٍ التحقق</string>
+    <string name="provider_claude_token">رمز إعداد Claude</string>
+    <string name="agent_choose_title">اختر وكيل البرمجة</string><string name="agent_recommended">موصى به</string><string name="agent_title_claude">Claude Code</string><string name="agent_title_deepseek">DeepSeek Harness</string><string name="agent_title_antigravity">Antigravity CLI</string><string name="projects_hero_title">ابنِ من هاتفك</string><string name="projects_quick_project">مشروع سريع</string><string name="projects_new_project">مشروع جديد</string><string name="projects_bring_existing">إحضار مشروع موجود</string><string name="projects_import_expanded">استورد الملفات أو انسخ سجل Git الكامل</string><string name="projects_import_sources">ملف ZIP أو مستودع Git أو GitHub</string><string name="projects_your_projects">مشاريعك</string><string name="projects_empty_title">لا مشاريع</string>    <string name="agent_screen_title">وكيل الذكاء الاصطناعي</string><string name="agent_provider_title">مزود الذكاء الاصطناعي</string><string name="agent_custom_api_settings">إعدادات API المخصصة</string><string name="agent_endpoint_protocol">نقطة النهاية والبروتوكول</string><string name="agent_model_access">النموذج والوصول</string><string name="agent_discovering">جارٍ الاكتشاف…</string><string name="agent_discover_models">اكتشاف النماذج</string><string name="agent_models_count">%1$d نموذج</string><string name="agent_ai_model">نموذج الذكاء الاصطناعي</string><string name="agent_subscription_token">رمز الاشتراك</string><string name="agent_credentials">بيانات الاعتماد</string><string name="agent_test_connection">اختبار الاتصال</string><string name="agent_runtime_updates">تحديثات بيئة التشغيل</string><string name="agent_check_updates">التحقق من التحديثات</string>    <string name="projects_importing">جارٍ الاستيراد…</string><string name="projects_zip_file">ملف ZIP</string><string name="projects_cloning">جارٍ الاستنساخ…</string><string name="projects_git_url">رابط Git</string><string name="projects_github_account">GitHub · @%1$s</string><string name="projects_connect_github">ربط GitHub</string><string name="projects_browse_repositories">تصفح المستودعات العامة والخاصة</string><string name="projects_sign_in_repositories">سجّل الدخول للوصول إلى مستودعاتك</string>
+    <string name="agent_installing_binary">جارٍ التثبيت…</string><string name="workspace_files">الملفات</string><string name="workspace_no_files">لا توجد ملفات بعد</string><string name="workspace_project_terminal">طرفية المشروع</string><string name="workspace_preview_url">رابط المعاينة</string><string name="workspace_preview_not_running">المعاينة غير قيد التشغيل</string>    <string name="agent_connection_verified">تم التحقق من اتصال %1$s.</string><string name="agent_status_verified">تم التحقق</string>
+    <string name="chat_take_photo">التقاط صورة</string><string name="chat_choose_files">اختيار ملفات</string><string name="chat_camera_unavailable">لا يتوفر تطبيق كاميرا</string>
+    <string name="export_busy">أوقف المهمة أو الطرفية أو البناء أو حفظ الملف قبل التصدير.</string><string name="export_success">تم تصدير %1$s</string><string name="export_failed">فشل التصدير: %1$s</string><string name="unknown_error">خطأ غير معروف</string><string name="file_saved">تم حفظ الملف</string><string name="file_save_failed">تعذر حفظ الملف</string><string name="select_files">تحديد الملفات</string><string name="select_all">تحديد الكل</string><string name="export_project_zip">تصدير المشروع بصيغة ZIP</string><string name="creating_zip">جارٍ إنشاء ZIP…</string><string name="download_zip">تنزيل ZIP</string><string name="unsaved_changes">تغييرات غير محفوظة</string><string name="unsaved_changes_description">هل تريد حفظ التغييرات قبل مغادرة الملف؟</string><string name="save">حفظ</string><string name="discard">تجاهل</string><string name="keep_editing">متابعة التحرير</string><string name="file_changed_title">تغيّر الملف</string><string name="file_changed_description">تغيّر الملف خارج المحرر. أعد تحميله لتجنب استبدال التغييرات الجديدة.</string><string name="reload">إعادة تحميل</string><string name="cancel">إلغاء</string><string name="close_file">إغلاق الملف</string><string name="save_file">حفظ الملف</string><string name="copy_file_contents">نسخ محتوى الملف</string><string name="edit_file">تحرير الملف</string><string name="no_content">لا يوجد محتوى</string><string name="file_could_not_read">تعذرت قراءة الملف.</string><string name="file_binary_description">لا يمكن عرض الملفات الثنائية أو تحريرها.</string><string name="file_invalid_utf8_description">يمكن تحرير ملفات UTF-8 النصية الصالحة فقط.</string><string name="file_unsafe_description">لا يمكن فتح هذا المسار المحمي أو غير الآمن.</string><string name="file_too_large_description">معاينة، للقراءة فقط</string><string name="undo">تراجع</string><string name="redo">إعادة</string><string name="find_in_file">بحث في الملف</string><string name="find">بحث</string><string name="previous_match">النتيجة السابقة</string><string name="next_match">النتيجة التالية</string><string name="unsaved">غير محفوظ</string><string name="saved">محفوظ</string>
+<string name="android_build_tab">البناء</string><string name="android_logcat_tab">السجلات</string><string name="android_health_tab">الفحص</string><string name="close">إغلاق</string><string name="refresh">تحديث</string><string name="more_options">خيارات إضافية</string><string name="force_rebuild">فرض إعادة البناء</string><string name="clean_project">تنظيف المشروع</string><string name="build_progress">تقدم البناء</string><string name="android_stage_idle">جاهز</string><string name="android_stage_preparing">تحضير</string><string name="android_stage_resolving">حل التبعيات</string><string name="android_stage_compiling">ترجمة</string><string name="android_stage_resources">الموارد</string><string name="android_stage_packaging">تجميع الحزمة</string><string name="android_stage_finding_apk">البحث عن APK</string><string name="android_stage_installing">تثبيت</string><string name="android_stage_launching">تشغيل</string><string name="android_stage_complete">مكتمل</string><string name="android_stage_failed">فشل</string><string name="android_stage_cancelling">إلغاء</string><string name="android_stage_cancelled">ملغى</string><string name="android_tools_required">أدوات تطوير Android مطلوبة قبل البناء.</string><string name="install_android_tools">تثبيت أدوات Android</string><string name="build">بناء</string><string name="install">تثبيت</string><string name="run">تشغيل</string><string name="build_and_run">بناء وتشغيل</string><string name="cancel_operation">إلغاء العملية</string><string name="build_issues">مشكلات البناء</string><string name="unknown_package">حزمة غير معروفة</string><string name="installed">مثبت</string><string name="not_installed">غير مثبت</string><string name="stale_apk_warning">تغيّرت الملفات المصدر بعد بناء APK.</string><string name="apk_version_info">أدنى SDK ‏%1$s — SDK الهدف %2$s</string><string name="share">مشاركة</string><string name="save_copy">حفظ نسخة</string><string name="copy_path">نسخ المسار</string><string name="app_info">معلومات التطبيق</string><string name="uninstall">إلغاء التثبيت</string><string name="show_build_details">إظهار تفاصيل البناء</string><string name="hide_build_details">إخفاء تفاصيل البناء</string><string name="copy_log">نسخ السجل</string><string name="logcat_access_required">يلزم الوصول إلى Logcat</string><string name="logcat_access_description">امنح إذن السجلات مرة واحدة عبر ADB ثم حدّث هذه الشاشة.</string><string name="copy_command">نسخ الأمر</string><string name="search_logs">البحث في السجلات</string><string name="pause">إيقاف مؤقت</string><string name="resume">متابعة</string><string name="clear">مسح</string><string name="project_health">سلامة المشروع</string><string name="fix">إصلاح</string>
+<string name="android_screen_title">Android</string><string name="android_ready_to_build">جاهز للبناء</string><string name="android_ready_to_rebuild">جاهز لإعادة البناء</string><string name="android_ready_to_run">جاهز للتشغيل</string><string name="android_ready_to_install">جاهز للتثبيت</string><string name="android_build_failed_title">فشل البناء</string><string name="android_source_changed_short">تغيّر الكود</string><string name="android_build_current_installed">محدّث · مثبت</string><string name="android_build_current_not_installed">البناء محدّث · جاهز للتثبيت</string><string name="run_app">تشغيل التطبيق</string><string name="android_build_again">البناء مجددًا</string><string name="android_build_output">مخرجات البناء</string><string name="android_view">عرض</string><string name="android_completed_in">اكتمل خلال %1$s</string><string name="android_build_in_progress">يعمل منذ %1$s</string><string name="android_no_build_yet">لا بناء</string><string name="android_no_build_output">لا توجد مخرجات بناء بعد.</string>
+<string name="project_type">نوع المشروع</string><string name="project_type_general">عام</string><string name="project_type_compose">Compose</string><string name="project_type_xml">XML</string><string name="android_estimated_remaining">متبقٍ نحو %1$s</string><string name="android_finishing_build">جارٍ إنهاء البناء…</string><string name="android_estimating_build">جارٍ تعلّم مدة البناء…</string><string name="android_usually_takes">عادةً نحو %1$s</string>
+<string name="diagnostics_title">تشخيصات المطور</string><string name="diagnostics_refresh">تحديث التشخيصات</string><string name="diagnostics_memory">الذاكرة</string><string name="diagnostics_app_memory">ذاكرة التطبيق</string><string name="diagnostics_java_heap">ذاكرة Java</string><string name="diagnostics_processes">العمليات النشطة</string><string name="diagnostics_no_processes">لا توجد عملية تطوير قيد التشغيل</string><string name="diagnostics_stop_inactive">إيقاف العمليات غير النشطة</string><string name="diagnostics_buffers">المخازن المؤقتة</string><string name="diagnostics_messages">رسائل المحادثة</string><string name="diagnostics_live_activity">صفوف النشاط المباشر</string><string name="diagnostics_terminal_buffer">نص الطرفية</string><string name="diagnostics_build_log">سجل البناء</string><string name="diagnostics_logcat_lines">أسطر السجل</string><string name="diagnostics_file_entries">إدخالات الملفات المحملة</string><string name="diagnostics_runtime_cache">ذاكرة مخرجات التشغيل</string><string name="diagnostics_cached_output">المخرجات المخزنة</string><string name="diagnostics_clear_cache">مسح المخرجات المؤقتة</string><string name="diagnostics_cache_disabled">مهمة جارية</string><string name="diagnostics_recent_exit">مشكلة حديثة في التطبيق</string><string name="diagnostics_no_recent_exit">لا يوجد تعطل أو عدم استجابة حديث</string><string name="diagnostics_inactive_stopped">تم إيقاف العمليات غير النشطة</string><string name="diagnostics_cache_busy">انتظر انتهاء العمل النشط قبل المسح</string><string name="diagnostics_cache_cleared">تم مسح مخرجات التشغيل المؤقتة</string>
+    <string name="run_detail_resuming">الاستئناف بعد إعادة التشغيل</string>
+    <string name="run_detail_interrupted_by_restart">توقفت بسبب إعادة التشغيل</string>
+    <string name="run_detail_engine_unavailable">المحرك غير متاح</string>
+    <string name="run_detail_resume_impossible">تعذّر الاستئناف بعد إعادة تشغيل Outlaw</string>
+    <string name="run_detail_cancelled">أُلغي</string>
+    <string name="run_detail_stopped">أُوقف</string>
+    <string name="run_detail_interrupted">توقف</string>
+    <string name="run_detail_park_refused">مرفوض: لا رد خلال 10 دقائق</string>
+    <!-- H6b autonomy (R2) -->
+    <string name="run_detail_queued">في الطابور</string>
+    <string name="run_wait_previous">بانتظار المهمة السابقة</string>
+    <string name="run_wait_network">بانتظار الشبكة</string>
+    <string name="run_wait_wifi">بانتظار Wi-Fi</string>
+    <string name="run_wait_charging">بانتظار الشاحن</string>
+    <string name="run_wait_battery">البطارية منخفضة</string>
+    <string name="run_wait_thermal">الهاتف ساخن جدًا</string>
+    <string name="run_detail_previous_failed">أُلغيت: لم تنجح المهمة السابقة</string>
+    <string name="run_detail_waiting_network">بانتظار الشبكة</string>
+    <string name="run_detail_paused_network">متوقف مؤقتًا · الشبكة</string>
+    <string name="run_detail_emergency_stop">إيقاف طارئ</string>
+    <string name="run_detail_undelivered">%1$d رسالة لم تُسلَّم</string>
+    <string name="run_stop_all_label">إيقاف كل شيء (إيقاف طارئ)</string>
+    <string name="autonomy_title">الاستقلالية</string>
+    <string name="autonomy_power_low">البطارية منخفضة</string>
+    <string name="autonomy_power_hot">الهاتف ساخن جدًا</string>
+    <string name="autonomy_schedules">المهام المجدولة</string>
+    <string name="autonomy_schedules_empty">لا روتينات</string>
+    <string name="autonomy_schedule_next">التالية: %1$s</string>
+    <string name="autonomy_schedule_failed_off">أُوقفت بعد %1$d محاولات تشغيل فاشلة</string>
+    <string name="autonomy_schedule_retrying">فشل التشغيل %1$d× — إعادة المحاولة</string>
+    <string name="autonomy_schedule_remove">إزالة</string>
+    <string name="autonomy_repeat_once">مرة واحدة</string>
+    <string name="autonomy_repeat_hourly">كل ساعة</string>
+    <string name="autonomy_repeat_daily">كل يوم</string>
+    <string name="autonomy_repeat_weekdays">أيام الأسبوع</string>
+    <string name="autonomy_repeat_weekly">كل أسبوع</string>
+    <!-- S2: Outlaw first run + project sheet -->
+    <string name="firstrun_step">الخطوة %1$d من %2$d</string>
+    <string name="firstrun_language_title">لغتك</string>
+    <string name="firstrun_language_body">يستخدمها Outlaw في كل مكان: الشاشات والإشعارات وردود الوكيل.</string>
+    <string name="firstrun_continue">متابعة</string>
+    <string name="firstrun_later">لاحقًا</string>
+    <string name="firstrun_engine_title">محرّكك</string>
+    <string name="firstrun_engine_recommended">موصى به</string>
+    <string name="firstrun_runtime_title">لينكس على هاتفك</string>
+    <string name="firstrun_runtime_body">Linux خاص، مرة واحدة</string>
+    <string name="firstrun_runtime_size">حوالي %1$s للتنزيل</string>
+    <string name="firstrun_runtime_start">تنزيل</string>
+    <string name="firstrun_runtime_resume">استئناف</string>
+    <string name="firstrun_runtime_bytes">%1$s من %2$s</string>
+    <string name="firstrun_runtime_weak">شبكة ضعيفة</string>
+    <string name="firstrun_runtime_interrupted">متوقف · حُفظ %1$s</string>
+    <string name="firstrun_runtime_stopped">توقف التنزيل. لم يضِع شيء: حاول مجددًا.</string>
+    <string name="firstrun_runtime_installing">جارٍ التثبيت…</string>
+    <string name="firstrun_signin_title">ربط %1$s</string>
+    <string name="firstrun_project_title">مشروعك الأول</string>
+    <string name="projsheet_name">الاسم</string>
+    <string name="projsheet_source">البدء من</string>
+    <string name="projsheet_source_new">جديد</string>
+    <string name="projsheet_source_folder">مجلد</string>
+    <string name="projsheet_source_git">استنساخ Git</string>
+    <string name="projsheet_source_zip">ملف Zip</string>
+    <string name="projsheet_git_url">رابط المستودع</string>
+    <string name="projsheet_pick_folder">اختر مجلدًا</string>
+    <string name="projsheet_pick_zip">اختر ملف zip</string>
+    <string name="projsheet_path">مجلد المشروع</string>
+    <string name="projsheet_engine">المحرّك</string>
+    <string name="projsheet_mode">الموافقات</string>
+    <string name="projsheet_mode_demander">اسأل</string>
+    <string name="projsheet_mode_plan">خطة</string>
+    <string name="projsheet_mode_auto">تلقائي</string>
+    <string name="projsheet_mode_demander_hint">يسأل قبل التنفيذ</string>
+    <string name="projsheet_mode_plan_hint">يخطط ثم يسأل</string>
+    <string name="projsheet_mode_auto_hint">يعمل دون أن يسأل</string>
+    <string name="projsheet_create">إنشاء المشروع</string>
+    <string name="projsheet_error_name">أعطِ المشروع اسمًا</string>
+    <string name="projsheet_error_url">أدخل عنوانًا يبدأ بـ https:// أو git@</string>
+    <string name="projsheet_error_pick">اختر أولًا ما تريد استيراده</string>
+    <string name="projsheet_copying">جارٍ نسخ المجلد…</string>
+    <string name="projsheet_folder_failed">تعذّر نسخ المجلد: %1$s</string>
+    <string name="projsheet_folder_too_large">هذا المجلد أكبر من أن يُنسخ (أكثر من %1$s).</string>
+    <string name="projsheet_folder_too_deep">هذا المجلد متداخل بعمق أكبر من أن يُنسخ (أكثر من %1$d مستوى).</string>
+    <string name="projsheet_folder_empty">مجلد فارغ</string>
+    <string name="projsheet_folder_imported">تم استيراد المشروع %1$s</string>
+    <!-- S4 Réglages -->
+    <string name="s4_sec_engines">المحركات</string>
+    <string name="s4_engines_row">المحركات</string>
+    <string name="s4_sec_projects">المشاريع والموافقات</string>
+    <string name="s4_approvals_row">الموافقات لكل مشروع</string>
+    <string name="s4_approvals_title">المشاريع والموافقات</string>
+    <string name="s4_approvals_none">لا توجد مشاريع بعد</string>
+    <string name="s4_mode_demander">اسأل</string>
+    <string name="s4_mode_plan">خطة</string>
+    <string name="s4_mode_auto">تلقائي</string>
+    <string name="s4_sec_appearance_language">المظهر واللغة</string>
+    <string name="s4_sec_updates">التحديثات</string>
+    <string name="s4_update_check">البحث عن تحديث</string>
+    <string name="s4_update_checking">جارٍ البحث…</string>
+    <string name="s4_update_check_failed">تعذّر الوصول إلى خادم التحديثات. تحقّق من اتصالك وحاول مجددًا.</string>
+    <string name="s4_update_uptodate">محدّث</string>
+    <string name="s4_update_install">تثبيت التحديث</string>
+    <string name="s4_update_downloading">جارٍ التنزيل… %1$s من %2$s</string>
+    <string name="s4_update_downloading_unknown">جارٍ التنزيل…</string>
+    <string name="s4_update_installing">جارٍ فتح المثبّت…</string>
+    <string name="s4_update_permission">اسمح لـ Outlaw بتثبيت التطبيقات من إعدادات Android ثم اضغط مجددًا.</string>
+    <string name="s4_sec_advanced">متقدم</string>
+    <string name="s4_approvals_page_title">الموافقات</string>
+    <string name="s4_approvals_section_modes">الوضع لكل مشروع</string>
+    <!-- FX111b: DEV11 item 2, private-address refusal; %3$s = settings_title -->
+    <string name="mcp_refused_private" formatted="true">يشير ⁨%1$s⁩ إلى عنوان خاص أو محلي (⁨%2$s⁩)؛ لا يمكن استخدام عنوان كهذا إلا لخادم أضفته بنفسك في %3$s</string>
+    <string name="uxa_image_open">فتح الصورة</string>
+    <string name="uxa_image_unavailable">الصورة غير متاحة</string>
+    <string name="uxv1_engine_download">%1$d م.ب · ~%2$d د على 4G</string>
+    <string name="uxv1_tab_discussions">الرئيسية</string>
+    <string name="uxv1_tab_agents">الوكلاء</string>
+    <string name="uxv1_hub_engines">المحركات</string>
+    <string name="uxv1_hub_engine_active">قيد الاستخدام</string>
+    <string name="uxv1_hub_interfaces">واجهات الويب</string>
+    <string name="uxv1_hub_dsh_web">DeepSeek Harness</string>
+    <string name="uxv1_hub_opencode_web">OpenCode</string>
+    <string name="uxv1_hub_web_install_first">ثبّته أولًا</string>
+    <string name="uxv1_hub_memory">الذاكرة والمهارات</string>
+    <string name="uxv1_hub_hermes">ذاكرة المشروع</string>
+    <string name="uxv1_hub_memory_global">الذاكرة العامة</string>
+    <string name="uxv1_hub_self">التحسين الذاتي</string>
+    <string name="uxv1_web_need_project_title">افتح مشروعًا أولًا</string>
+    <string name="uxv1_web_need_project_body">افتح مشروعًا</string>
+    <string name="uxv1_dsh_not_installed_title">DeepSeek Harness غير مثبّت</string>
+    <string name="uxv1_dsh_not_installed_body">غير مثبت — 28 م.ب</string>
+    <string name="uxv1_dsh_not_auto_title">اجعل مستوى المشروع «حر»</string>
+    <string name="uxv1_dsh_failed_title">لم يبدأ DeepSeek Harness</string>
+    <string name="uxv1_dsh_failed_body">توقف خادمه أو استغرق وقتًا طويلًا. حاول مجددًا؛ تعرض التفاصيل آخر أسطره.</string>
+    <string name="uxv1_dsh_starting">جارٍ تشغيل DeepSeek Harness…</string>
+    <string name="uxv1_dsh_starting_body">جارٍ البدء…</string>
+    <string name="uxv1_dsh_running">يعمل — %1$s</string>
+    <string name="uxv1_web_reload">إعادة التحميل</string>
+    <string name="uxv1_web_stop">إيقاف</string>
+    <string name="uxv1_welcome_title">مرحبًا بك في Outlaw</string>
+    <string name="uxv1_welcome_body">ورشة البرمجة الخاصة بك، في هاتفك.</string>
+    <string name="uxv1_dl_stop">إيقاف التنزيل</string>
+    <string name="uxv1_dl_estimate">≈ %1$d د</string>
+    <string name="uxv1_dl_speed">%1$s/ث</string>
+    <string name="uxv1_dl_left_seconds">أقل من دقيقة</string>
+    <string name="uxv1_dl_left_minutes">متبقٍ ~%1$d د</string>
+    <!-- v23-int: F2's remote-MCP on-state still uses it (F3 had dropped it as dead) -->
+    <string name="uxv1_mcp_status_on">مفعّل</string>
+    <string name="v23_dsh_project_mode">وضع المشروع</string>
+</resources>

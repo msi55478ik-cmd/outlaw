@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3c_idle">空闲 · 就绪</string>
+    <string name="b3c_working">工作中</string>
+    <string name="b3c_updating">正在更新</string>
+    <string name="b3c_last">上一步 · %1$s</string>
+    <string name="b3c_processes">进程</string>
+    <string name="b3c_stop_all">全部停止</string>
+    <string name="b3c_fullscreen">全屏</string>
+    <string name="b3c_stat_linux">手机上的 Linux</string>
+    <string name="b3c_take_title">由你掌控</string>
+    <string name="b3c_take_stop">停止任务</string>
+    <string name="b3c_copy">复制</string>
+    <string name="b3c_paste">粘贴</string>
+    <string name="b3c_browser">浏览器</string>
+    <plurals name="b3c_commands"><item quantity="one">%1$d 条命令</item><item quantity="other">%1$d 条命令</item></plurals>
+</resources>

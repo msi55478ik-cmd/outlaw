@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3s_add">Add to chat</string>
+    <string name="b3s_copy">Copy</string>
+</resources>

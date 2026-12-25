@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3c_idle">Idle · ready</string>
+    <string name="b3c_working">Working</string>
+    <string name="b3c_updating">Updating</string>
+    <string name="b3c_last">Last action · %1$s</string>
+    <string name="b3c_processes">Processes</string>
+    <string name="b3c_stop_all">Stop all</string>
+    <string name="b3c_fullscreen">Full screen</string>
+    <string name="b3c_stat_linux">Linux on the phone</string>
+    <string name="b3c_take_title">You’re in control</string>
+    <string name="b3c_take_stop">Stop the task</string>
+    <string name="b3c_copy">Copy</string>
+    <string name="b3c_paste">Paste</string>
+    <string name="b3c_browser">Browser</string>
+    <plurals name="b3c_commands"><item quantity="one">%1$d command</item><item quantity="other">%1$d commands</item></plurals>
+</resources>

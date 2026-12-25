@@ -1,0 +1,11 @@
+<resources>
+    <!-- Graphite background (tokens.json variants.graphite.color.dark.bg): launch window, system bars. -->
+    <color name="outlaw_black">#111111</color>
+    <!-- Launcher / splash icon plate (tokens.json logo.launcher.background). -->
+    <color name="outlaw_icon_plate">#0A0A0C</color>
+    <!-- 2.0.0-beta2 Android 12+ splash background: Warm Paper (light) / Cosmic Carbon (values-night). -->
+    <color name="outlaw_splash_bg">#FAF9F6</color>
+    <!-- Onboarding V3: fixed splash pages for Outlaw's own theme setting (= OutlawTheme Graphite background dark / light). -->
+    <color name="outlaw_splash_bg_dark">#0A0A0C</color>
+    <color name="outlaw_splash_bg_light">#FAF9F6</color>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDEAS-1b: the five « 1.0 » items (C85-R1). -->
+<resources>
+    <string name="ideas_idle_compaction">निष्क्रिय होने पर संक्षिप्त करें</string>
+    <string name="ideas_idle_compaction_body">Wi-Fi या चार्जिंग</string>
+    <string name="ideas_idle_compacted">निष्क्रिय रहते बातचीत संक्षिप्त की गई (Wi-Fi या चार्जिंग)</string>
+    <string name="ideas_sched_run_line">%1$s&#160;· %2$s&#160;· %3$s&#160;मोड</string>
+    <string name="ideas_sched_launched">शुरू हुआ</string>
+    <string name="ideas_sched_delivered">परिणाम दिया गया</string>
+    <string name="ideas_sched_failed">विफल</string>
+    <string name="ideas_sched_interrupted_relaunched">बाधित · फिर से चलाई गई</string>
+    <string name="ideas_sched_interrupted">बाधित</string>
+    <string name="ideas_mode_ask">पूछें</string>
+    <string name="ideas_mode_plan">योजना</string>
+    <string name="ideas_mode_auto">ऑटो</string>
+    <string name="ideas_shell_detach">पृष्ठभूमि में भेजें</string>
+    <string name="ideas_loaded_title">एजेंट ने क्या लोड किया</string>
+    <string name="ideas_loaded_rules">नियम</string>
+    <string name="ideas_loaded_skills">कौशल</string>
+    <string name="ideas_loaded_agents">एजेंट</string>
+    <string name="ideas_loaded_hooks">स्वचालित नियम</string>
+    <string name="ideas_loaded_plugins">प्लगइन</string>
+    <string name="ideas_loaded_mcp">प्रोजेक्ट MCP सर्वर</string>
+    <string name="ideas_loaded_empty">कुछ लोड नहीं</string>
+    <string name="ideas_loaded_not_approved">स्वीकृत नहीं</string>
+</resources>

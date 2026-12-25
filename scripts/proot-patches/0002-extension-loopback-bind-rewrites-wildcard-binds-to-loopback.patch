@@ -1,0 +1,210 @@
+From b11b0a965b6bd426a47b9667f1f26ec7c1589b36 Mon Sep 17 00:00:00 2001
+From: Outlaw <outlaw@localhost>
+Date: Fri, 30 Oct 2026 04:14:21 +0000
+Subject: [PATCH] extension: --loopback-bind rewrites wildcard binds to
+ loopback (Outlaw)
+
+A bind(2) to 0.0.0.0 or :: becomes 127.0.0.1 or ::1 before the kernel sees
+it. Outlaw's Salons relay hard-codes the wildcard for its health and metrics
+listeners; with this option they are reachable from the phone only. The
+rewritten sockaddr goes to newly allocated tracee memory, never into the
+guest's own buffer. Other addresses and families are untouched.
+---
+ src/GNUmakefile                             |   1 +
+ src/cli/proot.c                             |  12 +++
+ src/cli/proot.h                             |  10 ++
+ src/extension/extension.h                   |   1 +
+ src/extension/loopback_bind/loopback_bind.c | 106 ++++++++++++++++++++
+ 5 files changed, 130 insertions(+)
+ create mode 100644 src/extension/loopback_bind/loopback_bind.c
+
+diff --git a/src/GNUmakefile b/src/GNUmakefile
+index 5ade279..9b36aea 100644
+--- a/src/GNUmakefile
++++ b/src/GNUmakefile
+@@ -83,6 +83,7 @@ OBJECTS += \
+ 	extension/hidden_files/hidden_files.o \
+ 	extension/mountinfo/mountinfo.o \
+ 	extension/port_switch/port_switch.o \
++	extension/loopback_bind/loopback_bind.o \
+ 	extension/sysvipc/sysvipc.o \
+ 	extension/sysvipc/sysvipc_msg.o \
+ 	extension/sysvipc/sysvipc_sem.o \
+diff --git a/src/cli/proot.c b/src/cli/proot.c
+index eb92071..968d5db 100644
+--- a/src/cli/proot.c
++++ b/src/cli/proot.c
+@@ -319,6 +319,18 @@ static int handle_option_sysvipc(Tracee *tracee, const Cli *cli UNUSED, const ch
+ 	return 0;
+ }
+ 
++static int handle_option_loopback_bind(Tracee *tracee, const Cli *cli UNUSED, const char *value UNUSED)
++{
++	int status;
++
++	/* Initialize the loopback-bind extension (Outlaw).  */
++	status = initialize_extension(tracee, loopback_bind_callback, NULL);
++	if (status < 0)
++		note(tracee, WARNING, INTERNAL, "loopback-bind not initialized");
++
++	return 0;
++}
++
+ static int handle_option_L(Tracee *tracee, const Cli *cli UNUSED, const char *value UNUSED)
+ {
+         (void) initialize_extension(tracee, fix_symlink_size_callback, NULL);
+diff --git a/src/cli/proot.h b/src/cli/proot.h
+index 6ec5036..dc87a8e 100644
+--- a/src/cli/proot.h
++++ b/src/cli/proot.h
+@@ -65,6 +65,7 @@ static int handle_option_link2symlink(Tracee *tracee, const Cli *cli, const char
+ static int handle_option_ashmem_memfd(Tracee *tracee, const Cli *cli, const char *value);
+ #endif /* defined(__ANDROID__) || defined(__BIONIC__) */
+ static int handle_option_sysvipc(Tracee *tracee, const Cli *cli, const char *value);
++static int handle_option_loopback_bind(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_kill_on_exit(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_L(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_H(Tracee *tracee, const Cli *cli, const char *value);
+@@ -254,6 +255,15 @@ Copyright (C) 2015 STMicroelectronics, licensed under GPL v2 or later.",
+ \tsyscalls inside proot. IPC is handled inside proot and launching 2 proot instances\n\
+ \twill lead to 2 different IPC Namespaces",
+ 	},
++	{ .class = "Extension options",
++	  .arguments = {
++		{ .name = "--loopback-bind", .separator = '\0', .value = NULL },
++		{ .name = NULL, .separator = '\0', .value = NULL } },
++	  .handler = handle_option_loopback_bind,
++	  .description = "Rewrite binds to the wildcard address to loopback",
++	  .detail = "\tA bind(2) to 0.0.0.0 or :: is made to 127.0.0.1 or ::1 instead,\n\
++\tso a guest server is reachable from this device only (Outlaw).",
++	},
+ #if defined(__ANDROID__) || defined(__BIONIC__)
+ 	{ .class = "Extension options",
+ 	  .arguments = {
+diff --git a/src/extension/extension.h b/src/extension/extension.h
+index 827d9cf..2fcbd68 100644
+--- a/src/extension/extension.h
++++ b/src/extension/extension.h
+@@ -212,6 +212,7 @@ extern int kompat_callback(Extension *extension, ExtensionEvent event, intptr_t
+ extern int fake_id0_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int hidden_files_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int port_switch_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
++extern int loopback_bind_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int link2symlink_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int fix_symlink_size_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ #if defined(__ANDROID__) || defined(__BIONIC__)
+diff --git a/src/extension/loopback_bind/loopback_bind.c b/src/extension/loopback_bind/loopback_bind.c
+new file mode 100644
+index 0000000..585df06
+--- /dev/null
++++ b/src/extension/loopback_bind/loopback_bind.c
+@@ -0,0 +1,106 @@
++/* -*- c-set-style: "K&R"; c-basic-offset: 8 -*-
++ *
++ * Outlaw: --loopback-bind.  A bind(2) to the wildcard address (0.0.0.0 or ::)
++ * is rewritten to the loopback address (127.0.0.1 or ::1) before the kernel
++ * sees it, so a server inside the guest that hard-codes the wildcard (the
++ * Salons relay's health and metrics listeners) is reachable from this phone
++ * only, never from the network it is on.  Any other address, and every
++ * non-INET family, is left exactly as the guest asked.
++ *
++ * This file is distributed under the GNU General Public License, version 2
++ * or later, like the rest of PRoot.
++ */
++
++#include <sys/socket.h>
++#include <netinet/in.h>
++#include <string.h>
++#include <errno.h>
++
++#include "extension/extension.h"
++#include "tracee/tracee.h"
++#include "tracee/mem.h"
++#include "tracee/reg.h"
++#include "syscall/sysnum.h"
++#include "syscall/syscall.h"
++
++/**
++ * Rewrite the wildcard address in @sockaddr (of @size bytes) to loopback.
++ * Returns 1 when it changed something, 0 otherwise.  Exposed for the
++ * extension's own test.
++ */
++int loopback_bind_rewrite(struct sockaddr_storage *sockaddr, size_t size)
++{
++	if (size >= sizeof(struct sockaddr_in) && sockaddr->ss_family == AF_INET) {
++		struct sockaddr_in *in = (struct sockaddr_in *) sockaddr;
++		if (in->sin_addr.s_addr == htonl(INADDR_ANY)) {
++			in->sin_addr.s_addr = htonl(INADDR_LOOPBACK);
++			return 1;
++		}
++		return 0;
++	}
++	if (size >= sizeof(struct sockaddr_in6) && sockaddr->ss_family == AF_INET6) {
++		struct sockaddr_in6 *in6 = (struct sockaddr_in6 *) sockaddr;
++		if (memcmp(&in6->sin6_addr, &in6addr_any, sizeof(in6addr_any)) == 0) {
++			in6->sin6_addr = in6addr_loopback;
++			return 1;
++		}
++		return 0;
++	}
++	return 0;
++}
++
++static int rewrite_bind(Tracee *tracee)
++{
++	struct sockaddr_storage sockaddr;
++	word_t address = peek_reg(tracee, CURRENT, SYSARG_2);
++	word_t size = peek_reg(tracee, CURRENT, SYSARG_3);
++	word_t copy;
++	int status;
++
++	if (address == 0 || size == 0)
++		return 0;
++	copy = size < sizeof(sockaddr) ? size : sizeof(sockaddr);
++	memset(&sockaddr, 0, sizeof(sockaddr));
++	status = read_data(tracee, &sockaddr, address, copy);
++	if (status < 0)
++		return 0; /* Let the kernel answer EFAULT itself.  */
++
++	if (!loopback_bind_rewrite(&sockaddr, copy))
++		return 0;
++
++	/* Never write into the guest's own buffer (it may be read-only):
++	 * push the rewritten address to newly allocated tracee memory.  */
++	address = alloc_mem(tracee, copy);
++	if (address == 0)
++		return -EFAULT;
++	status = write_data(tracee, address, &sockaddr, copy);
++	if (status < 0)
++		return status;
++	poke_reg(tracee, SYSARG_2, address);
++	return 0;
++}
++
++int loopback_bind_callback(Extension *extension, ExtensionEvent event,
++			intptr_t data1 UNUSED, intptr_t data2 UNUSED)
++{
++	switch (event) {
++	case INITIALIZATION: {
++		static FilteredSysnum filtered_sysnums[] = {
++			{ PR_bind, FILTER_SYSEXIT },
++			FILTERED_SYSNUM_END,
++		};
++		extension->filtered_sysnums = filtered_sysnums;
++		return 0;
++	}
++
++	case SYSCALL_ENTER_END: {
++		Tracee *tracee = TRACEE(extension);
++		if (get_sysnum(tracee, ORIGINAL) != PR_bind)
++			return 0;
++		return rewrite_bind(tracee);
++	}
++
++	default:
++		return 0;
++	}
++}
+-- 
+2.39.5
+

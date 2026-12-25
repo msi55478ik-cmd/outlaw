@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="one">%d कार्रवाई</item>
+        <item quantity="other">%d कार्रवाइयाँ</item>
+    </plurals>
+    <string name="chatfix_group_open">खुला</string>
+    <string name="chatfix_group_closed">बंद</string>
+    <string name="chatfix_group_show">चरण दिखाएँ</string>
+    <string name="chatfix_group_hide">चरण छिपाएँ</string>
+    <string name="chatfix_tool_subagent">उप-एजेंट</string>
+    <string name="chatfix_tool_subagents">उप-एजेंट प्रबंधन</string>
+    <string name="chatfix_tool_task">कार्य</string>
+    <string name="chatfix_fail_refused">अस्वीकृत: इस कार्रवाई की अनुमति नहीं थी।</string>
+    <string name="chatfix_fail_permission">सिस्टम ने पहुँच से मना कर दिया।</string>
+    <string name="chatfix_fail_not_found">फ़ाइल या फ़ोल्डर नहीं मिला।</string>
+    <string name="chatfix_fail_command_not_found">Linux में कमांड नहीं मिली।</string>
+    <string name="chatfix_fail_timeout">बहुत समय लगा: समय-सीमा पर रोका गया।</string>
+    <string name="chatfix_fail_no_space">फ़ोन में पर्याप्त जगह नहीं बची।</string>
+    <string name="chatfix_fail_network">नेटवर्क नहीं है, या सर्वर तक नहीं पहुँचा जा सका।</string>
+    <string name="chatfix_fail_killed">सिस्टम ने रोका (मेमोरी या रद्द करना)।</string>
+    <string name="chatfix_fail_task_gone">वह कार्य पहले ही समाप्त हो चुका था।</string>
+    <string name="chatfix_fail_exit_code" formatted="true">कमांड विफल रही (कोड %1$d)।</string>
+    <string name="chatfix_fail_unknown">विफल। कारण विवरण में है।</string>
+    <string name="chatfix_action_list">सूची</string>
+    <string name="chatfix_action_status">स्थिति</string>
+    <string name="chatfix_action_stop">रोकना</string>
+</resources>

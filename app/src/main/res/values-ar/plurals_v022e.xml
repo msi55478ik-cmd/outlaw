@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5: plain durations (« depuis 2 h », « depuis 3 j »). -->
+<resources>
+    <plurals name="v022e_since_hours">
+        <item quantity="zero">منذ %d س</item>
+        <item quantity="one">منذ %d س</item>
+        <item quantity="two">منذ %d س</item>
+        <item quantity="few">منذ %d س</item>
+        <item quantity="many">منذ %d س</item>
+        <item quantity="other">منذ %d س</item>
+    </plurals>
+    <plurals name="v022e_since_days">
+        <item quantity="zero">منذ %d ي</item>
+        <item quantity="one">منذ %d ي</item>
+        <item quantity="two">منذ %d ي</item>
+        <item quantity="few">منذ %d ي</item>
+        <item quantity="many">منذ %d ي</item>
+        <item quantity="other">منذ %d ي</item>
+    </plurals>
+</resources>

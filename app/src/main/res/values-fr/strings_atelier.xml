@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw Studio (Atelier level 1): change cards and live logs in the chat, Réglages › Outlaw Studio -->
+    <string name="atelier_title">Outlaw Studio</string>
+    <string name="atelier_card_applied">Changement appliqué</string>
+    <string name="atelier_card_undone">Changement annulé</string>
+    <string name="atelier_undo">Annuler</string>
+    <string name="atelier_by_you">toi</string>
+    <string name="atelier_path_all">Tout l’Atelier</string>
+    <string name="atelier_path_theme">Thème</string>
+    <string name="atelier_path_loop">Boucle d’agent</string>
+    <string name="atelier_path_prompt">Prompt %1$s</string>
+    <string name="atelier_path_skill">Skill %1$s</string>
+    <string name="atelier_section_history">Historique</string>
+    <string name="atelier_empty">Aucun changement</string>
+    <string name="atelier_factory">Atelier d’origine</string>
+    <string name="atelier_current">Actuelle</string>
+    <string name="atelier_revert">Revenir à cette version</string>
+    <string name="atelier_revert_confirm_title">Revenir à cette version ?</string>
+    <string name="atelier_revert_confirm_body">Le thème, les réglages de la boucle, les prompts et les skills reviennent à cette version.</string>
+    <string name="atelier_revert_ok">Revenir</string>
+    <string name="atelier_section_files">Fichiers</string>
+    <string name="atelier_file_modified">Modifié</string>
+    <string name="atelier_file_original">D’origine</string>
+    <string name="atelier_path_rules">Règles %1$s</string>
+    <string name="atelier_path_script">Script %1$s</string>
+    <string name="atelier_log_live">En direct · %1$s</string>
+    <string name="atelier_log_done">Terminé · %1$s (code %2$d)</string>
+    <string name="atelier_kind_generic">Générique</string>
+</resources>

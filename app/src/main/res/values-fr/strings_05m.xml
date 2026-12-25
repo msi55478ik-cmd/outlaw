@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">Verre</string>
+    <string name="m_verre_clair">Clair</string>
+    <string name="m_verre_equilibre">Équilibré</string>
+    <string name="m_verre_teinte">Teinté</string>
+    <string name="m_verre_forced">Imposé par Android</string>
+    <string name="m_verre_preview">Aperçu</string>
+    <string name="m_verre_preview_hint">Message</string>
+    <string name="m_quality_title">Qualité du verre</string>
+    <string name="m_quality_auto">Auto</string>
+    <string name="m_quality_complet">Complet</string>
+    <string name="m_quality_allege">Allégé</string>
+    <string name="m_quality_warning">Peut ralentir ce téléphone.</string>
+    <string name="m_quality_current">Actuellement : %1$s</string>
+    <string name="m_tier_a">Verre complet</string>
+    <string name="m_tier_b">Flou</string>
+    <string name="m_tier_c">Opaque</string>
+    <string name="m_tier_teinte">Teinté</string>
+    <string name="m_reduce_motion">Réduire les animations</string>
+    <string name="m_system_anim_off">Les animations sont coupées dans les réglages d’Android.</string>
+    <string name="m_high_contrast_note">Imposé par Android</string>
+    <string name="m_section_motion">Mouvement et transparence</string>
+    <string name="m_banc_title">Banc verre</string>
+    <string name="m_banc_scene_defilement">Défilement</string>
+    <string name="m_banc_scene_streaming">Streaming</string>
+    <string name="m_banc_scene_micro">Micro</string>
+    <string name="m_banc_scene_partout">Partout</string>
+    <string name="m_banc_start">Lancer</string>
+    <string name="m_banc_stop">Arrêter</string>
+    <string name="m_banc_copy">Copier les mesures</string>
+    <string name="m_banc_copied">Mesures copiées</string>
+    <string name="m_banc_frames">Images : %1$d</string>
+    <string name="m_banc_tier">Niveau</string>
+    <string name="m_pill_new">Nouveau</string>
+    <string name="m_pill_waiting">Attend ta réponse</string>
+</resources>

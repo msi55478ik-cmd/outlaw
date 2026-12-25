@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f8_tier_title">स्तर</string>
+    <string name="f8_tier_eco">किफ़ायती</string>
+    <string name="f8_tier_normal">सामान्य</string>
+    <string name="f8_tier_max">अधिकतम</string>
+    <string name="f8_claude_signin">साइन इन करें</string>
+    <string name="f8_claude_signin_opening">खोला जा रहा है…</string>
+    <string name="f8_claude_signin_waiting">ब्राउज़र खुला है</string>
+    <string name="f8_claude_signin_checking">जाँच हो रही है…</string>
+    <string name="f8_claude_signin_done">कनेक्ट है</string>
+    <string name="f8_claude_signin_code">कोड</string>
+    <string name="f8_claude_signin_send">पुष्टि करें</string>
+    <string name="f8_claude_signin_no_claude">Claude Code नहीं है</string>
+    <string name="f8_claude_signin_refused">कोड अस्वीकृत</string>
+    <string name="f8_claude_signin_timeout">समय समाप्त</string>
+    <string name="f8_claude_signin_not_saved">टोकन सहेजा नहीं गया</string>
+    <string name="f8_claude_signin_failed">साइन इन विफल</string>
+</resources>

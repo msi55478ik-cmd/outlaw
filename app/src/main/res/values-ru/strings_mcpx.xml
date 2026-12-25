@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">Запрошен ключ</string>
+    <string name="mcpx_vault_card_title">Ключ для %1$s</string>
+    <string name="mcpx_vault_card_field">Вставьте ключ сюда</string>
+    <string name="mcpx_vault_card_save">Сохранить в хранилище</string>
+    <string name="mcpx_vault_card_cancel">Отмена</string>
+    <string name="mcpx_vault_card_oauth">Войти в %1$s</string>
+    <string name="mcpx_vault_title">Хранилище</string>
+    <string name="mcpx_vault_empty">Нет ключей</string>
+    <string name="mcpx_vault_remove">Удалить</string>
+    <string name="mcpx_vault_section">Сохранённые ключи</string>
+    <string name="mcpx_vault_back">Настройки</string>
+    <string name="mcpx_vault_card_header_from">Ключ запрашивает %1$s</string>
+    <string name="mcpx_vault_remove_confirm_title">Удалить «%1$s»?</string>
+    <string name="mcpx_vault_remove_confirm_body">Ключ будет стёрт с этого телефона. Серверу, который его использует, придётся запросить его снова.</string>
+    <string name="mcpx_vault_notif_title">Запрошен ключ · %1$s</string>
+    <string name="mcpx_vault_notif_text">Нужен ключ %1$s</string>
+    <string name="sec12_vault_card_oauth_unavailable">Вход в %1$s здесь недоступен. Если это MCP-сервер, подключите его в Настройки › Коннекторы и попробуйте снова.</string>
+</resources>

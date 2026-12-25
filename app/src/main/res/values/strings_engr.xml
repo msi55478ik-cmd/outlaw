@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">Off</string>
+    <string name="engr_no_server">No server yet</string>
+    <string name="engr_enable">Turn on Rakazo</string>
+    <string name="engr_url_label">Server address (https)</string>
+    <string name="engr_test">Test</string>
+    <string name="engr_open">Open Rakazo</string>
+    <string name="engr_forget">Forget this server</string>
+    <string name="engr_forget_note">Removes the address and the saved sign-in data for this server from the phone.</string>
+    <string name="engr_docs">Set up a Rakazo server (official guide, in English)</string>
+    <string name="engr_testing">Testing…</string>
+    <string name="engr_ok">OK · server reachable, address saved (HTTP %1$d)</string>
+    <string name="engr_ok_login">OK · address saved, the server asks you to sign in (HTTP %1$d)</string>
+    <string name="engr_err_https">Refused: only https:// addresses are accepted.</string>
+    <string name="engr_err_invalid">This address is not valid.</string>
+    <string name="engr_err_unresolvable">Server not found: check the address.</string>
+    <string name="engr_err_private">Refused: this address is on a private or local network. You need an https address reachable from the Internet (domain name or tunnel).</string>
+    <string name="engr_err_http">The server answered HTTP %1$d.</string>
+    <string name="engr_err_tls">Secure connection failed (certificate refused).</string>
+    <string name="engr_err_unreachable">Server unreachable: check that it’s on and reachable from the Internet.</string>
+</resources>

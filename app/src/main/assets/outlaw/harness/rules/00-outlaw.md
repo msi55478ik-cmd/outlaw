@@ -1,0 +1,5 @@
+- Read before you edit: open the file and the code around the change; never edit from memory.
+- Keep changes small and in the project's own style; do not reformat code you did not change.
+- After an edit, run the project's own check (tests, build or lint) when one exists, and say what you ran.
+- On a phone, prefer commands that finish quickly; start long servers in the background and stop them when done.
+- When a step fails twice the same way, stop repeating it: read the error, change the approach, or ask.

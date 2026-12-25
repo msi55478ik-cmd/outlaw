@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">Выключено</string>
+    <string name="engr_no_server">Сервер не указан</string>
+    <string name="engr_enable">Включить Rakazo</string>
+    <string name="engr_url_label">Адрес сервера (https)</string>
+    <string name="engr_test">Проверить</string>
+    <string name="engr_open">Открыть Rakazo</string>
+    <string name="engr_forget">Забыть этот сервер</string>
+    <string name="engr_forget_note">Удаляет с телефона адрес и сохранённые данные входа для этого сервера.</string>
+    <string name="engr_docs">Установить сервер Rakazo (официальное руководство, на английском)</string>
+    <string name="engr_testing">Проверка…</string>
+    <string name="engr_ok">OK · сервер доступен, адрес сохранён (HTTP %1$d)</string>
+    <string name="engr_ok_login">OK · адрес сохранён, сервер просит войти (HTTP %1$d)</string>
+    <string name="engr_err_https">Отклонено: принимаются только адреса https://.</string>
+    <string name="engr_err_invalid">Этот адрес недействителен.</string>
+    <string name="engr_err_unresolvable">Сервер не найден: проверьте адрес.</string>
+    <string name="engr_err_private">Отклонено: адрес находится в частной или локальной сети. Нужен https-адрес, доступный из интернета (доменное имя или туннель).</string>
+    <string name="engr_err_http">Сервер ответил HTTP %1$d.</string>
+    <string name="engr_err_tls">Не удалось установить защищённое соединение (сертификат отклонён).</string>
+    <string name="engr_err_unreachable">Сервер недоступен: проверьте, что он включён и доступен из интернета.</string>
+</resources>

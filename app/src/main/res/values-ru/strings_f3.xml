@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">Доступно обновление</string>
+    <string name="f3_vault_save_failed">Не сохранено</string>
+    <string name="f3_acp_key_refused">%1$s: ключ отклонён. Замени его в Движках.</string>
+    <string name="f3_acp_quota">%1$s: лимит для этого ключа исчерпан.</string>
+    <string name="f3_acp_key_missing">%1$s: добавь ключ в Движках.</string>
+    <string name="f3_acp_policy_blocked">%1$s: системное правило не даёт запуститься.</string>
+    <string name="f3_acp_settings_unwritable">%1$s: не удалось записать настройки.</string>
+</resources>

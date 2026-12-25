@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">اكتب الأمر الذي يُشغَّل بعد كل تعديل.</string>
+    <string name="v022e_signin_retry">إعادة المحاولة</string>
+    <string name="v022e_signin_back">رجوع</string>
+    <string name="v022e_signin_why_refused">لم يُقبل الرمز. تنتهي صلاحيته بسرعة: أعد تسجيل الدخول والصق الرمز الجديد.</string>
+    <string name="v022e_signin_why_no_claude">Claude Code غير مثبّت بعد. ثبّته ثم أعد المحاولة.</string>
+    <string name="v022e_signin_why_timeout">استغرق تسجيل الدخول وقتًا طويلًا. أعد المحاولة عندما تكون جاهزًا.</string>
+    <string name="v022e_signin_why_not_saved">تم تسجيل الدخول لكن تعذّر حفظه. أعد المحاولة.</string>
+    <string name="v022e_signin_why_failed">لم يكتمل تسجيل الدخول. أعد المحاولة بعد قليل.</string>
+    <string name="v022e_not_installed">غير مثبّت</string>
+    <string name="v022e_stopped">توقّف</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">The phone’s network cut the connection — try again, or switch Wi-Fi/4G.</string>
+    <string name="v21_verify_key_refused">No key in the command: it would be saved in clear. Put it in the Vault and read it from an environment variable.</string>
+    <string name="v21_stop_still_winding_down">The stopped task is still shutting down. Try again in a moment.</string>
+</resources>

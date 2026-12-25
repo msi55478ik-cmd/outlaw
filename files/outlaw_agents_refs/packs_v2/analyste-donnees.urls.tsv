@@ -1,0 +1,294 @@
+OK	200	direct	https://peri.umass.edu/wp-content/uploads/joomla/images/WP322.pdf	https://peri.umass.edu/wp-content/uploads/joomla/images/WP322.pdf	Reinhart|Rogoff|90
+OK	200	direct	https://www.bbc.com/news/technology-54423988	https://www.bbc.com/news/technology-54423988	Excel|16,000|XLS
+OK	200	direct	https://www.theverge.com/2020/8/6/21355674/human-genes-rename-microsoft-excel-misreading-dates	https://www.theverge.com/2020/8/6/21355674/human-genes-rename-microsoft-excel-misreading-dates	MARCH1|SEPT1|Excel
+OK	200	direct	https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008984	https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008984	gene name|Excel|30.9
+OK	200	direct	http://datacolada.org/98	http://datacolada.org/98	Ariely|insurance|odometer
+OK	200	direct	https://statements.cornell.edu/2018/20180920-statement-provost-michael-kotlikoff.cfm	https://statements.cornell.edu/2018/20180920-statement-provost-michael-kotlikoff.cfm	Wansink|misconduct
+OK	200	direct	https://learn.microsoft.com/en-us/troubleshoot/microsoft-365-apps/excel/wrongly-assumes-1900-is-leap-year	https://learn.microsoft.com/en-us/troubleshoot/microsoft-365-apps/excel/wrongly-assumes-1900-is-leap-year	1900|leap year|Lotus
+OK	200	direct	https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers	https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers	15|leading zeros
+OK	200	direct	https://github.com/pandas-dev/pandas/issues/57666	https://github.com/pandas-dev/pandas/issues/57666	pyarrow|leading|dtype
+OK	200	direct	https://github.com/pandas-dev/pandas/issues/46895	https://github.com/pandas-dev/pandas/issues/46895	read_excel|leading|zero
+OK	200	direct	http://www.inference.org.uk/sallyclark/RSS.html	http://www.inference.org.uk/sallyclark/RSS.html	Royal Statistical Society|Clark|73 million
+OK	200	direct	https://www.nasa.gov/history/rogersrep/v1ch6.htm	https://www.nasa.gov/history/rogersrep/v1ch6.htm	O-ring|temperature|Thiokol
+DEAD	ERR SSLError	-	https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf	https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf	
+OK	200	direct	https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf	https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf	Google Flu|big data hubris
+OK	200	direct	https://www.scunning.com/files/gov51/readings/broockman_kalla_aronow_irregularities_2015.pdf	https://www.scunning.com/files/gov51/readings/broockman_kalla_aronow_irregularities_2015.pdf	LaCour|irregularities
+OK	200	direct	https://www.businessinsider.com/excel-partly-to-blame-for-trading-loss-2013-2	https://www.businessinsider.com/excel-partly-to-blame-for-trading-loss-2013-2	Excel|VaR
+DEAD	ERR SSLError	-	https://homepage.stat.uiowa.edu/~mbognar/1030/Bickel-Berkeley.pdf	https://homepage.stat.uiowa.edu/~mbognar/1030/Bickel-Berkeley.pdf	
+DEAD	ERR SSLError	-	https://www.math.upenn.edu/~deturck/m170/wk4/lecture/case1.html	https://www.math.upenn.edu/~deturck/m170/wk4/lecture/case1.html	
+OK	200	direct	https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf	https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf	Mars Climate Orbiter|English units|metric
+WEAK	200	direct	https://apps.dtic.mil/sti/citations/ADA091073	https://apps.dtic.mil/landingpage/maint.html	
+OK	200	direct	https://eusprig.org/research-info/horror-stories/	https://eusprig.org/research-info/horror-stories/	Fidelity|TransAlta|spreadsheet
+DEAD	ERR SSLError	-	https://www.computerworld.com/article/2533207/excel-error-leaves-barclays-with-more-lehman-assets-than-it-bargained-for.html	https://www.computerworld.com/article/2533207/excel-error-leaves-barclays-with-more-lehman-assets-than-it-bargained-for.html	
+DEAD	ERR SSLError	-	https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G	https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G	
+DEAD	ERR SSLError	-	https://www.science.org/doi/10.1126/science.aax2342	https://www.science.org/doi/10.1126/science.aax2342	
+OK	200	direct	https://www.wired.com/story/zillow-ibuyer-real-estate/	https://www.wired.com/story/zillow-ibuyer-real-estate/	Zillow|iBuying|algorithm
+DEAD	ERR SSLError	-	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	
+OK	200	direct	https://arxiv.org/abs/cs/0610105	https://arxiv.org/abs/cs/0610105	Netflix|anonymization|Narayanan
+DEAD	ERR SSLError	-	https://www.nytimes.com/2006/08/09/technology/09aol.html	https://www.nytimes.com/2006/08/09/technology/09aol.html	
+OK	200	direct	https://dataprivacylab.org/projects/identifiability/paper1.pdf	https://dataprivacylab.org/projects/identifiability/paper1.pdf	87|ZIP|gender
+OK	200	direct	https://www.research.autodesk.com/publications/same-stats-different-graphs/	https://www.research.autodesk.com/publications/same-stats-different-graphs/	Datasaurus|Anscombe|statistics
+WEAK	200	direct	https://projecteuclid.org/journals/annals-of-applied-statistics/volume-3/issue-4/Deriving-chemosensitivity-from-cell-lines--Forensic-bioinformatics-and-reproducible/10.1214/09-AOAS291.full	https://projecteuclid.org/journals/annals-of-applied-statistics/volume-3/issue-4/Deriving-chemosensitivity-from-cell-lines--Forensic-bioinformatics-and-reproducible/10.1214/09-AOAS291.full	
+DEAD	ERR SSLError	-	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Poll-Evaluation.pdf	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Poll-Evaluation.pdf	
+DEAD	ERR SSLError	-	https://eprints.ncrm.ac.uk/id/eprint/3789/1/Report_final_revised.pdf	https://eprints.ncrm.ac.uk/id/eprint/3789/1/Report_final_revised.pdf	
+DEAD	ERR SSLError	-	https://www.theverge.com/2016/9/23/13032214/facebook-video-metrics-error-ad-buyers	https://www.theverge.com/2016/9/23/13032214/facebook-video-metrics-error-ad-buyers	
+DEAD	ERR SSLError	-	https://www.theverge.com/2017/10/26/16552104/twitter-overstated-user-numbers	https://www.theverge.com/2017/10/26/16552104/twitter-overstated-user-numbers	
+DEAD	ERR SSLError	-	https://www.ph.ucla.edu/epi/snow.html	https://www.ph.ucla.edu/epi/snow.html	
+DEAD	ERR SSLError	-	https://www.bmj.com/content/292/6524/879	https://www.bmj.com/content/292/6524/879	
+DEAD	ERR SSLError	-	https://www.nejm.org/doi/full/10.1056/NEJMon1211064	https://www.nejm.org/doi/full/10.1056/NEJMon1211064	
+OK	200	direct	https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/	https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/	sample ratio mismatch|SRM
+OK	200	direct	https://www.evanmiller.org/how-not-to-run-an-ab-test.html	https://www.evanmiller.org/how-not-to-run-an-ab-test.html	peek|significance|sample size
+OK	200	direct	https://exp-platform.com/Documents/puzzlingOutcomesInControlledExperiments.pdf	https://exp-platform.com/Documents/puzzlingOutcomesInControlledExperiments.pdf	Bing|puzzling|experiments
+OK	200	direct	https://hbr.org/2017/09/the-surprising-power-of-online-experiments	https://hbr.org/2017/09/the-surprising-power-of-online-experiments	Bing|headline|$100 million
+DEAD	ERR SSLError	-	https://www.gao.gov/products/imtec-92-26	https://www.gao.gov/products/imtec-92-26	
+OK	200	se-api	https://stackoverflow.com/questions/129077/null-values-inside-not-in-clause	https://api.stackexchange.com/2.3/posts/129077?site=stackoverflow&filter=withbody	NOT IN|NULL
+OK	200	se-api	https://stackoverflow.com/questions/588004/is-floating-point-math-broken	https://api.stackexchange.com/2.3/posts/588004?site=stackoverflow&filter=withbody	0.1|0.2
+OK	200	direct	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	Strava|heatmap|military
+OK	200	direct	https://tech.vijayp.ca/of-taxis-and-rainbows-f6bc289679a1	https://www.vijayp.ca/articles/blog/2014-06-21_on-taxis-and-rainbows--f6bc289679a1.html	taxi|MD5|medallion
+OK	200	direct	https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm	https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm	COMPAS|Broward|recidivism
+OK	200	direct	https://www.amnesty.org/en/documents/eur35/4686/2021/en/	https://www.amnesty.org/en/documents/eur35/4686/2021/en/	Xenophobic|Machines|childcare
+OK	200	direct	https://www.nature.com/articles/483531a	https://www.nature.com/articles/483531a	Begley|53|landmark
+OK	200	direct	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683	https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683	pneumonia|hospital|generalization
+DEAD	ERR SSLError	-	https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307	https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307	
+OK	200	direct	https://www.nature.com/articles/s42256-021-00307-0	https://www.nature.com/articles/s42256-021-00307-0	COVID-19|machine learning|chest
+OK	200	direct	https://reproducible.cs.princeton.edu/	https://reproducible.cs.princeton.edu/	leakage|reproducibility
+WEAK	200	direct	https://learn.microsoft.com/en-us/office/troubleshoot/excel/1900-and-1904-date-system	https://learn.microsoft.com/en-us/previous-versions/troubleshoot/content-retirement	
+DEAD	ERR SSLError	-	https://journals.sagepub.com/doi/10.1177/0956797611417632	https://journals.sagepub.com/doi/10.1177/0956797611417632	
+OK	200	direct	https://www.microsoft.com/en-us/research/publication/intelligible-models-healthcare-predicting-pneumonia-risk-hospital-30-day-readmission/	https://www.microsoft.com/en-us/research/publication/intelligible-models-healthcare-predicting-pneumonia-risk-hospital-30-day-readmission/	pneumonia|intelligible
+OK	200	direct	https://github.com/pandas-dev/pandas/issues/3729	https://github.com/pandas-dev/pandas/issues/3729	groupby|NaN|dropna
+OK	200	direct	https://www.theverge.com/2021/3/23/22347127/goldman-sachs-apple-card-no-gender-discrimination	https://www.theverge.com/2021/3/23/22347127/goldman-sachs-apple-card-no-gender-discrimination	Apple Card|Goldman|Department of Financial Services
+DEAD	429	-	https://www.finextra.com/newsarticle/19135/excel-error-leaves-barclays-with-unwanted-lehman-assets	https://www.finextra.com/newsarticle/19135/excel-error-leaves-barclays-with-unwanted-lehman-assets	
+OK	200	direct	https://en.wikipedia.org/wiki/AOL_search_log_release	https://en.wikipedia.org/wiki/AOL_search_log_release	4417749|Arnold
+OK	200	direct	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf	education|weighting|Michigan
+OK	200	direct	https://www.southampton.ac.uk/news/2016/03/polling-inquiry.page	https://www.southampton.ac.uk/news/2016/03/polling-inquiry.page	unrepresentative|2015|Sturgis
+OK	200	direct	https://www.theguardian.com/media/2016/sep/23/facebook-video-viewing-times-ad-agencies-metric	https://www.theguardian.com/media/2016/sep/23/facebook-video-viewing-times-ad-agencies-metric	Facebook|80%
+DEAD	429	-	https://www.ams.org/publicoutreach/feature-column/fc-2016-06	https://www.ams.org/publicoutreach/feature-column/fc-2016-06	
+DEAD	429	-	https://mathcenter.oxford.emory.edu/site/math117/historicalBlunders/	https://mathcenter.oxford.emory.edu/site/math117/historicalBlunders/	
+OK	200	direct	https://www.bbc.com/news/technology-45809919	https://www.bbc.com/news/technology-45809919	Amazon|women
+OK	200	direct	https://www.louisepryor.com/2003/06/26/transalta/	https://www.louisepryor.com/2003/06/26/transalta/	TransAlta|24|spreadsheet
+WEAK	200	direct	https://www.deseret.com/1994/12/7/19146703/fidelity-says-calculation-error-means-no-dividend-for-investors/	https://www.deseret.com/1994/12/7/19146703/fidelity-says-calculation-error-means-no-dividend-for-investors/	Magellan
+OK	200	direct	https://www.theguardian.com/education/2020/aug/21/ofqual-exams-algorithm-why-did-it-fail-make-grade-a-levels	https://www.theguardian.com/education/2020/aug/21/ofqual-exams-algorithm-why-did-it-fail-make-grade-a-levels	Ofqual|algorithm|small
+OK	200	direct	https://lsj.com.au/articles/crude-cruel-and-unlawful-robodebt-royal-commission-findings/	https://lsj.com.au/articles/crude-cruel-and-unlawful-robodebt-royal-commission-findings/	Robodebt|averaging|income
+OK	200	direct	https://en.wikipedia.org/wiki/2018_Samsung_fat-finger_error	https://en.wikipedia.org/wiki/2018_Samsung_fat-finger_error	Samsung Securities|won|shares
+OK	200	direct	https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange	https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange	Mizuho|J-Com|610,000
+OK	200	direct	https://www.route-fifty.com/management/2020/05/officials-apologize-retool-coronavirus-graph-after-backlash/165478/	https://www.route-fifty.com/management/2020/05/officials-apologize-retool-coronavirus-graph-after-backlash/165478/	Georgia|chart|counties
+OK	200	direct	https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange	https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange	index|truncat|1982
+DEAD	429	-	https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/	https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/	
+OK	200	direct	https://support.microsoft.com/en-us/excel/date-systems-in-excel	https://support.microsoft.com/en-us/excel/date-systems-in-excel	1904|1900|1,462
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/31649194/	https://pubmed.ncbi.nlm.nih.gov/31649194/	
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/3083922/	https://pubmed.ncbi.nlm.nih.gov/3083922/	
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/23050509/	https://pubmed.ncbi.nlm.nih.gov/23050509/	
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/34152373/	https://pubmed.ncbi.nlm.nih.gov/34152373/	
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/22006061/	https://pubmed.ncbi.nlm.nih.gov/22006061/	
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/17835295/	https://pubmed.ncbi.nlm.nih.gov/17835295/	
+OK	200	direct	https://arxiv.org/abs/1010.1092	https://arxiv.org/abs/1010.1092	forensic bioinformatics|Baggerly
+DEAD	429	-	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	
+OK	200	direct	https://www.cbsnews.com/news/stock-trade-typo-costs-firm-225m/	https://www.cbsnews.com/news/stock-trade-typo-costs-firm-225m/	Mizuho|typo|yen
+OK	200	direct	https://www.cnbc.com/2020/08/21/computer-algorithm-caused-a-grading-crisis-in-british-schools.html	https://www.cnbc.com/2020/08/21/computer-algorithm-caused-a-grading-crisis-in-british-schools.html	algorithm|Ofqual|grades
+DEAD	403	-	https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf	https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf	
+DEAD	404	-	https://homepage.stat.uiowa.edu/~mbognar/1030/Bickel-Berkeley.pdf	https://homepage.stat.uiowa.edu/~mbognar/1030/Bickel-Berkeley.pdf	
+DEAD	403	-	https://www.math.upenn.edu/~deturck/m170/wk4/lecture/case1.html	https://www.math.upenn.edu/~deturck/m170/wk4/lecture/case1.html	
+WEAK	200	direct	https://apps.dtic.mil/sti/citations/ADA091073	https://apps.dtic.mil/landingpage/maint.html	
+DEAD	404	-	https://www.computerworld.com/article/2533207/excel-error-leaves-barclays-with-more-lehman-assets-than-it-bargained-for.html	https://www.computerworld.com/article/2533207/excel-error-leaves-barclays-with-more-lehman-assets-than-it-bargained-for.html	
+DEAD	401	-	https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G	https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G	
+DEAD	403	-	https://www.science.org/doi/10.1126/science.aax2342	https://www.science.org/doi/10.1126/science.aax2342	
+OK	200	direct	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	Netflix|engineering|million
+DEAD	403	-	https://www.nytimes.com/2006/08/09/technology/09aol.html	https://www.nytimes.com/2006/08/09/technology/09aol.html	
+WEAK	200	direct	https://projecteuclid.org/journals/annals-of-applied-statistics/volume-3/issue-4/Deriving-chemosensitivity-from-cell-lines--Forensic-bioinformatics-and-reproducible/10.1214/09-AOAS291.full	https://projecteuclid.org/journals/annals-of-applied-statistics/volume-3/issue-4/Deriving-chemosensitivity-from-cell-lines--Forensic-bioinformatics-and-reproducible/10.1214/09-AOAS291.full	
+DEAD	404	-	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Poll-Evaluation.pdf	https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Poll-Evaluation.pdf	
+DEAD	403	-	https://eprints.ncrm.ac.uk/id/eprint/3789/1/Report_final_revised.pdf	https://eprints.ncrm.ac.uk/id/eprint/3789/1/Report_final_revised.pdf	
+DEAD	404	-	https://www.theverge.com/2016/9/23/13032214/facebook-video-metrics-error-ad-buyers	https://www.theverge.com/2016/9/23/13032214/facebook-video-metrics-error-ad-buyers	
+DEAD	404	-	https://www.theverge.com/2017/10/26/16552104/twitter-overstated-user-numbers	https://www.theverge.com/2017/10/26/16552104/twitter-overstated-user-numbers	
+DEAD	404	-	https://www.ph.ucla.edu/epi/snow.html	https://www.ph.ucla.edu/epi/snow.html	
+DEAD	403	-	https://www.bmj.com/content/292/6524/879	https://www.bmj.com/content/292/6524/879	
+DEAD	403	-	https://www.nejm.org/doi/full/10.1056/NEJMon1211064	https://www.nejm.org/doi/full/10.1056/NEJMon1211064	
+DEAD	403	-	https://www.gao.gov/products/imtec-92-26	https://www.gao.gov/products/imtec-92-26	
+DEAD	403	-	https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307	https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307	
+WEAK	200	direct	https://learn.microsoft.com/en-us/office/troubleshoot/excel/1900-and-1904-date-system	https://learn.microsoft.com/en-us/previous-versions/troubleshoot/content-retirement	
+DEAD	403	-	https://journals.sagepub.com/doi/10.1177/0956797611417632	https://journals.sagepub.com/doi/10.1177/0956797611417632	
+DEAD	403	-	https://www.finextra.com/newsarticle/19135/excel-error-leaves-barclays-with-unwanted-lehman-assets	https://www.finextra.com/newsarticle/19135/excel-error-leaves-barclays-with-unwanted-lehman-assets	
+DEAD	403	-	https://www.ams.org/publicoutreach/feature-column/fc-2016-06	https://www.ams.org/publicoutreach/feature-column/fc-2016-06	
+DEAD	ERR SSLError	-	https://mathcenter.oxford.emory.edu/site/math117/historicalBlunders/	https://mathcenter.oxford.emory.edu/site/math117/historicalBlunders/	
+WEAK	200	direct	https://www.deseret.com/1994/12/7/19146703/fidelity-says-calculation-error-means-no-dividend-for-investors/	https://www.deseret.com/1994/12/7/19146703/fidelity-says-calculation-error-means-no-dividend-for-investors/	Magellan
+OK	200	direct	https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/	https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/	850|77.1|100000
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/31649194/	https://pubmed.ncbi.nlm.nih.gov/31649194/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/3083922/	https://pubmed.ncbi.nlm.nih.gov/3083922/	
+WEAK	203	direct	https://pubmed.ncbi.nlm.nih.gov/23050509/	https://pubmed.ncbi.nlm.nih.gov/23050509/	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/34152373/	https://pubmed.ncbi.nlm.nih.gov/34152373/	Epic Sepsis|external validation
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/22006061/	https://pubmed.ncbi.nlm.nih.gov/22006061/	false-positive|flexibility
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17835295/	https://pubmed.ncbi.nlm.nih.gov/17835295/	Berkeley|sex bias|admissions
+OK	200	direct	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/	Netflix|engineering|million
+OK	200	direct	https://www.businessinsider.com/2008/10/barclays-excel-error-results-in-lehman-chaos	https://www.businessinsider.com/2008/10/barclays-excel-error-results-in-lehman-chaos	Barclays|Lehman|hidden
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/10892779	https://pubmed.ncbi.nlm.nih.gov/10892779/	Snow|cholera|pump
+DEAD	503	-	https://money.cnn.com/2006/04/26/news/companies/wyeth/	https://money.cnn.com/2006/04/26/news/companies/wyeth/	
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/28654363	https://pubmed.ncbi.nlm.nih.gov/28654363/	hormone|Women's Health Initiative|risk
+OK	200	direct	https://www.bbc.com/news/magazine-27509559	https://www.bbc.com/news/magazine-27509559	Gimli|fuel|kilogram
+WEAK	200	direct	https://www.theguardian.com/world/2003/mar/25/andrewosborn	https://www.theguardian.com/world/2003/mar/25/andrewosborn	statistic
+OK	200	direct	https://www.theguardian.com/world/2010/apr/14/dutch-nurse-murder-patients-cleared	https://www.theguardian.com/world/2010/apr/14/dutch-nurse-murder-patients-cleared	statistic|acquit
+WEAK	200	direct	http://clerk.house.gov/member_info/electionInfo/1948election.pdf	https://clerk.house.gov/member_info/electionInfo/1948election.pdf	
+OK	200	direct	http://www.u-s-history.com/pages/h898.html	https://www.u-s-history.com/pages/h898.html	Dewey|Truman
+OK	200	direct	https://www.wired.com/2009/02/wp-quant/	https://www.wired.com/2009/02/wp-quant/	Li|copula|correlation
+OK	200	direct	https://www.wired.com/2009/09/fmrisalmon/	https://www.wired.com/2009/09/fmrisalmon/	salmon|fMRI|multiple comparisons
+OK	200	direct	https://www.bbc.com/news/health-53722711	https://www.bbc.com/news/health-53722711	28 days|deaths|positive
+DEAD	404	-	https://www.theguardian.com/technology/2017/oct/26/twitter-overstated-number-of-users-for-three-years	https://www.theguardian.com/technology/2017/oct/26/twitter-overstated-number-of-users-for-three-years	
+DEAD	404	-	https://www.bbc.com/news/technology-41763814	https://www.bbc.com/news/technology-41763814	
+DEAD	404	-	https://www.cnbc.com/2017/10/26/twitter-overstated-its-user-numbers-for-three-years.html	https://www.cnbc.com/2017/10/26/twitter-overstated-its-user-numbers-for-three-years.html	
+WEAK	200	direct	https://www.theguardian.com/world/2021/jun/04/nigeria-suspends-twitter-after-presidents-tweet-was-deleted	https://www.theguardian.com/world/2021/jun/04/nigeria-suspends-twitter-after-presidents-tweet-was-deleted	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2009/jun/02/twitter-china	https://www.theguardian.com/technology/2009/jun/02/twitter-china	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2016/may/31/facebook-youtube-twitter-microsoft-eu-hate-speech-code	https://www.theguardian.com/technology/2016/may/31/facebook-youtube-twitter-microsoft-eu-hate-speech-code	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2010/nov/12/iamspartacus-campaign-twitter-airport	https://www.theguardian.com/technology/2010/nov/12/iamspartacus-campaign-twitter-airport	Twitter
+OK	200	direct	https://arstechnica.com/cars/2019/02/in-2017-the-feds-said-tesla-autopilot-cut-crashes-40-that-was-bogus/	https://arstechnica.com/cars/2019/02/in-2017-the-feds-said-tesla-autopilot-cut-crashes-40-that-was-bogus/	40|NHTSA|Quality Control Systems
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11352696	https://pubmed.ncbi.nlm.nih.gov/11352696/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/3692980	https://pubmed.ncbi.nlm.nih.gov/3692980/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16954361	https://pubmed.ncbi.nlm.nih.gov/16954361/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16060722	https://pubmed.ncbi.nlm.nih.gov/16060722/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/30257040	https://pubmed.ncbi.nlm.nih.gov/30257040/	survivor
+WEAK	200	direct	http://people.ucsc.edu/~msmangel/Wald.pdf	https://people.ucsc.edu:443/~msmangel/Wald.pdf	
+DEAD	403	-	http://www.ocf.berkeley.edu/~barneye/kitty.html	http://www.ocf.berkeley.edu/~barneye/kitty.html	
+DEAD	404	-	https://www.nasa.gov/history/hubble-mirror	https://www.nasa.gov/history/hubble-mirror	
+DEAD	404	-	http://historymatters.gmu.edu/d/5168/	http://historymatters.gmu.edu/d/5168/	
+DEAD	ERR ReadTimeout	-	http://library.syr.edu/digital/guides/g/galloway_e.htm	http://library.syr.edu/digital/guides/g/galloway_e.htm	
+OK	200	direct	https://www.theguardian.com/science/head-quarters/2018/may/01/sajid-javid-and-the-strange-science-behind-power-poses	https://www.theguardian.com/science/head-quarters/2018/may/01/sajid-javid-and-the-strange-science-behind-power-poses	power pos|Carney|replicat
+OK	200	direct	https://www.bbc.co.uk/programmes/b00lv0wx	https://www.bbc.co.uk/programmes/b00lv0wx	Hawthorne|List
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/35077477	https://pubmed.ncbi.nlm.nih.gov/35077477/	hot hand
+DEAD	404	-	https://www.nasa.gov/history/hubble-mirror	https://www.nasa.gov/history/hubble-mirror	
+DEAD	404	-	https://www.theverge.com/2017/10/26/16552108/twitter-overstated-user-numbers-q3-2017	https://www.theverge.com/2017/10/26/16552108/twitter-overstated-user-numbers-q3-2017	
+DEAD	404	-	https://techcrunch.com/2017/10/26/twitter-overstated-monthly-active-users-by-up-to-2-million-for-the-past-three-years/	https://techcrunch.com/2017/10/26/twitter-overstated-monthly-active-users-by-up-to-2-million-for-the-past-three-years/	
+WEAK	200	direct	https://www.theguardian.com/world/2021/jun/04/nigeria-suspends-twitter-after-presidents-tweet-was-deleted	https://www.theguardian.com/world/2021/jun/04/nigeria-suspends-twitter-after-presidents-tweet-was-deleted	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2009/jun/02/twitter-china	https://www.theguardian.com/technology/2009/jun/02/twitter-china	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2016/may/31/facebook-youtube-twitter-microsoft-eu-hate-speech-code	https://www.theguardian.com/technology/2016/may/31/facebook-youtube-twitter-microsoft-eu-hate-speech-code	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2010/nov/12/iamspartacus-campaign-twitter-airport	https://www.theguardian.com/technology/2010/nov/12/iamspartacus-campaign-twitter-airport	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2012/dec/18/twitter-users-pass-200-million	https://www.theguardian.com/technology/2012/dec/18/twitter-users-pass-200-million	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2013/sep/12/twitter-ipo-stock-market-launch?CMP=EMCNEWEML6619I2&et_cid=48826&et_rid=7107573&Linkid=http://www.theguardian.com/technology/2013/sep/12/twitter-ipo-stock-market-launch	https://www.theguardian.com/technology/2013/sep/12/twitter-ipo-stock-market-launch?CMP=EMCNEWEML6619I2&et_cid=48826&et_rid=7107573&Linkid=http://www.theguardian.com/technology/2013/sep/12/twitter-ipo-stock-market-launch	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2022/may/25/twitter-user-data-advertising-settlement	https://www.theguardian.com/technology/2022/may/25/twitter-user-data-advertising-settlement	Twitter
+WEAK	200	direct	https://www.theguardian.com/technology/2014/may/13/twitter-mute-unfollow-block-reason-secret-abuse	https://www.theguardian.com/technology/2014/may/13/twitter-mute-unfollow-block-reason-secret-abuse	Twitter
+WEAK	200	direct	https://www.theguardian.com/world/2016/jun/02/twitter-unblocks-darthputinkgba-spoof-russia	https://www.theguardian.com/world/2016/jun/02/twitter-unblocks-darthputinkgba-spoof-russia	Twitter
+WEAK	200	direct	http://www.theguardian.com/technology/2015/jun/02/caitlyn-jenner-twitter-record-million-followers-vanity-fair	https://www.theguardian.com/technology/2015/jun/02/caitlyn-jenner-twitter-record-million-followers-vanity-fair	Twitter
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/11352696	https://pubmed.ncbi.nlm.nih.gov/11352696/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/3692980	https://pubmed.ncbi.nlm.nih.gov/3692980/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16954361	https://pubmed.ncbi.nlm.nih.gov/16954361/	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/16060722	https://pubmed.ncbi.nlm.nih.gov/16060722	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/30257040	https://pubmed.ncbi.nlm.nih.gov/30257040	
+WEAK	200	direct	http://people.ucsc.edu/~msmangel/Wald.pdf	https://people.ucsc.edu:443/~msmangel/Wald.pdf	
+DEAD	403	-	http://www.ocf.berkeley.edu/~barneye/kitty.html	http://www.ocf.berkeley.edu/~barneye/kitty.html	
+OK	200	direct	http://eprints.whiterose.ac.uk/135239/8/Budd_et_al-2018-Evolution.pdf	https://eprints.whiterose.ac.uk/id/eprint/135239/8/Budd_et_al-2018-Evolution.pdf	survivorship
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/12019221	https://pubmed.ncbi.nlm.nih.gov/12019221/	Bohannon
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17053114	https://pubmed.ncbi.nlm.nih.gov/17053114/	Bohannon
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/14507360	https://pubmed.ncbi.nlm.nih.gov/14507360/	Bohannon
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/18566270	https://pubmed.ncbi.nlm.nih.gov/18566270	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/24092725	https://pubmed.ncbi.nlm.nih.gov/24092725	
+WEAK	200	direct	https://pubmed.ncbi.nlm.nih.gov/17124305	https://pubmed.ncbi.nlm.nih.gov/17124305	
+WEAK	200	direct	http://blogs.law.harvard.edu/pamphlet/2013/10/15/lessons-from-the-faux-journal-investigation/	https://archive.blogs.harvard.edu/pamphlet/2013/10/15/lessons-from-the-faux-journal-investigation/	Bohannon
+WEAK	200	direct	https://bids.berkeley.edu/people/john-bohannon	https://bids.berkeley.edu/people/john-bohannon	
+DEAD	ERR SSLError	-	http://peh.harvard.edu/people/bohannon.html	http://peh.harvard.edu/people/bohannon.html	
+WEAK	200	direct	http://www.slate.com/blogs/future_tense/2011/10/20/dance_your_ph_d_winners_of_the_annual_interpretive_dance_contest.html	https://slate.com/technology/2011/10/dance-your-ph-d-winners-of-the-annual-interpretive-dance-contest-for-scientists-videos.html	Bohannon
+WEAK	200	direct	https://ora.ox.ac.uk/objects/uuid:4e7f305a-bf88-41fb-8e84-ac97cbfdf3a4	https://ora.ox.ac.uk/objects/uuid:4e7f305a-bf88-41fb-8e84-ac97cbfdf3a4	Bohannon
+DEAD	ERR ConnectionError	-	https://copac.jisc.ac.uk/id/29816152?style=html	https://copac.jisc.ac.uk/id/29816152?style=html	
+DEAD	ERR SSLError	-	https://catalogo.bn.gov.ar/F/?func=direct&local_base=BNA10&doc_number=000031802	https://catalogo.bn.gov.ar/F/?func=direct&local_base=BNA10&doc_number=000031802	
+DEAD	429	-	https://id.loc.gov/authorities/n81004484	https://id.loc.gov/authorities/n81004484	
+DEAD	404	-	http://www.bcra.gov.ar/Estadisticas/estprv010001.asp?descri=3&fecha=Fecha_Serie&campo=Base_Monetaria	http://www.bcra.gov.ar/Estadisticas/estprv010001.asp?descri=3&fecha=Fecha_Serie&campo=Base_Monetaria	
+DEAD	404	-	http://www.mecon.gov.ar/peconomica/basehome/infoeco.html	http://www.mecon.gov.ar/peconomica/basehome/infoeco.html	
+DEAD	403	-	https://lux.collections.yale.edu/view/group/6c9f0a9c-20c8-435f-951f-51b5b2a40dcf	https://lux.collections.yale.edu/view/group/6c9f0a9c-20c8-435f-951f-51b5b2a40dcf	
+DEAD	ERR ConnectionError	-	http://www.indec.mecon.ar/nuevaweb/cuadros/10/sh_ipc_2008.xls	http://www.indec.mecon.ar/nuevaweb/cuadros/10/sh_ipc_2008.xls	
+DEAD	404	-	http://www.clarin.com/diario/2007/06/12/elpais/p-01301.htm	http://www.clarin.com/diario/2007/06/12/elpais/p-01301.htm	
+DEAD	404	-	http://www.clarin.com/diario/2007/04/18/um/m-01402406.htm	http://www.clarin.com/diario/2007/04/18/um/m-01402406.htm	
+WEAK	200	direct	https://d-nb.info/gnd/270610-6	https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D270610-6	
+WEAK	200	direct	https://www.indec.gob.ar/	https://www.indec.gob.ar/	INDEC
+DEAD	403	-	https://scholar.google.com/scholar?q=%22National+Institute+of+Statistics+and+Censuses+of+Argentina%22	https://scholar.google.com/scholar?q=%22National+Institute+of+Statistics+and+Censuses+of+Argentina%22	
+WEAK	200	direct	https://viaf.org/viaf/135398390	https://viaf.org/en/viaf/135398390	
+DEAD	404	-	http://historymatters.gmu.edu/d/5168/	http://historymatters.gmu.edu/d/5168/	
+DEAD	ERR ReadTimeout	-	http://library.syr.edu/digital/guides/g/galloway_e.htm	http://library.syr.edu/digital/guides/g/galloway_e.htm	
+DEAD	ERR ConnectionError	-	http://www.chass.utoronto.ca/french/sable/recherche/catalogues/Vizetelly/Frankbiography.htm	http://www.chass.utoronto.ca/french/sable/recherche/catalogues/Vizetelly/Frankbiography.htm	
+DEAD	403	-	https://scholar.google.com/scholar?q=%22The+Literary+Digest%22	https://scholar.google.com/scholar?q=%22The+Literary+Digest%22	
+WEAK	202	direct	https://api.semanticscholar.org/CorpusID:144616913	https://www.semanticscholar.org/paper/2c0a703e4d216a6c7fa2b4cdb4ba61e8683cf586	
+WEAK	200	direct	https://news.google.com/newspapers?id=fkYbAAAAIBAJ&sjid=IU8EAAAAIBAJ&pg=2555,806060&dq=literary-digest&hl=en	https://news.google.com/newspapers?id=fkYbAAAAIBAJ&sjid=IU8EAAAAIBAJ&pg=2555,806060&dq=literary-digest&hl=en	
+DEAD	403	-	http://catalog.hathitrust.org/Record/000051914	http://catalog.hathitrust.org/Record/000051914	
+WEAK	200	direct	http://www.time.com/time/magazine/article/0,9171,882981,00.html	https://time.com/	
+WEAK	200	direct	https://www.google.com/search?&q=%22The+Literary+Digest%22&tbs=bkt:s&tbm=bks	https://www.google.com/search?&q=%22The+Literary+Digest%22&tbs=bkt:s&tbm=bks	
+OK	200	direct	https://incidentdatabase.ai/cite/37/	https://incidentdatabase.ai/cite/37/	Amazon|recruit|women
+WEAK	200	direct	https://osf.io/ezcuj/	https://osf.io/ezcuj/	
+OK	200	direct	https://pandas.pydata.org/docs/user_guide/indexing.html	https://pandas.pydata.org/docs/user_guide/indexing.html	view|copy
+OK	200	direct	https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/	https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/	stringsAsFactors|FALSE|4.0.0
+OK	200	direct	https://support.google.com/analytics/answer/2637192	https://support.google.com/analytics/answer/2637192	sampling|sample
+OK	200	direct	https://arxiv.org/abs/2005.07180	https://arxiv.org/abs/2005.07180	Simpson|case fatality|Italy
+OK	200	direct	https://www.epa.gov/vw/learn-about-volkswagen-violations	https://www.epa.gov/vw/learn-about-volkswagen-violations	Volkswagen|defeat device
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/31649194/	https://pubmed.ncbi.nlm.nih.gov/31649194/	racial bias|health|costs
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/3083922/	https://pubmed.ncbi.nlm.nih.gov/3083922/	percutaneous|nephrolithotomy|renal
+OK	200	direct	https://pubmed.ncbi.nlm.nih.gov/23050509/	https://pubmed.ncbi.nlm.nih.gov/23050509/	chocolate|Nobel
+DEAD	404	-	https://www.theguardian.com/technology/2017/oct/26/twitter-overstated-number-of-users-for-three-years	https://www.theguardian.com/technology/2017/oct/26/twitter-overstated-number-of-users-for-three-years	
+DEAD	404	-	https://www.cnbc.com/2017/10/26/twitter-overstated-its-user-numbers-for-three-years.html	https://www.cnbc.com/2017/10/26/twitter-overstated-its-user-numbers-for-three-years.html	
+DEAD	404	-	https://theicct.org/news/epas-notice-violation-clean-air-act-volkswagen-press-statement/	https://theicct.org/news/epas-notice-violation-clean-air-act-volkswagen-press-statement/	
+OK	200	direct	https://www.businessinsider.com/2008/10/barclays-excel-error-results-in-lehman-chaos	https://www.businessinsider.com/2008/10/barclays-excel-error-results-in-lehman-chaos	Barclays|Lehman|hidden
+DEAD	429	-	https://pubmed.ncbi.nlm.nih.gov/10892779	https://pubmed.ncbi.nlm.nih.gov/10892779	
+OK	200	direct	https://www.bbc.com/news/magazine-27509559	https://www.bbc.com/news/magazine-27509559	Gimli|fuel|kilogram
+OK	200	direct	https://www.theguardian.com/world/2010/apr/14/dutch-nurse-murder-patients-cleared	https://www.theguardian.com/world/2010/apr/14/dutch-nurse-murder-patients-cleared	acquit
+OK	200	direct	http://www.u-s-history.com/pages/h898.html	https://www.u-s-history.com/pages/h898.html	Dewey|Truman
+OK	200	direct	https://www.wired.com/2009/02/wp-quant/	https://www.wired.com/2009/02/wp-quant/	Li|copula|correlation
+OK	200	direct	https://www.wired.com/2009/09/fmrisalmon/	https://www.wired.com/2009/09/fmrisalmon/	salmon|fMRI|multiple comparisons
+OK	200	direct	https://www.bbc.com/news/health-53722711	https://www.bbc.com/news/health-53722711	28 days|deaths|positive
+OK	200	direct	https://arstechnica.com/cars/2019/02/in-2017-the-feds-said-tesla-autopilot-cut-crashes-40-that-was-bogus/	https://arstechnica.com/cars/2019/02/in-2017-the-feds-said-tesla-autopilot-cut-crashes-40-that-was-bogus/	40|NHTSA|Quality Control Systems
+OK	200	se-api	https://stackoverflow.com/questions/9930640/join-when-table-a-has-duplicate-records	https://api.stackexchange.com/2.3/posts/9930640?site=stackoverflow&filter=withbody	join|duplicate
+OK	200	se-api	https://stackoverflow.com/questions/36757981/tz-localize-ambiguoustimeerror-cannot-infer-dst-time-with-non-dst-dates	https://api.stackexchange.com/2.3/posts/36757981?site=stackoverflow&filter=withbody	tz_localize|AmbiguousTimeError|DST
+OK	200	extra:direct	https://github.com/duckdb/duckdb	https://github.com/duckdb/duckdb	duckdb
+OK	200	extra:direct	https://github.com/wireservice/csvkit	https://github.com/wireservice/csvkit	csvkit
+OK	200	extra:direct	https://github.com/johnkerl/miller	https://github.com/johnkerl/miller	miller
+OK	200	extra:direct	https://github.com/saulpw/visidata	https://github.com/saulpw/visidata	VisiData|terminal
+OK	200	extra:direct	https://www.sqlite.org/cli.html	https://www.sqlite.org/cli.html	sqlite3|command
+OK	200	extra:direct	https://github.com/simonw/sqlite-utils	https://github.com/simonw/sqlite-utils	sqlite-utils
+OK	200	extra:direct	https://www.gnu.org/software/datamash/	https://www.gnu.org/software/datamash/	datamash|statistic
+OK	200	extra:direct	https://jqlang.org/	https://jqlang.org/	jq|JSON
+OK	200	extra:direct	https://github.com/pandas-dev/pandas	https://github.com/pandas-dev/pandas	pandas
+OK	200	extra:direct	https://github.com/pola-rs/polars	https://github.com/pola-rs/polars	polars
+OK	200	extra:direct	https://arrow.apache.org/docs/python/	https://arrow.apache.org/docs/python/	Arrow|Parquet
+OK	200	extra:direct	https://github.com/unionai-oss/pandera	https://github.com/unionai-oss/pandera	pandera
+OK	200	extra:direct	https://github.com/frictionlessdata/frictionless-py	https://github.com/frictionlessdata/frictionless-py	frictionless-py
+OK	200	extra:direct	https://github.com/sqlfluff/sqlfluff	https://github.com/sqlfluff/sqlfluff	sqlfluff
+OK	200	extra:direct	https://github.com/statsmodels/statsmodels	https://github.com/statsmodels/statsmodels	statsmodels
+OK	200	extra:direct	https://scipy.org/	https://scipy.org/	SciPy|scientific
+OK	200	extra:direct	https://matplotlib.org/	https://matplotlib.org/	Matplotlib|visualization
+OK	200	extra:direct	https://github.com/awesomedata/awesome-public-datasets	https://github.com/awesomedata/awesome-public-datasets	awesome-public-datasets
+OK	200	extra:direct	https://github.com/motherduckdb/mcp-server-motherduck	https://github.com/motherduckdb/mcp-server-motherduck	DuckDB|MCP
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem	https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem	filesystem|MCP
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	https://github.com/modelcontextprotocol/servers/tree/main/src/fetch	fetch|MCP
+OK	200	extra:github-api	https://api.github.com/repos/duckdb/duckdb	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/duckdb/duckdb/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/pola-rs/polars	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/pola-rs/polars/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/pandas-dev/pandas	spdx=BSD-3-Clause archived=False	licence retenue=BSD-3-Clause
+OK	200	extra:github-contents	https://api.github.com/repos/pandas-dev/pandas/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/wireservice/csvkit	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/wireservice/csvkit/contents/docs/tutorial		
+OK	200	extra:github-api	https://api.github.com/repos/johnkerl/miller	spdx=NOASSERTION archived=False	licence retenue=BSD-2-Clause
+OK	200	extra:github-contents	https://api.github.com/repos/johnkerl/miller/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/unionai-oss/pandera	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/unionai-oss/pandera/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/frictionlessdata/frictionless-py	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/frictionlessdata/frictionless-py/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/sqlfluff/sqlfluff	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/sqlfluff/sqlfluff/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/statsmodels/statsmodels	spdx=BSD-3-Clause archived=False	licence retenue=BSD-3-Clause
+OK	200	extra:github-contents	https://api.github.com/repos/statsmodels/statsmodels/contents/examples		
+OK	200	extra:github-api	https://api.github.com/repos/simonw/sqlite-utils	spdx=Apache-2.0 archived=False	licence retenue=Apache-2.0
+OK	200	extra:github-contents	https://api.github.com/repos/simonw/sqlite-utils/contents/README.md		
+OK	200	extra:github-api	https://api.github.com/repos/awesomedata/awesome-public-datasets	spdx=MIT archived=False	licence retenue=MIT
+OK	200	extra:github-contents	https://api.github.com/repos/awesomedata/awesome-public-datasets/contents/README.rst		
+OK	200	extra:github-api	https://api.github.com/repos/motherduckdb/mcp-server-motherduck	spdx=MIT archived=False	MIT
+OK	200	extra:github-api	https://api.github.com/repos/modelcontextprotocol/servers	spdx=NOASSERTION archived=False	MIT / Apache-2.0 (transition de licence du projet)
+OK	200	extra:github-api	https://api.github.com/repos/modelcontextprotocol/servers	spdx=NOASSERTION archived=False	MIT
+OK	200	extra:pypi	https://pypi.org/pypi/duckdb/json	version=2.0.0 roue=aarch64	licence=['MIT License']
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#csvkit	version=1.4.0-1	copyright=Expat
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#miller	version=6.11.0-1ubuntu0.3	copyright=BSD-2-Clause-Miller,Go,BSD-2-Clause
+OK	200	extra:pypi	https://pypi.org/pypi/visidata/json	version=3.5 roue=none-any	licence=GPL-3.0-only
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.gz#sqlite3	version=3.45.1-1ubuntu2.8	copyright=public-domain,GPL-2+
+OK	200	extra:pypi	https://pypi.org/pypi/sqlite-utils/json	version=4.2.1 roue=none-any	licence=Apache-2.0
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz#datamash	version=1.8-1	copyright=GPL-3+,MIT-X,GFDL-NIV-1.3
+OK	200	extra:apt-ports-arm64	https://ports.ubuntu.com/ubuntu-ports/dists/noble/main/binary-arm64/Packages.gz#jq	version=1.7.1-3ubuntu0.24.04.2	copyright=MIT,CC-BY-3.0,Expat,GPL-2.0+
+OK	200	extra:pypi	https://pypi.org/pypi/pandas/json	version=3.1.0 roue=aarch64	licence=BSD-3-Clause
+OK	200	extra:pypi	https://pypi.org/pypi/polars/json	version=2.1.0 roue=none-any	licence=Copyright (c) 2025 Ritchie Vink         
+OK	200	extra:pypi	https://pypi.org/pypi/pyarrow/json	version=26.0.0 roue=aarch64	licence=Apache-2.0
+OK	200	extra:pypi	https://pypi.org/pypi/pandera/json	version=0.35.0 roue=none-any	licence=MIT License                  Copyright (
+OK	200	extra:pypi	https://pypi.org/pypi/frictionless/json	version=5.21.0 roue=none-any	licence=MIT
+OK	200	extra:pypi	https://pypi.org/pypi/sqlfluff/json	version=4.4.0 roue=none-any	licence=MIT License                  Copyright (
+OK	200	extra:pypi	https://pypi.org/pypi/statsmodels/json	version=0.15.0 roue=aarch64	licence=BSD-3-Clause
+OK	200	extra:pypi	https://pypi.org/pypi/scipy/json	version=1.18.1 roue=aarch64	licence=Copyright (c) 2001-2002 Enthought, Inc. 
+OK	200	extra:pypi	https://pypi.org/pypi/matplotlib/json	version=3.11.2 roue=aarch64	licence=License agreement for matplotlib version

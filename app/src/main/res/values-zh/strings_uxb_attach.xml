@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX-B S4 (chat-first): attach a conversation to a project or to nothing. -->
+<resources>
+    <string name="uxb_attach_title">关联到项目</string>
+    <string name="uxb_attach_none">无项目</string>
+    <string name="uxb_attach_none_hint">自由对话</string>
+    <string name="uxb_attach_busy">对话繁忙</string>
+    <string name="uxb_attach_asking">对话繁忙</string>
+    <string name="uxb_attach_failed">无法移动此对话。没有丢失任何内容。</string>
+    <string name="uxb_attach_selected">已选中</string>
+    <string name="uxb_chat_moving">这段对话正在移动，请稍后再试。</string>
+    <string name="uxb_attach_queued">对话繁忙</string>
+    <string name="uxb_attach_files_kept">对话已移动，但附件仍留在原来的位置。</string>
+</resources>

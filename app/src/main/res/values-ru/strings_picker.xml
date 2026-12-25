@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">Движок и модель</string>
+    <string name="picker_state_in_use">Используется</string>
+    <string name="picker_state_connected">Подключён</string>
+    <string name="picker_state_to_connect">Не подключён</string>
+    <string name="picker_state_blocked">Аккаунт отклонён</string>
+    <string name="picker_state_key_refused">Ключ отклонён</string>
+    <string name="picker_state_not_installed">Не установлен</string>
+    <string name="picker_state_own_tab">Открывается в своей вкладке</string>
+    <string name="picker_connect">Войти</string>
+    <string name="picker_install">Установить</string>
+    <string name="picker_manage">Управлять</string>
+    <string name="picker_provider_empty">Нет моделей</string>
+    <string name="picker_outlaw_add_key">Добавить ключ</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">Работает</string>
+    <string name="picker_key_no_quota">Квота исчерпана</string>
+    <string name="picker_key_unreachable">Недоступен</string>
+    <string name="picker_key_unchecked">Ещё не проверен</string>
+    <string name="picker_managed">Управляет %1$s</string>
+    <string name="picker_provider_discovered">Список получен от провайдера.</string>
+    <string name="picker_provider_loading">Чтение моделей провайдера…</string>
+    <string name="picker_engine_row">Движок</string>
+    <string name="picker_engine_change">Сменить движок</string>
+    <string name="picker_model_change">Сменить модель</string>
+    <string name="picker_outlaw_manage_keys">Управлять ключами</string>
+</resources>

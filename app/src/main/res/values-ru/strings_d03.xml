@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D (0.3 design) strings. Every key exists in all 7 locales. -->
+<resources>
+    <string name="d03_tab_web">Веб</string>
+    <string name="d03_runtime_subtitle">Личный Linux · ARM64</string>
+    <string name="d03_runtime_environment">Ubuntu (без root)</string>
+    <string name="d03_tools_subtitle">Установлено наборов инструментов: %1$d</string>
+    <string name="d03_sheet_remembered">Сохранено</string>
+    <!-- Chunk 3: conversation drawer (M12). -->
+    <string name="d03_drawer_search_hint">Поиск чатов</string>
+    <string name="d03_drawer_search_clear">Очистить поиск</string>
+    <string name="d03_drawer_pinned">Закреплённые</string>
+    <string name="d03_drawer_last_7_days">Последние 7 дней</string>
+    <string name="d03_drawer_archived">Архив</string>
+    <string name="d03_drawer_archived_empty">В архиве пусто.</string>
+    <string name="d03_drawer_back">Назад</string>
+    <string name="d03_drawer_empty">В этом проекте пока нет чатов.</string>
+    <string name="d03_drawer_results">Результаты</string>
+    <string name="d03_drawer_no_results">Ничего не найдено по запросу «%1$s»</string>
+    <string name="d03_drawer_no_results_hint">Попробуйте другое слово. Поиск идёт по названиям и тексту сообщений.</string>
+    <string name="d03_chat_rename">Переименовать</string>
+    <string name="d03_chat_rename_title">Переименовать чат</string>
+    <string name="d03_chat_rename_save">Сохранить</string>
+    <string name="d03_chat_pin">Закрепить</string>
+    <string name="d03_chat_unpin">Открепить</string>
+    <string name="d03_chat_archive">В архив</string>
+    <string name="d03_chat_unarchive">Вернуть из архива</string>
+    <string name="d03_chat_delete">Удалить</string>
+    <string name="d03_chat_delete_title">Удалить этот чат?</string>
+    <string name="d03_chat_delete_body">«%1$s» и её сообщения будут удалены с телефона. Файлы проекта останутся как есть.</string>
+    <string name="d03_chat_deleted">Чат удалён</string>
+    <string name="d03_chat_archived">Чат в архиве</string>
+    <string name="d03_chat_archived_label">В архиве</string>
+    <string name="d03_undo">Отменить</string>
+    <string name="d03_chat_working">Агент работает</string>
+    <string name="d03_chat_options">Действия</string>
+    <string name="d03_plan_run">Выполнить</string>
+    <string name="d03_new_chat_after_run">Доступно после завершения ответа</string>
+    <string name="d03_nav_chat">Чат</string>
+</resources>

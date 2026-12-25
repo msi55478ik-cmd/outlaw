@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 chat polish (Guest refs Oct 25: iMessage, Dot, Duet, Muse, Grok Bot). -->
+<resources>
+    <string name="b2chat_status">%1$s %2$s…</string>
+    <string name="b2chat_typing">Печатает…</string>
+    <string name="b2chat_verb_thinks">думает</string>
+    <string name="b2chat_verb_reads">читает</string>
+    <string name="b2chat_verb_writes">пишет</string>
+    <string name="b2chat_verb_runs">выполняет команду</string>
+    <string name="b2chat_verb_searches">ищет</string>
+    <string name="b2chat_verb_checks">проверяет</string>
+    <string name="b2chat_verb_works">работает</string>
+    <plurals name="b2chat_new_messages">
+        <item quantity="one">%d новое сообщение</item>
+        <item quantity="few">%d новых сообщения</item>
+        <item quantity="many">%d новых сообщений</item>
+        <item quantity="other">%d новых сообщения</item>
+    </plurals>
+    <!-- 2.2.0-beta2 (critic R4 N4): the open live row's header while its card shows the step's verb. -->
+    <string name="v22_live_working">Работает</string>
+</resources>

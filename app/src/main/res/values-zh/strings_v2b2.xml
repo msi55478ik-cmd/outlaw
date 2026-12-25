@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 (Guest 2026-10-25): mascots, drawer, memory and skills. -->
+<resources>
+    <string name="v2b2_agent_default_role" formatted="true">%1$s · %2$s</string>
+    <string name="v2b2_agent_tpl_design_name">设计师</string>
+    <string name="v2b2_agent_tpl_design_role">打磨界面：原型、颜色、间距、无障碍。</string>
+    <string name="v2b2_agent_tpl_research_name">研究员</string>
+    <string name="v2b2_agent_tpl_research_role">搜索文档、代码和网络，并附来源总结。</string>
+    <string name="v2b2_agent_tpl_docs_name">文档</string>
+    <string name="v2b2_agent_tpl_docs_role">编写并维护 README、指南和发行说明。</string>
+    <string name="v2b2_agents_mascot">吉祥物</string>
+    <string name="v2b2_agents_no_mascot">无吉祥物</string>
+    <string name="v2b2_agents_fallback">颜色和符号（无吉祥物）</string>
+    <string name="v2b2_memory_skills">记忆与技能</string>
+</resources>

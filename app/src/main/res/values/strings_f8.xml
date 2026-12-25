@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f8_tier_title">Level</string>
+    <string name="f8_tier_eco">Eco</string>
+    <string name="f8_tier_normal">Normal</string>
+    <string name="f8_tier_max">Max</string>
+    <string name="f8_claude_signin">Sign in</string>
+    <string name="f8_claude_signin_opening">Opening…</string>
+    <string name="f8_claude_signin_waiting">Browser open</string>
+    <string name="f8_claude_signin_checking">Checking…</string>
+    <string name="f8_claude_signin_done">Connected</string>
+    <string name="f8_claude_signin_code">Code</string>
+    <string name="f8_claude_signin_send">Confirm</string>
+    <string name="f8_claude_signin_no_claude">Claude Code missing</string>
+    <string name="f8_claude_signin_refused">Code refused</string>
+    <string name="f8_claude_signin_timeout">Timed out</string>
+    <string name="f8_claude_signin_not_saved">Token not saved</string>
+    <string name="f8_claude_signin_failed">Sign-in failed</string>
+</resources>

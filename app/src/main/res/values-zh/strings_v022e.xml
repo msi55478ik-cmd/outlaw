@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">填写每次修改后要运行的命令。</string>
+    <string name="v022e_signin_retry">重试</string>
+    <string name="v022e_signin_back">返回</string>
+    <string name="v022e_signin_why_refused">代码未被接受。代码很快过期：请重新登录并粘贴新代码。</string>
+    <string name="v022e_signin_why_no_claude">尚未安装 Claude Code。请先安装，再重试。</string>
+    <string name="v022e_signin_why_timeout">登录用时过长。准备好后请重试。</string>
+    <string name="v022e_signin_why_not_saved">已登录，但无法保存。请重试。</string>
+    <string name="v022e_signin_why_failed">登录未完成。请稍后重试。</string>
+    <string name="v022e_not_installed">未安装</string>
+    <string name="v022e_stopped">已停止</string>
+</resources>

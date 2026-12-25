@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.0 A6: the Mémoire tab as Muse « Identity » (Âme, Mémoire, Liste / Graphe, Oublier). -->
+<resources>
+    <string name="v020m_soul">Soul</string>
+    <string name="v020m_read_line">Read at the start of every conversation · tidied every day</string>
+    <string name="v020m_list">List</string>
+    <string name="v020m_graph">Graph</string>
+    <string name="v020m_forget">Forget</string>
+    <string name="v020m_forget_ask">Forget this note?</string>
+    <string name="v020m_forget_note">Forget: %1$s</string>
+    <string name="v020m_soul_empty">Not written yet</string>
+    <string name="v020m_dot">%1$s: %2$s</string>
+    <string name="v020m_kind_person">Person</string>
+    <string name="v020m_kind_project">Project</string>
+    <string name="v020m_kind_preference">Preference</string>
+    <string name="v020m_kind_note">Note</string>
+    <string name="v020m_kind_group">Topic</string>
+    <string name="v020m_all">All of its memory</string>
+    <string name="v020m_see_all">See all %1$d</string>
+</resources>

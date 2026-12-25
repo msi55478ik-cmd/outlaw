@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the Outlaw fork. -->
+<resources>
+    <string name="hci_antigravity_sign_in_for_models">Google साइन-इन ज़रूरी</string>
+    <string name="hci_models_loading">आपके मॉडल लोड हो रहे हैं…</string>
+    <string name="hci_models_not_loaded">मॉडल लोड नहीं हुए</string>
+    <string name="hci_models_retry">फिर से कोशिश करें</string>
+    <string name="hci_agy_auto_updated">Antigravity स्थिर संस्करण पर लौट आया</string>
+    <string name="hci_opencode_title">OpenCode Web</string>
+    <string name="hci_opencode_install_title">इस प्रोजेक्ट में OpenCode जोड़ें</string>
+    <string name="hci_opencode_install_action">OpenCode डाउनलोड करें</string>
+    <string name="hci_opencode_install_failed">OpenCode इंस्टॉल नहीं हो सका। अपना कनेक्शन जांचें और फिर कोशिश करें।</string>
+    <string name="hci_opencode_not_installed">OpenCode अभी इंस्टॉल नहीं है।</string>
+    <string name="hci_opencode_starting">OpenCode शुरू हो रहा है…</string>
+    <string name="hci_opencode_start_failed">OpenCode शुरू नहीं हुआ।</string>
+    <string name="hci_opencode_reload">फिर से लोड करें</string>
+    <string name="hci_opencode_stop">OpenCode बंद करें</string>
+    <string name="hci_opencode_channel">OpenCode Web</string>
+    <string name="hci_opencode_running_title">OpenCode चल रहा है</string>
+    <string name="hci_opencode_running_text">आपके प्रोजेक्ट का लोकल सर्वर, सिर्फ़ इसी फ़ोन से पहुंचा जा सकता है।</string>
+    <string name="hci_opencode_settings_title">OpenCode Web</string>
+    <string name="hci_opencode_settings_missing">इंस्टॉल नहीं है · लगभग 60 MB</string>
+    <string name="hci_opencode_update_available">अपडेट करें</string>
+    <string name="hci_opencode_remove">हटाएं</string>
+    <string name="hci_size_progress">%1$.1f / %2$.1f MB</string>
+    <string name="hci_opencode_stopped">OpenCode बंद है।</string>
+    <string name="hci_opencode_start">OpenCode शुरू करें</string>
+    <string name="hci_opencode_paused_memory">OpenCode रुका</string>
+    <string name="hci_agy_code_rejected">Google ने यह कोड अस्वीकार कर दिया (समय खत्म हो गया या पहले ही इस्तेमाल हो चुका है)। “Google से फिर से जुड़ें” दबाएं और नया कोड पेस्ट करें।</string>
+    <string name="hci_agy_login_no_confirmation">Antigravity ने 3 मिनट में साइन-इन की पुष्टि नहीं की। अपना कनेक्शन जांचें, फिर कोशिश करें।</string>
+    <string name="hci_agy_session_expired">Antigravity का कहना है कि आपका Google सेशन खत्म हो गया है। फिर से साइन इन करें।</string>
+    <string name="hci_diag_title">साइन-इन लॉग</string>
+    <string name="hci_diag_open">साइन-इन लॉग देखें</string>
+    <string name="hci_diag_empty">लॉग खाली</string>
+    <string name="hci_diag_copy">कॉपी करें</string>
+    <string name="hci_diag_copied">लॉग कॉपी हो गया</string>
+    <string name="hci_close">बंद करें</string>
+    <string name="hci_composer_signin_needed">Antigravity को रिक्वेस्ट भेजने के लिए Google से साइन इन करें।</string>
+    <string name="hci_composer_signin_checking">आपका Google सेशन जांचा जा रहा है…</string>
+    <string name="hci_agy_credential_not_saved">Google ने साइन-इन स्वीकार कर लिया, लेकिन Antigravity ने इसे इस फ़ोन पर सेव नहीं किया। “Google से फिर से जुड़ें” दबाएं। अगर यह फिर से हो, तो साइन-इन लॉग भेजें।</string>
+    <string name="chat_run_plan_prompt">आगे बढ़ो और अपनी सुझाई योजना लागू करो।</string>
+</resources>

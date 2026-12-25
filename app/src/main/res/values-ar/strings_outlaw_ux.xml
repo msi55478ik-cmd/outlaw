@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane H8: run notifications and the budget cap (scope 32, 35). -->
+<resources>
+    <string name="outlaw_run_notif_channel">انتهاء المهام</string>
+    <string name="outlaw_run_done_verified">تم · تم التحقق</string>
+    <string name="outlaw_run_done">تم</string>
+    <string name="outlaw_run_failed">فشل</string>
+    <string name="outlaw_run_parked">متوقف مؤقتًا</string>
+    <string name="outlaw_budget_reached">تم بلوغ الميزانية · متابعة؟</string>
+    <string name="outlaw_run_stopped">أُوقف</string>
+</resources>

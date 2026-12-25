@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1: chat reconnections, offline, composer, messaging. -->
+    <plurals name="o11_reconnected">
+        <item quantity="one">Reconnected automatically (%d drop)</item>
+        <item quantity="other">Reconnected automatically (%d drops)</item>
+    </plurals>
+    <string name="o11_offline_resuming">Offline — I’ll pick up again when the network is back</string>
+    <string name="o11_typing">typing…</string>
+    <string name="o11_reply">Reply</string>
+    <string name="o11_reply_to_you">You</string>
+    <string name="o11_reply_to_agent">Agent</string>
+    <string name="o11_reply_cancel">Don’t reply</string>
+</resources>

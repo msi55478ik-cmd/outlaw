@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v2e (2.0.0-beta2): Hermes Agent and OpenClaw engine rows. -->
+<resources>
+    <string name="agent_title_hermes_agent">Hermes Agent</string>
+    <string name="agent_title_openclaw">OpenClaw</string>
+    <string name="engine_b2_key_title">مفتاح OpenRouter</string>
+    <string name="engine_b2_key_saved">تم حفظ المفتاح</string>
+</resources>

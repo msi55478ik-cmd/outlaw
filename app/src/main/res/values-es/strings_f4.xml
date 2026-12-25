@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">Restablecer Linux</string>
+    <string name="f4_lx_reset_confirm_title">¿Restablecer Linux?</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu se borra y se vuelve a instalar. Se elimina todo lo que hay en Linux fuera de tus proyectos: motores, sus sesiones, paquetes, ajustes y archivos de la carpeta personal de Linux. Tus proyectos se conservan.</string>
+    <string name="f4_lx_reset_confirm_action">Restablecer</string>
+    <string name="f4_lx_reset_cancel">Cancelar</string>
+    <string name="f4_lx_reset_counting">Preparando…</string>
+    <string name="f4_lx_reset_running">Borrando Linux… %1$d %%</string>
+    <string name="f4_lx_reset_busy">Detén primero lo que está en marcha.</string>
+    <string name="f4_lx_reset_refused">Linux no se restableció (%1$s). No se borró nada.</string>
+    <string name="f4_lx_reset_partial">Linux solo se borró en parte (%1$d %%). Vuelve a restablecerlo para terminar.</string>
+    <string name="f4_ok">OK</string>
+    <string name="f4_si_bench">banco %1$d %% → %2$d %% (entrenamiento %3$d %% → %4$d %%)</string>
+    <string name="f4_si_touches_tests">toca los tests o la puntuación</string>
+    <string name="f4_si_validate">Validar la mejora: %1$s</string>
+    <string name="f4_hm_skill_delete">Eliminar</string>
+    <string name="f4_hm_skill_delete_title">¿Eliminar el skill « %1$s »?</string>
+    <string name="f4_hm_skill_delete_body">Su archivo se borra. No se puede deshacer.</string>
+    <string name="f4_hm_skill_save_failed">El skill no se guardó.</string>
+    <string name="f4_hm_skill_delete_failed">El skill no se eliminó.</string>
+    <string name="f4_hm_skill_too_long">Demasiado largo: %1$d caracteres como máximo.</string>
+    <string name="f4_hm_skill_unreadable">Este skill no se puede abrir.</string>
+    <string name="f4_hm_load_failed">No se pudieron leer la memoria y los skills.</string>
+    <string name="f4_hm_retry">Reintentar</string>
+    <string name="f4_hm_curate_failed">El curador no pudo leer los skills.</string>
+    <string name="f4_proj_engine_to_install">%1$s · por instalar</string>
+    <string name="f4_lx_why_link">la carpeta de Linux es un enlace</string>
+    <string name="f4_lx_why_unreadable">la carpeta de Linux no se puede leer</string>
+    <string name="f4_lx_why_overlap">una carpeta conservada está dentro de Linux</string>
+    <string name="f4_lx_why_move">la carpeta de Linux no se pudo mover</string>
+    <string name="f4_si_busy">ya hay una prueba en curso</string>
+    <string name="f4_si_gone">esta propuesta ya no está en espera</string>
+    <string name="f4_picker_auto">Auto</string>
+    <string name="f4_picker_no_key">Sin clave</string>
+    <string name="f4_lx_why_outside">la carpeta de Linux no está dentro de la de la app</string>
+    <string name="f4_lx_why_running">algunos procesos de Linux no se pudieron detener</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 builder B2 -->
+<resources>
+    <string name="v022b2_quote_jump">Go to the quoted message</string>
+    <string name="v022b2_plus_camera">Camera</string>
+    <string name="v022b2_plus_photos">Photos</string>
+    <string name="v022b2_plus_files">Files</string>
+    <string name="v022b2_emoji">Emoji</string>
+    <string name="v022b2_perm_t_always">Always allowed</string>
+    <string name="v022b2_perm_t_blocked">Recently blocked</string>
+    <string name="v022b2_perm_t_history">History</string>
+    <string name="v022b2_perm_o_allowed">Allowed</string>
+    <string name="v022b2_perm_o_always">Always allowed</string>
+    <string name="v022b2_perm_o_refused">Refused</string>
+    <string name="v022b2_perm_o_expired">Expired</string>
+    <string name="v022b2_perm_retry">Allow and retry</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">توقفت قبل أن أنتهي.</string>
+    <string name="v027d_welcome_value">وكيلك الذي يعمل من أجلك، داخل هاتفك.</string>
+    <string name="v027d_value_1">يكتب الشيفرة ويصلحها على هاتفك</string>
+    <string name="v027d_value_2">وكلاؤك يعملون بينما تفعل شيئًا آخر</string>
+    <string name="v027d_value_3">لا يخرج شيء دون موافقتك</string>
+    <string name="v027d_close">إغلاق</string>
+    <string name="v027d_notif_on">مفعّلة</string>
+    <string name="v027d_notif_off">متوقفة</string>
+    <string name="v027d_background_row">الخلفية</string>
+    <string name="v027d_what_i_started">ما بدأته</string>
+</resources>

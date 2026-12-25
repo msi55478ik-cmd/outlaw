@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3v_photo">फ़ोटो</string>
+    <string name="b3v_photo_pick">फ़ोटो चुनें</string>
+    <string name="b3v_photo_change">फ़ोटो बदलें</string>
+</resources>

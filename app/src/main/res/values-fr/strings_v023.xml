@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.3: the team space (Clawboo), streaming dictation. -->
+<resources>
+    <string name="v023_team_title">Équipe</string>
+    <string name="v023_team_needs_you">À toi de jouer</string>
+    <string name="v023_team_in_progress">En cours</string>
+    <string name="v023_team_graph">Qui fait quoi</string>
+    <string name="v023_team_lead">Chef d’équipe</string>
+    <string name="v023_team_room">Discussion d’équipe</string>
+    <string name="v023_team_room_sub">Tous les agents de l’équipe dans une seule conversation</string>
+    <string name="v023_team_quiet">Rien à faire pour l’instant. Un agent qui travaille ou qui t’attend apparaît ici.</string>
+    <!-- 0.2.3 (8): draft card, routine offer. -->
+    <string name="v023_draft_title">Brouillon</string>
+    <string name="v023_draft_to">À</string>
+    <string name="v023_draft_send">Envoyer</string>
+    <string name="v023_draft_ignore">Ignorer</string>
+    <string name="v023_draft_send_message">Envoie ce brouillon.</string>
+    <string name="v023_draft_sent">Envoi demandé — tu le valides encore une fois</string>
+    <string name="v023_draft_ignored">Brouillon ignoré</string>
+    <string name="v023_routine_create">Créer la routine</string>
+    <string name="v023_routine_not_now">Pas maintenant</string>
+    <string name="v023_routine_created">Routine créée · %1$s</string>
+    <string name="v023_routine_later">Pas maintenant — tu pourras la demander plus tard</string>
+    <string name="v023_cadence_daily">Chaque jour · %1$s</string>
+    <string name="v023_cadence_weekdays">En semaine · %1$s</string>
+    <string name="v023_cadence_weekly">Chaque %1$s · %2$s</string>
+    <!-- 0.2.3 (9): phone control (Phone Harness). -->
+    <string name="v023_phone_service_label">Outlaw · contrôle du téléphone</string>
+    <string name="v023_phone_service_description">Permet à tes agents de lire l’écran, toucher, écrire et faire défiler quand tu le leur demandes. Chaque action te demande ton accord avant ; les champs de mot de passe ne sont jamais lus.</string>
+    <!-- 0.2.3 (9): phone control row. -->
+    <string name="v023_phone_header">Téléphone</string>
+    <string name="v023_phone_control">Contrôle du téléphone</string>
+    <string name="v023_phone_turn_on">Activer</string>
+    <!-- 0.2.3 (11): Hermes Bot Mode sheet. -->
+    <string name="v023_mode_review_short">Demande avant d’agir</string>
+</resources>

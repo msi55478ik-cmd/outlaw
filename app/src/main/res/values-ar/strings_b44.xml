@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B4.4: batch A (cost, share), C (expiring grants), D (Interface intelligente). -->
+<resources>
+    <string name="b44_gauge_cd_cost">التكلفة %1$s</string>
+    <string name="b44_share_title">مشاركة</string>
+    <string name="b44_share_text">نص</string>
+    <string name="b44_share_markdown">Markdown</string>
+    <string name="b44_share_pdf">PDF</string>
+    <string name="b44_share_you">أنت</string>
+    <string name="b44_share_speaker">%1$s:</string>
+    <string name="b44_share_failed">تعذّرت مشاركة المحادثة</string>
+    <string name="b44_ui_building">جارٍ تحضير الواجهة…</string>
+    <string name="b44_ui_sent">تم الإرسال</string>
+    <string name="b44_ui_send">إرسال</string>
+    <string name="b44_ui_chart_cd">رسم بياني %1$s: %2$s</string>
+    <string name="b44_ui_step_done">تم</string>
+    <string name="b44_ui_step_active">قيد التنفيذ</string>
+    <string name="b44_ui_step_todo">لم تبدأ</string>
+    <string name="b44_ui_yes">نعم</string>
+    <string name="b44_ui_no">لا</string>
+    <string name="b44_ui_field_value">%1$s: %2$s</string>
+    <string name="b44_ui_chart_unit">بـ%1$s</string>
+    <string name="b44_ui_chart_cd_untitled">رسم بياني: %1$s</string>
+    <string name="b44_share_untitled">محادثة</string>
+    <plurals name="b44_grant_days_left">
+        <item quantity="zero">انتهت المدة</item>
+        <item quantity="one">يتبقى يوم واحد</item>
+        <item quantity="two">يتبقى يومان</item>
+        <item quantity="few">يتبقى %d أيام</item>
+        <item quantity="many">يتبقى %d يومًا</item>
+        <item quantity="other">يتبقى %d يوم</item>
+    </plurals>
+    <string name="b44_mausbot_signing_in">جارٍ تسجيل الدخول إلى MausBot…</string>
+    <string name="b44_mausbot_signin_failed">تعذّر تسجيل دخولك إلى MausBot.</string>
+</resources>

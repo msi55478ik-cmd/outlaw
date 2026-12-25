@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB2 (polish batch 2). -->
+<resources>
+    <string name="md_reason_dsh_oversized">DeepSeek a envoyé une réponse trop volumineuse</string>
+</resources>

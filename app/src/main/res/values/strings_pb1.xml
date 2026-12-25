@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s tokens · %2$.1f MB · $%3$.2f</string>
+    <string name="pb1_meter_cache">cache %1$d</string>
+    <string name="pb1_over_tokens">tokens</string>
+    <string name="pb1_over_cost">cost</string>
+    <string name="pb1_over_data">data</string>
+    <string name="pb1_cmd_cost">Session meter: %1$s</string>
+    <string name="pb1_not_measured">not measured</string>
+    <string name="pb1_cmd_compact">/compact: the context is summarized automatically near the limit; use Summarize in the thread menu to do it now.</string>
+    <string name="pb1_cmd_undo">/undo: use Undo on the last change (restore point) in the thread.</string>
+    <string name="pb1_cmd_model">/model: pick the model in the composer\'s picker.</string>
+    <string name="pb1_bang_refused">(refused: the command was not run)</string>
+    <string name="pb1_shell_unavailable">shell unavailable</string>
+    <string name="pb1_refused">Refused</string>
+    <string name="pb1_error">Error</string>
+    <string name="pb1_hunks_all_rejected">Change refused (%1$d hunks)</string>
+    <string name="pb1_hunks_some_rejected">%1$d hunk(s) refused</string>
+    <string name="pb1_hunks_stale">Change not applied: the file changed since the review</string>
+    <string name="pb1_disk_free">%1$.1f GB free</string>
+    <string name="pb1_disk_freed">%1$.0f MB freed</string>
+    <string name="pb1_disk_free_of">%1$.1f GB free of %2$.1f</string>
+    <string name="pb1_compact_busy">Can\'t summarize while a run is going: send /compact again once it has finished.</string>
+</resources>

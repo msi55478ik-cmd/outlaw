@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">Общая память и навыки</string>
+    <string name="hm_title">Память и навыки</string>
+    <string name="hm_back">Назад</string>
+    <string name="hm_mem_section">Память</string>
+    <string name="hm_mem_agent">Заметки агента</string>
+    <string name="hm_mem_user">Ваш профиль</string>
+    <string name="hm_usage">%1$d / %2$d симв.</string>
+    <string name="hm_entries">Записей: %1$d</string>
+    <string name="hm_skills_section">Навыки</string>
+    <string name="hm_skills_empty">Нет навыков</string>
+    <string name="hm_badge_agent">Создан агентом</string>
+    <plurals name="hm_uses">
+        <item quantity="one">%1$d использование</item>
+        <item quantity="few">%1$d использования</item>
+        <item quantity="many">%1$d использований</item>
+        <item quantity="other">%1$d использования</item>
+    </plurals>
+    <string name="hm_curator_section">Очистка</string>
+    <string name="hm_curator_run">Предложить очистку</string>
+    <string name="hm_curator_none">Нечего очищать.</string>
+    <string name="hm_prune">Удалить «%1$s»</string>
+    <string name="hm_merge">Удалить «%1$s» (дубликат «%2$s»)</string>
+    <string name="hm_edit_title">Изменить: %1$s</string>
+    <string name="hm_edit_hint">Одна запись на §</string>
+    <string name="hm_save">Сохранить</string>
+    <string name="hm_cancel">Отмена</string>
+    <string name="hm_confirm">Удалить</string>
+    <string name="hm_confirm_title">Подтвердите очистку</string>
+    <string name="hm_confirm_body">Файл %1$s будет удалён. Это необратимо.</string>
+    <string name="hm_merge_reason">Совпадает на %1$d%%</string>
+    <string name="hm_apply_failed">Не удалось удалить файл. Ничего не изменилось.</string>
+    <string name="hm_preview_failed">Не удаётся подготовить очистку (%1$s). Ничего не будет удалено.</string>
+    <string name="hm_err_unsafe_path">небезопасный путь</string>
+    <string name="hm_err_missing_file">файл не найден</string>
+</resources>

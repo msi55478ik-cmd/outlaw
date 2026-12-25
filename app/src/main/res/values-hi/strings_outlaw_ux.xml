@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane H8: run notifications and the budget cap (scope 32, 35). -->
+<resources>
+    <string name="outlaw_run_notif_channel">कार्य सूचनाएँ</string>
+    <string name="outlaw_run_done_verified">पूरा · सत्यापित</string>
+    <string name="outlaw_run_done">पूरा</string>
+    <string name="outlaw_run_failed">विफल</string>
+    <string name="outlaw_run_parked">रुका हुआ</string>
+    <string name="outlaw_budget_reached">बजट पूरा · जारी रखें?</string>
+    <string name="outlaw_run_stopped">रोका गया</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 (Guest 2026-10-25): mascots, drawer, memory and skills. -->
+<resources>
+    <string name="v2b2_agent_default_role" formatted="true">%1$s · %2$s</string>
+    <string name="v2b2_agent_tpl_design_name">डिज़ाइनर</string>
+    <string name="v2b2_agent_tpl_design_role">इंटरफ़ेस सँवारता है: मॉकअप, रंग, स्पेसिंग, सुलभता।</string>
+    <string name="v2b2_agent_tpl_research_name">शोधकर्ता</string>
+    <string name="v2b2_agent_tpl_research_role">डॉक्स, कोड और वेब में खोजता है, स्रोतों के साथ सार देता है।</string>
+    <string name="v2b2_agent_tpl_docs_name">डॉक्स</string>
+    <string name="v2b2_agent_tpl_docs_role">README, गाइड और रिलीज़ नोट्स लिखता और अपडेट रखता है।</string>
+    <string name="v2b2_agents_mascot">शुभंकर</string>
+    <string name="v2b2_agents_no_mascot">बिना शुभंकर</string>
+    <string name="v2b2_agents_fallback">रंग और प्रतीक (बिना शुभंकर)</string>
+    <string name="v2b2_memory_skills">मेमोरी और स्किल्स</string>
+</resources>

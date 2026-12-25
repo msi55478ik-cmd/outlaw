@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">The agent wants to %1$s</string>
+    <string name="appr_always_project">7 days in this project</string>
+    <string name="appr_kind_read">read files</string>
+    <string name="appr_kind_web">search the web</string>
+    <string name="appr_kind_git_local">use git in the project</string>
+    <string name="appr_kind_edit">edit files in the project</string>
+    <string name="appr_kind_delete_in">delete a file in the project</string>
+    <string name="appr_kind_test">run tests or a build</string>
+    <string name="appr_kind_install">install packages in the project</string>
+    <string name="appr_kind_render">render with Blender</string>
+    <string name="appr_kind_ssh">run a command on a computer</string>
+    <string name="appr_kind_network">access the internet</string>
+    <string name="appr_kind_local">use one of its tools</string>
+    <string name="appr_kind_read_private">read a private file</string>
+    <string name="appr_kind_secret_edit">edit a secrets file</string>
+    <string name="appr_kind_write_outside">write or edit a file outside the project</string>
+    <string name="appr_kind_delete_outside">delete files outside the project</string>
+    <string name="appr_kind_delete_recursive">delete a whole folder</string>
+    <string name="appr_kind_push">push to the remote repository</string>
+    <string name="appr_kind_git_destructive">discard git changes</string>
+    <string name="appr_kind_send">send a message or post</string>
+    <string name="appr_kind_payment">make a payment</string>
+    <string name="appr_kind_ssh_sensitive">run a sensitive command on a computer</string>
+    <string name="appr_kind_vault">read a secret from the Vault</string>
+    <string name="appr_kind_upload">upload files to the internet</string>
+    <string name="appr_kind_system_pkg">install or remove a system package</string>
+    <string name="appr_kind_memory_write">change its memory</string>
+    <string name="appr_kind_mcp_write">act through a connector</string>
+    <string name="appr_kind_browser">act in the browser</string>
+    <string name="appr_kind_kill">stop a process</string>
+    <string name="appr_kind_other">run a command</string>
+    <string name="appr_kind_protected">change its own instructions</string>
+    <string name="appr_kind_secret_exfil">show or send a secret</string>
+    <string name="appr_kind_outside_sandbox">write outside the app</string>
+    <string name="appr_kind_kill_foreign">stop other apps</string>
+    <string name="appr_done_auto">Done automatically</string>
+    <string name="appr_done_denied">Blocked: forbidden action</string>
+    <string name="appr_level_prudent">Careful</string>
+    <string name="appr_level_auto">Auto</string>
+    <string name="appr_level_libre">Free</string>
+    <string name="appr_default_section">Default</string>
+    <string name="appr_default_row">New projects and chats</string>
+    <string name="appr_follow_default">Follow the default (%1$s)</string>
+    <string name="appr_libre_warn_title">Switch to Free?</string>
+    <string name="appr_libre_warn_body">The agent will act without asking: commands, sends, pushes, deletes. Forbidden actions stay blocked when they are written out in the command itself; what a script, a build or a variable set earlier then does is not checked. Its instruction files still ask. A restore point is taken before each turn.</string>
+    <string name="appr_libre_warn_ok">Switch to Free</string>
+    <string name="appr_always_section">Allowed for 7 days</string>
+    <string name="appr_always_none">No rule yet</string>
+    <string name="appr_revoke_cd">Remove the rule %1$s</string>
+    <string name="appr_family_project">all %1$s</string>
+    <string name="appr_always_family">7 days: %1$s</string>
+</resources>

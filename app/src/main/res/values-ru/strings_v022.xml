@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v022_key_lock">Зашифрован на телефоне · никогда не показывается в чате</string>
+    <string name="v022_key_save">Сохранить</string>
+    <string name="v022_key_cancel">Отмена</string>
+    <string name="v022_key_saved">Ключ %1$s сохранён</string>
+    <string name="v022_key_edit">Изменить</string>
+    <string name="v022_key_from">запросил %1$s</string>
+    <string name="v022_key_in_vault">в Сейфе</string>
+    <string name="v022_live_thinks">думает…</string>
+    <string name="v022_live_searches">ищет…</string>
+    <string name="v022_live_reads">смотрит ваш проект…</string>
+    <string name="v022_live_types">пишет…</string>
+    <string name="v022_live_edits">вносит изменения…</string>
+    <string name="v022_live_runs">занимается этим…</string>
+    <string name="v022_live_checks">проверяет…</string>
+    <string name="v022_live_browses">смотрит сайт…</string>
+    <string name="v022_live_works">работает…</string>
+    <string name="v022_agents_home">Назад в Outlaw</string>
+    <string name="v022_agents_main">Главный агент</string>
+    <string name="v022_key_used_by">Использует %1$s</string>
+    <string name="v022_key_remove">Убрать</string>
+    <string name="v022_live_reads_many">смотрит ваш проект…</string>
+    <string name="v022_live_tests">проверяет, что всё работает…</string>
+    <string name="v022_live_waits">ждёт вашего ответа</string>
+    <string name="v022_step_dir">Просмотрел папку %1$s</string>
+    <string name="v022_step_project">Просмотрел проект</string>
+    <string name="v022_step_read">Прочитал %1$s</string>
+    <string name="v022_step_search_project">Искал «%1$s» в проекте</string>
+    <string name="v022_step_search_web">Искал «%1$s» в интернете</string>
+    <string name="v022_step_tests">Запустил тесты</string>
+    <string name="v022_step_edited">Изменил %1$s</string>
+    <string name="v022_step_changes">Посмотрел изменения</string>
+    <string name="v022_step_commit">Сохранил изменения</string>
+    <string name="v022_step_fetched">Открыл %1$s</string>
+    <string name="v022_step_browsed">Зашёл на %1$s</string>
+    <string name="v022_step_browsed_web">Просматривал сайты</string>
+    <string name="v022_step_thought">Подумал</string>
+    <string name="v022_copy">Копировать</string>
+    <string name="v022_worked_for">Работал %1$s</string>
+    <string name="v022_steps_title">Шаги</string>
+    <plurals name="v022_step_dirs">
+        <item quantity="one">Просмотрел %d папку</item>
+        <item quantity="few">Просмотрел %d папок</item>
+        <item quantity="many">Просмотрел %d папок</item>
+        <item quantity="other">Просмотрел %d папок</item>
+    </plurals>
+    <plurals name="v022_step_files_read">
+        <item quantity="one">Прочитал %d файл</item>
+        <item quantity="few">Прочитал %d файлов</item>
+        <item quantity="many">Прочитал %d файлов</item>
+        <item quantity="other">Прочитал %d файлов</item>
+    </plurals>
+    <plurals name="v022_step_searches">
+        <item quantity="one">Искал в проекте %d раз</item>
+        <item quantity="few">Искал в проекте %d раз</item>
+        <item quantity="many">Искал в проекте %d раз</item>
+        <item quantity="other">Искал в проекте %d раз</item>
+    </plurals>
+    <plurals name="v022_step_web_searches">
+        <item quantity="one">Искал в интернете %d раз</item>
+        <item quantity="few">Искал в интернете %d раз</item>
+        <item quantity="many">Искал в интернете %d раз</item>
+        <item quantity="other">Искал в интернете %d раз</item>
+    </plurals>
+    <plurals name="v022_step_files_edited">
+        <item quantity="one">Изменил %d файл</item>
+        <item quantity="few">Изменил %d файлов</item>
+        <item quantity="many">Изменил %d файлов</item>
+        <item quantity="other">Изменил %d файлов</item>
+    </plurals>
+    <plurals name="v022_step_pages">
+        <item quantity="one">Открыл %d страницу</item>
+        <item quantity="few">Открыл %d страниц</item>
+        <item quantity="many">Открыл %d страниц</item>
+        <item quantity="other">Открыл %d страниц</item>
+    </plurals>
+    <plurals name="v022_step_commands">
+        <item quantity="one">Выполнил %d команду</item>
+        <item quantity="few">Выполнил %d команд</item>
+        <item quantity="many">Выполнил %d команд</item>
+        <item quantity="other">Выполнил %d команд</item>
+    </plurals>
+</resources>

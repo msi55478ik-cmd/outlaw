@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 2.0 (Guest 2026-10-25): Apple-grade redesign, Agents space, action cards -->
+    <string name="v2_agents_title">智能体</string>
+    <string name="v2_agents_back">Outlaw</string>
+    <string name="v2_agents_tab_chat">对话</string>
+    <string name="v2_agents_tab_tasks">任务</string>
+    <string name="v2_agents_footer">每个智能体都有自己的记忆并在后台工作。它的工具仍会照常请求许可。</string>
+    <string name="v2_agents_running">进行中</string>
+    <string name="v2_agents_running_bg">运行中</string>
+    <string name="v2_agents_idle">空闲</string>
+    <string name="v2_agents_empty_title">你的智能体</string>
+    <string name="v2_agents_create_first">创建智能体</string>
+    <string name="v2_agents_no_task">没有任务</string>
+    <string name="v2_agents_running_header">进行中</string>
+    <string name="v2_agents_done_header">更早</string>
+    <string name="v2_agent_tpl_review_name">审阅者</string>
+    <string name="v2_agent_tpl_review_role">审阅每次改动，找出错误和高风险修改并提出修复。</string>
+    <string name="v2_agent_tpl_tests_name">测试员</string>
+    <string name="v2_agent_tpl_tests_role">编写并运行测试，说明哪里失败以及原因。</string>
+    <string name="v2_agent_tpl_watch_name">值守者</string>
+    <string name="v2_agent_tpl_watch_role">监控构建和依赖，在出问题前提醒。</string>
+    <string name="v2_agent_name_hint">智能体名称</string>
+    <string name="v2_agents_create_title">新智能体</string>
+    <string name="v2_agents_templates">从模板开始</string>
+    <string name="v2_agents_identity">身份</string>
+    <string name="v2_agent_name_label">名称</string>
+    <string name="v2_agent_role_label">角色</string>
+    <string name="v2_agent_role_hint">角色</string>
+    <string name="v2_agents_look">头像</string>
+    <string name="v2_agents_create_button">创建智能体</string>
+    <string name="v2_agent_task_hint">给 %1$s 的任务</string>
+    <string name="v2_agent_memory">记忆</string>
+    <string name="v2_agent_memory_empty">暂无</string>
+    <string name="v2_agent_memory_save">保存记忆</string>
+    <string name="v2_agent_delete">删除智能体</string>
+    <string name="v2_agent_send">分配任务</string>
+    <string name="v2_action_proposed">智能体的提议</string>
+    <string name="v2_action_to">收件人：%1$s</string>
+    <string name="v2_action_later">以后再说</string>
+    <string name="v2_action_send">发送</string>
+    <string name="v2_action_sent">已批准，智能体继续</string>
+    <string name="v2_action_postponed">已搁置</string>
+    <string name="v2_memory_note_title">要记住</string>
+    <string name="v2_action_go">已批准：%1$s。请继续。</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-B: MCP OAuth (Higgsfield) and Blender (PC) -->
+<resources>
+    <string name="mcpxb_oauth_connected_as">Conectado · %1$s</string>
+    <string name="mcpxb_oauth_connected">Conectado</string>
+    <string name="mcpxb_oauth_disconnected">No conectado</string>
+    <string name="mcpxb_oauth_reauth">Vuelve a iniciar sesión</string>
+    <string name="mcpxb_oauth_unavailable">Inicio de sesión no disponible por ahora</string>
+    <string name="mcpxb_oauth_connecting">Conectando…</string>
+    <string name="mcpxb_oauth_account">Cuenta</string>
+    <string name="mcpxb_oauth_server">Servidor</string>
+    <string name="mcpxb_oauth_connect">Iniciar sesión</string>
+    <string name="mcpxb_oauth_reconnect">Volver a iniciar sesión</string>
+    <string name="mcpxb_oauth_retry">Reintentar</string>
+    <string name="mcpxb_oauth_disconnect">Cerrar sesión</string>
+    <string name="mcpxb_oauth_close">Cerrar</string>
+    <string name="mcpxb_oauth_failed">El inicio de sesión no terminó. Vuelve a intentarlo.</string>
+    <string name="mcpxb_oauth_unavailable_note">Higgsfield aún no acepta el inicio de sesión de Outlaw. No se guardó nada.</string>
+    <string name="mcpxb_oauth_ask">Cada llamada a %1$s pide tu aprobación.</string>
+    <string name="mcpxb_blender_title">Blender (PC)</string>
+    <string name="mcpxb_blender_not_set">falta la dirección</string>
+    <string name="mcpxb_blender_section_address">Dirección del PC</string>
+    <string name="mcpxb_blender_host">Host</string>
+    <string name="mcpxb_blender_port">Puerto</string>
+    <string name="mcpxb_blender_address_footnote">Dirección Tailscale · 100.x.y.z</string>
+    <string name="mcpxb_blender_test">Probar la conexión</string>
+    <string name="mcpxb_blender_testing">Probando…</string>
+    <string name="mcpxb_blender_test_ok">Conectado · herramientas: %1$d</string>
+    <string name="mcpxb_blender_test_failed">Sin respuesta: comprueba que el puente funciona en el PC y que el teléfono está en la misma red.</string>
+    <string name="mcpxb_blender_section_howto">Cómo conectar Blender</string>
+    <string name="mcpxb_blender_step1">Complemento MCP › Connect</string>
+    <string name="mcpxb_blender_step2">Inicia el puente</string>
+    <string name="mcpxb_blender_step_tailscale">Solo Tailscale, nunca el Wi-Fi</string>
+    <string name="mcpxb_blender_step3">Dirección Tailscale</string>
+    <string name="mcpxb_blender_safe_mode">Blender puede ejecutar código Python en tu PC. Nunca inicies el puente en 0.0.0.0 ni lo abras al Wi-Fi: cualquiera en esa red podría usarlo sin preguntarte. Mantén BLENDER_MCP_SAFE_MODE=1, compártelo solo mediante Tailscale (o un túnel SSH) y apaga « Blender (PC) » cuando no lo uses.</string>
+    <string name="mcpxb_copy">Copiar</string>
+</resources>

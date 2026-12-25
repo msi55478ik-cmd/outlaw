@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.3: the team space (Clawboo), streaming dictation. -->
+<resources>
+    <string name="v023_team_title">Equipo</string>
+    <string name="v023_team_needs_you">Te toca</string>
+    <string name="v023_team_in_progress">En curso</string>
+    <string name="v023_team_graph">Quién hace qué</string>
+    <string name="v023_team_lead">Jefe de equipo</string>
+    <string name="v023_team_room">Chat del equipo</string>
+    <string name="v023_team_room_sub">Todos los agentes del equipo en una sola conversación</string>
+    <string name="v023_team_quiet">Nada que hacer por ahora. Aquí aparece un agente que trabaja o te espera.</string>
+    <!-- 0.2.3 (8): draft card, routine offer. -->
+    <string name="v023_draft_title">Borrador</string>
+    <string name="v023_draft_to">Para</string>
+    <string name="v023_draft_send">Enviar</string>
+    <string name="v023_draft_ignore">Descartar</string>
+    <string name="v023_draft_send_message">Envía este borrador.</string>
+    <string name="v023_draft_sent">Envío pedido — lo apruebas una vez más</string>
+    <string name="v023_draft_ignored">Borrador descartado</string>
+    <string name="v023_routine_create">Crear la rutina</string>
+    <string name="v023_routine_not_now">Ahora no</string>
+    <string name="v023_routine_created">Rutina creada · %1$s</string>
+    <string name="v023_routine_later">Ahora no — puedes pedirla más tarde</string>
+    <string name="v023_cadence_daily">Cada día · %1$s</string>
+    <string name="v023_cadence_weekdays">Entre semana · %1$s</string>
+    <string name="v023_cadence_weekly">Cada %1$s · %2$s</string>
+    <!-- 0.2.3 (9): phone control (Phone Harness). -->
+    <string name="v023_phone_service_label">Outlaw · control del teléfono</string>
+    <string name="v023_phone_service_description">Permite que tus agentes lean la pantalla, toquen, escriban y desplacen cuando se lo pidas. Cada acción te pide permiso antes; los campos de contraseña nunca se leen.</string>
+    <!-- 0.2.3 (9): phone control row. -->
+    <string name="v023_phone_header">Teléfono</string>
+    <string name="v023_phone_control">Control del teléfono</string>
+    <string name="v023_phone_turn_on">Activar</string>
+    <!-- 0.2.3 (11): Hermes Bot Mode sheet. -->
+    <string name="v023_mode_review_short">Pregunta antes de actuar</string>
+</resources>

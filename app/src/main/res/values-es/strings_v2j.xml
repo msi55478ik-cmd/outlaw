@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">La red del teléfono cortó la conexión. Vuelve a intentarlo o cambia entre Wi-Fi y 4G.</string>
+    <string name="v21_verify_key_refused">Nada de claves en el comando: se guardaría en claro. Guárdala en la Caja fuerte y léela desde una variable de entorno.</string>
+    <string name="v21_stop_still_winding_down">La tarea detenida aún se está cerrando. Vuelve a intentarlo en un momento.</string>
+</resources>

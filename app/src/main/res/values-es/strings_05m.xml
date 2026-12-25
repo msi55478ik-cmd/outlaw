@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">Cristal</string>
+    <string name="m_verre_clair">Claro</string>
+    <string name="m_verre_equilibre">Equilibrado</string>
+    <string name="m_verre_teinte">Tintado</string>
+    <string name="m_verre_forced">Impuesto por Android</string>
+    <string name="m_verre_preview">Vista previa</string>
+    <string name="m_verre_preview_hint">Mensaje</string>
+    <string name="m_quality_title">Calidad del cristal</string>
+    <string name="m_quality_auto">Auto</string>
+    <string name="m_quality_complet">Completo</string>
+    <string name="m_quality_allege">Ligero</string>
+    <string name="m_quality_warning">Puede ralentizar este teléfono.</string>
+    <string name="m_quality_current">Ahora: %1$s</string>
+    <string name="m_tier_a">Cristal completo</string>
+    <string name="m_tier_b">Desenfoque</string>
+    <string name="m_tier_c">Opaco</string>
+    <string name="m_tier_teinte">Tintado</string>
+    <string name="m_reduce_motion">Reducir animaciones</string>
+    <string name="m_system_anim_off">Las animaciones están desactivadas en los ajustes de Android.</string>
+    <string name="m_high_contrast_note">Impuesto por Android</string>
+    <string name="m_section_motion">Movimiento y transparencia</string>
+    <string name="m_banc_title">Banco de cristal</string>
+    <string name="m_banc_scene_defilement">Desplazamiento</string>
+    <string name="m_banc_scene_streaming">Streaming</string>
+    <string name="m_banc_scene_micro">Micro</string>
+    <string name="m_banc_scene_partout">En todas partes</string>
+    <string name="m_banc_start">Iniciar</string>
+    <string name="m_banc_stop">Detener</string>
+    <string name="m_banc_copy">Copiar mediciones</string>
+    <string name="m_banc_copied">Mediciones copiadas</string>
+    <string name="m_banc_frames">Fotogramas: %1$d</string>
+    <string name="m_banc_tier">Nivel</string>
+    <string name="m_pill_new">Nuevo</string>
+    <string name="m_pill_waiting">Te espera</string>
+</resources>

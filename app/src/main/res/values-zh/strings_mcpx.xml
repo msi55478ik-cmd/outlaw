@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">需要密钥</string>
+    <string name="mcpx_vault_card_title">%1$s 的密钥</string>
+    <string name="mcpx_vault_card_field">在此粘贴密钥</string>
+    <string name="mcpx_vault_card_save">存入保险库</string>
+    <string name="mcpx_vault_card_cancel">取消</string>
+    <string name="mcpx_vault_card_oauth">登录 %1$s</string>
+    <string name="mcpx_vault_title">保险库</string>
+    <string name="mcpx_vault_empty">没有密钥</string>
+    <string name="mcpx_vault_remove">移除</string>
+    <string name="mcpx_vault_section">已保存的密钥</string>
+    <string name="mcpx_vault_back">设置</string>
+    <string name="mcpx_vault_card_header_from">%1$s 请求密钥</string>
+    <string name="mcpx_vault_remove_confirm_title">移除“%1$s”？</string>
+    <string name="mcpx_vault_remove_confirm_body">密钥将从此手机上删除。使用它的服务器需要重新请求。</string>
+    <string name="mcpx_vault_notif_title">请求密钥 · %1$s</string>
+    <string name="mcpx_vault_notif_text">需要 %1$s 密钥</string>
+    <string name="sec12_vault_card_oauth_unavailable">无法在此处登录 %1$s。如果它是 MCP 服务器，请在 设置 › 连接器 中连接，然后重试。</string>
+</resources>

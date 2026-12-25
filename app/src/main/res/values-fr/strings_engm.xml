@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated.
+     ENGM5-d: one register (tu, like the rest of the app), French typography (U+202F before : ; ! ? % and between a
+     number and its unit, U+00A0 after ≈, typographic apostrophe ’). -->
+<resources>
+    <string name="engm_section_header">Moteurs expérimentaux</string>
+    <string name="engm_badge">expérimental</string>
+    <string name="engm_off">Désactivé</string>
+    <string name="engm_not_installed">Non installé · ≈ %1$d Mo</string>
+    <string name="engm_installing">Installation · %1$d %%</string>
+    <string name="engm_size">≈ %1$d Mo à télécharger · ≈ %2$d Mo installés</string>
+    <string name="engm_enable">Activer MausBot</string>
+    <string name="engm_install">Installer</string>
+    <string name="engm_cancel">Annuler</string>
+    <string name="engm_open">Ouvrir MausBot</string>
+    <string name="engm_remove">Désinstaller</string>
+    <string name="engm_openbot">Ouvrir OpenBot</string>
+    <string name="engm_openbot_sub">PC ou VPS</string>
+    <string name="engm_starting">Démarrage de MausBot…</string>
+    <string name="engm_stopped">MausBot est arrêté.</string>
+    <string name="engm_start">Démarrer</string>
+    <string name="engm_stop">Arrêter</string>
+    <string name="engm_retry">Réessayer</string>
+    <string name="engm_reinstall">Réinstaller</string>
+    <string name="engm_fail_port">Le port 8799 est déjà pris par une autre app : MausBot reste arrêté par sécurité.</string>
+    <string name="engm_fail_locked">MausBot n’a pas pu être réservé à Outlaw seul : il reste arrêté par sécurité.</string>
+    <string name="engm_fail_timeout">MausBot n’a pas répondu à temps.</string>
+    <string name="engm_fail_exited">MausBot s’est arrêté au démarrage.</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot tourne</string>
+    <string name="engm_install_failed">Installation interrompue. Réessaie : le téléchargement reprend là où il s’est arrêté.</string>
+    <string name="engm_fail_patch">Les fichiers de MausBot ne correspondent pas à la version verrouillée vérifiée par Outlaw : il reste arrêté par sécurité. Réinstalle MausBot pour retrouver la version vérifiée.</string>
+    <string name="engm_fail_orphan">MausBot répond encore sur le port 8799 après l’arrêt. Redémarre le téléphone si ça continue.</string>
+    <string name="engm_remove_keeps_data">Tes conversations MausBot restent sur le téléphone après la désinstallation.</string>
+</resources>

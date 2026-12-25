@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #4 (lane v021): engine page, audit 3, polish, design system. -->
+<resources>
+    <string name="v022d_version">Version</string>
+    <string name="v022d_up_to_date">Up to date</string>
+    <string name="v022d_check">Check</string>
+    <string name="v022d_update">Update</string>
+    <string name="v022d_add_my_key">Add my key</string>
+    <string name="v022d_ctrl_c">Stop (Ctrl+C)</string>
+</resources>

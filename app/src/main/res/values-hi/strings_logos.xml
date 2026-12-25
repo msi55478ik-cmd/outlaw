@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LOGOS2-d: licences dialog entry for the engine/provider logos -->
+    <string name="licences_logos">इंजन और प्रदाता लोगो: उनके मालिकों के ट्रेडमार्क (Anthropic, Google, OpenAI…)</string>
+    <string name="licences_logos_kind">ट्रेडमार्क</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">Ne garder que certains morceaux</string>
+    <string name="uxh_allow_hunks">Autoriser %1$d/%2$d morceaux</string>
+    <string name="uxh_todo_title">Tâches · %1$d/%2$d</string>
+    <string name="uxh_recap_title">Récap</string>
+    <string name="uxh_budget_reached">Budget atteint · continuer ?</string>
+    <string name="uxh_budget_continue">Continuer</string>
+    <string name="uxh_suggestions_label">Réponses suggérées</string>
+    <string name="uxh_tools_title">Outils du projet</string>
+    <string name="uxh_tools_cmd">Exporter, importer, skills, plugins</string>
+    <string name="uxh_skillify">Faire une skill de ça</string>
+    <string name="uxh_skill_done">Skill créée : %1$s</string>
+    <string name="uxh_plugins">Plugins du dépôt</string>
+    <string name="uxh_plugin_allow">Autoriser</string>
+    <string name="uxh_plugin_revoke">Retirer</string>
+    <string name="uxh_plugins_none">Aucun plugin</string>
+    <string name="uxh_import_rules">Importer les règles d’autres agents</string>
+    <string name="uxh_import_done">%1$d éléments importés</string>
+    <string name="uxh_export">Exporter la dernière session</string>
+    <string name="uxh_import_session">Importer une session</string>
+    <string name="uxh_export_done">Session exportée</string>
+    <string name="uxh_export_none">Aucune session à exporter</string>
+    <string name="uxh_import_failed">Fichier de session illisible</string>
+    <string name="uxh_close">Fermer</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">Continue là où tu t’es arrêté.</string>
+    <string name="uxh_budget_cap">Plafond</string>
+    <string name="uxh_budget_cap_set">Plafond actif</string>
+    <string name="uxh_budget_cap_title">Plafond de budget du projet</string>
+    <string name="uxh_budget_cap_tokens">Jetons (milliers)</string>
+    <string name="uxh_budget_cap_cost">Coût ($)</string>
+    <string name="uxh_budget_cap_mb">Données (Mo)</string>
+    <string name="uxh_budget_cap_save">Enregistrer</string>
+    <string name="uxh_specs">Cahiers</string>
+    <string name="uxh_specs_none">Aucun cahier</string>
+    <string name="uxh_spec_progress">« %1$s » · %2$s tâches</string>
+    <string name="uxh_spec_run">Tâche %1$d : %2$s</string>
+</resources>

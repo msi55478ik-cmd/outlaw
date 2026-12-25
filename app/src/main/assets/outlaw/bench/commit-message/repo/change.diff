@@ -1,0 +1,16 @@
+diff --git a/net/client.py b/net/client.py
+index 3b1c2aa..9f0e4d1 100644
+--- a/net/client.py
++++ b/net/client.py
+@@ -8,9 +8,12 @@ import urllib.request
+ DEFAULT_TIMEOUT = 10
+
+
+-def get(url):
+-    with urllib.request.urlopen(url) as r:
++def get(url, timeout=DEFAULT_TIMEOUT):
++    """GET with a timeout so a dead 4G link cannot hang the app."""
++    if timeout <= 0:
++        raise ValueError("timeout must be positive")
++    with urllib.request.urlopen(url, timeout=timeout) as r:
+         return r.read()

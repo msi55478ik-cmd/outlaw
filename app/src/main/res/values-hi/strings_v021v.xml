@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.1, lane V (résultats) : plein écran, lecteur PDF, export PDF, navigateur intégré, commenter une capture, graphiques. -->
+<resources>
+    <string name="v021v_full_screen">पूरी स्क्रीन</string>
+    <string name="v021v_export_pdf">PDF में निर्यात करें</string>
+    <string name="v021v_share">शेयर करें</string>
+    <string name="v021v_close">बंद करें</string>
+    <string name="v021v_reply_title">जवाब</string>
+    <string name="v021v_pdf_page">पेज %1$d / %2$d</string>
+    <string name="v021v_pdf_unreadable">यह PDF यहाँ नहीं खुलती।</string>
+    <string name="v021v_open_with">दूसरे ऐप में खोलें</string>
+    <string name="v021v_web_back">पीछे</string>
+    <string name="v021v_web_forward">आगे</string>
+    <string name="v021v_web_reload">फिर से लोड करें</string>
+    <string name="v021v_web_open_out">ब्राउज़र में खोलें</string>
+    <string name="v021v_web_secure">सुरक्षित कनेक्शन</string>
+    <string name="v021v_web_not_secure">असुरक्षित कनेक्शन</string>
+    <string name="v021v_web_loading">लोड हो रहा है…</string>
+    <string name="v021v_web_cite">उद्धरण दें</string>
+    <string name="v021v_web_cite_empty">पहले कोई हिस्सा चुनें</string>
+    <string name="v021v_comment">टिप्पणी करें</string>
+    <string name="v021v_comment_hint">कोई हिस्सा घेरने के लिए खींचें</string>
+    <string name="v021v_comment_note_hint">इस हिस्से पर आपकी टिप्पणी</string>
+    <string name="v021v_comment_add">संदेश में जोड़ें</string>
+    <string name="v021v_comment_cancel">रद्द करें</string>
+    <string name="v021v_zone_tl">ऊपर बाईं ओर</string>
+    <string name="v021v_zone_tc">ऊपर बीच में</string>
+    <string name="v021v_zone_tr">ऊपर दाईं ओर</string>
+    <string name="v021v_zone_ml">बीच में बाईं ओर</string>
+    <string name="v021v_zone_c">बीच में</string>
+    <string name="v021v_zone_mr">बीच में दाईं ओर</string>
+    <string name="v021v_zone_bl">नीचे बाईं ओर</string>
+    <string name="v021v_zone_bc">नीचे बीच में</string>
+    <string name="v021v_zone_br">नीचे दाईं ओर</string>
+    <string name="v021v_quote_image">स्क्रीनशॉट पर, %1$s वाला हिस्सा: %2$s</string>
+    <string name="v021v_quote_image_named">स्क्रीनशॉट %1$s पर, %2$s वाला हिस्सा: %3$s</string>
+    <string name="v021v_quote_page">पेज %1$s पर: “%2$s”</string>
+    <string name="v021v_chart_bar">बार चार्ट</string>
+    <string name="v021v_chart_line">लाइन चार्ट</string>
+    <string name="v021v_chart_pie">पाई चार्ट</string>
+    <string name="v021v_chart_a11y">%1$s: %2$s. %3$s</string>
+    <string name="v021v_chart_open">चार्ट पूरी स्क्रीन पर खोलें</string>
+    <string name="v021v_export_failed">निर्यात नहीं हो पाया। फिर से कोशिश करें।</string>
+    <string name="v021v_pdf_title">जवाब</string>
+    <string name="v021v_web_page_a11y">वेब पेज: %1$s</string>
+    <string name="v021v_quote_whole">स्क्रीनशॉट पर: %1$s</string>
+    <string name="v021v_quote_whole_named">स्क्रीनशॉट %1$s पर: %2$s</string>
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021t_worked">%1$s काम किया</string>
+    <string name="v021t_open">खुला</string>
+    <string name="v021t_closed">बंद</string>
+    <string name="v021t_waits_for_you">आपका इंतज़ार</string>
+    <string name="v021t_progress_working">%1$s से सोच रहा है</string>
+    <string name="v021t_progress_done">जवाब तैयार</string>
+    <string name="v021t_progress_cancelled">रद्द किया गया</string>
+    <string name="v021t_progress_failed">विफल</string>
+    <string name="v021t_tasks_title">काम</string>
+    <string name="v021t_tasks_count">%2$d में से %1$d</string>
+    <string name="v021t_task_done">हो गया</string>
+    <string name="v021t_task_todo">बाकी</string>
+    <string name="v021t_tasks_progress">काम: %2$d में से %1$d हो गए</string>
+    <string name="v021t_tasks_progress_bare">काम: %1$d हो गए</string>
+    <string name="v021t_report_title">रिपोर्ट</string>
+    <string name="v021t_report_changes">क्या बदला</string>
+    <string name="v021t_report_files">फ़ाइलें</string>
+    <string name="v021t_report_media">कैप्चर</string>
+    <string name="v021t_open_named">%1$s खोलें</string>
+    <string name="v021t_plan_title">योजना</string>
+    <string name="v021t_plan_open">योजना पढ़ें</string>
+    <string name="v021t_plan_continued">योजना के साथ आगे बढ़ा</string>
+    <string name="v021t_plan_reviewed">टिप्पणियाँ भेजी गईं</string>
+    <string name="v021t_close">बंद करें</string>
+    <string name="v021t_plan_continue_message">इस योजना के साथ आगे बढ़ो।</string>
+    <string name="v021t_plan_review_message">आगे बढ़ने से पहले, योजना पर मेरी टिप्पणियाँ:</string>
+    <string name="v021t_plan_hint">किसी हिस्से पर टिप्पणी के लिए उसे देर तक दबाएँ</string>
+    <string name="v021t_plan_comment">टिप्पणी करें</string>
+    <string name="v021t_plan_review">समीक्षा</string>
+    <string name="v021t_plan_continue">आगे बढ़ें</string>
+    <string name="v021t_quote">“%1$s”</string>
+    <string name="v021t_plan_comment_hint">इस हिस्से पर आपकी टिप्पणी</string>
+    <string name="v021t_plan_comment_save">जोड़ें</string>
+    <string name="v021t_cancel">रद्द करें</string>
+    <string name="v021t_sub_research">खोज</string>
+    <string name="v021t_sub_browser">ब्राउज़र</string>
+    <string name="v021t_sub_self">सहायक</string>
+    <string name="v021t_sub_running">चल रहा है</string>
+    <string name="v021t_sub_waiting">आपका इंतज़ार</string>
+    <string name="v021t_sub_done">पूरा</string>
+    <string name="v021t_sub_stopped">रुका</string>
+    <string name="v021t_sub_open">%1$s की बातचीत खोलें</string>
+    <string name="v021t_sub_stop_named">%1$s रोकें</string>
+    <string name="v021t_sub_stop">रोकें</string>
+    <string name="v021t_back">वापस</string>
+    <string name="v021t_sub_starting">%1$s शुरू हो रहा है…</string>
+    <string name="v021t_sub_input">%1$s को लिखें</string>
+    <string name="v021t_sub_send">%1$s को भेजें</string>
+    <string name="v021t_step_read">पढ़ना</string>
+    <string name="v021t_step_command">कमांड</string>
+    <string name="v021t_step_edit">बदलाव</string>
+    <string name="v021t_step_search">खोज</string>
+    <string name="v021t_step_other">चरण</string>
+    <string name="v021t_sub_wrote">आपने %1$s को लिखा</string>
+    <string name="v021t_sub_stop_message">सहायक @%1$s को अभी रोको।</string>
+    <plurals name="v021t_reads">
+        <item quantity="one">%d पढ़ना</item>
+        <item quantity="other">%d पढ़ना</item>
+    </plurals>
+    <plurals name="v021t_commands">
+        <item quantity="one">%d कमांड</item>
+        <item quantity="other">%d कमांड</item>
+    </plurals>
+    <plurals name="v021t_edits">
+        <item quantity="one">%d बदलाव</item>
+        <item quantity="other">%d बदलाव</item>
+    </plurals>
+    <plurals name="v021t_comments">
+        <item quantity="one">%d टिप्पणी</item>
+        <item quantity="other">%d टिप्पणियाँ</item>
+    </plurals>
+</resources>

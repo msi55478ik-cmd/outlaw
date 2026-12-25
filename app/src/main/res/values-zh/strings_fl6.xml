@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Gemini API 密钥</string>
+    <string name="fl6_key_field_label">Gemini API 密钥</string>
+    <string name="fl6_key_field_placeholder">粘贴你的密钥（AIza…）</string>
+    <string name="fl6_key_get">获取密钥</string>
+    <string name="fl6_key_verify">验证</string>
+    <string name="fl6_key_verifying">正在验证密钥…</string>
+    <string name="fl6_key_ok">密钥有效</string>
+    <string name="fl6_key_saved">已保存密钥 ····%1$s</string>
+    <string name="fl6_key_active_title">Gemini API 密钥</string>
+    <string name="fl6_key_active_sub">仅限 Gemini</string>
+    <string name="fl6_key_use_google">返回 Google 登录</string>
+    <string name="fl6_key_forget">删除密钥</string>
+    <string name="fl6_key_hint_shape">这看起来不像 Gemini 密钥（应以 AIza 开头）。</string>
+    <string name="fl6_key_show_details">查看详情</string>
+    <string name="fl6_key_error_empty">请先粘贴密钥。</string>
+    <string name="fl6_key_error_busy">请等当前任务结束后再验证。</string>
+    <string name="fl6_key_error_invalid">Google 拒绝了此密钥。请检查或新建一个。</string>
+    <string name="fl6_key_error_permission">此密钥无权访问 Gemini API。请在 AI Studio 创建密钥。</string>
+    <string name="fl6_key_error_quota">密钥配额已用完。请稍后再试或换一个密钥。</string>
+    <string name="fl6_key_error_region">你所在地区无法使用 Gemini API。</string>
+    <string name="fl6_key_error_network">无法连接 Google。请检查网络后重试。</string>
+    <string name="fl6_key_error_timeout">30 秒内无响应。请重试（网络慢？）。</string>
+    <string name="fl6_key_error_old_agy">此版本的 Antigravity 不支持密钥。请更新。</string>
+    <string name="fl6_key_error_unknown">验证失败。请查看详情。</string>
+</resources>

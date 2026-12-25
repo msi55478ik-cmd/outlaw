@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D (0.3 design) strings. Every key exists in all 7 locales. -->
+<resources>
+    <string name="d03_tab_web">网页</string>
+    <string name="d03_runtime_subtitle">私有 Linux · ARM64</string>
+    <string name="d03_runtime_environment">Ubuntu（无需 root）</string>
+    <string name="d03_tools_subtitle">已安装工具链：%1$d</string>
+    <string name="d03_sheet_remembered">已保存</string>
+    <!-- Chunk 3: conversation drawer (M12). -->
+    <string name="d03_drawer_search_hint">搜索对话</string>
+    <string name="d03_drawer_search_clear">清除搜索</string>
+    <string name="d03_drawer_pinned">已置顶</string>
+    <string name="d03_drawer_last_7_days">过去 7 天</string>
+    <string name="d03_drawer_archived">已归档</string>
+    <string name="d03_drawer_archived_empty">没有已归档的对话。</string>
+    <string name="d03_drawer_back">返回</string>
+    <string name="d03_drawer_empty">此项目中还没有对话。</string>
+    <string name="d03_drawer_results">结果</string>
+    <string name="d03_drawer_no_results">没有找到“%1$s”的结果</string>
+    <string name="d03_drawer_no_results_hint">换个词试试。会搜索标题和消息内容。</string>
+    <string name="d03_chat_rename">重命名</string>
+    <string name="d03_chat_rename_title">重命名对话</string>
+    <string name="d03_chat_rename_save">保存</string>
+    <string name="d03_chat_pin">置顶</string>
+    <string name="d03_chat_unpin">取消置顶</string>
+    <string name="d03_chat_archive">归档</string>
+    <string name="d03_chat_unarchive">取消归档</string>
+    <string name="d03_chat_delete">删除</string>
+    <string name="d03_chat_delete_title">删除此对话？</string>
+    <string name="d03_chat_delete_body">“%1$s”及其消息将从此手机删除。项目文件保持不变。</string>
+    <string name="d03_chat_deleted">对话已删除</string>
+    <string name="d03_chat_archived">对话已归档</string>
+    <string name="d03_chat_archived_label">已归档</string>
+    <string name="d03_undo">撤销</string>
+    <string name="d03_chat_working">智能体正在工作</string>
+    <string name="d03_chat_options">更多选项</string>
+    <string name="d03_plan_run">执行</string>
+    <string name="d03_new_chat_after_run">当前回复结束后可用</string>
+    <string name="d03_nav_chat">对话</string>
+</resources>

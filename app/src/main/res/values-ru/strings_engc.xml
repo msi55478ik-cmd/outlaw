@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-C: Codync (experimental engine, opened in Outlaw's terminal). Brand names stay untranslated. -->
+<resources>
+    <string name="engc_not_installed">Не установлен · %1$d МБ</string>
+    <string name="engc_no_web">Открывается в терминале</string>
+    <string name="engc_size">%1$d МБ загрузка · ≈ %2$d МБ после установки</string>
+    <string name="engc_untested">Не проверено</string>
+    <string name="engc_enable">Включить Codync</string>
+    <string name="engc_open">Открыть Codync</string>
+    <string name="engc_remove_confirm">Удалить Codync? Ваши боты и настройки Codync останутся на телефоне.</string>
+    <string name="engc_install_failed">Установка прервана. Повторите: загрузка продолжится с места остановки.</string>
+    <string name="engc_need_project">Открой проект</string>
+    <string name="engc_busy">Outlaw занят</string>
+</resources>

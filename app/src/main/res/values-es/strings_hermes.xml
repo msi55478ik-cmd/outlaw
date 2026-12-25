@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">Memoria y skills globales</string>
+    <string name="hm_title">Memoria y skills</string>
+    <string name="hm_back">Atrás</string>
+    <string name="hm_mem_section">Memoria</string>
+    <string name="hm_mem_agent">Notas del agente</string>
+    <string name="hm_mem_user">Tu perfil</string>
+    <string name="hm_usage">%1$d / %2$d car.</string>
+    <string name="hm_entries">Entradas: %1$d</string>
+    <string name="hm_skills_section">Skills</string>
+    <string name="hm_skills_empty">Sin skills</string>
+    <string name="hm_badge_agent">Creado por el agente</string>
+    <plurals name="hm_uses">
+        <item quantity="one">%1$d uso</item>
+        <item quantity="many">%1$d usos</item>
+        <item quantity="other">%1$d usos</item>
+    </plurals>
+    <string name="hm_curator_section">Limpieza</string>
+    <string name="hm_curator_run">Proponer una limpieza</string>
+    <string name="hm_curator_none">Nada que limpiar.</string>
+    <string name="hm_prune">Eliminar «%1$s»</string>
+    <string name="hm_merge">Eliminar «%1$s» (duplicado de «%2$s»)</string>
+    <string name="hm_edit_title">Editar: %1$s</string>
+    <string name="hm_edit_hint">Una entrada por §</string>
+    <string name="hm_save">Guardar</string>
+    <string name="hm_cancel">Cancelar</string>
+    <string name="hm_confirm">Eliminar</string>
+    <string name="hm_confirm_title">Confirmar la limpieza</string>
+    <string name="hm_confirm_body">Se eliminará el archivo %1$s. Es definitivo.</string>
+    <string name="hm_merge_reason">%1$d %% en común</string>
+    <string name="hm_apply_failed">No se pudo eliminar el archivo. No cambió nada.</string>
+    <string name="hm_preview_failed">No se puede preparar esta limpieza (%1$s). No se eliminará nada.</string>
+    <string name="hm_err_unsafe_path">ruta no segura</string>
+    <string name="hm_err_missing_file">archivo no encontrado</string>
+</resources>

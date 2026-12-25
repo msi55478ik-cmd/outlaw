@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3c_idle">निष्क्रिय · तैयार</string>
+    <string name="b3c_working">काम कर रहा है</string>
+    <string name="b3c_updating">अपडेट हो रहा है</string>
+    <string name="b3c_last">पिछली कार्रवाई · %1$s</string>
+    <string name="b3c_processes">प्रोसेस</string>
+    <string name="b3c_stop_all">सब रोकें</string>
+    <string name="b3c_fullscreen">फ़ुल स्क्रीन</string>
+    <string name="b3c_stat_linux">फ़ोन पर Linux</string>
+    <string name="b3c_take_title">नियंत्रण आपके हाथ में है</string>
+    <string name="b3c_take_stop">काम रोकें</string>
+    <string name="b3c_copy">कॉपी</string>
+    <string name="b3c_paste">पेस्ट</string>
+    <string name="b3c_browser">ब्राउज़र</string>
+    <plurals name="b3c_commands"><item quantity="one">%1$d कमांड</item><item quantity="other">%1$d कमांड</item></plurals>
+</resources>

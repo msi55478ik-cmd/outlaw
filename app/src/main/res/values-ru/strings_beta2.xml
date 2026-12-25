@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta2 (Guest 2026-10-24): one recovery card after a stop; the network-drop status line -->
+    <string name="b2_network_resuming">Соединение потеряно — продолжим автоматически</string>
+    <string name="b2_network_resuming_detail">Ожидание сети</string>
+    <!-- beta2: « @ » in the composer -->
+    <string name="b2_mention_busy">Занята</string>
+    <string name="b2_mention_idle">Свободна</string>
+    <string name="b2_mention_root">Корень проекта</string>
+    <string name="b2_mention_list">Файлы и сессии для упоминания</string>
+</resources>

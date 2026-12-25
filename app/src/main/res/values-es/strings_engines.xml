@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane S1 « Moteurs » (ui/engines). Brand names (Outlaw, Antigravity, Claude, DeepSeek, OpenCode, Cursor, Copilot, GitHub, Google, Gemini) stay untranslated. -->
+<resources>
+    <string name="engines_title">Motores</string>
+    <string name="engines_in_use">En uso: %1$s</string>
+    <string name="engines_check_updates">Buscar actualizaciones</string>
+    <string name="engines_checking_updates">Comprobando…</string>
+    <string name="engine_state_builtin">Integrado</string>
+    <string name="engine_state_installed">Instalado</string>
+    <string name="engine_state_not_installed">No instalado</string>
+    <string name="engine_state_installing">Instalando…</string>
+    <string name="engine_state_connected">Conectado</string>
+    <string name="engine_state_to_connect">Por conectar</string>
+    <string name="engine_state_account_blocked">Cuenta por verificar</string>
+    <string name="engine_state_key_refused">Clave rechazada</string>
+    <string name="engine_badge_active">En uso</string>
+    <string name="engine_action_install">Instalar %1$s</string>
+    <string name="engine_action_update">Actualizar</string>
+    <string name="engine_action_use">Usar %1$s</string>
+    <string name="engine_action_remove">Desinstalar</string>
+    <string name="engine_updating">Actualizando…</string>
+    <string name="engine_opencode_where">Abre un proyecto</string>
+    <string name="engine_opencode_running">OpenCode está en marcha</string>
+</resources>

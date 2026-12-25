@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding V3 (Guest 2026-10-26 11:27Z, il est confus): Bienvenue, IA, Ubuntu, launch. -->
+<resources>
+    <string name="onb3_welcome_title">Outlaw में आपका स्वागत है</string>
+    <string name="onb3_start">शुरू करें</string>
+    <string name="onb3_language">भाषा: %1$s</string>
+    <string name="onb3_back">वापस</string>
+    <string name="onb3_ai_title">AI कैसे चलाना चाहते हैं?</string>
+    <string name="onb3_ai_key_title">API कुंजी पेस्ट करें</string>
+    <string name="onb3_recommended">सुझाया गया</string>
+    <string name="onb3_ai_key_field">आपकी API कुंजी</string>
+    <string name="onb3_ai_key_ok">%1$s कुंजी पहचानी गई</string>
+    <string name="onb3_ai_key_unknown">यह Anthropic (sk-ant-…) या OpenRouter (sk-or-…) कुंजी नहीं है।</string>
+    <string name="onb3_ai_account_title">खाते से साइन इन करें</string>
+    <string name="onb3_account_claude">Claude</string>
+    <string name="onb3_account_google">Google</string>
+    <string name="onb3_continue">जारी रखें</string>
+    <string name="onb3_later">बाद में देखूँगा</string>
+    <string name="onb3_ubuntu_title">Ubuntu इंस्टॉल करें</string>
+    <string name="onb3_ubuntu_size">%1$s डाउनलोड करना है</string>
+    <string name="onb3_ubuntu_free">इस फ़ोन पर %1$s खाली</string>
+    <string name="onb3_ubuntu_once">नेटवर्क टूटने पर अपने-आप फिर शुरू होता है</string>
+    <string name="onb3_ubuntu_low_space">जगह कम है: इंस्टॉल रुके तो कुछ जगह खाली करें।</string>
+    <string name="onb3_ubuntu_install">इंस्टॉल करें (%1$s)</string>
+    <string name="onb3_ubuntu_install_plain">इंस्टॉल करें</string>
+    <string name="onb3_ubuntu_downloading">डाउनलोड हो रहा है…</string>
+    <string name="onb3_ubuntu_unpacking">इंस्टॉल हो रहा है…</string>
+    <string name="onb3_ubuntu_background">बैकग्राउंड में जारी रखें</string>
+    <string name="onb3_ubuntu_pause">रोकें</string>
+    <string name="onb3_ubuntu_error_title">इंस्टॉल रुक गया</string>
+    <string name="onb3_ubuntu_error_offline">इंटरनेट कनेक्शन नहीं है। फिर से जुड़ें, जहाँ रुका था वहीं से शुरू होगा।</string>
+    <string name="onb3_ubuntu_kept">पहले डाउनलोड हुए %1$s रखे गए हैं।</string>
+    <string name="onb3_ubuntu_paused">रुका हुआ, %1$s पहले ही डाउनलोड।</string>
+    <string name="onb3_retry">फिर से कोशिश करें</string>
+    <string name="onb3_resume">फिर शुरू करें</string>
+    <string name="onb3_connect_title">अपना %1$s खाता जोड़ें</string>
+    <string name="onb3_launch_starting">शुरू हो रहा है…</string>
+    <!-- Round 2 (critic CRITIC_ONB_R1 M2/S1/S2/S3/N2): friendly startup errors, key paste/eye/help, step dots. -->
+    <string name="onb3_err_space">जगह कम है: %1$s चाहिए, %2$s खाली है। कुछ जगह खाली करें, फिर दोबारा कोशिश करें।</string>
+    <string name="onb3_err_space_free">इस फ़ोन पर जगह कम है (%1$s खाली)। कुछ जगह खाली करें, फिर दोबारा कोशिश करें।</string>
+    <string name="onb3_err_space_plain">इस फ़ोन पर जगह कम है। कुछ जगह खाली करें, फिर दोबारा कोशिश करें।</string>
+    <string name="onb3_err_network">डाउनलोड के दौरान कनेक्शन टूट गया। फिर से कोशिश करें: जहाँ रुका था वहीं से शुरू होगा।</string>
+    <string name="onb3_err_server">डाउनलोड सर्वर अभी जवाब नहीं दे रहा। कुछ मिनट बाद फिर से कोशिश करें।</string>
+    <string name="onb3_err_cert">सुरक्षित कनेक्शन अस्वीकार हो गया। फ़ोन की तारीख़ और समय जाँचें, या Wi-Fi का साइन-इन पेज खोलें, फिर दोबारा कोशिश करें।</string>
+    <string name="onb3_err_corrupt">डाउनलोड की गई फ़ाइल खराब है। नई कॉपी पाने के लिए फिर से कोशिश करें।</string>
+    <string name="onb3_err_other">किसी अनपेक्षित समस्या से इंस्टॉल रुक गया। फिर से कोशिश करें; दोबारा हो तो विवरण खोलें।</string>
+    <string name="onb3_err_details">विवरण</string>
+    <string name="onb3_err_details_hide">विवरण छिपाएँ</string>
+    <string name="onb3_err_copy">कॉपी करें</string>
+    <string name="onb3_err_copied">कॉपी हो गया</string>
+    <string name="onb3_key_paste">पेस्ट करें</string>
+    <string name="onb3_key_show">कुंजी दिखाएँ</string>
+    <string name="onb3_key_hide">कुंजी छिपाएँ</string>
+    <string name="onb3_key_placeholder">sk-ant-… या sk-or-…</string>
+    <string name="onb3_key_where">कुंजी कहाँ मिलेगी?</string>
+    <string name="onb3_key_where_title">API कुंजी पाएँ</string>
+    <string name="onb3_key_where_anthropic">Anthropic (Claude)</string>
+    <string name="onb3_key_where_openrouter">OpenRouter (कई मॉडल)</string>
+    <string name="onb3_step">चरण %1$d / %2$d</string>
+    <string name="onb3_dl_left_minutes">लगभग %1$d मिनट बाकी</string>
+    <string name="onb3_bg_on">चालू</string>
+    <string name="onb3_bg_off">बंद</string>
+</resources>

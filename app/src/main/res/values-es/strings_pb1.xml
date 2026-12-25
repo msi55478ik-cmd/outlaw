@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s tokens · %2$.1f MB · %3$.2f $</string>
+    <string name="pb1_meter_cache">caché %1$d</string>
+    <string name="pb1_over_tokens">tokens</string>
+    <string name="pb1_over_cost">coste</string>
+    <string name="pb1_over_data">datos</string>
+    <string name="pb1_cmd_cost">Contador de la sesión: %1$s</string>
+    <string name="pb1_not_measured">sin medir</string>
+    <string name="pb1_cmd_compact">/compact: el contexto se resume automáticamente cerca del límite; usa Resumir en el menú del hilo para hacerlo ahora.</string>
+    <string name="pb1_cmd_undo">/undo: usa Deshacer en el último cambio (punto de restauración) del hilo.</string>
+    <string name="pb1_cmd_model">/model: elige el modelo en el selector del compositor.</string>
+    <string name="pb1_bang_refused">(rechazado: el comando no se ejecutó)</string>
+    <string name="pb1_shell_unavailable">shell no disponible</string>
+    <string name="pb1_refused">Rechazado</string>
+    <string name="pb1_error">Error</string>
+    <string name="pb1_hunks_all_rejected">Cambio rechazado (%1$d bloques)</string>
+    <string name="pb1_hunks_some_rejected">%1$d bloque(s) rechazado(s)</string>
+    <string name="pb1_hunks_stale">Cambio no aplicado: el archivo cambió después de la revisión</string>
+    <string name="pb1_disk_free">%1$.1f GB libres</string>
+    <string name="pb1_disk_freed">%1$.0f MB liberados</string>
+    <string name="pb1_disk_free_of">%1$.1f GB libres de %2$.1f</string>
+    <string name="pb1_compact_busy">No se puede resumir durante una ejecución: vuelve a enviar /compact cuando termine.</string>
+</resources>

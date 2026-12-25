@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1 R3: a failed step in plain words (never the harness's own names). -->
+    <string name="chatfix_fail_approval_timeout">授权已过期</string>
+    <string name="chatfix_fail_interrupted">操作已中断</string>
+</resources>

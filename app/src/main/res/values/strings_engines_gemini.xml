@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-gem: Gemini CLI engine row and key card. -->
+<resources>
+    <string name="agent_title_gemini_cli" translatable="false">Gemini CLI</string>
+    <string name="engine_gemini_key_title">Gemini API key</string>
+    <string name="engine_gemini_size">21 MB</string>
+    <string name="engine_gemini_model_title">Model</string>
+    <string name="engine_gemini_model_auto">Auto</string>
+</resources>

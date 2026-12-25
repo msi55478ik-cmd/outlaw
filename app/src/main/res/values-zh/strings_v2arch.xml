@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 2.0 architecture (v2b): telemetry gauge, activity rows, review card, ask_user, file conflict, RRSI ledger, engine pill -->
+    <string name="v2_ctx_percent">%1$d%%</string>
+    <string name="v2_tok_s">%1$s tok/s</string>
+    <string name="v2_gauge_cd_ctx">上下文 %1$s</string>
+    <string name="v2_gauge_cd_rate">每秒 %1$s 个 token</string>
+    <string name="v2_ctx_below_one" formatted="false">&lt;1%</string>
+    <string name="v2_tokens_in_out">输入 %1$s · 输出 %2$s</string>
+    <string name="v2_estimated">估算</string>
+    <string name="v2_review_title">附证据的审阅</string>
+    <string name="v2_review_checks_ok">检查通过</string>
+    <string name="v2_review_checks_failed">检查失败</string>
+    <string name="v2_review_open">打开更改</string>
+    <string name="v2_review_files">已更改 %1$d 个文件</string>
+    <string name="v2_unread_suffix">[%1$d 条未读]</string>
+    <string name="v2_ledger_title">Studio · RRSI 日志</string>
+    <string name="v2_probe_pass">通过</string>
+    <string name="v2_probe_fail">失败</string>
+    <string name="v2_probe_pending">测试中</string>
+    <string name="v2_apply">应用</string>
+    <string name="v2_rollback">回滚</string>
+    <string name="v2_tokens_delta">%1$s token</string>
+    <string name="v2_probe_rejected">已拒绝</string>
+</resources>

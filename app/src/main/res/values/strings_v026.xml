@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.6 item 1: notification channel for group rooms. -->
+    <string name="v026_room_channel">Rooms</string>
+    <!-- 0.2.6 item 1: two agents answered each other three times; the room rests until the person decides. -->
+    <string name="v026_room_loop_title">%1$s and %2$s are going round in circles</string>
+    <string name="v026_room_loop_text">They answered each other three times without moving on. Your call.</string>
+    <!-- 0.2.6 item 1: an agent named a teammate in its answer on a team ticket; the teammate's task (agent → agent). -->
+    <string name="v026_team_mention_agent">%1$s hands over to you on the ticket “%2$s”: %3$s</string>
+    <!-- 0.2.6 item 1: the person named an agent (@Nom) in a ticket comment; that agent's task. -->
+    <string name="v026_team_mention_person">On the team ticket “%1$s”, you are asked: %2$s</string>
+    <!-- 0.2.6 item 1: the agent's own git worktree of the project (agent page, Ordinateur tab). -->
+    <string name="v026_copy_title">Copy of the project</string>
+    <string name="v026_copy_where">Branch %1$s · folder %2$s</string>
+    <string name="v026_copy_none">No copy yet. It is made the first time %1$s works in a project tracked by git.</string>
+    <string name="v026_copy_create">Make its copy</string>
+    <string name="v026_copy_changes">Files changed: %1$d · lines +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">Not saved yet: %1$d</string>
+    <string name="v026_copy_up_to_date">Nothing to merge: the copy matches the project.</string>
+    <string name="v026_copy_compare">Compare</string>
+    <string name="v026_copy_merge">Merge</string>
+    <string name="v026_copy_merge_title">Merge %1$s’s work into the project?</string>
+    <string name="v026_copy_merge_body">Its changes are saved in its name, then merged as one commit. Nothing is sent online.</string>
+    <string name="v026_copy_later">Not yet</string>
+    <string name="v026_copy_merged">Merged: %1$d files.</string>
+    <string name="v026_copy_conflict">Conflict on %1$s: nothing was merged. Ask %2$s to start again from the project.</string>
+    <string name="v026_copy_no_git">This project is not tracked by git, so there is no copy.</string>
+    <string name="v026_copy_no_commit">The project has no commit yet: save it once, then the copy can be made.</string>
+    <string name="v026_copy_no_linux">Linux is not installed yet: the copy needs it.</string>
+    <string name="v026_copy_git_failed">Git refused the operation; nothing was changed.</string>
+    <!-- 0.2.6 item 1: engine brief line telling the agent where its copy is (never shown in the chat). -->
+    <string name="v026_copy_brief">Your copy of the project: %1$s (branch %2$s). Work and commit only in that folder; the person will merge your work.</string>
+    <!-- 0.2.6 item 1: switch in the delete-agent dialog, off by default. -->
+    <string name="v026_copy_delete_too">Also delete its copy of the project (work not merged stays on its branch)</string>
+    <!-- 0.2.6 item 1: commit message when the person merges an agent's copy. -->
+    <string name="v026_copy_commit">Work of %1$s</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="one">%d more row</item>
+        <item quantity="other">%d more rows</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">Allow</string>
+    <string name="v026_mausbot_deny">Deny</string>
+    <string name="v026_mausbot_reply">Reply</string>
+    <string name="v026_mausbot_done">Done</string>
+    <string name="v026_mausbot_answer_hint">Your answer</string>
+    <string name="v026_mausbot_send">Send</string>
+    <string name="v026_mausbot_sent">Sent to %1$s</string>
+    <string name="v026_mausbot_not_sent">Not sent: MausBot did not take it. Try again, or open MausBot.</string>
+</resources>

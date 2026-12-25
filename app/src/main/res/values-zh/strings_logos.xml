@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LOGOS2-d: licences dialog entry for the engine/provider logos -->
+    <string name="licences_logos">引擎和提供商标志：其各自所有者的商标（Anthropic、Google、OpenAI…）</string>
+    <string name="licences_logos_kind">商标</string>
+</resources>

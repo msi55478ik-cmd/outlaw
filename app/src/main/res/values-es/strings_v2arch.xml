@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 2.0 architecture (v2b): telemetry gauge, activity rows, review card, ask_user, file conflict, RRSI ledger, engine pill -->
+    <string name="v2_ctx_percent">%1$d %%</string>
+    <string name="v2_tok_s">%1$s tok/s</string>
+    <string name="v2_gauge_cd_ctx">Contexto %1$s</string>
+    <string name="v2_gauge_cd_rate">%1$s tokens por segundo</string>
+    <string name="v2_ctx_below_one" formatted="false">&lt;1 %</string>
+    <string name="v2_tokens_in_out">%1$s entrada · %2$s salida</string>
+    <string name="v2_estimated">estimado</string>
+    <string name="v2_review_title">Revisión con pruebas</string>
+    <string name="v2_review_checks_ok">Comprobaciones superadas</string>
+    <string name="v2_review_checks_failed">Comprobaciones fallidas</string>
+    <string name="v2_review_open">Abrir los cambios</string>
+    <string name="v2_review_files">%1$d archivos modificados</string>
+    <string name="v2_unread_suffix">[%1$d sin leer]</string>
+    <string name="v2_ledger_title">Studio · registro RRSI</string>
+    <string name="v2_probe_pass">superado</string>
+    <string name="v2_probe_fail">fallido</string>
+    <string name="v2_probe_pending">en prueba</string>
+    <string name="v2_apply">Aplicar</string>
+    <string name="v2_rollback">Revertir</string>
+    <string name="v2_tokens_delta">%1$s tokens</string>
+    <string name="v2_probe_rejected">rechazado</string>
+</resources>

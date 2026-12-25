@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Clave API de Gemini</string>
+    <string name="fl6_key_field_label">Clave API de Gemini</string>
+    <string name="fl6_key_field_placeholder">Pega tu clave (AIza…)</string>
+    <string name="fl6_key_get">Obtener una clave</string>
+    <string name="fl6_key_verify">Comprobar</string>
+    <string name="fl6_key_verifying">Comprobando la clave…</string>
+    <string name="fl6_key_ok">Clave OK</string>
+    <string name="fl6_key_saved">Clave guardada ····%1$s</string>
+    <string name="fl6_key_active_title">Clave API de Gemini</string>
+    <string name="fl6_key_active_sub">Solo Gemini</string>
+    <string name="fl6_key_use_google">Volver a iniciar sesión con Google</string>
+    <string name="fl6_key_forget">Borrar la clave</string>
+    <string name="fl6_key_hint_shape">No parece una clave de Gemini (empieza por AIza).</string>
+    <string name="fl6_key_show_details">Ver detalles</string>
+    <string name="fl6_key_error_empty">Primero pega tu clave.</string>
+    <string name="fl6_key_error_busy">Espera a que termine la tarea actual y luego comprueba.</string>
+    <string name="fl6_key_error_invalid">Google rechaza esta clave. Revísala o crea una nueva.</string>
+    <string name="fl6_key_error_permission">Esta clave no tiene acceso a la API de Gemini. Crea una clave en AI Studio.</string>
+    <string name="fl6_key_error_quota">Se agotó la cuota de la clave. Inténtalo más tarde o usa otra clave.</string>
+    <string name="fl6_key_error_region">La API de Gemini no está disponible en tu región.</string>
+    <string name="fl6_key_error_network">Sin conexión con Google. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="fl6_key_error_timeout">Sin respuesta en 30 s. Inténtalo de nuevo (¿red lenta?).</string>
+    <string name="fl6_key_error_old_agy">Esta versión de Antigravity no admite claves. Actualízala.</string>
+    <string name="fl6_key_error_unknown">La comprobación falló. Mira los detalles.</string>
+</resources>

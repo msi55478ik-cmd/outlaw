@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">الزجاج</string>
+    <string name="m_verre_clair">شفاف</string>
+    <string name="m_verre_equilibre">متوازن</string>
+    <string name="m_verre_teinte">معتم</string>
+    <string name="m_verre_forced">يفرضه Android</string>
+    <string name="m_verre_preview">معاينة</string>
+    <string name="m_verre_preview_hint">رسالة</string>
+    <string name="m_quality_title">جودة الزجاج</string>
+    <string name="m_quality_auto">تلقائي</string>
+    <string name="m_quality_complet">كامل</string>
+    <string name="m_quality_allege">خفيف</string>
+    <string name="m_quality_warning">قد يبطئ هذا الهاتف.</string>
+    <string name="m_quality_current">الآن: %1$s</string>
+    <string name="m_tier_a">زجاج كامل</string>
+    <string name="m_tier_b">ضبابية</string>
+    <string name="m_tier_c">معتم</string>
+    <string name="m_tier_teinte">ملوّن</string>
+    <string name="m_reduce_motion">تقليل الحركة</string>
+    <string name="m_system_anim_off">الرسوم المتحركة متوقفة في إعدادات Android.</string>
+    <string name="m_high_contrast_note">يفرضه Android</string>
+    <string name="m_section_motion">الحركة والشفافية</string>
+    <string name="m_banc_title">مختبر الزجاج</string>
+    <string name="m_banc_scene_defilement">التمرير</string>
+    <string name="m_banc_scene_streaming">البث</string>
+    <string name="m_banc_scene_micro">مصغّر</string>
+    <string name="m_banc_scene_partout">في كل مكان</string>
+    <string name="m_banc_start">ابدأ</string>
+    <string name="m_banc_stop">أوقف</string>
+    <string name="m_banc_copy">نسخ القياسات</string>
+    <string name="m_banc_copied">تم نسخ القياسات</string>
+    <string name="m_banc_frames">الإطارات: %1$d</string>
+    <string name="m_banc_tier">المستوى</string>
+    <string name="m_pill_new">جديد</string>
+    <string name="m_pill_waiting">بانتظار ردّك</string>
+</resources>

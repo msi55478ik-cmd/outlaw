@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-mcp: Connecteurs (one page: search, chips, rows with a 3-6 word line, Ajouter une URL). -->
+<resources>
+    <string name="v22mcp_chip_all">全部</string>
+    <string name="v22mcp_chip_connected">已连接</string>
+    <string name="v22mcp_add_url">添加 URL</string>
+    <string name="v22mcp_empty">没有连接器</string>
+    <string name="v22mcp_open">打开</string>
+    <string name="v22mcp_shelf_creative">创作</string>
+    <string name="v22mcp_shelf_commerce">商务</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX-B S4 (chat-first): attach a conversation to a project or to nothing. -->
+<resources>
+    <string name="uxb_attach_title">Associer à un projet</string>
+    <string name="uxb_attach_none">Aucun projet</string>
+    <string name="uxb_attach_none_hint">Conversation libre</string>
+    <string name="uxb_attach_busy">Conversation occupée</string>
+    <string name="uxb_attach_asking">Conversation occupée</string>
+    <string name="uxb_attach_failed">Impossible de déplacer cette conversation. Rien n’a été perdu.</string>
+    <string name="uxb_attach_selected">Sélectionné</string>
+    <string name="uxb_chat_moving">Cette conversation est en cours de déplacement. Réessaie dans un instant.</string>
+    <string name="uxb_attach_queued">Conversation occupée</string>
+    <string name="uxb_attach_files_kept">La conversation a été déplacée, mais ses pièces jointes sont restées à l’ancien endroit.</string>
+</resources>

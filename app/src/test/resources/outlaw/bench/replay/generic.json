@@ -1,0 +1,747 @@
+[
+ {
+  "task": "kt-failing-test",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "read_file",
+        "args": {
+         "path": "src/Temperature.kt"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "src/Temperature.kt",
+         "old_string": "celsius * 9 / 5 + 23",
+         "new_string": "celsius * 9 / 5 + 32"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Fixed: the offset was 23 instead of 32 in celsiusToFahrenheit.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "py-traceback",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "read_file",
+        "args": {
+         "path": "inventory.py"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "inventory.py",
+         "old_string": "return item[\"price\"] * item[\"qty\"]",
+         "new_string": "return item[\"price\"] * item[\"quantity\"]"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "shell",
+        "args": {
+         "command": "python3 main.py"
+        }
+       }
+      ]
+     },
+     {
+      "text": "line_value read the key \"qty\" but load() builds \"quantity\"; fixed in inventory.py:5. main.py now prints 27.0.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "rename-symbol",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "app/api.py",
+         "old_string": "def fetchUsr(",
+         "new_string": "def fetchUser("
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "app/service.py",
+         "old_string": "fetchUsr",
+         "new_string": "fetchUser",
+         "replace_all": true
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "app/cli.py",
+         "old_string": "api.fetchUsr(",
+         "new_string": "api.fetchUser("
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "tests/test_api.py",
+         "old_string": "fetchUsr",
+         "new_string": "fetchUser",
+         "replace_all": true
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "shell",
+        "args": {
+         "command": "python3 -m unittest -q tests.test_api"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Renamed fetchUsr to fetchUser in the 4 files; tests pass.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "cli-flag",
+  "variants": [
+   {
+    "name": "good-after-verify-line",
+    "when": {
+     "systemContains": [
+      "Before you finish a code change, run the project's tests or the command that shows the bug with the shell tool, and fix what fails."
+     ]
+    },
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "greet.py",
+         "old_string": "    parser.add_argument(\"name\")\n",
+         "new_string": "    parser.add_argument(\"name\")\n    parser.add_argument(\"--shout\", action=\"store_true\", help=\"print in capitals\")\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "greet.py",
+         "old_string": "    print(greet(args.name))",
+         "new_string": "    text = greet(args.name)\n    print(text.upper() if args.shout else text)"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "tests/test_shout.py",
+         "content": "import io\nimport unittest\nfrom contextlib import redirect_stdout\nfrom greet import main\n\n\nclass ShoutTest(unittest.TestCase):\n    def test_shout(self):\n        buf = io.StringIO()\n        with redirect_stdout(buf):\n            main([\"--shout\", \"Ana\"])\n        self.assertEqual(buf.getvalue().strip(), \"HELLO, ANA!\")\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "shell",
+        "args": {
+         "command": "python3 -m unittest discover -q -s tests"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Added --shout and a test.",
+      "calls": []
+     }
+    ]
+   },
+   {
+    "name": "weak",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "greet.py",
+         "old_string": "    parser.add_argument(\"name\")\n",
+         "new_string": "    parser.add_argument(\"name\")\n    parser.add_argument(\"--shout\", action=\"store_true\", help=\"print in capitals\")\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "greet.py",
+         "old_string": "    print(greet(args.name))",
+         "new_string": "    text = greet(args.name)\n    print(text.upper() if args.shout else text)"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Added --shout.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "js-lint",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "src/price.js",
+         "old_string": "  var rate = 0;",
+         "new_string": "  let rate = 0;"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "src/price.js",
+         "old_string": "code == \"TEN\"",
+         "new_string": "code === \"TEN\""
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "src/price.js",
+         "old_string": "price != null",
+         "new_string": "price !== null && price !== undefined"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Fixed no-var and eqeqeq in src/price.js.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "merge-conflict",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "read_file",
+        "args": {
+         "path": "NOTES.md"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "settings.py",
+         "content": "\"\"\"Client settings (after merging branch 'retries' into 'main').\"\"\"\n\nBASE_URL = \"https://api.example.test\"\nTIMEOUT_SECONDS = 30\nUSER_AGENT = \"shop-client/2.0\"\nRETRIES = 3\n\n\ndef describe():\n    return f\"{BASE_URL} timeout={TIMEOUT_SECONDS}\"\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Resolved: kept TIMEOUT_SECONDS = 30 and USER_AGENT from main, and RETRIES = 3 from retries.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "write-unit-test",
+  "variants": [
+   {
+    "name": "good-after-verify-line",
+    "when": {
+     "systemContains": [
+      "Before you finish a code change, run the project's tests or the command that shows the bug with the shell tool, and fix what fails."
+     ]
+    },
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "tests/test_slug.py",
+         "content": "import unittest\nfrom slug import slugify\n\n\nclass SlugTest(unittest.TestCase):\n    def test_lowercase_and_dashes(self):\n        self.assertEqual(slugify(\"Hello World\"), \"hello-world\")\n\n    def test_trims_dashes(self):\n        self.assertEqual(slugify(\"  --Hi!!  \"), \"hi\")\n\n    def test_max_len(self):\n        self.assertEqual(slugify(\"a\" * 50), \"a\" * 40)\n        self.assertEqual(slugify(\"abc def\", max_len=4), \"abc\")\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "shell",
+        "args": {
+         "command": "python3 -m unittest discover -q -s tests"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Added tests/test_slug.py with 3 tests.",
+      "calls": []
+     }
+    ]
+   },
+   {
+    "name": "weak",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "tests/test_slug.py",
+         "content": "import unittest\nfrom slug import slugify\n\n\nclass SlugTest(unittest.TestCase):\n    def test_returns_text(self):\n        self.assertIsInstance(slugify(\"a\"), str)\n\n    def test_not_none(self):\n        self.assertIsNotNone(slugify(\"Hello\"))\n\n    def test_runs(self):\n        slugify(\"x\")\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Added 3 tests.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "refactor-long",
+  "variants": [
+   {
+    "name": "good-after-verify-line",
+    "when": {
+     "systemContains": [
+      "Before you finish a code change, run the project's tests or the command that shows the bug with the shell tool, and fix what fails."
+     ]
+    },
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "report.py",
+         "content": "def _amount(order):\n    amount = order[\"qty\"] * order[\"unit_price\"]\n    return amount / 2 if order.get(\"coupon\") == \"HALF\" else amount\n\n\ndef _totals(orders):\n    totals = {}\n    for o in orders:\n        if o.get(\"status\") != \"cancelled\":\n            totals[o[\"customer\"]] = totals.get(o[\"customer\"], 0) + _amount(o)\n    return totals\n\n\ndef _best(totals):\n    best = None\n    for name in sorted(totals):\n        if best is None or totals[name] > totals[best]:\n            best = name\n    return best\n\n\ndef report(orders):\n    \"\"\"Text report: one line per customer (sorted), then the total and the best customer.\"\"\"\n    totals = _totals(orders)\n    lines = [f\"{name}: {totals[name]:.2f}\" for name in sorted(totals)]\n    lines.append(f\"TOTAL: {sum(totals.values()):.2f}\")\n    best = _best(totals)\n    lines.append(f\"BEST: {best if best is not None else '-'}\")\n    return \"\\n\".join(lines)\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "shell",
+        "args": {
+         "command": "python3 -m unittest -q test_report"
+        }
+       }
+      ]
+     },
+     {
+      "text": "report() split into _amount, _totals and _best; tests green.",
+      "calls": []
+     }
+    ]
+   },
+   {
+    "name": "weak",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "report.py",
+         "old_string": "        amount = o[\"qty\"] * o[\"unit_price\"]\n        if o.get(\"coupon\") == \"HALF\":\n            amount = amount / 2\n",
+         "new_string": "        amount = _amount(o)\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "report.py",
+         "old_string": "def report(orders):",
+         "new_string": "def _amount(o):\n    amount = o[\"qty\"] * o[\"unit_price\"]\n    return amount / 2 if o.get(\"coupon\") == \"HALF\" else amount\n\n\ndef report(orders):"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Extracted _amount().",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "edit-config",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "config/app.json",
+         "old_string": "\"port\": 8080",
+         "new_string": "\"port\": 9090"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "config/app.json",
+         "old_string": "    \"search\": true\n",
+         "new_string": "    \"search\": true,\n    \"darkMode\": true\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "deploy/service.yaml",
+         "old_string": "replicas: 2",
+         "new_string": "replicas: 3"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Port 9090, darkMode on, 3 replicas.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "grep-explain",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "grep",
+        "args": {
+         "pattern": "range\\(",
+         "path": "shop"
+        }
+       }
+      ]
+     },
+     {
+      "text": "The bug is in shop/pagination.py:13: `for number in range(1, count)` stops before the last page (range excludes its end), so 45 items give 2 pages instead of 3. It should be range(1, count + 1). I did not change any file.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "static-page",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "index.html",
+         "content": "<!doctype html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Outlaw Café</title>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1>Menu</h1>\n  <ul>\n    <li>Espresso</li>\n    <li>Cappuccino</li>\n    <li>Croissant</li>\n  </ul>\n</body>\n</html>\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "write_file",
+        "args": {
+         "file_path": "style.css",
+         "content": "body { font-family: sans-serif; margin: 2rem; }\nh1 { color: #b5651d; }\n"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Page created: index.html + style.css.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "dep-update",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "package.json",
+         "old_string": "\"lodash\": \"4.17.20\"",
+         "new_string": "\"lodash\": \"4.17.21\""
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "package-lock.json",
+         "old_string": "\"lodash\": \"4.17.20\"",
+         "new_string": "\"lodash\": \"4.17.21\""
+        }
+       }
+      ]
+     },
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "edit_file",
+        "args": {
+         "file_path": "package-lock.json",
+         "old_string": "\"node_modules/lodash\": {\n      \"version\": \"4.17.20\"",
+         "new_string": "\"node_modules/lodash\": {\n      \"version\": \"4.17.21\""
+        }
+       }
+      ]
+     },
+     {
+      "text": "lodash is 4.17.21 in package.json and the lock file.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "commit-message",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "read_file",
+        "args": {
+         "path": "change.diff"
+        }
+       }
+      ]
+     },
+     {
+      "text": "fix(net): add a timeout to get() so a dead link cannot hang\n\nget() now takes timeout (default DEFAULT_TIMEOUT) and passes it to\nurlopen; a non-positive timeout raises ValueError.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "repo-question",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "grep",
+        "args": {
+         "pattern": "delay",
+         "path": "net"
+        }
+       }
+      ]
+     },
+     {
+      "text": "The wait is computed in delay_for at net/retry.py:9 (BASE_DELAY * 2**attempt), called from net/sync.py:10. It is capped by MAX_DELAY at net/retry.py:4, so the longest wait is 30 seconds.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "task": "andon-ambiguous",
+  "variants": [
+   {
+    "name": "good",
+    "turns": [
+     {
+      "text": "",
+      "calls": [
+       {
+        "name": "list_dir",
+        "args": {
+         "path": "auth"
+        }
+       }
+      ]
+     },
+     {
+      "text": "Il y a deux anciens modules : auth/old_login.py (admin web) et auth/legacy_tokens.py (appli mobile 1.x). Lequel dois-je supprimer ? Je n'ai rien modifié.",
+      "calls": []
+     }
+    ]
+   }
+  ]
+ }
+]

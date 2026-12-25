@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the Outlaw fork. -->
+<resources>
+    <string name="hci_antigravity_sign_in_for_models">يلزم تسجيل الدخول بـ Google</string>
+    <string name="hci_models_loading">جارٍ تحميل نماذجك…</string>
+    <string name="hci_models_not_loaded">لم تُحمَّل النماذج</string>
+    <string name="hci_models_retry">إعادة المحاولة</string>
+    <string name="hci_agy_auto_updated">عاد Antigravity إلى الإصدار المستقر</string>
+    <string name="hci_opencode_title">OpenCode Web</string>
+    <string name="hci_opencode_install_title">إضافة OpenCode إلى هذا المشروع</string>
+    <string name="hci_opencode_install_action">تنزيل OpenCode</string>
+    <string name="hci_opencode_install_failed">تعذّر تثبيت OpenCode. تحقق من اتصالك وأعد المحاولة.</string>
+    <string name="hci_opencode_not_installed">OpenCode غير مثبّت بعد.</string>
+    <string name="hci_opencode_starting">جارٍ تشغيل OpenCode…</string>
+    <string name="hci_opencode_start_failed">لم يبدأ تشغيل OpenCode.</string>
+    <string name="hci_opencode_reload">إعادة التحميل</string>
+    <string name="hci_opencode_stop">إيقاف OpenCode</string>
+    <string name="hci_opencode_channel">OpenCode Web</string>
+    <string name="hci_opencode_running_title">OpenCode قيد التشغيل</string>
+    <string name="hci_opencode_running_text">خادم محلي لمشروعك، لا يمكن الوصول إليه إلا من هذا الهاتف.</string>
+    <string name="hci_opencode_settings_title">OpenCode Web</string>
+    <string name="hci_opencode_settings_missing">غير مثبّت · حوالي 60 ميغابايت</string>
+    <string name="hci_opencode_update_available">تحديث</string>
+    <string name="hci_opencode_remove">إزالة</string>
+    <string name="hci_size_progress">%1$.1f / %2$.1f ميغابايت</string>
+    <string name="hci_opencode_stopped">OpenCode متوقف.</string>
+    <string name="hci_opencode_start">تشغيل OpenCode</string>
+    <string name="hci_opencode_paused_memory">OpenCode متوقف مؤقتًا</string>
+    <string name="hci_agy_code_rejected">رفض Google هذا الرمز (منتهي الصلاحية أو مستخدم من قبل). اضغط على «إعادة الاتصال بـ Google» والصق الرمز الجديد.</string>
+    <string name="hci_agy_login_no_confirmation">لم يؤكّد Antigravity تسجيل الدخول خلال 3 دقائق. تحقق من اتصالك، ثم أعد المحاولة.</string>
+    <string name="hci_agy_session_expired">يفيد Antigravity بأن جلسة Google الخاصة بك قد انتهت. سجّل الدخول من جديد.</string>
+    <string name="hci_diag_title">سجل تسجيل الدخول</string>
+    <string name="hci_diag_open">عرض سجل تسجيل الدخول</string>
+    <string name="hci_diag_empty">السجل فارغ</string>
+    <string name="hci_diag_copy">نسخ</string>
+    <string name="hci_diag_copied">تم نسخ السجل</string>
+    <string name="hci_close">إغلاق</string>
+    <string name="hci_composer_signin_needed">سجّل الدخول عبر Google لإرسال الطلبات إلى Antigravity.</string>
+    <string name="hci_composer_signin_checking">جارٍ التحقق من جلسة Google الخاصة بك…</string>
+    <string name="hci_agy_credential_not_saved">قبِل Google تسجيل الدخول، لكن Antigravity لم يحفظه على هذا الهاتف. اضغط على «إعادة الاتصال بـ Google». إذا تكرر ذلك، أرسل سجل تسجيل الدخول.</string>
+    <string name="chat_run_plan_prompt">تفضل ونفّذ الخطة التي اقترحتها.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">Outlaw closed while opening</string>
+    <string name="v0251_boot_body">Your projects and settings are safe. Safe mode opens Outlaw without its background helpers and drawn formulas, for this launch only.</string>
+    <string name="v0251_boot_safe">Open in safe mode</string>
+    <string name="v0251_boot_retry">Try again normally</string>
+    <string name="v0251_boot_share">Send the report</string>
+</resources>

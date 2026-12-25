@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v022_key_lock">Encrypted on your phone · never shown in the chat</string>
+    <string name="v022_key_save">Save</string>
+    <string name="v022_key_cancel">Cancel</string>
+    <string name="v022_key_saved">%1$s key saved</string>
+    <string name="v022_key_edit">Edit</string>
+    <string name="v022_key_from">asked by %1$s</string>
+    <string name="v022_key_in_vault">in the Vault</string>
+    <string name="v022_live_thinks">thinking…</string>
+    <string name="v022_live_searches">searching…</string>
+    <string name="v022_live_reads">looking at your project…</string>
+    <string name="v022_live_types">writing…</string>
+    <string name="v022_live_edits">making the changes…</string>
+    <string name="v022_live_runs">working on it…</string>
+    <string name="v022_live_checks">checking…</string>
+    <string name="v022_live_browses">browsing…</string>
+    <string name="v022_live_works">working…</string>
+    <string name="v022_agents_home">Back to Outlaw</string>
+    <string name="v022_agents_main">Main agent</string>
+    <string name="v022_key_used_by">Used by %1$s</string>
+    <string name="v022_key_remove">Remove</string>
+    <string name="v022_live_reads_many">looking at your project…</string>
+    <string name="v022_live_tests">checking it all works…</string>
+    <string name="v022_live_waits">waiting for your reply</string>
+    <string name="v022_step_dir">Browsed the %1$s folder</string>
+    <string name="v022_step_project">Browsed the project</string>
+    <string name="v022_step_read">Read %1$s</string>
+    <string name="v022_step_search_project">Searched “%1$s” in the project</string>
+    <string name="v022_step_search_web">Searched “%1$s” on the web</string>
+    <string name="v022_step_tests">Ran the tests</string>
+    <string name="v022_step_edited">Edited %1$s</string>
+    <string name="v022_step_changes">Looked at the changes</string>
+    <string name="v022_step_commit">Saved the changes</string>
+    <string name="v022_step_fetched">Opened %1$s</string>
+    <string name="v022_step_browsed">Browsed %1$s</string>
+    <string name="v022_step_browsed_web">Browsed the web</string>
+    <string name="v022_step_thought">Thought it through</string>
+    <string name="v022_copy">Copy</string>
+    <string name="v022_worked_for">Worked %1$s</string>
+    <string name="v022_steps_title">Steps</string>
+    <plurals name="v022_step_dirs">
+        <item quantity="one">Browsed %d folder</item>
+        <item quantity="other">Browsed %d folders</item>
+    </plurals>
+    <plurals name="v022_step_files_read">
+        <item quantity="one">Read %d file</item>
+        <item quantity="other">Read %d files</item>
+    </plurals>
+    <plurals name="v022_step_searches">
+        <item quantity="one">Searched the project %d time</item>
+        <item quantity="other">Searched the project %d times</item>
+    </plurals>
+    <plurals name="v022_step_web_searches">
+        <item quantity="one">Searched the web %d time</item>
+        <item quantity="other">Searched the web %d times</item>
+    </plurals>
+    <plurals name="v022_step_files_edited">
+        <item quantity="one">Edited %d file</item>
+        <item quantity="other">Edited %d files</item>
+    </plurals>
+    <plurals name="v022_step_pages">
+        <item quantity="one">Opened %d page</item>
+        <item quantity="other">Opened %d pages</item>
+    </plurals>
+    <plurals name="v022_step_commands">
+        <item quantity="one">Ran %d command</item>
+        <item quantity="other">Ran %d commands</item>
+    </plurals>
+</resources>

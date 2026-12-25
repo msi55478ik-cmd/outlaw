@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4.1 (FL8): account-refusal card (critic 5 N-M1, N-M2) and the onboarding key CTA. -->
+<resources>
+    <string name="fl8_lead_repeated">与上次相同的拒绝：使用 Gemini API 密钥即可继续，无需等待 Google。</string>
+    <string name="fl8_how">操作方法</string>
+    <string name="fl8_opens_on">链接将在 %1$s 打开</string>
+    <string name="fl8_use_key">使用 Gemini API 密钥</string>
+    <string name="fl8_verify_key">验证密钥</string>
+    <string name="fl8_key_forget_title">删除密钥？</string>
+    <string name="fl8_key_forget_body">Outlaw 会从本机删除它，并改回 Google 登录。</string>
+</resources>

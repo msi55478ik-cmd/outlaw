@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated. -->
+<resources>
+    <string name="engm_section_header">प्रायोगिक इंजन</string>
+    <string name="engm_badge">प्रायोगिक</string>
+    <string name="engm_off">बंद</string>
+    <string name="engm_not_installed">इंस्टॉल नहीं · ≈ %1$d MB</string>
+    <string name="engm_installing">इंस्टॉल हो रहा है · %1$d %%</string>
+    <string name="engm_size">≈ %1$d MB डाउनलोड · ≈ %2$d MB इंस्टॉल</string>
+    <string name="engm_enable">MausBot चालू करें</string>
+    <string name="engm_install">इंस्टॉल करें</string>
+    <string name="engm_cancel">रद्द करें</string>
+    <string name="engm_open">MausBot खोलें</string>
+    <string name="engm_remove">अनइंस्टॉल करें</string>
+    <string name="engm_openbot">OpenBot खोलें</string>
+    <string name="engm_openbot_sub">PC या VPS</string>
+    <string name="engm_starting">MausBot शुरू हो रहा है…</string>
+    <string name="engm_stopped">MausBot बंद है।</string>
+    <string name="engm_start">शुरू करें</string>
+    <string name="engm_stop">रोकें</string>
+    <string name="engm_retry">फिर कोशिश करें</string>
+    <string name="engm_reinstall">फिर से इंस्टॉल करें</string>
+    <string name="engm_fail_port">पोर्ट 8799 किसी और ऐप ने ले रखा है: सुरक्षा के लिए MausBot बंद रहेगा।</string>
+    <string name="engm_fail_locked">MausBot को केवल Outlaw के लिए लॉक नहीं किया जा सका: सुरक्षा के लिए बंद रहेगा।</string>
+    <string name="engm_fail_timeout">MausBot ने समय पर जवाब नहीं दिया।</string>
+    <string name="engm_fail_exited">MausBot शुरू होते समय रुक गया।</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot चल रहा है</string>
+    <string name="engm_install_failed">इंस्टॉल रुक गया। फिर कोशिश करें: डाउनलोड वहीं से जारी रहेगा।</string>
+    <string name="engm_fail_patch">MausBot की फ़ाइलें Outlaw द्वारा जाँचे गए लॉक संस्करण से मेल नहीं खातीं: सुरक्षा के लिए यह बंद रहता है। जाँचा गया संस्करण वापस पाने के लिए MausBot को फिर से इंस्टॉल करें।</string>
+    <string name="engm_fail_orphan">रोकने के बाद भी MausBot पोर्ट 8799 पर जवाब दे रहा है। ऐसा होता रहे तो फ़ोन रीस्टार्ट करें।</string>
+    <string name="engm_remove_keeps_data">अनइंस्टॉल करने के बाद भी आपकी MausBot बातचीत फ़ोन पर रहती है।</string>
+</resources>

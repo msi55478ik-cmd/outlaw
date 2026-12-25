@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">Se enviará al terminar este paso</string>
+    <string name="v021_send_now">Enviar ahora</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">Volver a la versión anterior</string>
+    <string name="v021_update_all">Actualizar todo</string>
+    <string name="v021_rolled_back">%1$s volvió a la versión anterior</string>
+    <string name="v021_rollback_failed">%1$s no pudo volver atrás; se mantiene la versión actual</string>
+    <string name="v021_auto_chip_a11y">Modo %1$s activado: las acciones se hacen sin preguntar. Toca para desactivarlo</string>
+    <string name="v021_cmd_grill">Te hace preguntas hasta que la idea esté clara</string>
+    <string name="v021_cmd_schedule">Ejecuta una tarea a una hora fija</string>
+    <string name="v021_cmd_btw">Una pregunta aparte, sin detener el trabajo</string>
+    <string name="v021_cmd_compact">Resume la conversación y continúa</string>
+    <string name="v021_btw_title">Pregunta aparte</string>
+    <string name="v021_btw_after_step">Respondo en cuanto termine el paso actual</string>
+    <string name="v021_btw_thinking">Mirando…</string>
+    <string name="v021_btw_none">No llegó respuesta. Vuelve a preguntar en un momento.</string>
+    <string name="v021_btw_note">No se añade a la conversación</string>
+    <string name="v021_btw_close">Cerrar</string>
+    <string name="v021_shield_a11y">Permisos: %1$s. Toca para cambiar</string>
+    <string name="v021_level_plan">Planificar</string>
+    <string name="v021_hint_prudent">Pregunta antes de cada acción</string>
+    <string name="v021_hint_auto">Las acciones seguras se hacen; las arriesgadas siguen preguntando</string>
+    <string name="v021_hint_plan">Escribe un plan, no cambia nada</string>
+    <string name="v021_recommended_option">%1$s · recomendado</string>
+    <string name="v021_running_one">1 tarea en curso</string>
+    <string name="v021_running_many">%1$d tareas en curso</string>
+    <string name="v021_expanded">abierto</string>
+    <string name="v021_collapsed">cerrado</string>
+    <string name="v021_stop">Detener</string>
+    <string name="v021_stop_named">Detener: %1$s</string>
+    <string name="v021_running_summary">Resumiendo la conversación</string>
+    <string name="v021_running_review">Segunda lectura de la respuesta</string>
+</resources>

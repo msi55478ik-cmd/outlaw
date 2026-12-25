@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">Outlaw 在打开时关闭了</string>
+    <string name="v0251_boot_body">你的项目和设置都完好。安全模式会在不启动后台助手、不绘制公式的情况下打开 Outlaw，仅限这一次。</string>
+    <string name="v0251_boot_safe">以安全模式打开</string>
+    <string name="v0251_boot_retry">正常重试</string>
+    <string name="v0251_boot_share">发送报告</string>
+</resources>

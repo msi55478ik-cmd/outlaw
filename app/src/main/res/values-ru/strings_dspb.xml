@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspb_engines_all">Все движки</string>
+    <string name="dspb_more">Ещё</string>
+    <string name="dspb_update_badge">Обновить</string>
+    <string name="dspb_linux">Linux</string>
+    <string name="dspb_linux_update_available">Доступно обновление</string>
+    <string name="dspb_set_sec_agent">Агент</string>
+    <string name="dspb_set_sec_automation">Автоматизация</string>
+    <string name="dspb_set_sec_developer">Разработчик</string>
+    <string name="dspb_set_lang_auto">Автоматически</string>
+    <string name="dspb_engine_version">Версия</string>
+</resources>

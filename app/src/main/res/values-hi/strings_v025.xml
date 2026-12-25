@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.5 steps card (CopilotKit human in the loop): heading above the plan steps. -->
+    <string name="v025_steps_title">चलाने के लिए चरण चुनें</string>
+    <!-- 0.2.5 steps card: one step, « number. step ». -->
+    <string name="v025_step_line">%1$d. %2$s</string>
+    <!-- 0.2.5 steps card: primary button, ticked/total steps. -->
+    <string name="v025_steps_run">%1$d/%2$d चरण चलाएँ</string>
+    <!-- 0.2.5 drawer (Guest 11:16): the group rooms section. -->
+    <string name="v025_drawer_rooms">रूम</string>
+    <!-- 0.2.5 drawer: the agents' private conversations section. -->
+    <string name="v025_drawer_privates">निजी संदेश</string>
+    <!-- 0.2.5 drawer: the one list of chats (no date sections). -->
+    <string name="v025_drawer_chats">चैट</string>
+    <!-- 0.2.5 drawer: the new-chat glyph beside the search (TalkBack). -->
+    <string name="v025_drawer_new_chat">नई चैट</string>
+    <!-- 0.2.5 drawer: long press menu, rename a chat. -->
+    <string name="v025_drawer_rename">नाम बदलें</string>
+    <!-- 0.2.5 drawer: a room's member count (TalkBack). -->
+    <plurals name="v025_drawer_members">
+        <item quantity="one">%d सदस्य</item>
+        <item quantity="other">%d सदस्य</item>
+    </plurals>
+    <string name="v025_key_title">%1$s API कुंजी</string>
+    <string name="v025_key_placeholder">अपनी कुंजी यहाँ पेस्ट करें</string>
+    <string name="v025_key_save">सहेजें</string>
+    <string name="v025_key_checking">जाँच हो रही है…</string>
+    <string name="v025_key_footer">Outlaw द्वारा सुरक्षित · एजेंट को कभी नहीं दिखाई जाती</string>
+    <string name="v025_key_saved">%1$s कुंजी सहेजी गई %2$s</string>
+    <string name="v025_key_replace">बदलें</string>
+    <string name="v025_key_rejected">यह कुंजी %1$s के साथ काम नहीं करती (अस्वीकृत)। इसे जाँचें या दूसरी पेस्ट करें।</string>
+    <string name="v025_key_unreachable">अभी जाँच नहीं हो सकती। फिर भी सहेजें?</string>
+    <string name="v025_key_save_anyway">फिर भी सहेजें</string>
+    <string name="v025_key_retry">फिर से कोशिश करें</string>
+    <string name="v025_key_vault_failed">कुंजी सहेजी नहीं गई। फिर से कोशिश करें।</string>
+    <string name="v025_key_declined">%1$s के लिए कोई कुंजी नहीं</string>
+    <string name="v025_key_expired">अनुरोध की समय-सीमा समाप्त</string>
+    <string name="v025_key_close">अभी नहीं</string>
+    <string name="v025_key_show">लिखा हुआ दिखाएँ</string>
+    <string name="v025_key_hide">लिखा हुआ छिपाएँ</string>
+    <string name="v025_key_paste">पेस्ट करें</string>
+    <string name="v025_key_replace_auth">%1$s कुंजी बदलें</string>
+    <string name="v025_key_tool_saved">%1$s कुंजी सहेजी गई %2$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_tab_activity">गतिविधि</string>
+    <string name="v025_page_tab_approvals">स्वीकृतियाँ</string>
+    <string name="v025_page_tab_computer">कंप्यूटर</string>
+    <string name="v025_page_tab_scheduled">निर्धारित कार्य</string>
+    <string name="v025_page_tab_identity">पहचान</string>
+    <string name="v025_page_today">आज</string>
+    <string name="v025_page_earlier">पहले</string>
+    <string name="v025_page_activity_empty">आज अभी तक कुछ नहीं</string>
+    <string name="v025_page_running">चल रहा है</string>
+    <string name="v025_page_approvals_title">स्वीकृति इतिहास</string>
+    <string name="v025_page_approvals_empty">अभी कोई स्वीकृति नहीं</string>
+    <string name="v025_page_outcome_allowed">स्वीकृत</string>
+    <string name="v025_page_outcome_always">हमेशा अनुमति</string>
+    <string name="v025_page_outcome_refused">अस्वीकृत</string>
+    <string name="v025_page_outcome_expired">समाप्त</string>
+    <string name="v025_page_outcome_line">%1$s · %2$s</string>
+    <string name="v025_page_open_browser">ब्राउज़र खोलें</string>
+    <string name="v025_page_computer_idle">%1$s का ब्राउज़र आराम पर है</string>
+    <string name="v025_page_group_daily">दैनिक</string>
+    <string name="v025_page_group_interval">अंतराल</string>
+    <string name="v025_page_group_weekly">साप्ताहिक</string>
+    <string name="v025_page_group_once">एक बार</string>
+    <string name="v025_page_every_hour">हर घंटे</string>
+    <string name="v025_page_every_day">हर दिन</string>
+    <string name="v025_page_weekdays">सोमवार से शुक्रवार</string>
+    <string name="v025_page_scheduled_empty">कोई निर्धारित कार्य नहीं</string>
+    <string name="v025_page_new_task">नया निर्धारित कार्य</string>
+    <string name="v025_page_modify">संपादित करें</string>
+    <string name="v025_page_soul">आत्मा</string>
+    <string name="v025_page_memory">स्मृति</string>
+    <string name="v025_page_handle_with_care">सावधानी से खोलें</string>
+    <string name="v025_page_online">ऑनलाइन</string>
+    <string name="v025_page_working">काम पर</string>
+    <string name="v025_page_close">बंद करें</string>
+    <string name="v025_page_share">साझा करें</string>
+    <string name="v025_page_edit_avatar">%1$s की तस्वीर बदलें</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_lineage">वंश</string>
+    <string name="v025_page_subagents">उप-एजेंट</string>
+    <string name="v025_page_state_working">काम पर</string>
+    <string name="v025_page_state_done">पूरा</string>
+    <string name="v025_page_state_idle">निष्क्रिय</string>
+    <string name="v025_routine_pause">रोकें</string>
+    <string name="v025_routine_resume">फिर से शुरू</string>
+    <string name="v025_routine_test">परखें</string>
+    <string name="v025_routine_delete">हटाएँ</string>
+    <string name="v025_routine_at">%1$s, %2$s बजे</string>
+    <string name="v025_routine_paused">रुका हुआ</string>
+    <!-- 0.2.5 item 5 A: Buzz threads and « Prendre à part ». -->
+    <string name="v025_thread_reply">थ्रेड में जवाब दें</string>
+    <string name="v025_thread_title">थ्रेड</string>
+    <string name="v025_thread_take_aside">अलग से बात</string>
+    <string name="v025_thread_aside_hint">किसके साथ? (%1$d तक)</string>
+    <string name="v025_thread_aside_private">निजी बातचीत</string>
+    <string name="v025_thread_aside_group">छोटा समूह</string>
+    <string name="v025_thread_you">आप</string>
+    <string name="v025_thread_hint">थ्रेड में जवाब दें…</string>
+    <string name="v025_thread_send">भेजें</string>
+    <string name="v025_thread_aside_seed">कमरे %2$s के थ्रेड « %1$s » की आगे की बात।</string>
+    <plurals name="v025_thread_replies">
+        <item quantity="one">%d जवाब</item>
+        <item quantity="other">%d जवाब</item>
+    </plurals>
+    <!-- 0.2.5 item 5 B: go-ahead by reaction and room automations. -->
+    <string name="v025_gate_title">अनुमति माँगी गई</string>
+    <string name="v025_gate_hint">आपके जवाब से पहले कुछ नहीं होगा।</string>
+    <string name="v025_gate_yes">मंज़ूर</string>
+    <string name="v025_gate_no">मना करें</string>
+    <string name="v025_gate_always">यहाँ इस तरह के काम के लिए हमेशा</string>
+    <string name="v025_gate_never_always">भुगतान या भेजने के लिए हमेशा आपसे पूछा जाता है।</string>
+    <string name="v025_gate_approved">मंज़ूर</string>
+    <string name="v025_gate_always_done">हमेशा के लिए मंज़ूर</string>
+    <string name="v025_gate_refused">मना किया</string>
+    <string name="v025_react_with">%1$s से प्रतिक्रिया दें</string>
+    <string name="v025_wf_title">ऑटोमेशन</string>
+    <string name="v025_wf_new">नया ऑटोमेशन</string>
+    <string name="v025_wf_edit">ऑटोमेशन</string>
+    <string name="v025_wf_when_message_line">संदेश में « %1$s » → %2$s</string>
+    <string name="v025_wf_when_reaction_line">प्रतिक्रिया %1$s → %2$s</string>
+    <string name="v025_wf_when_time_line">हर दिन %1$s बजे → %2$s</string>
+    <string name="v025_wf_when_hook_line">वेबहुक → %1$s</string>
+    <string name="v025_wf_name">नाम</string>
+    <string name="v025_wf_name_hint">शाम की समीक्षा</string>
+    <string name="v025_wf_when">कब</string>
+    <string name="v025_wf_when_message">संदेश में हो</string>
+    <string name="v025_wf_when_reaction">प्रतिक्रिया</string>
+    <string name="v025_wf_when_time">हर दिन</string>
+    <string name="v025_wf_when_hook">वेबहुक</string>
+    <string name="v025_wf_words">शब्द</string>
+    <string name="v025_wf_words_hint">डिप्लॉय</string>
+    <string name="v025_wf_time">समय</string>
+    <string name="v025_wf_hook_how">कोई दूसरा ऐप (Tasker, Automate…) यह टोकन Outlaw को भेजकर यह ऑटोमेशन चलाता है।</string>
+    <string name="v025_wf_hook_copy">टोकन कॉपी करें</string>
+    <string name="v025_wf_who">कौन</string>
+    <string name="v025_wf_what">क्या</string>
+    <string name="v025_wf_what_hint">आख़िरी कमिट देखो और बताओ क्या गड़बड़ है</string>
+    <string name="v025_wf_ask">पहले मेरी मंज़ूरी माँगें</string>
+    <string name="v025_wf_save">सहेजें</string>
+    <string name="v025_wf_test">जाँचें</string>
+    <string name="v025_wf_delete">ऑटोमेशन हटाएँ</string>
+    <string name="v025_wf_err_name">इसे एक नाम दें।</string>
+    <string name="v025_wf_err_member">चुनें कि कौन करेगा।</string>
+    <string name="v025_wf_err_instruction">बताएँ क्या करना है।</string>
+    <string name="v025_wf_err_match">बताएँ यह कब शुरू हो।</string>
+    <string name="v025_wf_err_time">समय ऐसे लिखें: 08:30।</string>
+    <string name="v025_wf_err_emoji">एक प्रतिक्रिया चुनें।</string>
+    <string name="v025_wf_err_no_room">पहले रूम में एक संदेश लिखें।</string>
+    <string name="v025_wf_run">« %1$s »: %2$s</string>
+    <!-- 0.2.5 item 5 C: the room canvas. -->
+    <string name="v025_canvas_title">कैनवस</string>
+    <string name="v025_canvas_updated">कैनवस अपडेट किया</string>
+    <string name="v025_canvas_by">%1$s ने बदला · %2$s</string>
+    <string name="v025_canvas_empty">अभी खाली है। आप या कोई सदस्य यहाँ योजना, सूची या फ़ैसले लिख सकते हैं।</string>
+    <string name="v025_canvas_edit">बदलें</string>
+    <string name="v025_canvas_save">सहेजें</string>
+    <string name="v025_canvas_versions">संस्करण</string>
+    <string name="v025_canvas_restore">वापस लाएँ</string>
+    <string name="v025_canvas_you">आप</string>
+    <string name="v025_canvas_hint">योजना, सूची, फ़ैसले…</string>
+    <string name="v025_canvas_open">रूम का कैनवस</string>
+    <!-- 0.2.5 item 5 D: private message to one member of a room. -->
+    <string name="v025_dm_menu">निजी संदेश</string>
+    <string name="v025_dm_opened">%1$s के साथ निजी चैट। रूम %2$s इसे नहीं देखता।</string>
+    <string name="v025_dm_task">%1$s से निजी संदेश</string>
+    <!-- 0.2.5 item 6: the threebot ask card. -->
+    <string name="v025_ask_send">भेजें</string>
+    <string name="v025_ask_later">अभी नहीं</string>
+    <string name="v025_ask_other">कुछ और</string>
+    <string name="v025_ask_yes_message">हाँ, आगे बढ़ो: %1$s</string>
+    <string name="v025_ask_later_message">अभी नहीं, मेरे इशारे का इंतज़ार करो।</string>
+    <string name="v025_ask_done_sent">चुना: %1$s</string>
+    <string name="v025_ask_done_later">अभी नहीं</string>
+    <string name="v025_ask_done_other">अपने शब्दों में जवाब दिया</string>
+    <!-- 0.2.5 item 6: dangerous approvals behind the phone lock. -->
+    <string name="v025_danger_unlock_title">जोखिम भरी कार्रवाई की अनुमति दें</string>
+    <string name="v025_danger_changed">अनुरोध बदल गया: कुछ नहीं चलाया गया।</string>
+    <string name="v025_danger_nolock_title">स्क्रीन लॉक नहीं है</string>
+    <string name="v025_danger_nolock_body">यह कार्रवाई जोखिम भरी है। इसे शब्दशः जाँचें:</string>
+    <string name="v025_danger_allow">अनुमति दें</string>
+    <!-- 0.2.5 item 6: model and tokens per answer. -->
+    <string name="v025_usage_setting">जवाबों के नीचे मॉडल और टोकन</string>
+    <string name="v025_usage_tokens">%1$s → %2$s टोकन</string>
+    <string name="v025_usage_decimal_comma">0</string>
+    <!-- 0.2.5 item 6: conversation only. -->
+    <string name="v025_conversation_only">सिर्फ़ बातचीत (पूरे हुए चरण छिपाएँ)</string>
+    <!-- 0.2.5 item 6: accent palettes. -->
+    <string name="v025_accent_title">एक्सेंट रंग</string>
+    <string name="v025_accent_nasa">नासा नीला</string>
+    <string name="v025_accent_indigo">इंडिगो</string>
+    <string name="v025_accent_violet">बैंगनी</string>
+    <!-- 0.2.5 item 7: A2UI. -->
+    <string name="v025_a2ui_unknown">%1$d हिस्सा नहीं दिखाया गया (Outlaw की सूची में नहीं)</string>
+    <!-- 0.2.5 item 6 (root steer Nov 7): no screen lock, a typed word. -->
+    <string name="v025_danger_confirm_word">पुष्टि</string>
+    <string name="v025_danger_type_word">पुष्टि के लिए %1$s लिखें</string>
+    <string name="v025_danger_touch_sensor">फ़िंगरप्रिंट सेंसर को छुएँ</string>
+    <!-- 0.2.5 item 7: MausBot in the background, its inbox in Outlaw. -->
+    <string name="v025_mausbot_background">MausBot को बैकग्राउंड में चालू रखें</string>
+    <string name="v025_mausbot_background_hint">इसके अनुरोध आपकी सूचनाओं में आते हैं, ऐप बंद होने पर भी।</string>
+    <string name="v025_mausbot_inbox_channel">MausBot के अनुरोध</string>
+    <string name="v025_mausbot_inbox_ask">%1$s आपके जवाब का इंतज़ार कर रहा है</string>
+    <string name="v025_mausbot_inbox_new">%1$s · MausBot</string>
+    <string name="v025_mausbot_inbox_title">करने को (%1$d)</string>
+    <string name="v025_herdr_channel">Herdr</string>
+    <string name="v025_herdr_channel_changes">एजेंट अपडेट</string>
+    <string name="v025_herdr_running">Herdr आपके एजेंट चालू रख रहा है</string>
+    <string name="v025_herdr_working">काम कर रहा</string>
+    <string name="v025_herdr_blocked">अटका</string>
+    <string name="v025_herdr_question">सवाल</string>
+    <string name="v025_herdr_done">पूरा</string>
+    <string name="v025_herdr_idle">निष्क्रिय</string>
+    <string name="v025_herdr_all">सभी %1$d</string>
+    <string name="v025_herdr_empty">यहाँ कोई एजेंट नहीं।</string>
+    <string name="v025_herdr_now_working">%1$s काम कर रहा है</string>
+    <string name="v025_herdr_now_blocked">%1$s अटका है</string>
+    <string name="v025_herdr_now_question">%1$s का आपसे एक सवाल है</string>
+    <string name="v025_herdr_now_done">%1$s ने काम पूरा किया</string>
+    <string name="v025_herdr_now_idle">%1$s निष्क्रिय है</string>
+    <string name="v025_herdr_title">एजेंट</string>
+    <string name="v025_herdr_sub">Outlaw बंद होने पर भी आपके कोड एजेंट चलते रहते हैं, हर एक अपने टर्मिनल और प्रोजेक्ट की अपनी कॉपी में।</string>
+    <string name="v025_herdr_enable">Herdr चलाएँ</string>
+    <string name="v025_herdr_size">लगभग %1$d MB डाउनलोड</string>
+    <string name="v025_herdr_install">Herdr इंस्टॉल करें</string>
+    <string name="v025_herdr_remove">Herdr हटाएँ</string>
+    <string name="v025_team_goal">टीम का लक्ष्य</string>
+    <string name="v025_team_goal_set">लक्ष्य तय करें</string>
+    <string name="v025_team_goal_hint">टीम को क्या हासिल करना है</string>
+    <string name="v025_team_tickets">टिकट</string>
+    <string name="v025_team_st_todo">करना है</string>
+    <string name="v025_team_st_doing">जारी</string>
+    <string name="v025_team_st_blocked">अटका</string>
+    <string name="v025_team_st_done">पूरा</string>
+    <string name="v025_team_new_ticket">नया टिकट</string>
+    <string name="v025_team_ticket_hint">क्या करना है</string>
+    <string name="v025_team_assignee">किसके लिए</string>
+    <string name="v025_team_nobody">कोई नहीं</string>
+    <string name="v025_team_comment_hint">टिप्पणी लिखें</string>
+    <string name="v025_team_send">भेजें</string>
+    <string name="v025_team_watchdog">निगरानी</string>
+    <string name="v025_team_wd_done">%1$s के आख़िरी जवाब के अनुसार पूरा।</string>
+    <string name="v025_team_wd_ping">%1$s बिना पूरा किए रुक गया: फिर से याद दिलाया।</string>
+    <string name="v025_team_wd_gave_up">%1$s दो बार बिना पूरा किए रुका: अब आप तय करें।</string>
+    <string name="v025_team_brief">टीम टिकट: “%1$s”।%2$s इसे करें, फिर पूरा होने पर “पूरा” कहें, या बताएँ कि क्या रोक रहा है।</string>
+    <string name="v025_team_goal_line">टीम का लक्ष्य: %1$s।</string>
+    <string name="v025_team_ping">टिकट “%1$s” पूरा नहीं हुआ और आप रुक गए। जहाँ थे वहीं से जारी रखें, या बताएँ कि क्या रोक रहा है।</string>
+    <string name="v025_team_notif_blocked">टिकट अटका: %1$s</string>
+    <string name="v025_team_channel">टीम</string>
+    <string name="v025_team_you">आप</string>
+    <string name="v025_team_save">सहेजें</string>
+    <string name="v025_scope_title">दायरा</string>
+    <string name="v025_scope_folder">फ़ोल्डर: %1$s</string>
+    <string name="v025_scope_hosts">अनुमत साइटें</string>
+    <string name="v025_scope_none">कोई नहीं: हर साइट के लिए पूछा जाता है</string>
+    <string name="v025_scope_else">इस दायरे के बाहर Outlaw हमेशा आपसे पूछता है, Auto में भी।</string>
+    <string name="v025_scope_add">जोड़ें</string>
+    <string name="v025_scope_confined">इसी दायरे में रहें</string>
+    <string name="v025_scope_no_project">अभी कोई प्रोजेक्ट नहीं: दायरा इसके पहले फ़ोल्डर पर लागू होगा।</string>
+    <string name="v025_dict_offer_title">डिक्टेशन जो आपके फ़ोन पर ही रहे?</string>
+    <string name="v025_dict_offer_body">Outlaw बिना इंटरनेट के सुन सकता है: आपकी कही कोई बात फ़ोन से बाहर नहीं जाती। इसके लिए एक बार %1$s मॉडल डाउनलोड करना होगा (%2$d MB)।</string>
+    <string name="v025_dict_offer_yes">डाउनलोड करें</string>
+    <string name="v025_dict_offer_no">अभी नहीं</string>
+    <string name="v025_agent_budget_park">एजेंट का आज का बजट पूरा · जारी रखें?</string>
+    <string name="v025_agent_budget_title">रोज़ का बजट</string>
+    <string name="v025_agent_budget_today">आज</string>
+    <string name="v025_agent_budget_cap">सीमा</string>
+    <string name="v025_agent_budget_none">कोई सीमा नहीं</string>
+    <string name="v025_agent_budget_edit">तय करें</string>
+    <string name="v025_mausbot_inbox_from">%1$s</string>
+    <string name="v025_dur_s">%1$d से</string>
+    <string name="v025_dur_min">%1$d मि</string>
+    <string name="v025_dur_h">%1$d घं</string>
+    <string name="v025_herdr_chip">%1$s %2$d</string>
+    <string name="v025_scope_host_hint">example.com</string>
+</resources>

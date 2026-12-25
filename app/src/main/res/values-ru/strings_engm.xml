@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated. -->
+<resources>
+    <string name="engm_section_header">Экспериментальные движки</string>
+    <string name="engm_badge">эксперимент</string>
+    <string name="engm_off">Выключен</string>
+    <string name="engm_not_installed">Не установлен · ≈ %1$d МБ</string>
+    <string name="engm_installing">Установка · %1$d %%</string>
+    <string name="engm_size">≈ %1$d МБ загрузки · ≈ %2$d МБ после установки</string>
+    <string name="engm_enable">Включить MausBot</string>
+    <string name="engm_install">Установить</string>
+    <string name="engm_cancel">Отмена</string>
+    <string name="engm_open">Открыть MausBot</string>
+    <string name="engm_remove">Удалить</string>
+    <string name="engm_openbot">Открыть OpenBot</string>
+    <string name="engm_openbot_sub">ПК или VPS</string>
+    <string name="engm_starting">Запуск MausBot…</string>
+    <string name="engm_stopped">MausBot остановлен.</string>
+    <string name="engm_start">Запустить</string>
+    <string name="engm_stop">Остановить</string>
+    <string name="engm_retry">Повторить</string>
+    <string name="engm_reinstall">Переустановить</string>
+    <string name="engm_fail_port">Порт 8799 уже занят другим приложением: MausBot остаётся выключенным ради безопасности.</string>
+    <string name="engm_fail_locked">Не удалось закрыть MausBot только для Outlaw: он остаётся выключенным ради безопасности.</string>
+    <string name="engm_fail_timeout">MausBot не ответил вовремя.</string>
+    <string name="engm_fail_exited">MausBot остановился при запуске.</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot работает</string>
+    <string name="engm_install_failed">Установка прервана. Повторите: загрузка продолжится с места остановки.</string>
+    <string name="engm_fail_patch">Файлы MausBot не совпадают с заблокированной версией, проверенной Outlaw: он остаётся остановленным ради безопасности. Переустановите MausBot, чтобы вернуть проверенную версию.</string>
+    <string name="engm_fail_orphan">MausBot всё ещё отвечает на порту 8799 после остановки. Если это повторяется, перезагрузите телефон.</string>
+    <string name="engm_remove_keeps_data">После удаления ваши чаты MausBot остаются на телефоне.</string>
+</resources>

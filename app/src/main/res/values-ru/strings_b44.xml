@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B4.4: batch A (cost, share), C (expiring grants), D (Interface intelligente). -->
+<resources>
+    <string name="b44_gauge_cd_cost">стоимость %1$s</string>
+    <string name="b44_share_title">Поделиться</string>
+    <string name="b44_share_text">Текст</string>
+    <string name="b44_share_markdown">Markdown</string>
+    <string name="b44_share_pdf">PDF</string>
+    <string name="b44_share_you">Ты</string>
+    <string name="b44_share_speaker">%1$s:</string>
+    <string name="b44_share_failed">Не удалось поделиться разговором</string>
+    <string name="b44_ui_building">Готовим интерфейс…</string>
+    <string name="b44_ui_sent">Отправлено</string>
+    <string name="b44_ui_send">Отправить</string>
+    <string name="b44_ui_chart_cd">График %1$s: %2$s</string>
+    <string name="b44_ui_step_done">готово</string>
+    <string name="b44_ui_step_active">выполняется</string>
+    <string name="b44_ui_step_todo">ожидает</string>
+    <string name="b44_ui_yes">Да</string>
+    <string name="b44_ui_no">Нет</string>
+    <string name="b44_ui_field_value">%1$s: %2$s</string>
+    <string name="b44_ui_chart_unit">в: %1$s</string>
+    <string name="b44_ui_chart_cd_untitled">График: %1$s</string>
+    <string name="b44_share_untitled">Разговор</string>
+    <plurals name="b44_grant_days_left">
+        <item quantity="one">Остался %d день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+        <item quantity="other">Осталось %d дня</item>
+    </plurals>
+    <string name="b44_mausbot_signing_in">Вход в MausBot…</string>
+    <string name="b44_mausbot_signin_failed">Не удалось войти в MausBot.</string>
+</resources>

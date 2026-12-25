@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Outlaw 0.1.1 final (Guest 31 Oct): WhatsApp-style chat, groups, removals. -->
+<resources>
+    <string name="o11f_waiting">等你回复</string>
+    <string name="o11f_typing_named">%1$s 正在输入…</string>
+    <string name="o11f_interrupted">回复已中断</string>
+    <string name="o11f_select_text">选择文本</string>
+</resources>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.5 steps card (CopilotKit human in the loop): heading above the plan steps. -->
+    <string name="v025_steps_title">Choose the steps to run</string>
+    <!-- 0.2.5 steps card: one step, « number. step ». -->
+    <string name="v025_step_line">%1$d. %2$s</string>
+    <!-- 0.2.5 steps card: primary button, ticked/total steps. -->
+    <string name="v025_steps_run">Run %1$d/%2$d steps</string>
+    <!-- 0.2.5 drawer (Guest 11:16): the group rooms section. -->
+    <string name="v025_drawer_rooms">Rooms</string>
+    <!-- 0.2.5 drawer: the agents' private conversations section. -->
+    <string name="v025_drawer_privates">Private messages</string>
+    <!-- 0.2.5 drawer: the one list of chats (no date sections). -->
+    <string name="v025_drawer_chats">Chats</string>
+    <!-- 0.2.5 drawer: the new-chat glyph beside the search (TalkBack). -->
+    <string name="v025_drawer_new_chat">New chat</string>
+    <!-- 0.2.5 drawer: long press menu, rename a chat. -->
+    <string name="v025_drawer_rename">Rename</string>
+    <!-- 0.2.5 drawer: a room's member count (TalkBack). -->
+    <plurals name="v025_drawer_members">
+        <item quantity="one">%d member</item>
+        <item quantity="other">%d members</item>
+    </plurals>
+    <string name="v025_key_title">%1$s API key</string>
+    <string name="v025_key_placeholder">Paste your key here</string>
+    <string name="v025_key_save">Save</string>
+    <string name="v025_key_checking">Checking…</string>
+    <string name="v025_key_footer">Protected by Outlaw · never shown to the agent</string>
+    <string name="v025_key_saved">%1$s key saved %2$s</string>
+    <string name="v025_key_replace">Replace</string>
+    <string name="v025_key_rejected">This key doesn’t work with %1$s (refused). Check it or paste another one.</string>
+    <string name="v025_key_unreachable">Can’t check right now. Save anyway?</string>
+    <string name="v025_key_save_anyway">Save anyway</string>
+    <string name="v025_key_retry">Try again</string>
+    <string name="v025_key_vault_failed">The key wasn’t saved. Try again.</string>
+    <string name="v025_key_declined">No key for %1$s</string>
+    <string name="v025_key_expired">Request expired</string>
+    <string name="v025_key_close">Not now</string>
+    <string name="v025_key_show">Show what you typed</string>
+    <string name="v025_key_hide">Hide what you typed</string>
+    <string name="v025_key_paste">Paste</string>
+    <string name="v025_key_replace_auth">Replace the %1$s key</string>
+    <string name="v025_key_tool_saved">%1$s key saved %2$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_tab_activity">Activity</string>
+    <string name="v025_page_tab_approvals">Approvals</string>
+    <string name="v025_page_tab_computer">Computer</string>
+    <string name="v025_page_tab_scheduled">Scheduled tasks</string>
+    <string name="v025_page_tab_identity">Identity</string>
+    <string name="v025_page_today">Today</string>
+    <string name="v025_page_earlier">Earlier</string>
+    <string name="v025_page_activity_empty">Nothing yet today</string>
+    <string name="v025_page_running">Working</string>
+    <string name="v025_page_approvals_title">Approval history</string>
+    <string name="v025_page_approvals_empty">No approvals yet</string>
+    <string name="v025_page_outcome_allowed">Approved</string>
+    <string name="v025_page_outcome_always">Always allowed</string>
+    <string name="v025_page_outcome_refused">Refused</string>
+    <string name="v025_page_outcome_expired">Expired</string>
+    <string name="v025_page_outcome_line">%1$s · %2$s</string>
+    <string name="v025_page_open_browser">Open the browser</string>
+    <string name="v025_page_computer_idle">%1$s’s browser is resting</string>
+    <string name="v025_page_group_daily">Daily</string>
+    <string name="v025_page_group_interval">Interval</string>
+    <string name="v025_page_group_weekly">Weekly</string>
+    <string name="v025_page_group_once">Once</string>
+    <string name="v025_page_every_hour">Every hour</string>
+    <string name="v025_page_every_day">Every day</string>
+    <string name="v025_page_weekdays">Mon to Fri</string>
+    <string name="v025_page_scheduled_empty">No scheduled tasks</string>
+    <string name="v025_page_new_task">New scheduled task</string>
+    <string name="v025_page_modify">Edit</string>
+    <string name="v025_page_soul">SOUL</string>
+    <string name="v025_page_memory">MEMORY</string>
+    <string name="v025_page_handle_with_care">HANDLE WITH CARE</string>
+    <string name="v025_page_online">online</string>
+    <string name="v025_page_working">working</string>
+    <string name="v025_page_close">Close</string>
+    <string name="v025_page_share">Share</string>
+    <string name="v025_page_edit_avatar">Change %1$s’s picture</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_lineage">Lineage</string>
+    <string name="v025_page_subagents">Subagents</string>
+    <string name="v025_page_state_working">Working</string>
+    <string name="v025_page_state_done">Done</string>
+    <string name="v025_page_state_idle">Idle</string>
+    <string name="v025_routine_pause">Pause</string>
+    <string name="v025_routine_resume">Resume</string>
+    <string name="v025_routine_test">Test</string>
+    <string name="v025_routine_delete">Delete</string>
+    <string name="v025_routine_at">%1$s at %2$s</string>
+    <string name="v025_routine_paused">Paused</string>
+    <!-- 0.2.5 item 5 A: Buzz threads and « Prendre à part ». -->
+    <string name="v025_thread_reply">Reply in thread</string>
+    <string name="v025_thread_title">Thread</string>
+    <string name="v025_thread_take_aside">Take aside</string>
+    <string name="v025_thread_aside_hint">With whom? (up to %1$d)</string>
+    <string name="v025_thread_aside_private">Private chat</string>
+    <string name="v025_thread_aside_group">Small group</string>
+    <string name="v025_thread_you">You</string>
+    <string name="v025_thread_hint">Reply in the thread…</string>
+    <string name="v025_thread_send">Send</string>
+    <string name="v025_thread_aside_seed">Continuing the thread « %1$s » from the room %2$s.</string>
+    <plurals name="v025_thread_replies">
+        <item quantity="one">%d reply</item>
+        <item quantity="other">%d replies</item>
+    </plurals>
+    <!-- 0.2.5 item 5 B: go-ahead by reaction and room automations. -->
+    <string name="v025_gate_title">Go-ahead requested</string>
+    <string name="v025_gate_hint">Nothing happens before you answer.</string>
+    <string name="v025_gate_yes">Approve</string>
+    <string name="v025_gate_no">Refuse</string>
+    <string name="v025_gate_always">Always for this kind of action here</string>
+    <string name="v025_gate_never_always">A payment or a send always asks you first.</string>
+    <string name="v025_gate_approved">Approved</string>
+    <string name="v025_gate_always_done">Approved, always</string>
+    <string name="v025_gate_refused">Refused</string>
+    <string name="v025_react_with">React with %1$s</string>
+    <string name="v025_wf_title">Automations</string>
+    <string name="v025_wf_new">New automation</string>
+    <string name="v025_wf_edit">Automation</string>
+    <string name="v025_wf_when_message_line">A message contains « %1$s » → %2$s</string>
+    <string name="v025_wf_when_reaction_line">Reaction %1$s → %2$s</string>
+    <string name="v025_wf_when_time_line">Every day at %1$s → %2$s</string>
+    <string name="v025_wf_when_hook_line">Webhook → %1$s</string>
+    <string name="v025_wf_name">Name</string>
+    <string name="v025_wf_name_hint">Evening review</string>
+    <string name="v025_wf_when">When</string>
+    <string name="v025_wf_when_message">A message contains</string>
+    <string name="v025_wf_when_reaction">A reaction</string>
+    <string name="v025_wf_when_time">Every day</string>
+    <string name="v025_wf_when_hook">Webhook</string>
+    <string name="v025_wf_words">Words</string>
+    <string name="v025_wf_words_hint">deployed</string>
+    <string name="v025_wf_time">Time</string>
+    <string name="v025_wf_hook_how">Another app (Tasker, Automate…) starts this automation by sending this token to Outlaw.</string>
+    <string name="v025_wf_hook_copy">Copy the token</string>
+    <string name="v025_wf_who">Who</string>
+    <string name="v025_wf_what">What</string>
+    <string name="v025_wf_what_hint">Review the last commit and say what is wrong</string>
+    <string name="v025_wf_ask">Ask for my OK first</string>
+    <string name="v025_wf_save">Save</string>
+    <string name="v025_wf_test">Test</string>
+    <string name="v025_wf_delete">Delete the automation</string>
+    <string name="v025_wf_err_name">Give it a name.</string>
+    <string name="v025_wf_err_member">Choose who does it.</string>
+    <string name="v025_wf_err_instruction">Say what to do.</string>
+    <string name="v025_wf_err_match">Say what starts it.</string>
+    <string name="v025_wf_err_time">Write the time like 08:30.</string>
+    <string name="v025_wf_err_emoji">Choose a reaction.</string>
+    <string name="v025_wf_err_no_room">Write a first message in the room first.</string>
+    <string name="v025_wf_run">« %1$s »: %2$s</string>
+    <!-- 0.2.5 item 5 C: the room canvas. -->
+    <string name="v025_canvas_title">Canvas</string>
+    <string name="v025_canvas_updated">Updated the canvas</string>
+    <string name="v025_canvas_by">Changed by %1$s · %2$s</string>
+    <string name="v025_canvas_empty">Empty for now. You or a member can write the plan, a list, the decisions here.</string>
+    <string name="v025_canvas_edit">Edit</string>
+    <string name="v025_canvas_save">Save</string>
+    <string name="v025_canvas_versions">Versions</string>
+    <string name="v025_canvas_restore">Restore</string>
+    <string name="v025_canvas_you">you</string>
+    <string name="v025_canvas_hint">The plan, a list, the decisions…</string>
+    <string name="v025_canvas_open">Room canvas</string>
+    <!-- 0.2.5 item 5 D: private message to one member of a room. -->
+    <string name="v025_dm_menu">Private message</string>
+    <string name="v025_dm_opened">Private chat with %1$s. The room %2$s does not see it.</string>
+    <string name="v025_dm_task">Private message from %1$s</string>
+    <!-- 0.2.5 item 6: the threebot ask card. -->
+    <string name="v025_ask_send">Send</string>
+    <string name="v025_ask_later">Not yet</string>
+    <string name="v025_ask_other">Something else</string>
+    <string name="v025_ask_yes_message">Yes, go ahead: %1$s</string>
+    <string name="v025_ask_later_message">Not yet, wait for my go.</string>
+    <string name="v025_ask_done_sent">Chosen: %1$s</string>
+    <string name="v025_ask_done_later">Not yet</string>
+    <string name="v025_ask_done_other">Answered in my own words</string>
+    <!-- 0.2.5 item 6: dangerous approvals behind the phone lock. -->
+    <string name="v025_danger_unlock_title">Allow a risky action</string>
+    <string name="v025_danger_changed">The request changed: nothing was run.</string>
+    <string name="v025_danger_nolock_title">No screen lock</string>
+    <string name="v025_danger_nolock_body">This action is risky. Check it word for word:</string>
+    <string name="v025_danger_allow">Allow</string>
+    <!-- 0.2.5 item 6: model and tokens per answer. -->
+    <string name="v025_usage_setting">Model and tokens under answers</string>
+    <string name="v025_usage_tokens">%1$s → %2$s tokens</string>
+    <string name="v025_usage_decimal_comma">0</string>
+    <!-- 0.2.5 item 6: conversation only. -->
+    <string name="v025_conversation_only">Conversation only (hide finished steps)</string>
+    <!-- 0.2.5 item 6: accent palettes. -->
+    <string name="v025_accent_title">Accent colour</string>
+    <string name="v025_accent_nasa">NASA blue</string>
+    <string name="v025_accent_indigo">Indigo</string>
+    <string name="v025_accent_violet">Violet</string>
+    <!-- 0.2.5 item 7: A2UI. -->
+    <string name="v025_a2ui_unknown">%1$d part(s) not shown (not in Outlaw’s catalogue)</string>
+    <!-- 0.2.5 item 6 (root steer Nov 7): no screen lock, a typed word. -->
+    <string name="v025_danger_confirm_word">CONFIRM</string>
+    <string name="v025_danger_type_word">To confirm, type %1$s</string>
+    <string name="v025_danger_touch_sensor">Touch the fingerprint sensor</string>
+    <!-- 0.2.5 item 7: MausBot in the background, its inbox in Outlaw. -->
+    <string name="v025_mausbot_background">Keep MausBot running in the background</string>
+    <string name="v025_mausbot_background_hint">Its requests reach your notifications, even with the app closed.</string>
+    <string name="v025_mausbot_inbox_channel">MausBot requests</string>
+    <string name="v025_mausbot_inbox_ask">%1$s is waiting for your answer</string>
+    <string name="v025_mausbot_inbox_new">%1$s · MausBot</string>
+    <string name="v025_mausbot_inbox_title">To handle (%1$d)</string>
+    <string name="v025_herdr_channel">Herdr</string>
+    <string name="v025_herdr_channel_changes">Agent updates</string>
+    <string name="v025_herdr_running">Herdr is keeping your agents running</string>
+    <string name="v025_herdr_working">Working</string>
+    <string name="v025_herdr_blocked">Blocked</string>
+    <string name="v025_herdr_question">Question</string>
+    <string name="v025_herdr_done">Done</string>
+    <string name="v025_herdr_idle">Idle</string>
+    <string name="v025_herdr_all">All %1$d</string>
+    <string name="v025_herdr_empty">No agent here.</string>
+    <string name="v025_herdr_now_working">%1$s is working</string>
+    <string name="v025_herdr_now_blocked">%1$s is blocked</string>
+    <string name="v025_herdr_now_question">%1$s has a question for you</string>
+    <string name="v025_herdr_now_done">%1$s is done</string>
+    <string name="v025_herdr_now_idle">%1$s is idle</string>
+    <string name="v025_herdr_title">Agents</string>
+    <string name="v025_herdr_sub">Your coding agents keep running when Outlaw is closed, in their own terminals and their own copy of the project.</string>
+    <string name="v025_herdr_enable">Run Herdr</string>
+    <string name="v025_herdr_size">About %1$d MB to download</string>
+    <string name="v025_herdr_install">Install Herdr</string>
+    <string name="v025_herdr_remove">Remove Herdr</string>
+    <string name="v025_team_goal">Team goal</string>
+    <string name="v025_team_goal_set">Set a goal</string>
+    <string name="v025_team_goal_hint">What the team must achieve</string>
+    <string name="v025_team_tickets">Tickets</string>
+    <string name="v025_team_st_todo">To do</string>
+    <string name="v025_team_st_doing">In progress</string>
+    <string name="v025_team_st_blocked">Blocked</string>
+    <string name="v025_team_st_done">Done</string>
+    <string name="v025_team_new_ticket">New ticket</string>
+    <string name="v025_team_ticket_hint">What needs doing</string>
+    <string name="v025_team_assignee">For</string>
+    <string name="v025_team_nobody">Nobody</string>
+    <string name="v025_team_comment_hint">Write a comment</string>
+    <string name="v025_team_send">Send</string>
+    <string name="v025_team_watchdog">Watchdog</string>
+    <string name="v025_team_wd_done">Done, going by %1$s’s last answer.</string>
+    <string name="v025_team_wd_ping">%1$s stopped without finishing: nudged.</string>
+    <string name="v025_team_wd_gave_up">%1$s stopped twice without finishing: over to you.</string>
+    <string name="v025_team_brief">Team ticket: “%1$s”.%2$s Do it, then say “done” when it is, or say what blocks you.</string>
+    <string name="v025_team_goal_line">Team goal: %1$s.</string>
+    <string name="v025_team_ping">The ticket “%1$s” is not finished and you stopped. Pick up where you were, or say what blocks you.</string>
+    <string name="v025_team_notif_blocked">Ticket blocked: %1$s</string>
+    <string name="v025_team_channel">Team</string>
+    <string name="v025_team_you">You</string>
+    <string name="v025_team_save">Save</string>
+    <string name="v025_scope_title">Scope</string>
+    <string name="v025_scope_folder">Folder: %1$s</string>
+    <string name="v025_scope_hosts">Allowed sites</string>
+    <string name="v025_scope_none">None: each site is asked</string>
+    <string name="v025_scope_else">Outside this scope, Outlaw always asks you, even in Auto.</string>
+    <string name="v025_scope_add">Add</string>
+    <string name="v025_scope_confined">Keep to this scope</string>
+    <string name="v025_scope_no_project">No project yet: the scope will apply to its first folder.</string>
+    <string name="v025_dict_offer_title">Dictation that stays on your phone?</string>
+    <string name="v025_dict_offer_body">Outlaw can listen without the internet: nothing you say leaves the phone. It needs the %1$s model once (%2$d MB).</string>
+    <string name="v025_dict_offer_yes">Download</string>
+    <string name="v025_dict_offer_no">Not now</string>
+    <string name="v025_agent_budget_park">Agent’s daily budget reached · continue?</string>
+    <string name="v025_agent_budget_title">Daily budget</string>
+    <string name="v025_agent_budget_today">Today</string>
+    <string name="v025_agent_budget_cap">Cap</string>
+    <string name="v025_agent_budget_none">No cap</string>
+    <string name="v025_agent_budget_edit">Set</string>
+    <string name="v025_mausbot_inbox_from">%1$s</string>
+    <string name="v025_dur_s">%1$d s</string>
+    <string name="v025_dur_min">%1$d min</string>
+    <string name="v025_dur_h">%1$d h</string>
+    <string name="v025_herdr_chip">%1$s %2$d</string>
+    <string name="v025_scope_host_hint">example.com</string>
+</resources>

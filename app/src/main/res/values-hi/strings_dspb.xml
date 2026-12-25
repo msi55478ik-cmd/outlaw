@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspb_engines_all">सभी इंजन</string>
+    <string name="dspb_more">और</string>
+    <string name="dspb_update_badge">अपडेट</string>
+    <string name="dspb_linux">Linux</string>
+    <string name="dspb_linux_update_available">अपडेट उपलब्ध है</string>
+    <string name="dspb_set_sec_agent">एजेंट</string>
+    <string name="dspb_set_sec_automation">ऑटोमेशन</string>
+    <string name="dspb_set_sec_developer">डेवलपर</string>
+    <string name="dspb_set_lang_auto">स्वचालित</string>
+    <string name="dspb_engine_version">संस्करण</string>
+</resources>

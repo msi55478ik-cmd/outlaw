@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 integration: the agent page (x-refs/a-agents/sesame-profile-01/02.jpg) — ⋯ menu and Sesame's empty cards. -->
+<resources>
+    <string name="v022g_more">المزيد</string>
+    <string name="v022g_empty_activity_title">لا توجد مهام بعد</string>
+    <string name="v022g_empty_activity">اطلب شيئًا من وكيلك وستظهر مهامه هنا.</string>
+    <string name="v022g_empty_scheduled_title">لا شيء مجدول</string>
+    <string name="v022g_empty_scheduled">اطلب ملخصًا يوميًا أو متابعة أسبوعية وسيظهر هنا.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 4: the Aperçu's « Sur l’écran d’accueil ». -->
+    <string name="webapp_pin_home">Sur l’écran d’accueil</string>
+    <string name="webapp_pin_unsupported">Ton écran d’accueil n’accepte pas les raccourcis, ou l’appli n’a pas encore de page</string>
+</resources>

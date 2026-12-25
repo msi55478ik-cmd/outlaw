@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">उपलब्ध</string>
+    <string name="b3p_tab_connected">जुड़े हुए</string>
+    <string name="b3p_sec_web">वेब पर</string>
+    <string name="b3p_web">वेब खोज</string>
+    <string name="b3p_weather">मौसम</string>
+    <string name="b3p_maps">मैप्स</string>
+    <string name="b3p_on">चालू</string>
+    <string name="b3p_builtin">अंतर्निहित · हमेशा चालू</string>
+    <string name="b3p_examples">पूछकर देखें</string>
+    <string name="b3p_consent">आप पहुँच यहाँ एक बार देते हैं। फिर आपके एजेंट %1$s बिना दोबारा पूछे पढ़ते हैं; कुछ भेजने या बदलने से पहले हमेशा आपसे पूछा जाएगा।</string>
+    <string name="b3p_copied">कॉपी हुआ — इसे किसी चैट में पेस्ट करें</string>
+    <string name="b3p_d_mail">अपने ईमेल पढ़ें, छाँटें और ड्राफ़्ट करें</string>
+    <string name="b3p_d_calendar">अपने आने वाले इवेंट देखें</string>
+    <string name="b3p_d_notion">अपने पेज और नोट्स खोजें</string>
+    <string name="b3p_d_github">रिपॉज़िटरी, इश्यू और पुल रिक्वेस्ट</string>
+    <string name="b3p_d_slack">अपने चैनलों में पोस्ट करें</string>
+    <string name="b3p_d_telegram">काम पूरा होने पर आपको संदेश भेजें</string>
+    <string name="b3p_d_discord">अपने सर्वर पर पोस्ट करें</string>
+    <string name="b3p_d_ai">आपके एजेंटों के लिए एक और मॉडल</string>
+    <string name="b3p_d_composio">एक कनेक्शन में सैकड़ों ऐप</string>
+    <string name="b3p_d_web">खोजें और पेज पढ़ें</string>
+    <string name="b3p_d_weather">किसी भी शहर का पूर्वानुमान</string>
+    <string name="b3p_d_maps">कोई जगह और उसका पता खोजें</string>
+    <string name="b3p_ex_mail_1">आज के मेरे अनपढ़े ईमेल का सारांश दो</string>
+    <string name="b3p_ex_mail_2">मुझे मिला आख़िरी इनवॉइस ढूँढो</string>
+    <string name="b3p_ex_mail_3">आख़िरी ईमेल का विनम्र जवाब ड्राफ़्ट करो</string>
+    <string name="b3p_ex_calendar_1">इस हफ़्ते मेरे कैलेंडर में क्या है?</string>
+    <string name="b3p_ex_calendar_2">क्या मैं कल दोपहर ख़ाली हूँ?</string>
+    <string name="b3p_ex_calendar_3">सोमवार की मेरी मीटिंग्स बताओ</string>
+    <string name="b3p_ex_notion_1">लॉन्च के बारे में मेरे नोट्स ढूँढो</string>
+    <string name="b3p_ex_notion_2">मेरे रोडमैप पेज का सारांश दो</string>
+    <string name="b3p_ex_notion_3">किन पेजों में बजट का ज़िक्र है?</string>
+    <string name="b3p_ex_github_1">मेरी रिपॉज़िटरी के खुले इश्यू बताओ</string>
+    <string name="b3p_ex_github_2">पिछले पुल रिक्वेस्ट में क्या बदला?</string>
+    <string name="b3p_ex_github_3">लॉगिन बग के लिए एक इश्यू खोलो</string>
+    <string name="b3p_ex_slack_1">#general में रिलीज़ नोट्स पोस्ट करो</string>
+    <string name="b3p_ex_slack_2">टीम को बताओ कि बिल्ड तैयार है</string>
+    <string name="b3p_ex_slack_3">आज का सारांश #updates में साझा करो</string>
+    <string name="b3p_ex_telegram_1">टेस्ट पास होने पर मुझे मैसेज करो</string>
+    <string name="b3p_ex_telegram_2">मुझे आज का सारांश भेजो</string>
+    <string name="b3p_ex_telegram_3">साइट डाउन हो तो मुझे बताओ</string>
+    <string name="b3p_ex_discord_1">सर्वर पर नए वर्ज़न की घोषणा करो</string>
+    <string name="b3p_ex_discord_2">चेंजलॉग पोस्ट करो</string>
+    <string name="b3p_ex_discord_3">नई स्क्रीन का स्क्रीनशॉट साझा करो</string>
+    <string name="b3p_ex_web_1">Kotlin का नवीनतम वर्ज़न कौन-सा है?</string>
+    <string name="b3p_ex_web_2">तीन सबसे अच्छे बजट फ़ोन की तुलना करो</string>
+    <string name="b3p_ex_web_3">मेरे लिए यह लेख सारांशित करो</string>
+    <string name="b3p_ex_weather_1">क्या कल आबिदजान में बारिश होगी?</string>
+    <string name="b3p_ex_weather_2">इस सप्ताहांत पेरिस का मौसम</string>
+    <string name="b3p_ex_weather_3">क्या आज रात जैकेट चाहिए?</string>
+    <string name="b3p_ex_maps_1">कोकोडी के सबसे पास फ़ार्मेसी कहाँ है?</string>
+    <string name="b3p_ex_maps_2">लूव्र का पता ढूँढो</string>
+    <string name="b3p_ex_maps_3">मुझे दिखाओ यह रेस्टोरेंट कहाँ है</string>
+</resources>

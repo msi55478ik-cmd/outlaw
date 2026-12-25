@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">Outlaw s’est fermé à l’ouverture</string>
+    <string name="v0251_boot_body">Tes projets et tes réglages sont intacts. Le mode sûr ouvre Outlaw sans ses aides d’arrière-plan ni les formules dessinées, pour ce lancement seulement.</string>
+    <string name="v0251_boot_safe">Ouvrir en mode sûr</string>
+    <string name="v0251_boot_retry">Réessayer normalement</string>
+    <string name="v0251_boot_share">Envoyer le rapport</string>
+</resources>

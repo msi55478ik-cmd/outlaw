@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspa_hermes_empty_title">لا يوجد مشروع مفتوح</string>
+    <string name="dspa_hermes_pick">اختر مشروعًا</string>
+    <string name="dspa_projects_add">إضافة مشروع</string>
+    <string name="dspa_projects_search">بحث</string>
+    <string name="dspa_projects_no_match">لا يوجد مشروع مطابق</string>
+    <string name="dspa_projects_create">إنشاء</string>
+    <string name="dspa_projects_import">استيراد</string>
+</resources>

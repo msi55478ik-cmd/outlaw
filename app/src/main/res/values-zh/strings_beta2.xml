@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta2 (Guest 2026-10-24): one recovery card after a stop; the network-drop status line -->
+    <string name="b2_network_resuming">连接已断开，自动恢复中</string>
+    <string name="b2_network_resuming_detail">等待网络</string>
+    <!-- beta2: « @ » in the composer -->
+    <string name="b2_mention_busy">忙碌</string>
+    <string name="b2_mention_idle">空闲</string>
+    <string name="b2_mention_root">项目根目录</string>
+    <string name="b2_mention_list">可提及的文件和会话</string>
+</resources>

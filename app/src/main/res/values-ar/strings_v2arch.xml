@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 2.0 architecture (v2b): telemetry gauge, activity rows, review card, ask_user, file conflict, RRSI ledger, engine pill -->
+    <string name="v2_ctx_percent">%1$d٪</string>
+    <string name="v2_tok_s">%1$s tok/s</string>
+    <string name="v2_gauge_cd_ctx">السياق %1$s</string>
+    <string name="v2_gauge_cd_rate">%1$s رمز في الثانية</string>
+    <string name="v2_ctx_below_one" formatted="false">&lt;١٪</string>
+    <string name="v2_tokens_in_out">%1$s دخول، %2$s خروج</string>
+    <string name="v2_estimated">تقديري</string>
+    <string name="v2_review_title">مراجعة مدعومة بالأدلة</string>
+    <string name="v2_review_checks_ok">نجحت الفحوصات</string>
+    <string name="v2_review_checks_failed">فشلت الفحوصات</string>
+    <string name="v2_review_open">فتح التغييرات</string>
+    <string name="v2_review_files">%1$d ملفات معدلة</string>
+    <string name="v2_unread_suffix">[%1$d غير مقروءة]</string>
+    <string name="v2_ledger_title">Studio، سجل RRSI</string>
+    <string name="v2_probe_pass">نجح</string>
+    <string name="v2_probe_fail">فشل</string>
+    <string name="v2_probe_pending">قيد الاختبار</string>
+    <string name="v2_apply">تطبيق</string>
+    <string name="v2_rollback">تراجع</string>
+    <string name="v2_tokens_delta">%1$s رمز</string>
+    <string name="v2_probe_rejected">مرفوض</string>
+</resources>

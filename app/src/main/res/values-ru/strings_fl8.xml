@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.4.1 (FL8): account-refusal card (critic 5 N-M1, N-M2) and the onboarding key CTA. -->
+<resources>
+    <string name="fl8_lead_repeated">Тот же отказ, что и раньше: с ключом Gemini API можно продолжить, не дожидаясь Google.</string>
+    <string name="fl8_how">Как это сделать</string>
+    <string name="fl8_opens_on">Ссылка откроется на %1$s</string>
+    <string name="fl8_use_key">Использовать ключ Gemini API</string>
+    <string name="fl8_verify_key">Проверить ключ</string>
+    <string name="fl8_key_forget_title">Удалить ключ?</string>
+    <string name="fl8_key_forget_body">Outlaw удалит его с этого телефона и вернётся ко входу через Google.</string>
+</resources>

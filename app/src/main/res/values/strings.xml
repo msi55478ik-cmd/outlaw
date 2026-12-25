@@ -1,0 +1,389 @@
+<resources>
+    <string name="app_name">Outlaw</string>
+
+    <!-- Navigation / Bottom Tabs -->
+    <string name="tab_projects">Projects</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_chat">Chat</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="tab_preview">Preview</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_add">Add</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_test">Test</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_tools">Developer tools</string>
+    <string name="settings_runtime">Linux runtime</string>
+    <string name="settings_privacy">Privacy policy</string>
+
+    <!-- Theme Modes -->
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">Auto</string>
+
+    <!-- Language Selector -->
+    <string name="language_choose_title">Select Language</string>
+    <string name="language_system_default">System default</string>
+
+    <!-- Developer Tools -->
+    <string name="tools_included">Included</string>
+    <string name="tools_installing">Installing…</string>
+    <string name="tools_removing">Removing…</string>
+    <string name="tools_remove_dialog_title">Remove %1$s?</string>
+    <string name="tools_remove_dialog_desc">This removes the toolchain and its runtime caches to free storage.</string>
+
+    <!-- Linux Runtime -->
+    <string name="runtime_architecture">Architecture</string>
+    <string name="runtime_active_agent">Active agent</string>
+    <string name="runtime_installed_agents">Installed agents</string>
+    <string name="runtime_clear_history">Clear terminal history</string>
+    <string name="runtime_history_cleared">Terminal history cleared</string>
+    <string name="runtime_advanced_reliability">Advanced runtime reliability</string>
+
+    <!-- Provider & Connection -->
+    <string name="provider_active_connection">Active connection</string>
+    <string name="provider_label">Provider</string>
+    <string name="provider_base_url">Base URL</string>
+    <string name="provider_model_id">Model ID</string>
+    <string name="provider_api_keys">API keys</string>
+    <string name="provider_add_key">Add key</string>
+    <string name="provider_key_name">Key name</string>
+    <string name="provider_api_key">API key</string>
+    <string name="provider_testing">Testing…</string>
+
+    <!-- Projects -->
+
+    <!-- Chat / Workspace -->
+    <string name="chat_send">Send</string>
+    <string name="chat_stop">Stop</string>
+
+    <!-- Agent -->
+    <string name="agent_google_signin">Sign in with Google</string>
+
+    <!-- Background & Runtime Onboarding -->
+    <string name="bg_setup_title">Prepare for reliable setup</string>
+    <string name="bg_step_notifications">Notifications</string>
+    <string name="bg_step_background">Background</string>
+    <string name="bg_step_task_protection">Task protection</string>
+    <string name="bg_status_required">Required</string>
+    <string name="bg_status_next">Next</string>
+    <string name="bg_status_granted">Granted</string>
+    <string name="bg_notifications_title">Task notifications</string>
+    <string name="bg_notifications_allow">Allow notifications</string>
+    <string name="bg_notifications_settings">Open notification settings</string>
+    <string name="bg_notifications_skip">Continue without notifications</string>
+    <string name="bg_reliability_title">Background reliability</string>
+    <string name="bg_reliability_desc">Continue when locked</string>
+    <string name="bg_reliability_settings">Open battery settings</string>
+    <string name="bg_reliability_skip">Continue without battery exemption</string>
+    <string name="bg_protection_title">Task protection</string>
+    <string name="bg_protection_desc">Keeps the CPU awake</string>
+    <string name="bg_protection_enable">Enable and finish</string>
+
+
+    <!-- Setup and Runtime Installation Screens -->
+    <string name="setup_time_minutes">%1$d–%2$d minutes</string>
+    <string name="setup_live_terminal">Live setup terminal</string>
+    <string name="startup_msg_setting_up">Setting up your workspace</string>
+    <string name="startup_msg_preparing_tools">Preparing your coding tools</string>
+    <string name="startup_msg_almost_ready">Almost ready</string>
+
+    <!-- Runtime Installer Dynamic Progress Messages -->
+    <string name="runtime_msg_downloading_bundle">Downloading %1$s bundle</string>
+    <string name="runtime_msg_loading_bundle">Loading %1$s bundle</string>
+    <string name="runtime_msg_preparing_runtime">Preparing the private development runtime</string>
+    <string name="runtime_msg_verifying_unpacking">Verifying and unpacking the %1$s runtime</string>
+    <string name="runtime_msg_tools_installed">%1$s tools installed</string>
+    <string name="runtime_msg_checking_files">Checking private runtime files</string>
+    <string name="runtime_msg_preparing_bridge">Preparing the Android runtime bridge</string>
+    <string name="runtime_msg_runtime_ready">Private runtime is ready</string>
+    <string name="runtime_msg_setup_complete">Setup complete</string>
+    <string name="runtime_msg_resuming_setup">Resuming Outlaw setup</string>
+    <string name="runtime_msg_downloading_generic">Downloading %1$s</string>
+    <string name="runtime_msg_installing_generic">Installing %1$s</string>
+    <!-- Provider onboarding -->
+    <string name="theme_toggle">Toggle theme</string>
+    <string name="provider_title_claude">Claude subscription</string>
+    <string name="provider_title_anthropic">Anthropic API</string>
+    <string name="provider_title_openrouter">OpenRouter</string>
+    <string name="provider_title_deepseek">DeepSeek</string>
+    <string name="provider_title_kimi">Kimi</string>
+    <string name="provider_title_opencode">OpenCode Zen</string>
+    <string name="provider_title_nvidia">NVIDIA NIM</string>
+    <string name="provider_title_custom">Custom API</string>
+    <string name="provider_gateway_protocol">Gateway protocol</string>
+    <string name="provider_available_models">Available models</string>
+    <string name="provider_refresh_models">Refresh models</string>
+    <string name="provider_fixed_by">Fixed by %1$s</string>
+    <string name="provider_find_models">Find available models</string>
+    <string name="provider_available_models_count">Available models (%1$d)</string>
+    <string name="provider_checking">Checking</string>
+    <string name="provider_claude_token">Claude setup token</string>
+    <string name="agent_choose_title">Choose coding agent</string>
+    <string name="agent_recommended">Recommended</string>
+    <string name="agent_title_claude">Claude Code</string>
+    <string name="agent_title_deepseek">DeepSeek Harness</string>
+    <string name="agent_title_antigravity">Antigravity CLI</string>
+    <string name="projects_hero_title">Build from your phone</string><string name="projects_quick_project">Quick project</string><string name="projects_new_project">New project</string><string name="projects_bring_existing">Bring an existing project</string><string name="projects_import_expanded">Import files or clone complete Git history</string><string name="projects_import_sources">ZIP file, Git repository, or GitHub</string><string name="projects_your_projects">Your projects</string><string name="projects_empty_title">No projects</string>    <string name="agent_screen_title">AI Agent</string><string name="agent_provider_title">AI provider</string><string name="agent_custom_api_settings">Custom API settings</string><string name="agent_endpoint_protocol">Endpoint &amp; protocol</string><string name="agent_model_access">Model &amp; access</string><string name="agent_discovering">Discovering…</string><string name="agent_discover_models">Discover models</string><string name="agent_models_count">%1$d models</string><string name="agent_ai_model">AI model</string><string name="agent_subscription_token">Subscription token</string><string name="agent_credentials">Credentials</string><string name="agent_test_connection">Test connection</string><string name="agent_runtime_updates">Runtime updates</string><string name="agent_check_updates">Check updates</string>    <string name="projects_importing">Importing…</string><string name="projects_zip_file">ZIP file</string><string name="projects_cloning">Cloning…</string><string name="projects_git_url">Git URL</string><string name="projects_github_account">GitHub · @%1$s</string><string name="projects_connect_github">Connect GitHub</string><string name="projects_browse_repositories">Browse public and private repositories</string><string name="projects_sign_in_repositories">Sign in to access your repositories</string>
+    <string name="agent_installing_binary">Installing…</string><string name="workspace_files">Files</string><string name="workspace_no_files">No files yet</string><string name="workspace_project_terminal">Project Terminal</string><string name="workspace_preview_url">Preview URL</string><string name="workspace_preview_not_running">Preview not running</string>    <string name="agent_connection_verified">%1$s connection verified.</string><string name="agent_status_verified">Verified</string>
+    <string name="chat_take_photo">Take photo</string><string name="chat_choose_files">Choose files</string><string name="chat_camera_unavailable">No camera app is available</string>
+    <string name="export_busy">Stop the running task, terminal command, build, or file save before exporting.</string>
+    <string name="export_success">%1$s exported</string>
+    <string name="export_failed">Export failed: %1$s</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="file_saved">File saved</string>
+    <string name="file_save_failed">The file could not be saved</string>
+    <string name="select_files">Select files</string>
+    <string name="select_all">Select all</string>
+    <string name="export_project_zip">Export project as ZIP</string>
+    <string name="creating_zip">Creating ZIP…</string>
+    <string name="download_zip">Download ZIP</string>
+    <string name="unsaved_changes">Unsaved changes</string>
+    <string name="unsaved_changes_description">Save your changes before leaving this file?</string>
+    <string name="save">Save</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="file_changed_title">File changed</string>
+    <string name="file_changed_description">This file changed outside the editor. Reload it to avoid overwriting newer changes.</string>
+    <string name="reload">Reload</string>
+    <string name="cancel">Cancel</string>
+    <string name="close_file">Close file</string>
+    <string name="save_file">Save file</string>
+    <string name="copy_file_contents">Copy file contents</string>
+    <string name="edit_file">Edit file</string>
+    <string name="no_content">No content</string>
+    <string name="file_could_not_read">The file could not be read.</string>
+    <string name="file_binary_description">Binary files cannot be displayed or edited.</string>
+    <string name="file_invalid_utf8_description">Only valid UTF-8 text files can be edited.</string>
+    <string name="file_unsafe_description">This protected or unsafe path cannot be opened.</string>
+    <string name="file_too_large_description">Preview, read-only</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="find_in_file">Find in file</string>
+    <string name="find">Find</string>
+    <string name="previous_match">Previous match</string>
+    <string name="next_match">Next match</string>
+    <string name="unsaved">Unsaved</string>
+    <string name="saved">Saved</string>
+    <string name="android_build_tab">Build</string><string name="android_logcat_tab">Logcat</string><string name="android_health_tab">Health</string>
+    <string name="close">Close</string><string name="refresh">Refresh</string><string name="more_options">More options</string>
+    <string name="force_rebuild">Force rebuild</string><string name="clean_project">Clean project</string><string name="build_progress">Build progress</string>
+    <string name="android_stage_idle">Ready</string><string name="android_stage_preparing">Preparing</string><string name="android_stage_resolving">Resolving</string><string name="android_stage_compiling">Compiling</string><string name="android_stage_resources">Resources</string><string name="android_stage_packaging">Packaging</string><string name="android_stage_finding_apk">Finding APK</string><string name="android_stage_installing">Installing</string><string name="android_stage_launching">Launching</string><string name="android_stage_complete">Complete</string><string name="android_stage_failed">Failed</string><string name="android_stage_cancelling">Cancelling</string><string name="android_stage_cancelled">Cancelled</string>
+    <string name="android_tools_required">Android development tools are required before building.</string><string name="install_android_tools">Install Android tools</string>
+    <string name="build">Build</string><string name="install">Install</string><string name="run">Run</string><string name="build_and_run">Build &amp; run</string><string name="cancel_operation">Cancel operation</string>
+    <string name="build_issues">Build issues</string><string name="unknown_package">Unknown package</string><string name="installed">Installed</string><string name="not_installed">Not installed</string><string name="stale_apk_warning">Source files changed after this APK was built.</string>
+    <string name="apk_version_info">min SDK %1$s · target SDK %2$s</string><string name="share">Share</string><string name="save_copy">Save copy</string><string name="copy_path">Copy path</string><string name="app_info">App info</string><string name="uninstall">Uninstall</string>
+    <string name="show_build_details">Show build details</string><string name="hide_build_details">Hide build details</string><string name="copy_log">Copy log</string>
+    <string name="logcat_access_required">Logcat access required</string><string name="logcat_access_description">Grant the development log permission once with ADB, then refresh this screen.</string><string name="copy_command">Copy command</string><string name="search_logs">Search logs</string><string name="pause">Pause</string><string name="resume">Resume</string><string name="clear">Clear</string>
+    <string name="project_health">Project health</string><string name="fix">Fix</string>
+    <string name="android_screen_title">Android</string>
+    <string name="android_ready_to_build">Ready to build</string>
+    <string name="android_ready_to_rebuild">Ready to rebuild</string>
+    <string name="android_ready_to_run">Ready to run</string>
+    <string name="android_ready_to_install">Ready to install</string>
+    <string name="android_build_failed_title">Build failed</string>
+    <string name="android_source_changed_short">Code changed</string>
+    <string name="android_build_current_installed">Up to date · installed</string>
+    <string name="android_build_current_not_installed">Build is up to date · Ready to install</string>
+    <string name="run_app">Run app</string>
+    <string name="android_build_again">Build again</string>
+    <string name="android_build_output">Build output</string>
+    <string name="android_view">View</string>
+    <string name="android_completed_in">Completed in %1$s</string>
+    <string name="android_build_in_progress">Running for %1$s</string>
+    <string name="android_no_build_yet">No build</string>
+    <string name="android_no_build_output">No build output yet.</string>
+    <string name="project_type">Project type</string>
+    <string name="project_type_general">General</string>
+    <string name="project_type_compose">Compose</string>
+    <string name="project_type_xml">XML</string>
+    <string name="android_estimated_remaining">About %1$s remaining</string>
+    <string name="android_finishing_build">Finishing build…</string>
+    <string name="android_estimating_build">Learning build time…</string>
+    <string name="android_usually_takes">Usually about %1$s</string>
+    <string name="diagnostics_title">Developer diagnostics</string>
+    <string name="diagnostics_refresh">Refresh diagnostics</string>
+    <string name="diagnostics_memory">Memory</string>
+    <string name="diagnostics_app_memory">App memory</string>
+    <string name="diagnostics_java_heap">Java heap</string>
+    <string name="diagnostics_processes">Active processes</string>
+    <string name="diagnostics_no_processes">No development process is running</string>
+    <string name="diagnostics_stop_inactive">Stop inactive processes</string>
+    <string name="diagnostics_buffers">In-app buffers</string>
+    <string name="diagnostics_messages">Chat messages</string>
+    <string name="diagnostics_live_activity">Live activity rows</string>
+    <string name="diagnostics_terminal_buffer">Terminal text</string>
+    <string name="diagnostics_build_log">Build log</string>
+    <string name="diagnostics_logcat_lines">Log lines</string>
+    <string name="diagnostics_file_entries">Loaded file entries</string>
+    <string name="diagnostics_runtime_cache">Runtime output cache</string>
+    <string name="diagnostics_cached_output">Cached output</string>
+    <string name="diagnostics_clear_cache">Clear disposable output</string>
+    <string name="diagnostics_cache_disabled">Task running</string>
+    <string name="diagnostics_recent_exit">Recent app issue</string>
+    <string name="diagnostics_no_recent_exit">No recent crash or ANR recorded</string>
+    <string name="diagnostics_inactive_stopped">Inactive processes stopped</string>
+    <string name="diagnostics_cache_busy">Wait for active work to finish before clearing output</string>
+    <string name="diagnostics_cache_cleared">Disposable runtime output cleared</string>
+    <string name="run_detail_resuming">Resuming after restart</string>
+    <string name="run_detail_interrupted_by_restart">Interrupted by a restart</string>
+    <string name="run_detail_engine_unavailable">Engine unavailable</string>
+    <string name="run_detail_resume_impossible">Could not resume after Outlaw restarted</string>
+    <string name="run_detail_cancelled">Cancelled</string>
+    <string name="run_detail_stopped">Stopped</string>
+    <string name="run_detail_interrupted">Interrupted</string>
+    <string name="run_detail_park_refused">Refused: no answer in 10 min</string>
+    <!-- H6b autonomy (R2) -->
+    <string name="run_detail_queued">Queued</string>
+    <string name="run_wait_previous">waiting for the previous task</string>
+    <string name="run_wait_network">waiting for the network</string>
+    <string name="run_wait_wifi">waiting for Wi-Fi</string>
+    <string name="run_wait_charging">waiting for the charger</string>
+    <string name="run_wait_battery">battery low</string>
+    <string name="run_wait_thermal">phone too hot</string>
+    <string name="run_detail_previous_failed">Cancelled: the previous task did not pass</string>
+    <string name="run_detail_waiting_network">Waiting for the network</string>
+    <string name="run_detail_paused_network">Paused · network</string>
+    <string name="run_detail_emergency_stop">Emergency stop</string>
+    <string name="run_detail_undelivered">%1$d message(s) not delivered</string>
+    <string name="run_stop_all_label">Stop everything (emergency stop)</string>
+    <string name="autonomy_title">Autonomy</string>
+    <string name="autonomy_power_low">Battery low</string>
+    <string name="autonomy_power_hot">Phone too hot</string>
+    <string name="autonomy_schedules">Scheduled tasks</string>
+    <string name="autonomy_schedules_empty">No routines</string>
+    <string name="autonomy_schedule_next">Next: %1$s</string>
+    <string name="autonomy_schedule_failed_off">Turned off after %1$d failed starts</string>
+    <string name="autonomy_schedule_retrying">Start failed %1$d× — retrying</string>
+    <string name="autonomy_schedule_remove">Remove</string>
+    <string name="autonomy_repeat_once">Once</string>
+    <string name="autonomy_repeat_hourly">Every hour</string>
+    <string name="autonomy_repeat_daily">Every day</string>
+    <string name="autonomy_repeat_weekdays">Weekdays</string>
+    <string name="autonomy_repeat_weekly">Every week</string>
+    <!-- S2: Outlaw first run + project sheet -->
+    <string name="firstrun_step">Step %1$d of %2$d</string>
+    <string name="firstrun_language_title">Your language</string>
+    <string name="firstrun_language_body">Outlaw uses it everywhere: screens, notifications and the agent\'s answers.</string>
+    <string name="firstrun_continue">Continue</string>
+    <string name="firstrun_later">Later</string>
+    <string name="firstrun_engine_title">Your engine</string>
+    <string name="firstrun_engine_recommended">Recommended</string>
+    <string name="firstrun_runtime_title">Linux on your phone</string>
+    <string name="firstrun_runtime_body">Private Linux, once</string>
+    <string name="firstrun_runtime_size">About %1$s to download</string>
+    <string name="firstrun_runtime_start">Download</string>
+    <string name="firstrun_runtime_resume">Resume</string>
+    <string name="firstrun_runtime_bytes">%1$s of %2$s</string>
+    <string name="firstrun_runtime_weak">Weak network</string>
+    <string name="firstrun_runtime_interrupted">Paused · %1$s kept</string>
+    <string name="firstrun_runtime_stopped">The download stopped. Nothing is lost: try again.</string>
+    <string name="firstrun_runtime_installing">Installing…</string>
+    <string name="firstrun_signin_title">Connect %1$s</string>
+    <string name="firstrun_project_title">Your first project</string>
+    <string name="projsheet_name">Name</string>
+    <string name="projsheet_source">Start from</string>
+    <string name="projsheet_source_new">New</string>
+    <string name="projsheet_source_folder">Folder</string>
+    <string name="projsheet_source_git">Git clone</string>
+    <string name="projsheet_source_zip">Zip</string>
+    <string name="projsheet_git_url">Repository URL</string>
+    <string name="projsheet_pick_folder">Choose a folder</string>
+    <string name="projsheet_pick_zip">Choose a zip</string>
+    <string name="projsheet_path">Project folder</string>
+    <string name="projsheet_engine">Engine</string>
+    <string name="projsheet_mode">Approvals</string>
+    <string name="projsheet_mode_demander">Ask</string>
+    <string name="projsheet_mode_plan">Plan</string>
+    <string name="projsheet_mode_auto">Auto</string>
+    <string name="projsheet_mode_demander_hint">Asks before acting</string>
+    <string name="projsheet_mode_plan_hint">Plans, then asks</string>
+    <string name="projsheet_mode_auto_hint">Acts without asking</string>
+    <string name="projsheet_create">Create the project</string>
+    <string name="projsheet_error_name">Give the project a name</string>
+    <string name="projsheet_error_url">Enter an https:// or git@ address</string>
+    <string name="projsheet_error_pick">Choose what to import first</string>
+    <string name="projsheet_copying">Copying the folder…</string>
+    <string name="projsheet_folder_failed">Could not copy the folder: %1$s</string>
+    <string name="projsheet_folder_too_large">This folder is too large to copy (over %1$s).</string>
+    <string name="projsheet_folder_too_deep">This folder is nested too deeply to copy (more than %1$d levels).</string>
+    <string name="projsheet_folder_empty">Empty folder</string>
+    <string name="projsheet_folder_imported">Project %1$s imported</string>
+    <!-- S4 Réglages -->
+    <string name="s4_sec_engines">Engines</string>
+    <string name="s4_engines_row">Engines</string>
+    <string name="s4_sec_projects">Projects and approvals</string>
+    <string name="s4_approvals_row">Approvals per project</string>
+    <string name="s4_approvals_title">Projects and approvals</string>
+    <string name="s4_approvals_none">No project yet</string>
+    <string name="s4_mode_demander">Ask</string>
+    <string name="s4_mode_plan">Plan</string>
+    <string name="s4_mode_auto">Auto</string>
+    <string name="s4_sec_appearance_language">Appearance and language</string>
+    <string name="s4_sec_updates">Updates</string>
+    <string name="s4_update_check">Check for updates</string>
+    <string name="s4_update_checking">Checking…</string>
+    <string name="s4_update_check_failed">Could not reach the update server. Check your connection and try again.</string>
+    <string name="s4_update_uptodate">Up to date</string>
+    <string name="s4_update_install">Install the update</string>
+    <string name="s4_update_downloading">Downloading… %1$s of %2$s</string>
+    <string name="s4_update_downloading_unknown">Downloading…</string>
+    <string name="s4_update_installing">Opening the installer…</string>
+    <string name="s4_update_permission">Allow Outlaw to install apps in Android settings, then tap again.</string>
+    <string name="s4_sec_advanced">Advanced</string>
+    <string name="s4_approvals_page_title">Approvals</string>
+    <string name="s4_approvals_section_modes">Mode per project</string>
+    <!-- FX111b: DEV11 item 2, private-address refusal; %3$s = settings_title -->
+    <string name="mcp_refused_private" formatted="true">%1$s resolves to a private or local address (%2$s); only a server you added yourself in %3$s may use one</string>
+    <string name="uxa_image_open">Open image</string>
+    <string name="uxa_image_unavailable">Image not available</string>
+    <string name="uxv1_engine_download">%1$d MB · about %2$d min on 4G</string>
+    <string name="uxv1_tab_discussions">Home</string>
+    <string name="uxv1_tab_agents">Agents</string>
+    <string name="uxv1_hub_engines">Engines</string>
+    <string name="uxv1_hub_engine_active">In use</string>
+    <string name="uxv1_hub_interfaces">Web interfaces</string>
+    <string name="uxv1_hub_dsh_web">DeepSeek Harness</string>
+    <string name="uxv1_hub_opencode_web">OpenCode</string>
+    <string name="uxv1_hub_web_install_first">Install it first</string>
+    <string name="uxv1_hub_memory">Memory and skills</string>
+    <string name="uxv1_hub_hermes">Project memory</string>
+    <string name="uxv1_hub_memory_global">Global memory</string>
+    <string name="uxv1_hub_self">Self-improvement</string>
+    <string name="uxv1_web_need_project_title">Open a project first</string>
+    <string name="uxv1_web_need_project_body">Open a project</string>
+    <string name="uxv1_dsh_not_installed_title">DeepSeek Harness is not installed</string>
+    <string name="uxv1_dsh_not_installed_body">Not installed · 28 MB</string>
+    <string name="uxv1_dsh_not_auto_title">Set the project to Free</string>
+    <string name="uxv1_dsh_failed_title">DeepSeek Harness did not start</string>
+    <string name="uxv1_dsh_failed_body">Its server stopped or took too long. Try again; the details show its last lines.</string>
+    <string name="uxv1_dsh_starting">Starting DeepSeek Harness…</string>
+    <string name="uxv1_dsh_starting_body">Starting…</string>
+    <string name="uxv1_dsh_running">On · %1$s</string>
+    <string name="uxv1_web_reload">Reload</string>
+    <string name="uxv1_web_stop">Stop</string>
+    <string name="uxv1_welcome_title">Welcome to Outlaw</string>
+    <string name="uxv1_welcome_body">Your coding workshop, on your phone.</string>
+    <string name="uxv1_dl_stop">Stop the download</string>
+    <string name="uxv1_dl_estimate">≈ %1$d min</string>
+    <string name="uxv1_dl_speed">%1$s/s</string>
+    <string name="uxv1_dl_left_seconds">less than a minute left</string>
+    <string name="uxv1_dl_left_minutes">~%1$d min left</string>
+    <!-- v23-int: F2's remote-MCP on-state still uses it (F3 had dropped it as dead) -->
+    <string name="uxv1_mcp_status_on">On</string>
+    <string name="v23_dsh_project_mode">Project mode</string>
+</resources>

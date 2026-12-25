@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">玻璃</string>
+    <string name="m_verre_clair">通透</string>
+    <string name="m_verre_equilibre">均衡</string>
+    <string name="m_verre_teinte">着色</string>
+    <string name="m_verre_forced">由 Android 强制</string>
+    <string name="m_verre_preview">预览</string>
+    <string name="m_verre_preview_hint">消息</string>
+    <string name="m_quality_title">玻璃质量</string>
+    <string name="m_quality_auto">自动</string>
+    <string name="m_quality_complet">完整</string>
+    <string name="m_quality_allege">轻量</string>
+    <string name="m_quality_warning">可能会让这部手机变慢。</string>
+    <string name="m_quality_current">当前：%1$s</string>
+    <string name="m_tier_a">完整玻璃</string>
+    <string name="m_tier_b">模糊</string>
+    <string name="m_tier_c">不透明</string>
+    <string name="m_tier_teinte">着色</string>
+    <string name="m_reduce_motion">减少动画</string>
+    <string name="m_system_anim_off">Android 设置中已关闭动画。</string>
+    <string name="m_high_contrast_note">由 Android 强制</string>
+    <string name="m_section_motion">动画与透明度</string>
+    <string name="m_banc_title">玻璃测试台</string>
+    <string name="m_banc_scene_defilement">滚动</string>
+    <string name="m_banc_scene_streaming">流式输出</string>
+    <string name="m_banc_scene_micro">微交互</string>
+    <string name="m_banc_scene_partout">全部</string>
+    <string name="m_banc_start">开始</string>
+    <string name="m_banc_stop">停止</string>
+    <string name="m_banc_copy">复制测量结果</string>
+    <string name="m_banc_copied">已复制测量结果</string>
+    <string name="m_banc_frames">帧数：%1$d</string>
+    <string name="m_banc_tier">级别</string>
+    <string name="m_pill_new">新消息</string>
+    <string name="m_pill_waiting">等待你的回复</string>
+</resources>

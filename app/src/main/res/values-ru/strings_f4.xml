@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">Сбросить Linux</string>
+    <string name="f4_lx_reset_confirm_title">Сбросить Linux?</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu стирается и устанавливается заново. Удаляется всё в Linux вне твоих проектов: движки, их входы, пакеты, настройки и файлы домашней папки Linux. Твои проекты сохраняются.</string>
+    <string name="f4_lx_reset_confirm_action">Сбросить</string>
+    <string name="f4_lx_reset_cancel">Отмена</string>
+    <string name="f4_lx_reset_counting">Подготовка…</string>
+    <string name="f4_lx_reset_running">Стираем Linux… %1$d %%</string>
+    <string name="f4_lx_reset_busy">Сначала останови то, что работает.</string>
+    <string name="f4_lx_reset_refused">Linux не сброшен (%1$s). Ничего не стёрто.</string>
+    <string name="f4_lx_reset_partial">Linux стёрт лишь частично (%1$d %%). Сбрось ещё раз, чтобы закончить.</string>
+    <string name="f4_ok">ОК</string>
+    <string name="f4_si_bench">тест %1$d %% → %2$d %% (обучение %3$d %% → %4$d %%)</string>
+    <string name="f4_si_touches_tests">затрагивает тесты или оценку</string>
+    <string name="f4_si_validate">Принять улучшение: %1$s</string>
+    <string name="f4_hm_skill_delete">Удалить</string>
+    <string name="f4_hm_skill_delete_title">Удалить навык « %1$s »?</string>
+    <string name="f4_hm_skill_delete_body">Его файл будет стёрт. Это нельзя отменить.</string>
+    <string name="f4_hm_skill_save_failed">Навык не сохранён.</string>
+    <string name="f4_hm_skill_delete_failed">Навык не удалён.</string>
+    <string name="f4_hm_skill_too_long">Слишком длинно: не больше %1$d символов.</string>
+    <string name="f4_hm_skill_unreadable">Этот навык нельзя открыть.</string>
+    <string name="f4_hm_load_failed">Не удалось прочитать память и навыки.</string>
+    <string name="f4_hm_retry">Повторить</string>
+    <string name="f4_hm_curate_failed">Куратор не смог прочитать навыки.</string>
+    <string name="f4_proj_engine_to_install">%1$s · не установлен</string>
+    <string name="f4_lx_why_link">папка Linux — это ссылка</string>
+    <string name="f4_lx_why_unreadable">папку Linux не удаётся прочитать</string>
+    <string name="f4_lx_why_overlap">сохраняемая папка находится внутри Linux</string>
+    <string name="f4_lx_why_move">папку Linux не удалось переместить</string>
+    <string name="f4_si_busy">тест уже идёт</string>
+    <string name="f4_si_gone">это предложение больше не ждёт</string>
+    <string name="f4_picker_auto">Авто</string>
+    <string name="f4_picker_no_key">Нет ключа</string>
+    <string name="f4_lx_why_outside">папка Linux находится вне папки приложения</string>
+    <string name="f4_lx_why_running">не удалось остановить некоторые процессы Linux</string>
+</resources>

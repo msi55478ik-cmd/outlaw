@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B4.4: batch A (cost, share), C (expiring grants), D (Interface intelligente). -->
+<resources>
+    <string name="b44_gauge_cd_cost">लागत %1$s</string>
+    <string name="b44_share_title">शेयर करें</string>
+    <string name="b44_share_text">टेक्स्ट</string>
+    <string name="b44_share_markdown">Markdown</string>
+    <string name="b44_share_pdf">PDF</string>
+    <string name="b44_share_you">आप</string>
+    <string name="b44_share_speaker">%1$s:</string>
+    <string name="b44_share_failed">बातचीत शेयर नहीं हो सकी</string>
+    <string name="b44_ui_building">इंटरफ़ेस तैयार हो रहा है…</string>
+    <string name="b44_ui_sent">भेजा गया</string>
+    <string name="b44_ui_send">भेजें</string>
+    <string name="b44_ui_chart_cd">चार्ट %1$s: %2$s</string>
+    <string name="b44_ui_step_done">पूरा</string>
+    <string name="b44_ui_step_active">जारी</string>
+    <string name="b44_ui_step_todo">बाकी</string>
+    <string name="b44_ui_yes">हाँ</string>
+    <string name="b44_ui_no">नहीं</string>
+    <string name="b44_ui_field_value">%1$s: %2$s</string>
+    <string name="b44_ui_chart_unit">%1$s में</string>
+    <string name="b44_ui_chart_cd_untitled">चार्ट: %1$s</string>
+    <string name="b44_share_untitled">बातचीत</string>
+    <plurals name="b44_grant_days_left">
+        <item quantity="one">%d दिन बाकी</item>
+        <item quantity="other">%d दिन बाकी</item>
+    </plurals>
+    <string name="b44_mausbot_signing_in">MausBot में साइन इन हो रहा है…</string>
+    <string name="b44_mausbot_signin_failed">MausBot में साइन इन नहीं हो सका।</string>
+</resources>

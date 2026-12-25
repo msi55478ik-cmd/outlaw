@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HF126 SEC-DSH -->
+    <string name="md_reason_dsh_auto_only">DeepSeek Harness बिना पूछे काम करता है, इसलिए यह सिर्फ़ “Auto” वाले प्रोजेक्ट में चलता है। इस प्रोजेक्ट को “Auto” पर करें या कोई दूसरा इंजन चुनें।</string>
+    <string name="engine_state_auto_only">सिर्फ़ Auto</string>
+</resources>

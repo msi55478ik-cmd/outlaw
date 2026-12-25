@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 4: the Aperçu's « Sur l’écran d’accueil ». -->
+    <string name="webapp_pin_home">Add to Home screen</string>
+    <string name="webapp_pin_unsupported">Your home screen does not accept shortcuts, or this app has no page yet</string>
+</resources>

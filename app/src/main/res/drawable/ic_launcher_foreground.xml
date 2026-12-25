@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- beta2 (Guest 2026-10-24) Outlaw mark A: white open ring + satellite dot (0.2.5: NASA cool blue #8BA6CA, the Dark tint of Guest's pick C, no longer emerald), inside the 66 dp safe zone. -->
+    <group android:translateX="24.7791" android:translateY="24.7791" android:scaleX="0.057072" android:scaleY="0.057072">
+        <path android:pathData="M818.73,428.09 A318,318 0 1 1 452.96,199.53" android:strokeColor="#FFFFFFFF" android:strokeWidth="170" android:strokeLineCap="round" android:fillColor="#00000000"/>
+        <path android:pathData="M594.22,236.38 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" android:fillColor="#FF8BA6CA"/>
+    </group>
+</vector>

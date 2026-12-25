@@ -1,0 +1,335 @@
+From ab153c1eca9edb8ce22bece724bbf09e8c5e0024 Mon Sep 17 00:00:00 2001
+From: Outlaw build <build@outlaw.sites.tab.bot>
+Date: Fri, 30 Oct 2026 12:08:53 +0000
+Subject: [PATCH] loopback-only: refuse every destination that is not on this
+ device (Outlaw)
+
+--loopback-only checks the destination of connect(2), sendto(2), sendmsg(2) and sendmmsg(2): loopback (127.0.0.0/8,
+::1, ::ffff:127.0.0.0/8), Unix, netlink and AF_UNSPEC go; anything else fails with ENETUNREACH (EACCES for a non-IP
+family), and an address that cannot be read is refused (fail closed). io_uring (425-427) answers ENOSYS: its
+connect/send operations would bypass the check. The pure check is a header (loopback_only_check.h) so the host test
+compiles the same code. The option aborts the launch when its extension cannot start.
+---
+ src/GNUmakefile                               |   1 +
+ src/cli/proot.c                               |  16 ++
+ src/cli/proot.h                               |  11 ++
+ src/extension/extension.h                     |   1 +
+ src/extension/loopback_only/loopback_only.c   | 149 ++++++++++++++++++
+ .../loopback_only/loopback_only_check.h       |  69 ++++++++
+ 6 files changed, 247 insertions(+)
+ create mode 100644 src/extension/loopback_only/loopback_only.c
+ create mode 100644 src/extension/loopback_only/loopback_only_check.h
+
+diff --git a/src/GNUmakefile b/src/GNUmakefile
+index 9b36aea..b81c3af 100644
+--- a/src/GNUmakefile
++++ b/src/GNUmakefile
+@@ -84,6 +84,7 @@ OBJECTS += \
+ 	extension/mountinfo/mountinfo.o \
+ 	extension/port_switch/port_switch.o \
+ 	extension/loopback_bind/loopback_bind.o \
++	extension/loopback_only/loopback_only.o \
+ 	extension/sysvipc/sysvipc.o \
+ 	extension/sysvipc/sysvipc_msg.o \
+ 	extension/sysvipc/sysvipc_sem.o \
+diff --git a/src/cli/proot.c b/src/cli/proot.c
+index da65368..5c433a3 100644
+--- a/src/cli/proot.c
++++ b/src/cli/proot.c
+@@ -335,6 +335,22 @@ static int handle_option_loopback_bind(Tracee *tracee, const Cli *cli UNUSED, co
+ 	return 0;
+ }
+ 
++static int handle_option_loopback_only(Tracee *tracee, const Cli *cli UNUSED, const char *value UNUSED)
++{
++	int status;
++
++	/* Initialize the loopback-only extension (Outlaw).  */
++	status = initialize_extension(tracee, loopback_only_callback, NULL);
++	if (status < 0) {
++		/* Fail closed: without the check the guest could reach the
++		 * internet outside the owner's approvals, so it does not start.  */
++		note(tracee, ERROR, INTERNAL, "loopback-only not initialized");
++		return -1;
++	}
++
++	return 0;
++}
++
+ static int handle_option_L(Tracee *tracee, const Cli *cli UNUSED, const char *value UNUSED)
+ {
+         (void) initialize_extension(tracee, fix_symlink_size_callback, NULL);
+diff --git a/src/cli/proot.h b/src/cli/proot.h
+index dc87a8e..2d1a60b 100644
+--- a/src/cli/proot.h
++++ b/src/cli/proot.h
+@@ -66,6 +66,7 @@ static int handle_option_ashmem_memfd(Tracee *tracee, const Cli *cli, const char
+ #endif /* defined(__ANDROID__) || defined(__BIONIC__) */
+ static int handle_option_sysvipc(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_loopback_bind(Tracee *tracee, const Cli *cli, const char *value);
++static int handle_option_loopback_only(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_kill_on_exit(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_L(Tracee *tracee, const Cli *cli, const char *value);
+ static int handle_option_H(Tracee *tracee, const Cli *cli, const char *value);
+@@ -264,6 +265,16 @@ Copyright (C) 2015 STMicroelectronics, licensed under GPL v2 or later.",
+ 	  .detail = "\tA bind(2) to 0.0.0.0 or :: is made to 127.0.0.1 or ::1 instead,\n\
+ \tso a guest server is reachable from this device only (Outlaw).",
+ 	},
++	{ .class = "Extension options",
++	  .arguments = {
++		{ .name = "--loopback-only", .separator = '\0', .value = NULL },
++		{ .name = NULL, .separator = '\0', .value = NULL } },
++	  .handler = handle_option_loopback_only,
++	  .description = "Refuse every destination that is not on this device",
++	  .detail = "\tconnect(2), sendto(2), sendmsg(2) and sendmmsg(2) to an address\n\
++\tother than loopback, Unix or netlink fail with ENETUNREACH; io_uring is\n\
++\trefused (Outlaw).",
++	},
+ #if defined(__ANDROID__) || defined(__BIONIC__)
+ 	{ .class = "Extension options",
+ 	  .arguments = {
+diff --git a/src/extension/extension.h b/src/extension/extension.h
+index 2fcbd68..98dc013 100644
+--- a/src/extension/extension.h
++++ b/src/extension/extension.h
+@@ -213,6 +213,7 @@ extern int fake_id0_callback(Extension *extension, ExtensionEvent event, intptr_
+ extern int hidden_files_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int port_switch_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int loopback_bind_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
++extern int loopback_only_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int link2symlink_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ extern int fix_symlink_size_callback(Extension *extension, ExtensionEvent event, intptr_t d1, intptr_t d2);
+ #if defined(__ANDROID__) || defined(__BIONIC__)
+diff --git a/src/extension/loopback_only/loopback_only.c b/src/extension/loopback_only/loopback_only.c
+new file mode 100644
+index 0000000..bf03edf
+--- /dev/null
++++ b/src/extension/loopback_only/loopback_only.c
+@@ -0,0 +1,149 @@
++/* -*- c-set-style: "K&R"; c-basic-offset: 8 -*-
++ *
++ * Outlaw: --loopback-only.  Every destination the guest gives to connect(2),
++ * sendto(2), sendmsg(2) or sendmmsg(2) must be on this device
++ * (loopback_only_check.h); anything else fails with ENETUNREACH (EACCES for a
++ * non-IP family) before the kernel sees it.  io_uring is refused (ENOSYS): its
++ * connect/send operations would bypass the check.  The Salons relay runs
++ * routines that may call a web address; with this option it cannot reach the
++ * internet at all, so nothing leaves the phone outside Outlaw's approvals.
++ * An address that cannot be read is refused too: fail closed.
++ *
++ * Outlaw launches every guest with PROOT_NO_SECCOMP=1, so every system call
++ * reaches this extension, including the io_uring ones PRoot has no name for.
++ *
++ * This file is distributed under the GNU General Public License, version 2
++ * or later, like the rest of PRoot.
++ */
++
++#include <sys/socket.h>
++#include <netinet/in.h>
++#include <string.h>
++#include <errno.h>
++
++#include "extension/extension.h"
++#include "tracee/tracee.h"
++#include "tracee/mem.h"
++#include "tracee/reg.h"
++#include "tracee/abi.h"
++#include "syscall/sysnum.h"
++#include "syscall/syscall.h"
++#include "extension/loopback_only/loopback_only_check.h"
++
++/* io_uring_setup, io_uring_enter, io_uring_register: the same numbers on
++ * every architecture PRoot runs on here (the unified table, Linux 5.1).  */
++#define OUTLAW_NR_IO_URING_SETUP 425
++#define OUTLAW_NR_IO_URING_REGISTER 427
++
++/* The verdict on the destination at tracee address @address of @size bytes:
++ * 0 when it may go, a negative errno when it must not.  */
++static int check_destination(Tracee *tracee, word_t address, word_t size)
++{
++	struct sockaddr_storage sockaddr;
++	int status;
++
++	if (address == 0)
++		return 0; /* No destination: a connected socket, already checked.  */
++	if (size == 0 || size > sizeof(sockaddr))
++		return -ENETUNREACH;
++	memset(&sockaddr, 0, sizeof(sockaddr));
++	status = read_data(tracee, &sockaddr, address, size);
++	if (status < 0)
++		return -EFAULT;
++	if (loopback_only_allowed(&sockaddr, size))
++		return 0;
++	return (sockaddr.ss_family == AF_INET || sockaddr.ss_family == AF_INET6) ? -ENETUNREACH : -EACCES;
++}
++
++/* A struct msghdr's msg_name and msg_namelen, read from the tracee.  */
++static int check_msghdr(Tracee *tracee, word_t msghdr)
++{
++	word_t name;
++	word_t namelen;
++
++	if (msghdr == 0)
++		return -EFAULT;
++	if (is_32on64_mode(tracee)) {
++		uint32_t fields[2];
++		if (read_data(tracee, fields, msghdr, sizeof(fields)) < 0)
++			return -EFAULT;
++		name = fields[0];
++		namelen = fields[1];
++	} else {
++		struct msghdr header;
++		if (read_data(tracee, &header, msghdr, sizeof(header)) < 0)
++			return -EFAULT;
++		name = (word_t) header.msg_name;
++		namelen = header.msg_namelen;
++	}
++	return check_destination(tracee, name, namelen);
++}
++
++static int check_syscall(Tracee *tracee)
++{
++	word_t raw = peek_reg(tracee, ORIGINAL, SYSARG_NUM);
++
++	if (raw >= OUTLAW_NR_IO_URING_SETUP && raw <= OUTLAW_NR_IO_URING_REGISTER)
++		return -ENOSYS;
++
++	switch (get_sysnum(tracee, ORIGINAL)) {
++	case PR_connect:
++		return check_destination(tracee, peek_reg(tracee, CURRENT, SYSARG_2), peek_reg(tracee, CURRENT, SYSARG_3));
++
++	case PR_sendto:
++		return check_destination(tracee, peek_reg(tracee, CURRENT, SYSARG_5), peek_reg(tracee, CURRENT, SYSARG_6));
++
++	case PR_sendmsg:
++		return check_msghdr(tracee, peek_reg(tracee, CURRENT, SYSARG_2));
++
++	case PR_sendmmsg: {
++		word_t vector = peek_reg(tracee, CURRENT, SYSARG_2);
++		word_t count = peek_reg(tracee, CURRENT, SYSARG_3);
++		word_t stride = is_32on64_mode(tracee) ? 32 : sizeof(struct mmsghdr);
++		word_t i;
++		int status;
++
++		if (count > 1024)
++			count = 1024; /* The kernel's own UIO_MAXIOV cap.  */
++		for (i = 0; i < count; i++) {
++			status = check_msghdr(tracee, vector + i * stride);
++			if (status < 0)
++				return status;
++		}
++		return 0;
++	}
++
++	case PR_socketcall:
++		/* 32-bit multiplexer: not used by the arm64 guest Outlaw runs;
++		 * refuse rather than decode it.  */
++		return -ENOSYS;
++
++	default:
++		return 0;
++	}
++}
++
++int loopback_only_callback(Extension *extension, ExtensionEvent event,
++			intptr_t data1 UNUSED, intptr_t data2 UNUSED)
++{
++	switch (event) {
++	case INITIALIZATION: {
++		static FilteredSysnum filtered_sysnums[] = {
++			{ PR_connect, FILTER_SYSEXIT },
++			{ PR_sendto, FILTER_SYSEXIT },
++			{ PR_sendmsg, FILTER_SYSEXIT },
++			{ PR_sendmmsg, FILTER_SYSEXIT },
++			{ PR_socketcall, FILTER_SYSEXIT },
++			FILTERED_SYSNUM_END,
++		};
++		extension->filtered_sysnums = filtered_sysnums;
++		return 0;
++	}
++
++	case SYSCALL_ENTER_END:
++		return check_syscall(TRACEE(extension));
++
++	default:
++		return 0;
++	}
++}
+diff --git a/src/extension/loopback_only/loopback_only_check.h b/src/extension/loopback_only/loopback_only_check.h
+new file mode 100644
+index 0000000..16397f8
+--- /dev/null
++++ b/src/extension/loopback_only/loopback_only_check.h
+@@ -0,0 +1,69 @@
++/* -*- c-set-style: "K&R"; c-basic-offset: 8 -*-
++ *
++ * Outlaw: the pure part of --loopback-only, in a header so the extension and
++ * its host test (S3aLoopbackOnlyTest) compile the very same code.  Decides
++ * whether a destination address the guest passes to connect(2), sendto(2),
++ * sendmsg(2) or sendmmsg(2) stays on this device: IPv4 127.0.0.0/8, IPv6 ::1
++ * and the IPv4-mapped ::ffff:127.0.0.0/8, Unix sockets, netlink, and AF_UNSPEC
++ * (which only disconnects a datagram socket).  Everything else is refused,
++ * including an address too short to read its family or its IP: fail closed.
++ *
++ * This file is distributed under the GNU General Public License, version 2
++ * or later, like the rest of PRoot.
++ */
++
++#ifndef LOOPBACK_ONLY_CHECK_H
++#define LOOPBACK_ONLY_CHECK_H
++
++#include <stddef.h>
++#include <stdint.h>
++#include <string.h>
++#include <sys/socket.h>
++#include <netinet/in.h>
++
++#ifndef AF_NETLINK
++#define AF_NETLINK 16
++#endif
++
++/**
++ * Whether the destination @sockaddr (of @size bytes, as the guest passed it)
++ * is on this device.  Returns 1 when allowed, 0 when it must be refused.
++ */
++static inline int loopback_only_allowed(const struct sockaddr_storage *sockaddr, size_t size)
++{
++	sa_family_t family;
++
++	if (size < sizeof(sa_family_t))
++		return 0;
++	family = sockaddr->ss_family;
++
++	switch (family) {
++	case AF_UNSPEC:
++	case AF_UNIX:
++	case AF_NETLINK:
++		return 1;
++
++	case AF_INET: {
++		const struct sockaddr_in *in = (const struct sockaddr_in *) sockaddr;
++		if (size < sizeof(struct sockaddr_in))
++			return 0;
++		return (ntohl(in->sin_addr.s_addr) >> 24) == 127;
++	}
++
++	case AF_INET6: {
++		const struct sockaddr_in6 *in6 = (const struct sockaddr_in6 *) sockaddr;
++		const uint8_t *bytes = in6->sin6_addr.s6_addr;
++		if (size < sizeof(struct sockaddr_in6))
++			return 0;
++		if (memcmp(&in6->sin6_addr, &in6addr_loopback, sizeof(in6addr_loopback)) == 0)
++			return 1;
++		/* ::ffff:127.x.y.z */
++		return IN6_IS_ADDR_V4MAPPED(&in6->sin6_addr) && bytes[12] == 127;
++	}
++
++	default:
++		return 0;
++	}
++}
++
++#endif /* LOOPBACK_ONLY_CHECK_H */
+-- 
+2.39.5
+

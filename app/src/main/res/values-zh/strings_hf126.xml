@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HF126 SEC-DSH -->
+    <string name="md_reason_dsh_auto_only">DeepSeek Harness 执行操作前从不询问，因此只能在设为“Auto”的项目中运行。请把此项目切换为“Auto”，或选择其他引擎。</string>
+    <string name="engine_state_auto_only">仅限 Auto</string>
+</resources>

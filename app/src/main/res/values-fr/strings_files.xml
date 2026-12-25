@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fm_new">Nouveau</string>
+    <string name="fm_new_file">Nouveau fichier</string>
+    <string name="fm_new_folder">Nouveau dossier</string>
+    <string name="fm_upload_here">Importer ici</string>
+    <string name="fm_rename">Renommer</string>
+    <string name="fm_delete">Supprimer</string>
+    <string name="fm_share">Partager</string>
+    <string name="fm_save_copy">Enregistrer une copie</string>
+    <string name="fm_more_actions">Plus d’actions pour %1$s</string>
+    <string name="fm_name">Nom</string>
+    <string name="fm_create">Créer</string>
+    <string name="fm_delete_title">Supprimer %1$s ?</string>
+    <string name="fm_delete_file_desc">Ce fichier sera définitivement supprimé.</string>
+    <string name="fm_delete_folder_desc">Ce dossier et tout son contenu seront définitivement supprimés.</string>
+    <string name="fm_created">%1$s créé</string>
+    <string name="fm_renamed">Renommé en %1$s</string>
+    <string name="fm_deleted">%1$s supprimé</string>
+    <string name="fm_saved_copy">Copie de %1$s enregistrée</string>
+    <string name="fm_invalid_name">Saisis un nom valide (sans barre oblique, ni . ni ..)</string>
+    <string name="fm_exists">%1$s existe déjà</string>
+    <string name="fm_failed">Impossible de terminer : %1$s</string>
+    <string name="fm_busy">Arrête d’abord la tâche, la commande du terminal, la compilation ou l’export en cours</string>
+    <string name="fm_share_title">Partager %1$s</string>
+    <string name="fm_too_large">%1$s dépasse 100 Mo</string>
+    <string name="fm_protected">Cet élément est protégé et ne peut pas être modifié</string>
+    <plurals name="fm_uploaded">
+        <item quantity="one">%1$d fichier importé</item>
+        <item quantity="other">%1$d fichiers importés</item>
+        <item quantity="many">%1$d fichiers importés</item>
+    </plurals>
+</resources>

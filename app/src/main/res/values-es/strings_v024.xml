@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.4 group room: the member answering now (Buzz typing indicator). -->
+    <string name="v024_group_typing">%1$s está escribiendo…</string>
+    <!-- 0.2.4 team space (Clawboo): a row's status, the graph's working chip, « status · agent ». -->
+    <string name="v024_team_waits">Te espera</string>
+    <string name="v024_team_working">Trabajando</string>
+    <string name="v024_team_row">%1$s · %2$s</string>
+</resources>

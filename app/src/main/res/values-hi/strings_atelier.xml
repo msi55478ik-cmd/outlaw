@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw Studio (Atelier level 1): change cards and live logs in the chat, Réglages › Outlaw Studio -->
+    <string name="atelier_title">Outlaw Studio</string>
+    <string name="atelier_card_applied">बदलाव लागू हुआ</string>
+    <string name="atelier_card_undone">बदलाव वापस लिया गया</string>
+    <string name="atelier_undo">वापस लें</string>
+    <string name="atelier_by_you">आप</string>
+    <string name="atelier_path_all">पूरा Atelier</string>
+    <string name="atelier_path_theme">थीम</string>
+    <string name="atelier_path_loop">एजेंट लूप</string>
+    <string name="atelier_path_prompt">प्रॉम्प्ट %1$s</string>
+    <string name="atelier_path_skill">स्किल %1$s</string>
+    <string name="atelier_section_history">इतिहास</string>
+    <string name="atelier_empty">कोई बदलाव नहीं</string>
+    <string name="atelier_factory">मूल Atelier</string>
+    <string name="atelier_current">मौजूदा</string>
+    <string name="atelier_revert">इस संस्करण पर लौटें</string>
+    <string name="atelier_revert_confirm_title">इस संस्करण पर लौटें?</string>
+    <string name="atelier_revert_confirm_body">थीम, लूप सेटिंग्स, प्रॉम्प्ट और स्किल उस संस्करण पर लौट आएँगे।</string>
+    <string name="atelier_revert_ok">लौटें</string>
+    <string name="atelier_section_files">फ़ाइलें</string>
+    <string name="atelier_file_modified">बदली गई</string>
+    <string name="atelier_file_original">मूल</string>
+    <string name="atelier_path_rules">नियम %1$s</string>
+    <string name="atelier_path_script">स्क्रिप्ट %1$s</string>
+    <string name="atelier_log_live">लाइव · %1$s</string>
+    <string name="atelier_log_done">पूरा · %1$s (कोड %2$d)</string>
+    <string name="atelier_kind_generic">सामान्य</string>
+</resources>

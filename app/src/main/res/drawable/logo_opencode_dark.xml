@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- logo_opencode_dark: converted from the official SVG (paths unmodified); source and licence in assets/licenses/THIRD_PARTY_NOTICES.txt -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:width="24dp" android:height="24dp" android:viewportWidth="512" android:viewportHeight="512"
+    tools:ignore="VectorPath">
+  <path android:pathData="M0.0,0.0h512.0v512.0h-512.0z" android:fillColor="#FF131010"/>
+  <path android:pathData="M320 224V352H192V224H320Z" android:fillColor="#FF5A5858"/>
+  <path android:pathData="M384 416H128V96H384V416ZM320 160H192V352H320V160Z" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"/>
+</vector>

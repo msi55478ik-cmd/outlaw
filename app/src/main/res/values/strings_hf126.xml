@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HF126 SEC-DSH -->
+    <string name="md_reason_dsh_auto_only">DeepSeek Harness never asks before acting, so it only runs in projects set to \"Auto\". Switch this project to \"Auto\", or pick another engine.</string>
+    <string name="engine_state_auto_only">Auto only</string>
+</resources>

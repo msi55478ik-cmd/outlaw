@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 4: the Aperçu's « Sur l’écran d’accueil ». -->
+    <string name="webapp_pin_home">На главный экран</string>
+    <string name="webapp_pin_unsupported">Ваш главный экран не принимает ярлыки, или у приложения ещё нет страницы</string>
+</resources>

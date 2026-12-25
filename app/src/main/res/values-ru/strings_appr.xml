@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">Агент хочет %1$s</string>
+    <string name="appr_always_project">7 дней в этом проекте</string>
+    <string name="appr_kind_read">прочитать файлы</string>
+    <string name="appr_kind_web">искать в интернете</string>
+    <string name="appr_kind_git_local">работать с git в проекте</string>
+    <string name="appr_kind_edit">изменить файлы проекта</string>
+    <string name="appr_kind_delete_in">удалить файл проекта</string>
+    <string name="appr_kind_test">запустить тесты или сборку</string>
+    <string name="appr_kind_install">установить пакеты в проект</string>
+    <string name="appr_kind_render">сделать рендер в Blender</string>
+    <string name="appr_kind_ssh">выполнить команду на компьютере</string>
+    <string name="appr_kind_network">выйти в интернет</string>
+    <string name="appr_kind_local">воспользоваться своим инструментом</string>
+    <string name="appr_kind_read_private">прочитать личный файл</string>
+    <string name="appr_kind_secret_edit">изменить файл с секретами</string>
+    <string name="appr_kind_write_outside">записать или изменить файл вне проекта</string>
+    <string name="appr_kind_delete_outside">удалить файлы вне проекта</string>
+    <string name="appr_kind_delete_recursive">удалить папку целиком</string>
+    <string name="appr_kind_push">отправить в удалённый репозиторий (push)</string>
+    <string name="appr_kind_git_destructive">отменить изменения git</string>
+    <string name="appr_kind_send">отправить сообщение или опубликовать</string>
+    <string name="appr_kind_payment">оплатить</string>
+    <string name="appr_kind_ssh_sensitive">выполнить опасную команду на компьютере</string>
+    <string name="appr_kind_vault">прочитать секрет из Сейфа</string>
+    <string name="appr_kind_upload">загрузить файлы в интернет</string>
+    <string name="appr_kind_system_pkg">установить или удалить системный пакет</string>
+    <string name="appr_kind_memory_write">изменить свою память</string>
+    <string name="appr_kind_mcp_write">действовать через коннектор</string>
+    <string name="appr_kind_browser">действовать в браузере</string>
+    <string name="appr_kind_kill">остановить процесс</string>
+    <string name="appr_kind_other">выполнить команду</string>
+    <string name="appr_kind_protected">изменить собственные инструкции</string>
+    <string name="appr_kind_secret_exfil">показать или отправить секрет</string>
+    <string name="appr_kind_outside_sandbox">записать вне приложения</string>
+    <string name="appr_kind_kill_foreign">остановить другие приложения</string>
+    <string name="appr_done_auto">Выполнено автоматически</string>
+    <string name="appr_done_denied">Заблокировано: запрещённое действие</string>
+    <string name="appr_level_prudent">Осторожный</string>
+    <string name="appr_level_auto">Авто</string>
+    <string name="appr_level_libre">Свободный</string>
+    <string name="appr_default_section">По умолчанию</string>
+    <string name="appr_default_row">Новые проекты и чаты</string>
+    <string name="appr_follow_default">Как по умолчанию (%1$s)</string>
+    <string name="appr_libre_warn_title">Включить «Свободный»?</string>
+    <string name="appr_libre_warn_body">Агент будет действовать без вопросов: команды, отправка, push, удаление. Запрещённые действия блокируются, когда они прямо написаны в самой команде; что потом делает скрипт, сборка или переменная, заданная раньше, не проверяется. Файлы инструкций по-прежнему требуют разрешения. Перед каждым ходом сохраняется точка восстановления.</string>
+    <string name="appr_libre_warn_ok">Включить</string>
+    <string name="appr_always_section">Разрешено на 7 дней</string>
+    <string name="appr_always_none">Правил пока нет</string>
+    <string name="appr_revoke_cd">Удалить правило %1$s</string>
+    <string name="appr_family_project">весь %1$s</string>
+    <string name="appr_always_family">7 дней: %1$s</string>
+</resources>

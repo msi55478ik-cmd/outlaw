@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AGYCUT 1.4.1: an Antigravity reply that stopped early is resumed, never a silent stop -->
+    <string name="agycut_resume_prompt">从你停下的地方继续任务：如有需要先检查上一步的结果，不要重做已完成的部分，然后完成任务。</string>
+    <!-- AGYCUT2 1.4.2: agy refused a tool by itself (headless print mode cannot ask) -->
+    <string name="agycut2_stop_denied">Antigravity 自行拒绝了此操作：在后台运行时它无法询问你。详情见日志。</string>
+    <!-- AGYCUT2 1.4.2: Réglages › Approbations, Mode strict -->
+</resources>

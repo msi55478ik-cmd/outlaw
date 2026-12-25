@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX-B S4 (chat-first): attach a conversation to a project or to nothing. -->
+<resources>
+    <string name="uxb_attach_title">प्रोजेक्ट से जोड़ें</string>
+    <string name="uxb_attach_none">कोई प्रोजेक्ट नहीं</string>
+    <string name="uxb_attach_none_hint">मुक्त चैट</string>
+    <string name="uxb_attach_busy">चैट व्यस्त</string>
+    <string name="uxb_attach_asking">चैट व्यस्त</string>
+    <string name="uxb_attach_failed">यह चैट नहीं ले जाई जा सकी। कुछ भी नहीं खोया।</string>
+    <string name="uxb_attach_selected">चुना गया</string>
+    <string name="uxb_chat_moving">यह चैट ले जाई जा रही है। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="uxb_attach_queued">चैट व्यस्त</string>
+    <string name="uxb_attach_files_kept">चैट ले जाई गई, लेकिन इसके अटैचमेंट पुरानी जगह पर ही रह गए।</string>
+</resources>

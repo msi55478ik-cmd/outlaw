@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.0: running card « depuis 2 min » (minutes only). -->
+    <plurals name="v020_since_minutes">
+        <item quantity="other">已 %d 分钟</item>
+    </plurals>
+    <!-- 0.2.0 P3: under a message with several files. -->
+    <plurals name="v020_save_all">
+        <item quantity="other">全部保存（%d）</item>
+    </plurals>
+    <!-- 0.2.0 U4: after a password CSV import. -->
+    <plurals name="v020_vault_imported">
+        <item quantity="other">已保存 %d 个登录</item>
+    </plurals>
+    <plurals name="v020_goals_more">
+        <item quantity="other">再看 %d 个</item>
+    </plurals>
+</resources>

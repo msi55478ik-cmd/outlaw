@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">अपडेट उपलब्ध</string>
+    <string name="f3_vault_save_failed">सहेजा नहीं गया</string>
+    <string name="f3_acp_key_refused">%1$s: कुंजी अस्वीकार हुई। इंजन में बदलें।</string>
+    <string name="f3_acp_quota">%1$s: इस कुंजी की सीमा पूरी हो गई।</string>
+    <string name="f3_acp_key_missing">%1$s: इंजन में अपनी कुंजी जोड़ें।</string>
+    <string name="f3_acp_policy_blocked">%1$s: एक सिस्टम नियम शुरू होने से रोक रहा है।</string>
+    <string name="f3_acp_settings_unwritable">%1$s: सेटिंग्स सहेजी नहीं जा सकीं।</string>
+</resources>

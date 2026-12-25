@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">Finish without verifying</string>
+    <string name="outlaw_run_restore_best">Back to the best point</string>
+    <string name="outlaw_run_best_none">No best point to restore for this mission.</string>
+    <string name="outlaw_run_best_restored">Best point restored (%1$d files).</string>
+    <string name="outlaw_selfimprove_no_linux">Linux is not installed: the bench cannot run.</string>
+    <string name="outlaw_selfimprove_outcome_off">self-improvement is off</string>
+    <string name="outlaw_selfimprove_outcome_refused">refused (%1$s)</string>
+    <string name="outlaw_selfimprove_outcome_tampered">rejected: %1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">not better (bench %1$s → %2$s)</string>
+    <string name="outlaw_selfimprove_outcome_declined">not approved</string>
+    <string name="outlaw_selfimprove_outcome_kept">kept</string>
+    <string name="outlaw_selfimprove_outcome_stale">to retest</string>
+    <string name="outlaw_keys_checking">Checking…</string>
+    <string name="outlaw_run_steering_back">Your unread message is back in the composer.</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">Outlaw restarted during your task. Pick up exactly where you left off. If an approval was pending, it was NOT given: ask for it again.</string>
+</resources>

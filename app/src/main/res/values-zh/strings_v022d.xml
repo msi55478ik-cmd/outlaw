@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #4 (lane v021): engine page, audit 3, polish, design system. -->
+<resources>
+    <string name="v022d_version">版本</string>
+    <string name="v022d_up_to_date">已是最新</string>
+    <string name="v022d_check">检查</string>
+    <string name="v022d_update">更新</string>
+    <string name="v022d_add_my_key">添加我的密钥</string>
+    <string name="v022d_ctrl_c">中断 (Ctrl+C)</string>
+</resources>

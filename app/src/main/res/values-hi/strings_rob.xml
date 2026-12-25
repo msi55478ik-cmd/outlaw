@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">आउटपुट बहुत लंबा</string>
+    <string name="rob_storage_full_banner">स्टोरेज भर गया — यह चैट अब सेव नहीं हो रही है। जारी रखने के लिए जगह खाली करो।</string>
+    <string name="rob_storage_full_new_chat">स्टोरेज भर गया — नई चैट नहीं बन सकी। जगह खाली करो, फिर से कोशिश करो।</string>
+    <string name="rob_chat_damaged">चैट खराब है: इसे पढ़ा नहीं जा सका। ऐप में एक बैकअप कॉपी रखी गई है।</string>
+    <string name="rob_build_failed_hint">नीचे दी गई गलती ठीक करो, फिर दोबारा बिल्ड करो।</string>
+    <string name="rob_build_failed_reason">विफलता का कारण</string>
+    <string name="rob_storage_full_new_project">स्टोरेज भर गया — प्रोजेक्ट नहीं बन सका। जगह खाली करो, फिर से कोशिश करो।</string>
+    <string name="rob_storage_full_move">स्टोरेज भर गया — यह चैट नहीं ले जाई जा सकी। जगह खाली करो, फिर से कोशिश करो।</string>
+    <string name="rob_storage_full_delete_chat">स्टोरेज भर गया — चैट नहीं हटाई गई। जगह खाली करो, फिर से कोशिश करो।</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-R « Rakazo (serveur distant) » -->
+<resources>
+    <string name="engr_off">Désactivé</string>
+    <string name="engr_no_server">Aucun serveur</string>
+    <string name="engr_enable">Activer Rakazo</string>
+    <string name="engr_url_label">Adresse du serveur (https)</string>
+    <string name="engr_test">Tester</string>
+    <string name="engr_open">Ouvrir Rakazo</string>
+    <string name="engr_forget">Oublier ce serveur</string>
+    <string name="engr_forget_note">Efface du téléphone l’adresse et les données de connexion enregistrées pour ce serveur.</string>
+    <string name="engr_docs">Installer un serveur Rakazo (guide officiel, en anglais)</string>
+    <string name="engr_testing">Test en cours…</string>
+    <string name="engr_ok">OK · serveur joignable, adresse enregistrée (HTTP %1$d)</string>
+    <string name="engr_ok_login">OK · adresse enregistrée, le serveur demande de te connecter (HTTP %1$d)</string>
+    <string name="engr_err_https">Refusé : seules les adresses https:// sont acceptées.</string>
+    <string name="engr_err_invalid">Cette adresse n’est pas valide.</string>
+    <string name="engr_err_unresolvable">Serveur introuvable : vérifie l’adresse.</string>
+    <string name="engr_err_private">Refusé : cette adresse est sur un réseau privé ou local. Il faut une adresse https joignable depuis Internet (nom de domaine ou tunnel).</string>
+    <string name="engr_err_http">Le serveur a répondu HTTP %1$d.</string>
+    <string name="engr_err_tls">Connexion sécurisée impossible (certificat refusé).</string>
+    <string name="engr_err_unreachable">Serveur injoignable : vérifie qu’il est allumé et joignable depuis Internet.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 (Guest 2026-10-25): mascots, drawer, memory and skills. -->
+<resources>
+    <string name="v2b2_agent_default_role" formatted="true">%1$s · %2$s</string>
+    <string name="v2b2_agent_tpl_design_name">Дизайнер</string>
+    <string name="v2b2_agent_tpl_design_role">Шлифует интерфейс: макеты, цвета, отступы, доступность.</string>
+    <string name="v2b2_agent_tpl_research_name">Исследователь</string>
+    <string name="v2b2_agent_tpl_research_role">Ищет в документации, коде и вебе, резюмирует с источниками.</string>
+    <string name="v2b2_agent_tpl_docs_name">Документация</string>
+    <string name="v2b2_agent_tpl_docs_role">Пишет и обновляет README, руководства и заметки к выпускам.</string>
+    <string name="v2b2_agents_mascot">Талисман</string>
+    <string name="v2b2_agents_no_mascot">Без талисмана</string>
+    <string name="v2b2_agents_fallback">Цвет и символ (без талисмана)</string>
+    <string name="v2b2_memory_skills">Память и навыки</string>
+</resources>

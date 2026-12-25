@@ -1,0 +1,1134 @@
+Outlaw « Cerveau » packs. Text written by the Outlaw authors (MIT, see LICENSE).
+Each borrowed real case is our own summary of a public source; the source link is kept with the case
+as attribution. No third-party text or quotation is included. Each persona's career is invented.
+Tools, repositories and MCP servers are listed by name and link only (nothing of theirs is shipped);
+they are installed or cloned only on the person's request, under their own licences.
+Status: not validated.
+
+Sources:
+EMM-01  https://peri.umass.edu/wp-content/uploads/joomla/images/WP322.pdf
+EMM-02  https://www.bbc.com/news/technology-54423988
+EMM-03  https://www.theverge.com/2020/8/6/21355674/human-genes-rename-microsoft-excel-misreading-dates
+EMM-04  https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008984
+EMM-05  http://datacolada.org/98
+EMM-06  https://statements.cornell.edu/2018/20180920-statement-provost-michael-kotlikoff.cfm
+EMM-07  https://learn.microsoft.com/en-us/troubleshoot/microsoft-365-apps/excel/wrongly-assumes-1900-is-leap-year
+EMM-08  https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers
+EMM-09  https://github.com/pandas-dev/pandas/issues/57666
+EMM-10  https://github.com/pandas-dev/pandas/issues/46895
+EMM-11  http://www.inference.org.uk/sallyclark/RSS.html
+EMM-12  https://www.nasa.gov/history/rogersrep/v1ch6.htm
+EMM-13  https://www.theverge.com/2021/3/23/22347127/goldman-sachs-apple-card-no-gender-discrimination
+EMM-14  https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf
+EMM-15  https://www.scunning.com/files/gov51/readings/broockman_kalla_aronow_irregularities_2015.pdf
+EMM-16  https://www.businessinsider.com/excel-partly-to-blame-for-trading-loss-2013-2
+EMM-17  https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+EMM-18  https://eusprig.org/research-info/horror-stories/
+EMM-19  https://www.wired.com/story/zillow-ibuyer-real-estate/
+EMM-20  https://arxiv.org/abs/cs/0610105
+EMM-21  https://dataprivacylab.org/projects/identifiability/paper1.pdf
+EMM-22  https://www.research.autodesk.com/publications/same-stats-different-graphs/
+EMM-23  https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/
+EMM-24  https://www.evanmiller.org/how-not-to-run-an-ab-test.html
+EMM-25  https://exp-platform.com/Documents/puzzlingOutcomesInControlledExperiments.pdf
+EMM-26  https://hbr.org/2017/09/the-surprising-power-of-online-experiments
+EMM-27  https://stackoverflow.com/questions/129077/null-values-inside-not-in-clause
+EMM-28  https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases
+EMM-29  https://tech.vijayp.ca/of-taxis-and-rainbows-f6bc289679a1
+EMM-30  https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm
+EMM-31  https://www.amnesty.org/en/documents/eur35/4686/2021/en/
+EMM-32  https://www.nature.com/articles/483531a
+EMM-33  https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002683
+EMM-34  https://www.nature.com/articles/s42256-021-00307-0
+EMM-35  https://reproducible.cs.princeton.edu/
+EMM-36  https://github.com/pandas-dev/pandas/issues/3729
+EMM-37  https://en.wikipedia.org/wiki/AOL_search_log_release
+EMM-38  https://aapor.org/wp-content/uploads/2022/11/AAPOR-2016-Election-Polling-Report.pdf
+EMM-39  https://www.southampton.ac.uk/news/2016/03/polling-inquiry.page
+EMM-40  https://www.theguardian.com/media/2016/sep/23/facebook-video-viewing-times-ad-agencies-metric
+EMM-41  https://incidentdatabase.ai/cite/37/
+EMM-42  https://www.louisepryor.com/2003/06/26/transalta/
+EMM-43  https://www.cnbc.com/2020/08/21/computer-algorithm-caused-a-grading-crisis-in-british-schools.html
+EMM-44  https://lsj.com.au/articles/crude-cruel-and-unlawful-robodebt-royal-commission-findings/
+EMM-45  https://en.wikipedia.org/wiki/2018_Samsung_fat-finger_error
+EMM-46  https://www.aljazeera.com/news/2005/12/9/224m-typo-shakes-tokyo-exchange
+EMM-47  https://www.route-fifty.com/management/2020/05/officials-apologize-retool-coronavirus-graph-after-backlash/165478/
+EMM-48  https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange
+EMM-49  https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/
+EMM-50  https://pubmed.ncbi.nlm.nih.gov/34152373/
+EMM-51  https://pubmed.ncbi.nlm.nih.gov/31649194/
+EMM-52  https://arxiv.org/abs/1010.1092
+EMM-53  https://www.techdirt.com/2012/04/13/why-netflix-never-implemented-algorithm-that-won-netflix-1-million-challenge/
+EMM-54  https://www.businessinsider.com/2008/10/barclays-excel-error-results-in-lehman-chaos
+EMM-55  https://pubmed.ncbi.nlm.nih.gov/10892779
+EMM-56  https://www.bbc.com/news/magazine-27509559
+EMM-57  https://www.theguardian.com/world/2010/apr/14/dutch-nurse-murder-patients-cleared
+EMM-58  http://www.u-s-history.com/pages/h898.html
+EMM-59  https://www.wired.com/2009/02/wp-quant/
+EMM-60  https://www.wired.com/2009/09/fmrisalmon/
+EMM-61  https://www.bbc.com/news/health-53722711
+EMM-62  https://arstechnica.com/cars/2019/02/in-2017-the-feds-said-tesla-autopilot-cut-crashes-40-that-was-bogus/
+EMM-63  https://arxiv.org/abs/2005.07180
+EMM-64  https://www.epa.gov/vw/learn-about-volkswagen-violations
+EMM-65  https://stackoverflow.com/questions/9930640/join-when-table-a-has-duplicate-records
+EMM-66  https://stackoverflow.com/questions/36757981/tz-localize-ambiguoustimeerror-cannot-infer-dst-time-with-non-dst-dates
+EMM-67  https://pandas.pydata.org/docs/user_guide/indexing.html
+EMM-68  https://developer.r-project.org/Blog/public/2020/02/16/stringsasfactors/
+EMM-69  https://support.google.com/analytics/answer/2637192
+MAS-01  https://github.com/invertase/react-native-firebase/issues/6759
+MAS-02  https://github.com/MaikuB/flutter_local_notifications/issues/2223
+MAS-03  https://github.com/auth0/JWTDecode.Android/issues/79
+MAS-04  https://github.com/openid/AppAuth-Android/issues/554
+MAS-05  https://github.com/flutter/flutter/issues/65613
+MAS-06  https://github.com/socketio/socket.io-client-java/issues/606
+MAS-07  https://github.com/ionic-team/capacitor-plugins/issues/1116
+MAS-08  https://github.com/JetBrains/compose-multiplatform/issues/338
+MAS-09  https://github.com/JetBrains/compose-multiplatform/issues/3889
+MAS-10  https://github.com/droidconKE/droidconKeKotlin/issues/61
+MAS-11  https://github.com/androidx/media/issues/2499
+MAS-12  https://github.com/MaikuB/flutter_local_notifications/issues/2248
+MAS-13  https://github.com/invertase/notifee/issues/1045
+MAS-14  https://github.com/fluttercommunity/plus_plugins/issues/2052
+MAS-15  https://github.com/square/leakcanary/issues/2468
+MAS-16  https://github.com/fluttercommunity/flutter_workmanager/issues/634
+MAS-17  https://github.com/ionic-team/ionic-framework/issues/30090
+MAS-18  https://github.com/stripe/stripe-react-native/issues/887
+MAS-19  https://github.com/termux/termux-app/issues/2366
+MAS-20  https://github.com/termux/termux-app/issues/1072
+MAS-21  https://dontkillmyapp.com/
+MAS-22  https://stackoverflow.com/questions/11451393/what-to-do-on-transactiontoolargeexception
+MAS-23  https://stackoverflow.com/questions/6343166/how-can-i-fix-android-os-networkonmainthreadexception
+MAS-24  https://stackoverflow.com/questions/2850573/activity-has-leaked-window-that-was-originally-added
+MAS-25  https://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html
+MAS-26  https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
+MAS-27  https://stackoverflow.com/questions/44425584/context-startforegroundservice-did-not-then-call-service-startforeground
+MAS-28  https://android-developers.googleblog.com/2019/01/get-your-apps-ready-for-64-bit.html
+MAS-29  https://stackoverflow.com/questions/44197309/room-cannot-verify-the-data-integrity
+MAS-30  https://stackoverflow.com/questions/46445265/android-8-0-java-lang-illegalstateexception-not-allowed-to-start-service-intent
+MAS-31  https://stackoverflow.com/questions/11063102/using-locales-with-javas-tolowercase-and-touppercase
+MAS-32  https://letsencrypt.org/2020/12/21/extending-android-compatibility/
+MAS-33  https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/
+MAS-34  https://stackoverflow.com/questions/4843212/the-apk-must-be-signed-with-the-same-certificates-as-the-previous-version
+MAS-35  https://stackoverflow.com/questions/67412084/android-studio-error-manifest-merger-failed-apps-targeting-android-12
+MAS-36  https://dropbox.tech/mobile/the-not-so-hidden-cost-of-sharing-code-between-ios-and-android
+MAS-37  https://stackoverflow.com/questions/57116335/environment-getexternalstoragedirectory-deprecated
+MAS-38  https://stackoverflow.com/questions/477572/strange-outofmemory-issue-while-loading-an-image-to-a-bitmap-object
+MAS-39  https://www.theverge.com/2021/3/22/22345696/google-android-apps-crashing-fix-system-webview
+MAS-40  https://android-developers.googleblog.com/2024/12/reddit-improved-app-startup-speed-using-baseline-profiles-r8.html
+MAS-41  https://blog.duolingo.com/slashed-android-startup-time-baseline-profiles/
+MAS-42  https://www.gendigital.com/blog/insights/research/how-we-fought-with-anr-rate-in-android-vitals
+MAS-43  https://www.theguardian.com/technology/2014/dec/29/twitter-2015-date-bug
+MAS-44  https://firebase.blog/posts/2021/02/improve-app-stability-with-firebase-crashlytics-and-kotlin/
+MAS-45  https://tech.co/news/microsoft-patches-911-bug
+MAS-46  https://timesofindia.indiatimes.com/gadgets-news/google-fixes-bug-that-gave-whatsapp-microphone-access-on-android-phones-apologises-to-users/articleshow/101150235.cms
+MAS-47  https://developer.squareup.com/blog/leakcanary-detect-all-memory-leaks/
+MAS-48  https://github.com/invertase/notifee/issues/1107
+MAS-49  https://thehackernews.com/2017/11/android-accessibility-services.html
+MAS-50  https://github.com/doublesymmetry/react-native-track-player/issues/2327
+MAS-51  https://github.com/react/react-native/issues/52594
+MAS-52  https://github.com/tailscale/tailscale/issues/20725
+MAS-53  https://github.com/nextcloud/talk-android/issues/5073
+MAS-54  https://github.com/hrydgard/ppsspp/issues/13684
+MAS-55  https://github.com/nextcloud/android-library/issues/336
+MAS-56  https://github.com/react/react-native/issues/38660
+MAS-57  https://github.com/google/bundletool/issues/109
+MAS-58  https://github.com/ChuckerTeam/chucker/issues/487
+MAS-59  https://github.com/processing/processing-android/issues/737
+MAS-60  https://github.com/Kotlin/kotlinx.serialization/issues/2861
+MAS-61  https://github.com/opentok/opentok-android-sdk-samples/issues/414
+MAS-62  https://github.com/invertase/notifee/issues/501
+MAS-63  https://handstandsam.com/2021/01/15/my-mutablestateflow-didnt-emit/
+MAS-64  https://github.com/ivpusic/react-native-image-crop-picker/issues/2135
+MAS-65  https://github.com/PureWriter/ToastCompat/issues/16
+MAS-66  https://github.com/Kotlin/kotlinx.coroutines/issues/1814
+MAS-67  https://github.com/android/codelab-android-workmanager/issues/16
+MAS-68  https://github.com/google/gson/issues/1657
+MAS-69  https://github.com/owncloud/android/issues/4813
+MAS-70  https://github.com/android/sunflower/issues/239
+MAS-71  https://android-developers.googleblog.com/2025/11/raising-bar-on-battery-performance.html
+MAS-72  https://github.com/firebase/firebase-android-sdk/issues/5218
+MAS-73  https://bayton.org/android/android-14-minimum-sdk/
+MAS-74  https://www.theverge.com/2023/10/16/23919957/pixel-6-android-14-upgrade-bugs-multiple-user-profiles
+MAS-75  https://github.com/simplex-chat/simplex-chat/issues/6988
+MAS-76  https://stackoverflow.com/questions/76931031/warning-app-must-target-android-13-api-level-33-or-higher-it-does
+MAS-77  https://stackoverflow.com/questions/72664186/why-did-android-13-remove-the-foreground-service-notification
+MAS-78  https://engineering.fb.com/2025/10/01/android/accelerating-our-android-apps-with-baseline-profiles/
+MAS-79  https://engineering.block.xyz/blog/the-leakcanary-method
+MAS-80  https://developer.squareup.com/blog/announcing-shark-smart-heap-analysis-reports-for-kotlin/
+MAS-81  https://developer.squareup.com/blog/measure-measure-measure/
+MAS-82  https://blog.thunderbird.net/2022/06/revealed-thunderbird-on-android-plans-k9/
+MAS-83  https://jakewharton.com/androids-java-8-support/
+CHR-01  https://about.codecov.io/security-update/
+CHR-02  https://circleci.com/blog/jan-4-2023-incident-report/
+CHR-03  https://github.blog/news-insights/company-news/security-alert-stolen-oauth-user-tokens/
+CHR-04  https://www.capitalone.com/digital/facts2019/
+CHR-05  https://logging.apache.org/security.html
+CHR-06  https://github.com/Marak/colors.js/issues/285
+CHR-07  https://github.com/advisories/GHSA-97m3-w2cp-4xx6
+CHR-08  https://github.com/dominictarr/event-stream/issues/116
+CHR-09  https://www.openwall.com/lists/oss-security/2024/03/29/4
+CHR-10  https://pytorch.org/blog/compromised-nightly-dependency/
+CHR-11  https://heartbleed.com/
+CHR-12  https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/
+CHR-13  https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction
+CHR-14  https://blog.gitguardian.com/toyota-accidently-exposed-a-secret-key-publicly-on-github-for-five-years/
+CHR-15  https://github.com/advisories/GHSA-4x49-vf9v-38px
+CHR-16  https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/
+CHR-17  https://blog.cloudflare.com/thanksgiving-2023-security-incident/
+CHR-18  https://www.cisa.gov/sites/default/files/2025-03/CSRBReviewOfTheSummer2023MEOIntrusion508.pdf
+CHR-19  https://www.wiz.io/blog/38-terabytes-of-private-data-accidentally-exposed-by-microsoft-ai-researchers
+CHR-20  https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a
+CHR-21  https://blog.cloudflare.com/2022-07-sms-phishing-attacks/
+CHR-22  https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack
+CHR-23  https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion
+CHR-24  https://about.fb.com/news/2018/09/security-update/
+CHR-25  https://about.fb.com/news/2019/03/keeping-passwords-secure/
+CHR-26  https://www.bleepingcomputer.com/news/security/github-accidentally-recorded-some-plaintext-passwords-in-its-internal-logs/
+CHR-27  https://github.blog/news-insights/company-news/public-key-security-vulnerability-and-mitigation/
+CHR-28  https://www.imperialviolet.org/2014/02/22/applebug.html
+CHR-29  https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/
+CHR-30  https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
+CHR-31  https://www.netscaler.com/blog/news/cve-2023-4966-critical-security-update-now-available-for-netscaler-adc-and-netscaler-gateway/
+CHR-32  https://www.barracuda.com/company/legal/esg-vulnerability
+CHR-33  https://www.microsoft.com/en-us/security/blog/2022/08/31/vulnerability-in-tiktok-android-app-could-lead-to-one-click-account-hijacking/
+CHR-34  https://www.microsoft.com/en-us/security/blog/2024/05/01/dirty-stream-attack-discovering-and-mitigating-a-common-vulnerability-pattern-in-android-apps/
+CHR-35  https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
+CHR-36  https://security.snyk.io/research/zip-slip-vulnerability
+CHR-37  https://trust.okta.com/security-advisories/okta-ad-ldap-delegated-authentication-username/
+CHR-38  https://blog.qualys.com/vulnerabilities-threat-research/2024/07/01/regresshion-remote-unauthenticated-code-execution-vulnerability-in-openssh-server
+CHR-39  https://krebsonsecurity.com/2018/07/google-security-keys-neutralized-employee-phishing/
+CHR-40  https://krebsonsecurity.com/2019/05/first-american-financial-corp-leaked-hundreds-of-millions-of-title-insurance-records/
+CHR-41  https://krebsonsecurity.com/2018/11/usps-site-exposed-data-on-60-million-users/
+CHR-42  https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus
+CHR-43  https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591
+CHR-44  https://www.rapid7.com/blog/post/2022/03/30/spring4shell-zero-day-vulnerability-in-spring-framework/
+CHR-45  https://confluence.atlassian.com/doc/confluence-security-advisory-2022-06-02-1130377146.html
+CHR-46  https://slack.com/blog/news/slack-security-update
+CHR-47  https://www.crowdstrike.com/blog/sunspot-malware-technical-analysis/
+CHR-48  https://www.redlock.io/blog/cryptojacking-tesla
+CHR-49  https://www.docker.com/blog/docker-hub-security-update/
+CHR-50  https://www.kb.cert.org/vuls/id/252743
+CHR-51  https://blog.qualys.com/vulnerabilities-threat-research/2022/01/25/pwnkit-local-privilege-escalation-vulnerability-discovered-in-polkits-pkexec-cve-2021-4034
+CHR-52  https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf
+CHR-53  https://support.google.com/faqs/answer/9267555
+CHR-54  https://support.google.com/faqs/answer/7188426
+CHR-55  https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise
+CHR-56  https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/
+CHR-57  https://python-security.readthedocs.io/pypi-vuln/index-2022-05-24-ctx-domain-takeover.html
+CHR-58  https://www.ndss-symposium.org/ndss-paper/how-bad-can-it-git-characterizing-secret-leakage-in-public-github-repositories/
+CHR-59  https://samy.pl/myspace/tech.html
+CHR-60  https://sansec.io/research/polyfill-supply-chain-attack
+CHR-61  https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis
+CHR-62  https://www.okta.com/blog/2022/03/oktas-investigation-of-the-january-2022-compromise/
+CHR-63  https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/
+CHR-64  https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/
+CHR-65  https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html
+CHR-66  https://www.wired.com/story/parler-hack-data-public-posts-images-video/
+CHR-67  https://www.fortinet.com/blog/psirt-blogs/malicious-actor-discloses-fortigate-ssl-vpn-credentials
+CHR-68  https://cloud.google.com/blog/topics/threat-intelligence/accellion-fta-exploited-for-data-theft-and-extortion
+CHR-69  https://www.wiz.io/blog/chaosdb-how-we-hacked-thousands-of-azure-customers-databases
+CHR-70  https://www.upguard.com/breaches/verizon-cloud-leak
+CHR-71  https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/
+CHR-72  https://jfrog.com/blog/leaked-pypi-secret-token-revealed-in-binary-preventing-suppy-chain-attack/
+CHR-73  https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/
+CHR-74  https://signal.org/bigbrother/
+CHR-75  https://citizenlab.ca/2023/09/blastpass-nso-group-iphone-zero-click-zero-day-exploit-captured-in-the-wild/
+CHR-76  https://www.cncf.io/blog/2019/08/06/open-sourcing-the-kubernetes-security-audit/
+CHR-77  https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases
+CHR-78  https://www.404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan/
+CHR-79  https://aws.amazon.com/blogs/security/defense-in-depth-open-firewalls-reverse-proxies-ssrf-vulnerabilities-ec2-instance-metadata-service/
+CHR-80  https://www.bbc.com/news/business-37565367
+CHR-81  https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/
+CHR-82  https://www.chromium.org/Home/chromium-security/site-isolation/
+CHR-83  https://www.troyhunt.com/heres-how-i-verify-data-breaches/
+CHR-84  https://www.ncsc.gov.uk/collection/passwords/updating-your-approach
+CHR-85  https://developer.android.com/privacy-and-security/security-config
+MIA-01  https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever
+MIA-02  https://blog.google/innovation-and-ai/technology/safety-security/project-strobe/
+MIA-03  https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/
+MIA-04  https://googleblog.blogspot.com/2010/08/update-on-google-wave.html
+MIA-05  https://unity.com/blog/unity-is-canceling-the-runtime-fee
+MIA-06  https://blog.adobe.com/en/publish/2024/06/10/updating-adobes-terms-of-use
+MIA-07  https://blogs.windows.com/windowsexperience/2024/06/07/update-on-the-recall-preview-feature-for-copilot-pcs/
+MIA-08  https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue/
+MIA-09  https://oig.hhs.gov/reports/all/2014/an-overview-of-60-contracts-that-contributed-to-the-development-and-operation-of-the-federal-marketplace/
+MIA-10  https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html
+MIA-11  https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/
+MIA-12  https://www.engadget.com/2011/10/10/netflix-backtracks-on-qwikster-will-keep-dvds-and-streaming-und/
+MIA-13  https://en.wikipedia.org/wiki/Twitter
+MIA-14  https://news.samsung.com/global/samsung-electronics-announces-cause-of-galaxy-note7-incidents-in-press-conference
+MIA-15  https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/
+MIA-16  https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/
+MIA-17  https://www.allthingsdistributed.com/2006/11/working_backwards.html
+MIA-18  https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/
+MIA-19  https://stopdesign.com/archive/2009/03/20/goodbye-google.html
+MIA-20  https://hbr.org/2017/09/the-surprising-power-of-online-experiments
+MIA-21  https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/
+MIA-22  https://googleblog.blogspot.com/2013/03/a-second-spring-of-cleaning.html
+MIA-23  https://hbswk.hbs.edu/item/clay-christensens-milkshake-marketing
+MIA-24  https://basecamp.com/shapeup/1.2-chapter-03
+MIA-25  https://spectrum.ieee.org/who-killed-the-virtual-case-file
+MIA-26  https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
+MIA-27  https://www.producttalk.org/opportunity-solution-trees/
+MIA-28  https://www.svpg.com/four-big-risks/
+MIA-29  https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/
+MIA-30  https://hbr.org/2020/03/building-a-culture-of-experimentation
+MIA-31  https://en.wikipedia.org/wiki/Juicero
+MIA-32  https://archive.nytimes.com/mediadecoder.blogs.nytimes.com/2010/10/12/gap-inc-puts-gap-back-in-logo/
+MIA-33  https://arstechnica.com/gadgets/2025/01/sonos-ceo-behind-disastrous-app-exits-with-1-9-million-severance/
+MIA-34  https://www.wired.com/2007/12/facebook-ceo-apologizes-lets-users-turn-off-beacon/
+MIA-35  https://en.wikipedia.org/wiki/Webvan
+MIA-36  https://en.wikipedia.org/wiki/Microsoft_Kin
+MIA-37  https://www.theverge.com/2018/2/21/17037100/snapchat-update-redesign-petition-response
+MIA-38  https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi/
+MIA-39  https://www.theverge.com/2023/6/8/23754183/apollo-reddit-app-shutting-down-api
+MIA-40  https://arstechnica.com/gadgets/2025/02/truly-a-middle-finger-humane-bricking-700-ai-pins-with-limited-refunds/
+MIA-41  https://www.cnbc.com/2018/03/14/theranos-ceo-holmes-and-former-president-balwani-charged-with-massive-fraud.html
+MIA-42  https://www.theguardian.com/technology/2012/sep/28/apple-maps-tim-cook-apology
+MIA-43  https://techcrunch.com/2006/09/06/facebook-users-revolt-facebook-replies/
+MIA-44  https://www.cnet.com/news/amazon-takes-170m-charge-on-fire-phone/
+MIA-45  https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf
+MIA-46  http://www.cbc.ca/news/canada/ottawa/phoenix-ottawa-timeline-1.3691812
+MIA-47  http://www.cbc.ca/news/business/target-s-launch-into-canada-a-multifacted-failure-1.2901789
+MIA-48  https://www.theguardian.com/technology/pda/2010/aug/31/digg-redesign-revolt
+MIA-49  https://www.cnet.com/tech/tech-industry/microsoft-tool-clippy-gets-pink-slip/
+MIA-50  https://www.theverge.com/2013/9/29/4782384/first-windows-8-1-ad-start-button
+MIA-51  https://spectrum.ieee.org/how-ibm-watson-overpromised-and-underdelivered-on-ai-health-care
+MIA-52  https://www.theguardian.com/technology/2016/sep/30/pokemon-go-traffic-google
+MIA-53  https://arstechnica.com/tech-policy/2022/11/twitter-quietly-drops-8-paid-verification-tricking-people-not-ok-musk-says/
+MIA-54  https://www.cnet.com/news/instagram-apologizes-to-users-we-wont-sell-your-photos/
+MIA-55  https://www.businessinsider.com/twitter-shutting-vine-down-2016-10
+MIA-56  https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
+MIA-57  https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/
+MIA-58  https://paulgraham.com/ds.html
+MIA-59  https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know
+MIA-60  https://www.wired.com/story/cyberpunk-2077-bugs-reviews-nda/
+MIA-61  https://www.latimes.com/business/technology/story/2020-02-04/clinton-campaign-vets-behind-2020-iowa-caucus-app-snafu
+MIA-62  https://www.zdnet.com/article/nest-to-deliberately-brick-old-smart-hubs/
+MIA-63  https://www.vox.com/recode/2021/6/23/22545534/peloton-tread-membership-now-required-recall
+MIA-64  https://www.businessinsider.com/most-metaverse-users-dont-even-make-it-a-month-wsj-2022-10
+MIA-65  https://www.cnbc.com/2023/03/15/google-discontinues-google-glass-enterprise-end-to-early-ar-project.html
+NOA-01  https://www.rollingstone.com/culture/culture-news/rolling-stone-and-uva-the-columbia-university-graduate-school-of-journalism-report-44930/
+NOA-02  https://www.theguardian.com/commentisfree/2009/may/04/journalism-obituaries-shane-fitzgerald
+NOA-03  https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/Mata-v-Avianca-Inc.pdf
+NOA-04  https://www.bbc.com/news/technology-22263020
+NOA-05  https://www.spiegel.de/kultur/gesellschaft/fall-claas-relotius-abschlussbericht-der-aufklaerungskommission-a-1269110.html
+NOA-06  https://www.tilburguniversity.edu/sites/default/files/download/Final%20report%20Flawed%20Science_2.pdf
+NOA-07  https://www.nature.com/articles/s41586-023-06774-2
+NOA-08  https://www.theguardian.com/world/2020/jun/03/covid-19-surgisphere-who-world-health-organization-hydroxychloroquine
+NOA-09  https://www.theguardian.com/society/2010/feb/02/lancet-retracts-mmr-paper
+NOA-10  https://www.theverge.com/2023/2/8/23590864/google-ai-chatbot-bard-mistake-error-exoplanet-demo
+NOA-11  https://blog.google/products-and-platforms/products/search/ai-overviews-update-may-2024/
+NOA-12  https://chicago.suntimes.com/news/2025/05/20/syndicated-content-sunday-print-sun-times-ai-misinformation
+NOA-13  https://www.bbc.com/news/world-us-canada-40136881
+NOA-14  https://www.bbc.co.uk/news/the-reporters-63622746
+NOA-15  https://retractionwatch.com/2023/03/29/norway-demotes-hindawi-journals-after-claims-one-published-a-stolen-paper/
+NOA-16  http://retractionwatch.wordpress.com/2012/06/18/three-more-fujii-papers-fall-for-lack-of-irb-approval/
+NOA-17  https://www.wired.com/story/inside-the-diy-race-to-replicate-lk-99/
+NOA-18  http://www.cbsnews.com/news/panel-mulls-revoking-pulitzer/
+NOA-19  https://wwwimage.cbsnews.com/htdocs/pdf/complete_report/1F.pdf
+NOA-20  https://www.cbsnews.com/news/cold-fusion-is-hot-again/
+NOA-21  http://boole.stanford.edu/Wood/
+NOA-22  https://www.nature.com/articles/nature.2015.16830
+NOA-23  https://www.nature.com/articles/d41586-021-02134-0
+NOA-24  https://stanforddaily.com/2023/07/19/stanford-president-resigns-over-manipulated-research-will-retract-at-least-3-papers/
+NOA-25  http://datacolada.org/109
+NOA-26  https://economics.mit.edu/news/assuring-accurate-research-record
+NOA-27  https://www.theverge.com/news/668315/anthropic-claude-legal-filing-citation-error
+NOA-28  https://hapgood.us/2019/06/19/sift-the-four-moves/
+NOA-29  https://quoteinvestigator.com/2014/04/06/they-feel/
+NOA-30  https://www.independent.co.uk/news/world/europe/living-in-poverty-the-man-who-found-hitlers-diaries-814757.html
+NOA-31  https://www.nbcnews.com/business/business-news/elizabeth-holmes-sentenced-theranos-trial-rcna57344
+NOA-32  http://edition.cnn.com/2009/WORLD/asiapcf/10/26/south.korea.scientist.stem.cell/index.html?iref=allsearch
+NOA-33  https://pubmed.ncbi.nlm.nih.gov/32205204
+NOA-34  https://pubmed.ncbi.nlm.nih.gov/27853612
+NOA-35  https://www.npr.org/sections/thetwo-way/2016/09/13/493739074/50-years-ago-sugar-industry-quietly-paid-scientists-to-point-blame-at-fat
+NOA-36  https://www.npr.org/2018/10/12/656869598/meet-the-internet-researchers-unmasking-russian-assassins
+NOA-37  https://www.npr.org/2014/03/03/284002294/what-really-happened-the-night-kitty-genovese-was-murdered
+NOA-38  http://blog.geogarage.com/2012/11/south-pacific-sandy-island-proven-not.html
+NOA-39  https://noyb.eu/en/ai-hallucinations-chatgpt-created-fake-child-murderer
+NOA-40  https://jonathanturley.org/2023/04/06/defamed-by-chatgpt-my-own-bizarre-experience-with-artificiality-of-artificial-intelligence/
+NOA-41  https://www.technologyreview.com/2022/11/18/1063487/meta-large-language-model-ai-only-survived-three-days-gpt-3-science/
+NOA-42  https://misinforeview.hks.harvard.edu/article/gpt-fabricated-scientific-papers-on-google-scholar-key-features-spread-and-implications-for-preempting-evidence-manipulation/
+NOA-43  https://arstechnica.com/science/2024/02/scientists-aghast-at-bizarre-ai-rat-with-huge-genitals-in-peer-reviewed-article/
+NOA-44  https://purl.stanford.edu/fv751yt5934
+NOA-45  https://www.cochrane.org/CD008965/ARI_neuraminidase-inhibitors-for-preventing-and-treating-influenza-in-adults-and-children
+NOA-46  https://fdaaa.trialstracker.net/
+NOA-47  https://quoteinvestigator.com/2017/03/23/same/
+NOA-48  https://deadspin.com/manti-teos-dead-girlfriend-the-most-heartbreaking-an-5976517
+NOA-49  https://www.darwinproject.ac.uk/people/about-darwin/six-things-darwin-never-said
+NOA-50  https://arstechnica.com/tech-policy/2025/02/ai-making-up-cases-can-get-lawyers-fired-scandalized-law-firm-warns/
+NOA-51  http://www.cnn.com/2011/WORLD/meast/05/27/gay.rights.arab.spring/index.html
+NOA-52  http://www.cnn.com/US/9707/31/reno.jewell/index.html
+NOA-53  http://discovery.ucl.ac.uk/1507375/1/SchellenbergHallam2006Music202.pdf
+NOA-54  https://nsarchive2.gwu.edu/NSAEBB/NSAEBB234/index.htm
+NOA-55  https://nsarchive2.gwu.edu/NSAEBB/NSAEBB132/index.htm
+NOA-56  https://dkb.blog/p/bing-ai-cant-be-trusted
+NOA-57  https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php
+NOA-58  https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124
+NOA-59  https://www.thisamericanlife.org/460/retraction
+NOA-60  https://en.wikipedia.org/wiki/Zhemao_hoaxes
+NOA-61  https://en.wikipedia.org/wiki/Seigenthaler_biography_incident
+NOA-62  https://www.wired.com/2017/01/john-arnold-waging-war-on-bad-science/
+OLI-01  https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/
+OLI-02  https://github.com/golang/go/issues/12914
+OLI-03  https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder.html
+OLI-04  https://wiki.postgresql.org/wiki/Fsync_Errors
+OLI-05  https://aws.amazon.com/message/11201/
+OLI-06  https://aws.amazon.com/message/5467D2/
+OLI-07  https://aws.amazon.com/message/101925/
+OLI-08  https://www.federalregister.gov/documents/2015/05/01/2015-10066/airworthiness-directives-the-boeing-company-airplanes
+OLI-09  https://www-users.cse.umn.edu/~arnold/disasters/patriot.html
+OLI-10  https://github.blog/news-insights/company-news/oct21-post-incident-analysis/
+OLI-11  https://slack.engineering/slacks-outage-on-january-4th-2021/
+OLI-12  https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021
+OLI-13  https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/
+OLI-14  https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/therac25.pdf
+OLI-15  https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-judgment.pdf
+OLI-16  https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/
+OLI-17  https://www.fastly.com/blog/summary-of-june-8-outage
+OLI-18  https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+OLI-19  https://github.com/square/leakcanary/issues/2341
+OLI-20  https://blog.cloudflare.com/the-story-of-one-latency-spike/
+OLI-21  https://blog.cloudflare.com/a-byzantine-failure-in-the-real-world/
+OLI-22  https://www.ibiblio.org/harris/500milemail.html
+OLI-23  https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array
+OLI-26  https://stackoverflow.com/questions/13695832/explain-the-timing-causing-hashmap-put-to-execute-an-infinite-loop
+OLI-27  https://stackoverflow.com/questions/11451393/what-to-do-on-transactiontoolargeexception
+OLI-29  https://randomascii.wordpress.com/2017/07/09/24-core-cpu-and-i-cant-move-my-mouse/
+OLI-30  https://marcan.st/2017/12/debugging-an-evil-go-runtime-bug/
+OLI-31  https://discord.com/blog/why-discord-is-switching-from-go-to-rust
+OLI-32  https://www.atlassian.com/engineering/post-incident-review-april-2022-outage
+OLI-33  https://sre.google/sre-book/effective-troubleshooting/
+OLI-34  https://en.wikipedia.org/wiki/Northeast_blackout_of_2003
+OLI-35  https://en.wikipedia.org/wiki/Pentium_FDIV_bug
+OLI-36  https://www.openwall.com/lists/oss-security/2024/03/29/4
+OLI-37  https://jepsen.io/analyses/mongodb-4.2.6
+OLI-38  https://blog.sentry.io/transaction-id-wraparound-in-postgres/
+OLI-39  https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/
+OLI-40  https://www.brendangregg.com/usemethod.html
+OLI-41  https://mathiasbynens.be/notes/mysql-utf8mb4
+OLI-42  https://engineering.fb.com/2021/02/23/data-infrastructure/silent-data-corruption/
+OLI-43  https://rr-project.org/
+OLI-44  https://status.cloud.google.com/incident/compute/16007
+OLI-45  https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/
+OLI-46  https://research.google/pubs/dram-errors-in-the-wild-a-large-scale-field-study/
+OLI-47  https://git-scm.com/docs/git-bisect
+OLI-48  https://lambda.lt/blog/2018/racy_conntrack.html
+OLI-49  https://www.brendangregg.com/Articles/Netflix_Linux_Perf_Analysis_60s.pdf
+OLI-50  https://status.cloud.google.com/incident/zall/20013
+OLI-51  https://www.sqlite.org/howtocorrupt.html
+OLI-52  https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/
+OLI-53  https://dontkillmyapp.com/samsung
+OLI-54  https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html
+OLI-55  https://robert.ocallahan.org/2016/02/introducing-rr-chaos-mode.html
+OLI-56  https://github.com/google/sanitizers/wiki/AddressSanitizer
+OLI-57  https://slack.engineering/what-happened-during-slacks-dnssec-rollout/
+OLI-58  https://randomascii.wordpress.com/2018/02/11/zombie-processes-are-eating-your-memory/
+OLI-59  https://randomascii.wordpress.com/2018/02/25/compiler-bug-linker-bug-windows-kernel-bug/
+OLI-60  https://danluu.com/postmortem-lessons/
+OLI-61  https://www.wired.com/2012/07/leap-second-glitch-explained/
+OLI-62  https://github.blog/news-insights/company-news/january-28th-incident-report/
+OLI-63  https://www.kitchensoap.com/2012/02/10/each-necessary-but-only-jointly-sufficient/
+OLI-64  https://how.complexsystems.fail/
+OLI-65  https://techcommunity.microsoft.com/blog/exchange/email-stuck-in-exchange-on-premises-transport-queues/3049447
+OLI-66  https://sre.google/sre-book/emergency-response/
+OLI-67  https://developer.android.com/training/monitoring-device-state/doze-standby
+OLI-68  https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s01-hochschild.pdf
+OLI-69  https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start
+OLI-70  https://developer.android.com/about/versions/14/changes/fgs-types-required
+LUC-01  https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf
+LUC-02  https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR1901.pdf
+LUC-03  https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident
+LUC-04  https://en.wikipedia.org/wiki/Amazon_Prime
+LUC-05  https://en.wikipedia.org/wiki/Epic_Games
+LUC-06  https://www.nomosparis.com/the-cnil-sanctions-google-and-facebook-for-not-allowing-users-to-easily-refuse-cookies/
+LUC-07  https://cdn.ca9.uscourts.gov/datastore/opinions/2019/01/15/17-55504.pdf
+LUC-08  https://github.com/OneBusAway/onebusaway-android/issues/1393
+LUC-09  https://github.com/alphagov/govuk-frontend/issues/3682
+LUC-10  https://github.com/localsend/localsend/issues/3614
+LUC-11  https://github.com/jitsi/jitsi-meet/issues/17216
+LUC-12  https://github.com/ionic-team/ionic-framework/issues/18592
+LUC-13  https://github.com/jaegertracing/jaeger-ui/issues/3499
+LUC-14  https://github.com/shoelace-style/shoelace/issues/220
+LUC-15  https://github.com/storybookjs/storybook/issues/33025
+LUC-16  https://github.com/halogenica/beautifulhugo/issues/459
+LUC-17  https://github.com/home-assistant/android/issues/6230
+LUC-18  https://en.community.sonos.com/product-updates/update-on-the-sonos-app-from-patrick-spence-6900501
+LUC-19  https://baymard.com/blog/checkout-flow-average-form-fields
+LUC-20  https://baymard.com/lists/cart-abandonment-rate
+LUC-21  https://baymard.com/blog/inline-form-validation
+LUC-22  https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/
+LUC-23  https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/
+LUC-24  https://www.nngroup.com/articles/hamburger-menus/
+LUC-25  https://designnotes.blog.gov.uk/2015/07/03/one-thing-per-page/
+LUC-26  https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/
+LUC-27  https://en.wikipedia.org/wiki/Butterfly_ballot
+LUC-28  https://en.wikipedia.org/wiki/National_Federation_of_the_Blind_v._Target_Corp.
+LUC-29  https://en.wikipedia.org/wiki/Digg
+LUC-30  https://blog.duolingo.com/how-duolingo-streak-builds-habit/
+LUC-31  https://articles.centercentre.com/three_hund_million_button/
+LUC-32  https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/
+LUC-33  https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds
+LUC-34  https://webaim.org/projects/million/
+LUC-35  https://www.smashingmagazine.com/2011/11/extensive-guide-web-form-usability/
+LUC-36  https://adrianroselli.com/2020/01/defining-toast-messages.html
+LUC-37  https://www.a11yproject.com/posts/never-use-maximum-scale/
+LUC-38  https://www.theregister.com/2019/04/23/hertz_accenture_lawsuit/
+LUC-39  https://stopdesign.com/archive/2009/03/20/goodbye-google.html
+LUC-40  https://www.gov.uk/government/news/hotel-booking-sites-to-make-major-changes-after-cma-probe
+LUC-41  https://arxiv.org/abs/2001.02479
+LUC-42  https://arxiv.org/abs/1907.07032
+LUC-43  https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/akhawe
+LUC-44  https://research.google/pubs/improving-ssl-warnings-comprehension-and-adherence/
+LUC-45  https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html
+LUC-46  https://blog.chromium.org/2023/05/an-update-on-lock-icon.html
+LUC-47  https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/
+LUC-48  https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1401.pdf
+LUC-49  https://www.lukew.com/ff/entry.asp?1653
+LUC-50  https://www.lukew.com/ff/entry.asp?504
+LUC-51  https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases
+LUC-52  https://publicbydefault.fyi/
+LUC-53  https://web.dev/case-studies/vodafone
+LUC-54  https://web.dev/case-studies/yahoo-japan-news
+LUC-55  https://web.dev/case-studies/economic-times-cwv
+LUC-56  https://webaim.org/projects/screenreadersurvey10/
+LUC-57  https://inclusive-components.design/menus-menu-buttons/
+LUC-58  https://inclusive-components.design/toggle-button/
+LUC-59  https://inclusive-components.design/tooltips-toggletips/
+LUC-60  https://www.brennancenter.org/our-work/research-reports/better-ballots
+LUC-61  https://blog.zoom.us/a-message-to-our-users/
+LUC-62  https://www.apple.com/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking/
+LUC-63  https://www.a11yproject.com/posts/how-to-hide-content/
+LUC-64  https://oig.hhs.gov/oei/reports/oei-06-14-00350.asp
+DAN-01  https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm
+DAN-02  https://github.com/then/is-promise/issues/13
+DAN-03  https://engineering.atspotify.com/2013/06/creative-usernames
+DAN-04  https://github.blog/news-insights/the-library/public-key-security-vulnerability-and-mitigation/
+DAN-05  https://signalvnoise.com/svn3/update-on-basecamp-3-being-stuck-in-read-only-as-of-nov-8-922am-cst/
+DAN-06  https://blog.sentry.io/transaction-id-wraparound-in-postgres/
+DAN-07  https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/
+DAN-08  https://monzo.com/blog/2019/09/08/why-monzo-wasnt-working-on-july-29th
+DAN-09  https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/
+DAN-10  https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/
+DAN-11  https://aws.amazon.com/message/41926/
+DAN-12  https://www.atlassian.com/blog/how-we-build/post-incident-review-april-2022-outage
+DAN-13  https://aws.amazon.com/message/12721/
+DAN-14  https://slack.engineering/slacks-incident-on-2-22-22/
+DAN-15  https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/
+DAN-16  https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/
+DAN-17  https://blog.cloudflare.com/cloudflare-service-outage-june-12-2025/
+DAN-18  https://blog.cloudflare.com/cloudflare-1-1-1-1-incident-on-july-14-2025/
+DAN-19  https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/
+DAN-20  https://github.blog/2018-10-30-oct21-post-incident-analysis/
+DAN-21  https://discord.com/blog/how-discord-stores-billions-of-messages
+DAN-22  https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/
+DAN-23  https://www.fastly.com/blog/summary-of-june-8-outage
+DAN-24  https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+DAN-25  https://blog.roblox.com/2022/01/roblox-return-to-service-10-28-10-31-2021/
+DAN-26  https://blog.npmjs.org/post/180565383195/details-about-the-event-stream-incident
+DAN-27  https://github.com/advisories/GHSA-pjwm-rvh2-c87w
+DAN-28  https://logging.apache.org/log4j/2.x/security.html
+DAN-29  https://heartbleed.com/
+DAN-30  https://about.codecov.io/security-update/
+DAN-31  https://slack.engineering/slacks-outage-on-january-4th-2021/
+DAN-32  https://segment.com/blog/goodbye-microservices/
+DAN-33  https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0
+DAN-34  https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale
+DAN-35  https://stripe.com/blog/idempotency
+DAN-36  https://stripe.com/blog/online-migrations
+DAN-37  https://about.fb.com/news/2018/09/security-update/
+DAN-38  https://privacy.twitter.com/en/blog/2022/an-issue-affecting-some-anonymous-accounts
+DAN-39  https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/
+DAN-40  https://www.wired.com/2012/07/leap-second-glitch-explained/
+DAN-41  https://mathiasbynens.be/notes/mysql-utf8mb4
+DAN-42  https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/
+DAN-43  https://blog.heroku.com/april-2022-incident-review
+DAN-44  https://circleci.com/blog/jan-4-2023-incident-report/
+DAN-45  https://sre.google/sre-book/postmortem-culture/
+DAN-46  https://sre.google/sre-book/addressing-cascading-failures/
+DAN-47  https://nextjs.org/blog/cve-2025-29927
+DAN-48  https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components
+DAN-49  https://github.com/advisories/GHSA-jf85-cpcp-j695
+DAN-50  https://sansec.io/research/polyfill-supply-chain-attack
+DAN-51  https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
+DAN-52  https://github.blog/engineering/infrastructure/upgrading-github-com-to-mysql-8-0/
+DAN-53  https://www.notion.com/blog/sharding-postgres-at-notion
+DAN-54  https://discord.com/blog/why-discord-is-switching-from-go-to-rust
+DAN-55  https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591
+DAN-56  https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-year-2022-bug-in-fip-fs-breaks-email-delivery/
+DAN-57  https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/
+DAN-58  https://www.theverge.com/2020/2/3/21120248/microsoft-teams-down-outage-certificate-issue-status
+DAN-59  https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties
+DAN-60  https://github.com/twitter-archive/snowflake
+DAN-61  https://www.troyhunt.com/introducing-306-million-freely-downloadable-pwned-passwords/
+DAN-62  https://krebsonsecurity.com/2019/05/first-american-financial-corp-leaked-hundreds-of-millions-of-title-insurance-records/
+DAN-63  https://krebsonsecurity.com/2018/11/usps-site-exposed-data-on-60-million-users/
+DAN-64  https://krebsonsecurity.com/2018/04/panerabread-com-leaks-millions-of-customer-records/
+DAN-65  https://www.wired.com/story/parler-hack-data-public-posts-images-video/
+DAN-66  https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/
+DAN-67  https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+DAN-68  https://momentjs.com/docs/#/-project-status/
+DAN-69  https://nickcraver.com/blog/2016/05/03/stack-overflow-how-we-do-deployment-2016-edition/
+DAN-70  https://nickcraver.com/blog/2016/02/17/stack-overflow-the-architecture-2016-edition/
+DAN-71  https://www.figma.com/blog/how-figmas-multiplayer-technology-works/
+DAN-72  https://slack.engineering/scaling-datastores-at-slack-with-vitess/
+DAN-73  https://jepsen.io/analyses/mongodb-4.2.6
+DAN-74  https://signalvnoise.com/posts/3729-basecamp-network-attack-postmortem
+DAN-75  https://technology.blog.gov.uk/2021/03/24/how-we-fixed-a-strange-week-year-bug/
+LIA-01  https://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf
+LIA-02  https://www.slaw.ca/2007/08/22/rogers-wins-comma-contract-dispute-with-bell-aliant/
+LIA-03  https://web.archive.org/web/20251224205137/http://www.bailii.org/ew/cases/EWHC/QB/2015/115.html
+LIA-04  https://www.theguardian.com/technology/2025/jan/17/apple-suspends-ai-generated-news-alert-service-after-bbc-complaint
+LIA-05  https://www.bbc.com/news/articles/c874nw4g2zzo
+LIA-06  https://arstechnica.com/tech-policy/2016/01/lumosity-pays-2-million-to-ftc-to-settle-bogus-brain-training-claims/
+LIA-07  https://www.cbsnews.com/news/why-dannon-let-jamie-lee-curtis-tell-lies-about-activia/
+LIA-08  https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/15519081fbf4002285257d8500477615.html
+LIA-09  https://law.wisc.edu/prospective/leonard-v-pepsico.pdf
+LIA-10  https://www.theverge.com/2023/8/17/23836287/microsoft-ai-recommends-ottawa-food-bank-tourist-destination
+LIA-11  https://futurism.com/sports-illustrated-ai-generated-writers
+LIA-12  http://news.bbc.co.uk/2/hi/uk_news/wales/south_east/7702913.stm
+LIA-13  https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416
+LIA-14  https://www.theverge.com/2017/9/20/16339612/equifax-tweet-wrong-website-phishing-identity-monitoring
+LIA-15  https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest
+LIA-16  https://www.theguardian.com/media/2023/oct/31/microsoft-accused-of-damaging-guardians-reputation-with-ai-generated-poll
+LIA-17  https://www.bbc.com/news/technology-68025677
+LIA-18  https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law
+LIA-19  https://docs.fcc.gov/public/attachments/DOC-350119A1.pdf
+LIA-20  https://www.plainlanguage.gov/law/
+LIA-21  https://styleguide.mailchimp.com/
+LIA-22  https://www.ismp.org/recommendations/error-prone-abbreviations-list
+LIA-23  https://www.apple.com/newsroom/2010/07/02Letter-from-Apple-Regarding-iPhone-4/
+LIA-24  https://www.aboutamazon.com/news/company-news/2017-letter-to-shareholders
+LIA-25  https://www.cnn.com/2023/08/30/tech/gannett-ai-experiment-paused/index.html
+LIA-26  https://www.theverge.com/2023/1/25/23571082/cnet-ai-written-stories-errors-corrections-red-ventures
+LIA-27  https://futurism.com/msn-ai-brandon-hunter-useless
+LIA-28  https://www.businessinsider.com/car-dealership-chevrolet-chatbot-chatgpt-pranks-chevy-2023-12
+LIA-29  https://www.npr.org/sections/health-shots/2023/06/08/1180838096/an-eating-disorders-chatbot-offered-dieting-advice-raising-fears-about-ai-in-hea
+LIA-30  https://www.nngroup.com/articles/how-users-read-on-the-web/
+LIA-31  https://www.nngroup.com/articles/inverted-pyramid/
+LIA-32  https://techcrunch.com/2024/07/24/crowdstrike-offers-a-10-apology-gift-card-to-say-sorry-for-outage/
+LIA-33  https://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/
+LIA-34  https://monzo.com/tone-of-voice
+LIA-35  https://www.snopes.com/fact-check/chevrolet-nova-name-spanish/
+LIA-36  https://rsc.byu.edu/vol-5-no-1-2004/challenges-printing-early-english-bibles
+LIA-37  http://www.cnn.com/2008/HEALTH/08/24/listeria.outbreak/index.html
+LIA-38  https://www.cbsnews.com/news/burger-king-sued-whopper-false-advertising/
+LIA-39  https://ourwhitehouse.org/the-second-shall-be-first/
+LIA-40  http://www.cbsnews.com/news/drink-red-bull-you-may-have-10-coming-to-you/
+LIA-41  https://www.independent.co.uk/news/business/analysis-and-features/gerald-ratner-why-didn-t-i-write-a-book-before-it-wouldn-t-have-had-a-happy-ending-436762.html
+LIA-42  https://www.edwardtufte.com/bboard/q-and-a-fetch-msg?msg_id=0001yB
+LIA-43  https://www.law.cornell.edu/supremecourt/text/14-8358
+LIA-44  https://www.law.cornell.edu/supremecourt/text/14-114
+LIA-45  https://www.asa.org.uk/rulings/home-office-a13-237331.html
+LIA-46  https://www.nngroup.com/articles/error-message-guidelines/
+LIA-47  https://learn.microsoft.com/en-us/style-guide/bias-free-communication
+LIA-48  https://developers.google.com/style/voice
+LIA-49  https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Words_to_watch
+LIA-50  https://en.wikipedia.org/wiki/Therac-25
+LIA-51  https://en.wikipedia.org/wiki/Fyre_Festival
+LIA-52  https://www.epa.gov/vw/learn-about-volkswagen-violations
+LIA-53  https://www.pbs.org/newshour/health/tylenol-murders-1982
+LIA-54  https://www.npr.org/templates/story/story.php?storyId=127884525
+LIA-55  https://www.npr.org/2017/08/08/542241177/after-viral-scandals-airline-bumping-rates-hit-historic-lows
+LIA-56  http://www.latimes.com/business/la-fi-pom-wonderful-20150130-story.html
+LIA-57  https://www.nbcnews.com/pop-culture/pop-culture-news/glasgow-willy-wonka-experience-los-angeles-event-rcna149468
+LIA-58  https://arstechnica.com/ai/2024/10/hospitals-adopt-error-prone-ai-transcription-tools-despite-warnings/
+LIA-59  https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/
+LIA-60  https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/
+LIA-61  https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice
+LIA-62  https://developers.google.com/style/highlights
+LIA-63  https://www.plainlanguage.gov/guidelines/
+ETH-01  https://www.imperialviolet.org/2014/02/22/applebug.html
+ETH-02  https://www.gnutls.org/security.html
+ETH-03  https://research.swtch.com/openssl
+ETH-04  https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/
+ETH-05  https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/
+ETH-06  https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf
+ETH-07  https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW
+ETH-08  https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/
+ETH-09  https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html
+ETH-10  https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+ETH-11  https://lwn.net/Articles/57135/
+ETH-12  https://lwn.net/Articles/853717/
+ETH-13  https://bugs.php.net/bug.php?id=55439
+ETH-14  https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/
+ETH-15  https://ercim-news.ercim.eu/en102/r-i/fixing-the-sorting-algorithm-for-android-java-and-python
+ETH-16  https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/
+ETH-17  https://www.proskauer.com/blog/when-smart-contracts-are-outsmarted-the-parity-wallet-freeze-and-software-liability-in-the-internet-of-value
+ETH-18  https://blog.cloudflare.com/18-november-2025-outage/
+ETH-19  https://heartbleed.com/
+ETH-20  https://logging.apache.org/log4j/2.x/security.html
+ETH-21  https://research.swtch.com/xz-timeline
+ETH-22  https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591
+ETH-23  https://go.dev/blog/loopvar-preview
+ETH-24  https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
+ETH-25  https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm
+ETH-26  https://github.com/dominictarr/event-stream/issues/116
+ETH-27  https://stackoverflow.com/questions/1132941/least-astonishment-and-the-mutable-default-argument
+ETH-28  https://stackoverflow.com/questions/750486/javascript-closure-inside-loops-simple-practical-example
+ETH-29  https://www.cs.umd.edu/~pugh/java/memoryModel/DoubleCheckedLocking.html
+ETH-30  https://www.qualys.com/2024/07/01/cve-2024-6387/regresshion.txt
+ETH-31  https://github.blog/news-insights/the-library/public-key-security-vulnerability-and-mitigation/
+ETH-33  https://lwn.net/Articles/342330/
+ETH-34  https://blog.regehr.org/archives/213
+ETH-35  https://google.github.io/eng-practices/review/reviewer/standard.html
+ETH-36  https://google.github.io/eng-practices/review/developer/small-cls.html
+ETH-37  https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/
+ETH-38  https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/
+ETH-39  https://research.google/pubs/modern-code-review-a-case-study-at-google/
+ETH-40  https://blog.ethereum.org/2016/06/17/critical-update-re-dao-vulnerability
+ETH-41  https://trojansource.codes/
+ETH-42  https://news-web.php.net/php.internals/113838
+ETH-43  https://googleprojectzero.blogspot.com/2021/12/this-shouldnt-have-happened.html
+ETH-44  https://security.snyk.io/research/zip-slip-vulnerability
+ETH-45  https://www.moserware.com/2008/02/does-your-code-pass-turkey-test.html
+ETH-46  https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/
+ETH-47  https://www.ocert.org/advisories/ocert-2011-003.html
+ETH-48  https://www.sqlite.org/testing.html
+ETH-49  https://research.google/pubs/state-of-mutation-testing-at-google/
+ETH-50  https://engineering.atspotify.com/2013/06/creative-usernames/
+ETH-51  https://en.bitcoin.it/wiki/Value_overflow_incident
+ETH-52  https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
+ETH-53  https://go.dev/doc/faq
+ETH-54  https://errorprone.info/
+ETH-55  https://seclists.org/oss-sec/2014/q3/650
+ETH-56  https://www.bbc.com/news/world-asia-30288542
+ETH-57  https://github.com/Kotlin/kotlinx.coroutines/issues/1814
+ETH-58  https://docs.python.org/3/library/asyncio-task.html
+ETH-59  https://stackoverflow.com/questions/129077/null-values-inside-not-in-clause
+ETH-60  https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-global-scope/
+ETH-61  https://chromium.googlesource.com/chromium/src/+/main/docs/security/rule-of-2.md
+ETH-62  https://blog.qualys.com/vulnerabilities-threat-research/2021/01/26/cve-2021-3156-heap-based-buffer-overflow-in-sudo-baron-samedit
+ETH-63  https://www.hyrumslaw.com/
+ETH-64  https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf
+ETH-65  https://www.microsoft.com/en-us/research/publication/characteristics-of-useful-code-reviews-an-empirical-study-at-microsoft/
+ETH-66  https://en.wikipedia.org/wiki/Zune_30
+ETH-67  http://www.saurik.com/id/17
+ETH-68  https://siguza.github.io/psychicpaper/
+ETH-69  https://fbinfer.com/
+RYA-01  https://github.com/skylot/jadx/issues/884
+RYA-02  https://github.com/skylot/jadx/issues/2803
+RYA-03  https://github.com/skylot/jadx/issues/1050
+RYA-04  https://github.com/skylot/jadx/issues/164
+RYA-05  https://github.com/skylot/jadx/issues/763
+RYA-06  https://github.com/skylot/jadx/issues/758
+RYA-07  https://github.com/skylot/jadx/issues/1406
+RYA-08  https://github.com/skylot/jadx/issues/1911
+RYA-09  https://github.com/skylot/jadx/issues/751
+RYA-10  https://github.com/iBotPeaches/Apktool/issues/2922
+RYA-11  https://github.com/iBotPeaches/Apktool/issues/2880
+RYA-12  https://github.com/patrickfav/uber-apk-signer/issues/12
+RYA-13  https://github.com/ReFirmLabs/binwalk/issues/155
+RYA-14  https://github.com/ReFirmLabs/binwalk/issues/100
+RYA-15  https://github.com/NationalSecurityAgency/ghidra/issues/5992
+RYA-16  https://github.com/NationalSecurityAgency/ghidra/issues/5796
+RYA-17  https://github.com/NationalSecurityAgency/ghidra/issues/5591
+RYA-18  https://github.com/NationalSecurityAgency/ghidra/issues/1782
+RYA-19  https://github.com/NationalSecurityAgency/ghidra/issues/2417
+RYA-20  https://github.com/androguard/androguard/issues/595
+RYA-21  https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
+RYA-22  https://blog.0patch.com/2017/11/did-microsoft-just-manually-patch-their.html
+RYA-23  https://lwn.net/Articles/130746/
+RYA-24  https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf
+RYA-25  https://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/
+RYA-26  https://www.uptycs.com/blog/new-poc-exploit-backdoor-malware
+RYA-27  https://onekey.com/blog/security-advisory-remote-command-execution-in-binwalk/
+RYA-28  https://github.com/iBotPeaches/Apktool/security/advisories/GHSA-2hqv-2xv4-5h5w
+RYA-29  https://github.com/NationalSecurityAgency/ghidra/issues/6
+RYA-30  https://www.wireshark.org/security/
+RYA-31  https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf
+RYA-32  https://www.eff.org/cases/blizzard-v-bnetd
+RYA-33  https://www.eff.org/cases/us-v-elcomsoft-sklyarov
+RYA-34  https://www.eff.org/cases/lexmark-v-static-control-case-archive
+RYA-35  https://www.theguardian.com/technology/2013/jul/26/scientist-banned-revealing-codes-cars
+RYA-36  https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/verdult
+RYA-37  https://dolphin-emu.org/blog/2023/05/27/dolphin-steam-indefinitely-postponed/
+RYA-38  https://github.blog/news-insights/policy-news-and-insights/standing-up-for-developers-youtube-dl-is-back/
+RYA-39  https://asahilinux.org/2022/11/tales-of-the-m1-gpu/
+RYA-40  https://source.android.com/docs/security/features/apksigning/v2
+RYA-41  https://developer.android.com/build/shrink-code
+RYA-42  https://github.com/google/gson/blob/main/Troubleshooting.md
+RYA-43  https://stackoverflow.com/questions/2914105/what-is-install-parse-failed-no-certificates-error
+RYA-44  https://saurik.com/id/17
+RYA-45  https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en
+RYA-46  https://securelist.com/schroedingers-petya/78870/
+RYA-47  https://randomascii.wordpress.com/2017/07/09/24-core-cpu-and-i-cant-move-my-mouse/
+RYA-48  https://securelist.com/olympic-destroyer-is-here-to-trick-the-industry/84295/
+RYA-49  https://gynvael.coldwind.pl/?lang=en&id=782
+RYA-50  https://research.swtch.com/xz-script
+RYA-51  https://developer.android.com/guide/practices/page-sizes
+RYA-52  https://developer.android.com/ndk/guides/ndk-stack
+RYA-53  https://source.android.com/docs/security/features/selinux/validate
+RYA-54  https://github.com/termux/termux-app/issues/2366
+RYA-55  https://github.com/termux/termux-app/issues/1072
+RYA-56  https://stackoverflow.com/questions/27421134/system-loadlibrary-couldnt-find-native-library-in-my-case
+RYA-57  https://stackoverflow.com/questions/51360250/google-sign-in-error-12500
+RYA-58  https://daniel.haxx.se/blog/2023/08/26/cve-2020-19909-is-everything-that-is-wrong-with-cves/
+RYA-59  https://daniel.haxx.se/blog/2024/01/02/the-i-in-llm-stands-for-intelligence/
+RYA-60  https://www.apple.com/newsroom/2018/10/what-businessweek-got-wrong-about-apple/
+RYA-61  https://www.welivesecurity.com/2017/07/04/analysis-of-telebots-cunning-backdoor/
+RYA-62  https://github.com/gentilkiwi/wanakiwi
+RYA-63  https://www.supremecourt.gov/opinions/20pdf/19-783_k53l.pdf
+RYA-64  https://www.bleepingcomputer.com/news/security/microsoft-defender-flags-google-chrome-updates-as-suspicious/
+RYA-65  https://source.android.com/docs/security/bulletin/2017-12-01
+RYA-66  https://en.wikipedia.org/wiki/WannaCry_ransomware_attack
+RYA-67  https://en.wikipedia.org/wiki/Sega_v._Accolade
+RYA-68  https://en.wikipedia.org/wiki/ReactOS
+RYA-69  https://signal.org/blog/cellebrite-vulnerabilities/
+RYA-70  https://blog.cryptographyengineering.com/2015/12/22/on-juniper-backdoor/
+RYA-71  https://www.cisa.gov/news-events/alerts/2015/02/20/lenovo-superfish-adware-vulnerable-https-spoofing
+RYA-72  https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/
+RYA-73  https://citizenlab.ca/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/
+RYA-74  https://krebsonsecurity.com/2021/10/missouri-governor-vows-to-prosecute-st-louis-post-dispatch-for-reporting-security-vulnerability/
+EMM-T01  https://github.com/duckdb/duckdb  MIT
+EMM-T02  https://github.com/wireservice/csvkit  MIT
+EMM-T03  https://github.com/johnkerl/miller  BSD-2-Clause
+EMM-T04  https://github.com/saulpw/visidata  GPL-3.0-only
+EMM-T05  https://www.sqlite.org/cli.html  blessing (domaine public)
+EMM-T06  https://github.com/simonw/sqlite-utils  Apache-2.0
+EMM-T07  https://www.gnu.org/software/datamash/  GPL-3.0-or-later
+EMM-T08  https://jqlang.org/  MIT
+EMM-T09  https://github.com/pandas-dev/pandas  BSD-3-Clause
+EMM-T10  https://github.com/pola-rs/polars  MIT
+EMM-T11  https://arrow.apache.org/docs/python/  Apache-2.0
+EMM-T12  https://github.com/unionai-oss/pandera  MIT
+EMM-T13  https://github.com/frictionlessdata/frictionless-py  MIT
+EMM-T14  https://github.com/sqlfluff/sqlfluff  MIT
+EMM-T15  https://github.com/statsmodels/statsmodels  BSD-3-Clause
+EMM-T16  https://scipy.org/  BSD-3-Clause
+EMM-T17  https://matplotlib.org/  PSF-2.0 (licence matplotlib)
+EMM-G01  https://github.com/duckdb/duckdb  MIT
+EMM-G02  https://github.com/pola-rs/polars  MIT
+EMM-G03  https://github.com/pandas-dev/pandas  BSD-3-Clause
+EMM-G04  https://github.com/wireservice/csvkit  MIT
+EMM-G05  https://github.com/johnkerl/miller  BSD-2-Clause
+EMM-G06  https://github.com/unionai-oss/pandera  MIT
+EMM-G07  https://github.com/frictionlessdata/frictionless-py  MIT
+EMM-G08  https://github.com/sqlfluff/sqlfluff  MIT
+EMM-G09  https://github.com/statsmodels/statsmodels  BSD-3-Clause
+EMM-G10  https://github.com/simonw/sqlite-utils  Apache-2.0
+EMM-G11  https://github.com/awesomedata/awesome-public-datasets  MIT
+EMM-C01  https://github.com/motherduckdb/mcp-server-motherduck  MIT
+EMM-C02  https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem  MIT / Apache-2.0 (transition de licence du projet)
+EMM-C03  https://github.com/modelcontextprotocol/servers/tree/main/src/fetch  MIT
+MAS-T01  https://developer.android.com/tools/adb  Apache-2.0
+MAS-T02  https://developer.android.com/tools/apksigner  Apache-2.0
+MAS-T03  https://launchpad.net/ubuntu/noble/+package/aapt  Apache-2.0
+MAS-T04  https://developer.android.com/tools/zipalign  Apache-2.0
+MAS-T05  https://apktool.org/  Apache-2.0
+MAS-T06  https://launchpad.net/ubuntu/noble/+package/dexdump  Apache-2.0
+MAS-T07  https://openjdk.org/projects/jdk/17/  GPL-2.0-only WITH Classpath-exception-2.0
+MAS-T08  https://launchpad.net/ubuntu/noble/+package/xmlstarlet  MIT
+MAS-T09  https://developers.google.com/speed/webp/docs/cwebp  BSD-3-Clause
+MAS-T10  https://sqlite.org/cli.html  domaine public
+MAS-T11  https://github.com/BurntSushi/ripgrep  Unlicense OR MIT
+MAS-T12  https://cli.github.com/manual/  MIT
+MAS-T13  https://launchpad.net/ubuntu/noble/+package/unzip  Info-ZIP
+MAS-T14  https://imagemagick.org/script/compare.php  ImageMagick
+MAS-T15  https://www.shellcheck.net/  GPL-3.0-or-later
+MAS-T16  https://github.com/androguard/androguard  Apache-2.0
+MAS-G01  https://github.com/android/nowinandroid  Apache-2.0
+MAS-G02  https://github.com/android/architecture-samples  Apache-2.0
+MAS-G03  https://github.com/android/compose-samples  Apache-2.0
+MAS-G04  https://github.com/android/platform-samples  Apache-2.0
+MAS-G05  https://github.com/android/performance-samples  Apache-2.0
+MAS-G06  https://github.com/square/leakcanary  Apache-2.0
+MAS-G07  https://github.com/mrmans0n/compose-rules  Apache-2.0
+MAS-G08  https://github.com/takahirom/roborazzi  Apache-2.0
+MAS-G09  https://github.com/Kotlin/kotlinx.coroutines  Apache-2.0
+MAS-G10  https://github.com/urbandroid-team/dont-kill-my-app  CC-BY-4.0
+MAS-G11  https://github.com/ktlint/ktlint  MIT
+MAS-G12  https://github.com/detekt/detekt  Apache-2.0
+MAS-G13  https://github.com/JakeWharton/diffuse  Apache-2.0
+MAS-G14  https://github.com/google/bundletool  Apache-2.0
+MAS-G15  https://github.com/skylot/jadx  Apache-2.0
+MAS-C01  https://github.com/mobile-next/mobile-mcp  Apache-2.0
+MAS-C02  https://github.com/upstash/context7  MIT
+MAS-C03  https://github.com/github/github-mcp-server  MIT
+MAS-C04  https://github.com/modelcontextprotocol/servers/tree/main/src/git  MIT
+CHR-T01  https://github.com/gitleaks/gitleaks  MIT
+CHR-T02  https://github.com/google/osv-scanner  Apache-2.0
+CHR-T03  https://github.com/pypa/pip-audit  Apache-2.0
+CHR-T04  https://github.com/semgrep/semgrep  LGPL-2.1-or-later
+CHR-T05  https://github.com/PyCQA/bandit  Apache-2.0
+CHR-T06  https://github.com/zizmorcore/zizmor  MIT
+CHR-T07  https://github.com/rhysd/actionlint  MIT
+CHR-T08  https://github.com/koalaman/shellcheck  GPL-3.0-or-later
+CHR-T09  https://github.com/bridgecrewio/checkov  Apache-2.0
+CHR-T10  https://github.com/Yelp/detect-secrets  Apache-2.0
+CHR-T11  https://github.com/DataDog/guarddog  Apache-2.0
+CHR-T12  https://github.com/CycloneDX/cyclonedx-python  Apache-2.0
+CHR-T13  https://github.com/CycloneDX/cyclonedx-node-npm  Apache-2.0
+CHR-T14  https://github.com/lirantal/lockfile-lint  Apache-2.0
+CHR-T15  https://github.com/CISOfy/lynis  GPL-3.0-or-later
+CHR-T16  https://github.com/testssl/testssl.sh  GPL-2.0-only
+CHR-T17  https://launchpad.net/ubuntu/noble/arm64/apksigner  Apache-2.0
+CHR-T18  https://launchpad.net/ubuntu/noble/arm64/aapt  Apache-2.0
+CHR-T19  https://github.com/BurntSushi/ripgrep  Unlicense OR MIT
+CHR-T20  https://github.com/jqlang/jq  MIT
+CHR-G01  https://github.com/OWASP/CheatSheetSeries  CC-BY-SA-4.0
+CHR-G02  https://github.com/OWASP/ASVS  CC-BY-SA-4.0
+CHR-G03  https://github.com/OWASP/masvs  CC-BY-SA-4.0
+CHR-G04  https://github.com/OWASP/mastg  CC-BY-SA-4.0
+CHR-G05  https://github.com/ossf/scorecard  Apache-2.0
+CHR-G06  https://github.com/ossf/wg-best-practices-os-developers  Apache-2.0
+CHR-G07  https://github.com/google/osv-scanner  Apache-2.0
+CHR-G08  https://github.com/ossf/osv-schema  Apache-2.0
+CHR-G09  https://github.com/zizmorcore/zizmor  MIT
+CHR-G10  https://github.com/github/codeql  MIT
+CHR-G11  https://github.com/gitleaks/gitleaks  MIT
+CHR-G12  https://github.com/PyCQA/bandit  Apache-2.0
+CHR-G13  https://github.com/step-security/harden-runner  Apache-2.0
+CHR-G14  https://github.com/slsa-framework/slsa  Community-Spec-1.0
+CHR-C01  https://github.com/github/github-mcp-server  MIT
+CHR-C02  https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp  LGPL-2.1-or-later
+CHR-C03  https://github.com/modelcontextprotocol/servers/tree/main/src/git  MIT
+MIA-T01  https://pandoc.org/  GPL-2+
+MIA-T02  https://github.com/wireservice/csvkit  MIT License
+MIA-T03  https://duckdb.org/  MIT License
+MIA-T04  https://www.sqlite.org/  public-domain
+MIA-T05  https://jqlang.org/  MIT
+MIA-T06  https://www.visidata.org/  GPL-3+
+MIA-T07  https://miller.readthedocs.io/  BSD-2-Clause-Miller
+MIA-T08  https://cli.github.com/  Expat
+MIA-T09  https://www.statsmodels.org/stable/index.html  BSD-3-Clause
+MIA-T10  https://scipy.org/  BSD License
+MIA-T11  https://datasette.io/  Apache License, Version 2.0
+MIA-T12  https://vale.sh/  MIT
+MIA-T13  https://github.com/DavidAnson/markdownlint-cli2  MIT
+MIA-T14  https://taskwarrior.org/  MIT
+MIA-T15  http://www.gnuplot.info/  other
+MIA-G01  https://github.com/dend/awesome-product-management  CC0-1.0
+MIA-G02  https://github.com/github/spec-kit  MIT
+MIA-G03  https://github.com/open-feature/spec  Apache-2.0
+MIA-G04  https://github.com/menkesu/awesome-pm-skills  MIT
+MIA-G05  https://github.com/phuryn/pm-brain  MIT
+MIA-G06  https://github.com/duckdb/duckdb  MIT
+MIA-G07  https://github.com/statsmodels/statsmodels  BSD-3-Clause
+MIA-C01  https://github.com/github/github-mcp-server  MIT
+MIA-C02  https://linear.app/docs/mcp  MIT
+MIA-C03  https://github.com/makenotion/notion-mcp-server  MIT
+MIA-C04  https://github.com/growthbook/growthbook-mcp  MIT
+NOA-T01  https://github.com/adbar/trafilatura  Apache-2.0
+NOA-T02  https://github.com/akamhy/waybackpy  MIT
+NOA-T03  https://github.com/jjjake/internetarchive  AGPL-3.0-only
+NOA-T04  https://github.com/J535D165/pyalex  MIT
+NOA-T05  https://github.com/sckott/habanero  MIT
+NOA-T06  https://github.com/lukasschwab/arxiv.py  MIT
+NOA-T07  https://github.com/papis/papis  GPL-3.0-or-later
+NOA-T08  https://poppler.freedesktop.org/  GPL-2.0-or-later
+NOA-T09  https://pdfgrep.org/  GPL-2.0-or-later
+NOA-T10  https://github.com/ocrmypdf/OCRmyPDF  MPL-2.0
+NOA-T11  https://exiftool.org/  Artistic-1.0-Perl OR GPL-1.0-or-later
+NOA-T12  https://pandoc.org/  GPL-2.0-or-later
+NOA-T13  https://github.com/BurntSushi/ripgrep  Unlicense OR MIT
+NOA-T14  https://github.com/tats/w3m  licence w3m (permissive, type X11)
+NOA-T15  https://jqlang.org/  MIT
+NOA-T16  https://github.com/tcort/markdown-link-check  ISC
+NOA-G01  https://github.com/J535D165/pyalex  MIT
+NOA-G02  https://github.com/sckott/habanero  MIT
+NOA-G03  https://github.com/CrossRef/rest-api-doc  CC-BY-4.0
+NOA-G04  https://github.com/lukasschwab/arxiv.py  MIT
+NOA-G05  https://github.com/adbar/trafilatura  Apache-2.0
+NOA-G06  https://github.com/akamhy/waybackpy  MIT
+NOA-G07  https://github.com/ocrmypdf/OCRmyPDF  MPL-2.0
+NOA-G08  https://github.com/BurntSushi/ripgrep  Unlicense
+NOA-G09  https://github.com/tcort/markdown-link-check  ISC
+NOA-G10  https://github.com/jivoi/awesome-osint  CC-BY-SA-4.0
+NOA-C01  https://github.com/modelcontextprotocol/servers/tree/main/src/fetch  MIT
+NOA-C02  https://github.com/blazickjp/arxiv-mcp-server  Apache-2.0
+NOA-C03  https://github.com/Rudra-ravi/wikipedia-mcp  MIT
+NOA-C04  https://github.com/modelcontextprotocol/servers/tree/main/src/memory  MIT / Apache-2.0 (transition de licence du projet)
+OLI-T01  https://www.sourceware.org/gdb/  GPL-3+
+OLI-T02  https://strace.io/  see:This is the Debian packaged version of strace. For a complete list of changes from the upstream version please see the changelog.  The upstream source
+OLI-T03  https://www.ltrace.org/  see:This is the Debian GNU/Linux's prepackaged version of the Dynamic Library Tracer ``ltrace''.  It was downloaded from http://www.ltrace.org/   Copyrigh
+OLI-T04  https://valgrind.org/  GPL-2.0+
+OLI-T05  https://github.com/BurntSushi/ripgrep  Unlicense or MIT
+OLI-T06  https://jqlang.org/  MIT
+OLI-T07  https://github.com/sharkdp/hyperfine  MIT or Apache-2.0
+OLI-T08  https://github.com/lsof-org/lsof  Purdue
+OLI-T09  https://lnav.org/  BSD-3-clause
+OLI-T10  https://joeyh.name/code/moreutils/  GPL-2+
+OLI-T11  https://www.isc.org/bind/  MPL-2.0 and ISC and BSD-2-clause and BSD-3-clause
+OLI-T12  https://www.openssl.org/  Apache-2.0
+OLI-T13  https://curl.se/  curl
+OLI-T14  https://git-scm.com/docs/git-bisect  GPL-2
+OLI-T15  https://eradman.com/entrproject/  ISC
+OLI-T16  https://github.com/benfred/py-spy  MIT License
+OLI-T17  https://github.com/bloomberg/memray  Apache Software License
+OLI-T18  https://github.com/pytest-dev/pytest-repeat  Mozilla Public License 2.0 (MPL 2.0)
+OLI-T19  https://github.com/HypothesisWorks/hypothesis  MPL-2.0
+OLI-G01  https://github.com/snakescott/awesome-tech-postmortems  CC-BY-4.0
+OLI-G02  https://github.com/upgundecha/howtheysre  CC0-1.0
+OLI-G03  https://github.com/benfred/py-spy  MIT
+OLI-G04  https://github.com/bloomberg/memray  Apache-2.0
+OLI-G05  https://github.com/tstack/lnav  BSD-2-Clause
+OLI-G06  https://github.com/HypothesisWorks/hypothesis  MPL-2.0
+OLI-G07  https://github.com/sharkdp/hyperfine  Apache-2.0
+OLI-C01  https://github.com/modelcontextprotocol/servers/tree/main/src/git  MIT License
+OLI-C02  https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem  NOASSERTION (licence du dépôt modelcontextprotocol/servers)
+OLI-C03  https://github.com/getsentry/sentry-mcp  FSL-1.1-ALv2
+OLI-C04  https://github.com/github/github-mcp-server  MIT
+LUC-T01  https://imagemagick.org/  ImageMagick
+LUC-T02  https://pngquant.org/  BSD-2-Clause
+LUC-T03  https://launchpad.net/ubuntu/noble/+package/optipng  Zlib
+LUC-T04  https://github.com/oxipng/oxipng  MIT
+LUC-T05  https://developers.google.com/speed/webp/docs/cwebp  BSD-3-Clause
+LUC-T06  https://launchpad.net/ubuntu/noble/+package/librsvg2-bin  LGPL-2.0-or-later
+LUC-T07  https://exiftool.org/  Artistic-1.0 OR GPL-1.0-or-later
+LUC-T08  https://launchpad.net/ubuntu/noble/+package/ffmpeg  LGPL-2.1-or-later
+LUC-T09  https://www.lcdf.org/gifsicle/  GPL-2.0
+LUC-T10  https://launchpad.net/ubuntu/noble/+package/potrace  GPL-2.0-or-later
+LUC-T11  https://github.com/fonttools/fonttools  MIT
+LUC-T12  https://github.com/google/woff2  MIT
+LUC-T13  https://github.com/svg/svgo  MIT
+LUC-T14  https://styledictionary.com/  Apache-2.0
+LUC-T15  https://stylelint.io/  MIT
+LUC-T16  https://facelessuser.github.io/coloraide/  MIT
+LUC-T17  https://github.com/material-foundation/material-color-utilities  Apache-2.0
+LUC-T18  https://github.com/sharkdp/pastel  MIT OR Apache-2.0
+LUC-G01  https://github.com/material-foundation/material-color-utilities  Apache-2.0
+LUC-G02  https://github.com/google/material-design-icons  Apache-2.0
+LUC-G03  https://github.com/adobe/leonardo  Apache-2.0
+LUC-G04  https://github.com/alphagov/govuk-design-system  MIT
+LUC-G05  https://github.com/a11yproject/a11yproject.com  Apache-2.0
+LUC-G06  https://github.com/style-dictionary/style-dictionary  Apache-2.0
+LUC-G07  https://github.com/dequelabs/axe-core  MPL-2.0
+LUC-G08  https://github.com/rsms/inter  OFL-1.1
+LUC-G09  https://github.com/carbon-design-system/carbon  Apache-2.0
+LUC-G10  https://github.com/facelessuser/coloraide  MIT
+LUC-G11  https://github.com/svg/svgo  MIT
+LUC-G12  https://github.com/fonttools/fonttools  MIT
+LUC-C01  https://github.com/GLips/Figma-Context-MCP  MIT
+LUC-C02  https://github.com/upstash/context7  MIT
+LUC-C03  https://github.com/microsoft/playwright-mcp  Apache-2.0
+DAN-T01  https://hurl.dev/  Apache-2.0
+DAN-T02  https://httpie.io/docs/cli  BSD-3-Clause
+DAN-T03  https://jqlang.org/manual/  MIT
+DAN-T04  https://www.postgresql.org/docs/current/app-psql.html  PostgreSQL (psql) ; métapaquet Ubuntu GPL-2.0-or-later
+DAN-T05  https://www.pgcli.com/  BSD-3-Clause
+DAN-T06  https://sqlite.org/cli.html  domaine public
+DAN-T07  https://redis.io/docs/latest/develop/tools/cli/  BSD-3-Clause
+DAN-T08  https://github.com/sbdchd/squawk  Apache-2.0 OR MIT
+DAN-T09  https://docs.sqlfluff.com/  MIT
+DAN-T10  https://github.com/semgrep/semgrep  LGPL-2.1-or-later
+DAN-T11  https://github.com/gitleaks/gitleaks  MIT
+DAN-T12  https://github.com/google/osv-scanner  Apache-2.0
+DAN-T13  https://github.com/raineorshine/npm-check-updates  Apache-2.0
+DAN-T14  https://knip.dev/  ISC
+DAN-T15  https://biomejs.dev/  MIT OR Apache-2.0
+DAN-T16  https://github.com/sharkdp/hyperfine  MIT OR Apache-2.0
+DAN-T17  https://github.com/hatoo/oha  MIT
+DAN-T18  https://grafana.com/docs/k6/latest/  AGPL-3.0
+DAN-T19  https://www.shellcheck.net/  GPL-3.0-or-later
+DAN-G01  https://github.com/goldbergyoni/nodebestpractices  CC-BY-SA-4.0
+DAN-G02  https://github.com/goldbergyoni/javascript-testing-best-practices  MIT
+DAN-G03  https://github.com/OWASP/CheatSheetSeries  CC-BY-SA-4.0
+DAN-G04  https://github.com/OWASP/ASVS  CC-BY-SA-4.0
+DAN-G05  https://github.com/ankane/strong_migrations  MIT
+DAN-G06  https://github.com/sbdchd/squawk  Apache-2.0
+DAN-G07  https://github.com/zalando/restful-api-guidelines  CC-BY-4.0
+DAN-G08  https://github.com/kdeldycke/awesome-falsehood  CC0-1.0
+DAN-G09  https://github.com/github/gitignore  CC0-1.0
+DAN-G10  https://github.com/Orange-OpenSource/hurl  Apache-2.0
+DAN-G11  https://github.com/google/osv-scanner  Apache-2.0
+DAN-C01  https://github.com/upstash/context7  MIT
+DAN-C02  https://github.com/github/github-mcp-server  MIT
+DAN-C03  https://github.com/modelcontextprotocol/servers/tree/main/src/git  MIT
+DAN-C04  https://github.com/modelcontextprotocol/servers/tree/main/src/fetch  MIT
+DAN-C05  https://github.com/microsoft/playwright-mcp  Apache-2.0
+LIA-T01  https://github.com/vale-cli/vale  MIT
+LIA-T02  https://github.com/jxmorris12/language_tool_python  GPL-3.0-only
+LIA-T03  https://launchpad.net/ubuntu/noble/+package/hunspell-fr  MPL-2.0
+LIA-T04  https://launchpad.net/ubuntu/noble/+package/aspell-fr  GPL-2.0-or-later
+LIA-T05  https://pandoc.org/  GPL-2.0-or-later
+LIA-T06  https://os.ghalkes.nl/dwdiff.html  GPL-3.0-or-later
+LIA-T07  https://www.gnu.org/software/wdiff/  GPL-3.0-or-later
+LIA-T08  https://github.com/textstat/textstat  MIT
+LIA-T09  https://github.com/DavidAnson/markdownlint-cli2  MIT
+LIA-T10  https://github.com/tcort/markdown-link-check  ISC
+LIA-T11  https://github.com/codespell-project/codespell  GPL-2.0-only
+LIA-T12  https://github.com/amperser/proselint  BSD-3-Clause
+LIA-T13  https://github.com/btford/write-good  MIT
+LIA-T14  https://github.com/get-alex/alex  MIT
+LIA-T15  https://github.com/BurntSushi/ripgrep  Unlicense OR MIT
+LIA-G01  https://github.com/vale-cli/vale  MIT
+LIA-G02  https://github.com/vale-cli/packages  MIT
+LIA-G03  https://github.com/wooorm/dictionaries  MIT
+LIA-G04  https://github.com/textstat/textstat  MIT
+LIA-G05  https://github.com/DavidAnson/markdownlint-cli2  MIT
+LIA-G06  https://github.com/tcort/markdown-link-check  ISC
+LIA-G07  https://github.com/amperser/proselint  BSD-3-Clause
+LIA-G08  https://github.com/get-alex/alex  MIT
+LIA-G09  https://github.com/lycheeverse/lychee  Apache-2.0
+LIA-C01  https://github.com/modelcontextprotocol/servers/tree/main/src/fetch  MIT
+LIA-C02  https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem  MIT / Apache-2.0 (transition de licence du projet)
+ETH-T01  https://www.shellcheck.net/  GPL-3+
+ETH-T02  https://github.com/BurntSushi/ripgrep  Unlicense or MIT
+ETH-T03  https://github.com/dandavison/delta  Expat
+ETH-T04  https://github.com/Wilfred/difftastic  MIT
+ETH-T05  https://github.com/semgrep/semgrep  LGPL-2.1-or-later
+ETH-T06  https://github.com/astral-sh/ruff  MIT
+ETH-T07  https://github.com/PyCQA/bandit  Apache-2.0
+ETH-T08  https://github.com/codespell-project/codespell  GPL-2.0-only
+ETH-T09  https://github.com/terryyin/lizard  Freeware
+ETH-T10  https://pre-commit.com/  MIT
+ETH-T11  https://github.com/ast-grep/ast-grep  MIT
+ETH-T12  https://github.com/kucherenko/jscpd  MIT
+ETH-T13  https://github.com/gitleaks/gitleaks  MIT
+ETH-T14  https://github.com/google/osv-scanner  Apache-2.0
+ETH-T15  https://github.com/pinterest/ktlint  MIT
+ETH-T16  https://github.com/hadolint/hadolint  GPL-3.0
+ETH-T17  https://github.com/crate-ci/typos  Apache-2.0
+ETH-T18  https://ctags.io/  GPL-2+
+ETH-G01  https://github.com/google/eng-practices  CC-BY-3.0
+ETH-G02  https://github.com/mgreiler/code-review-checklist  MIT
+ETH-G03  https://github.com/OWASP/CheatSheetSeries  CC-BY-SA-4.0
+ETH-G04  https://github.com/OWASP/ASVS  CC-BY-SA-4.0
+ETH-G05  https://github.com/google/styleguide  CC-BY-3.0
+ETH-G06  https://github.com/ast-grep/ast-grep  MIT
+ETH-G07  https://github.com/PyCQA/bandit  Apache-2.0
+ETH-G08  https://github.com/astral-sh/ruff  MIT
+ETH-G09  https://github.com/google/osv-scanner  Apache-2.0
+ETH-G10  https://github.com/gitleaks/gitleaks  MIT
+ETH-C01  https://github.com/github/github-mcp-server  MIT
+ETH-C02  https://github.com/modelcontextprotocol/servers/tree/main/src/git  MIT License
+ETH-C03  https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp  LGPL-2.1-or-later
+ETH-C04  https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem  NOASSERTION (licence du dépôt modelcontextprotocol/servers)
+RYA-T01  https://github.com/radareorg/radare2  LGPL-3.0-or-later
+RYA-T02  https://github.com/iBotPeaches/Apktool  Apache-2.0
+RYA-T03  https://launchpad.net/ubuntu/noble/arm64/openjdk-17-jre-headless  GPL-2.0-only WITH Classpath-exception-2.0
+RYA-T04  https://github.com/androguard/androguard  Apache-2.0
+RYA-T05  https://github.com/rednaga/APKiD  GPL-3.0 (double licence commerciale)
+RYA-T06  https://launchpad.net/ubuntu/noble/arm64/apksigner  Apache-2.0
+RYA-T07  https://launchpad.net/ubuntu/noble/arm64/aapt  Apache-2.0
+RYA-T08  https://launchpad.net/ubuntu/noble/arm64/zipalign  Apache-2.0
+RYA-T09  https://launchpad.net/ubuntu/noble/arm64/binutils  GPL-3.0-or-later
+RYA-T10  https://launchpad.net/ubuntu/noble/arm64/file  BSD-2-Clause
+RYA-T11  https://launchpad.net/ubuntu/noble/arm64/xxd  Vim
+RYA-T12  https://launchpad.net/ubuntu/noble/arm64/checksec  BSD-3-Clause
+RYA-T13  https://github.com/mandiant/capa  Apache-2.0
+RYA-T14  https://github.com/mandiant/flare-floss  Apache-2.0
+RYA-T15  https://github.com/lief-project/LIEF  Apache-2.0
+RYA-T16  https://github.com/VirusTotal/yara  BSD-3-Clause
+RYA-T17  https://github.com/ReFirmLabs/binwalk  MIT
+RYA-T18  https://diffoscope.org/  GPL-3.0-or-later
+RYA-T19  https://launchpad.net/ubuntu/noble/arm64/protobuf-compiler  BSD-3-Clause
+RYA-T20  https://www.wireshark.org/docs/man-pages/tshark.html  GPL-2.0-or-later
+RYA-G01  https://github.com/skylot/jadx  Apache-2.0
+RYA-G02  https://github.com/iBotPeaches/Apktool  Apache-2.0
+RYA-G03  https://github.com/androguard/androguard  Apache-2.0
+RYA-G04  https://github.com/radareorg/radare2  LGPL-3.0-or-later
+RYA-G05  https://github.com/mandiant/capa  Apache-2.0
+RYA-G06  https://github.com/mandiant/capa-rules  Apache-2.0
+RYA-G07  https://github.com/mandiant/flare-floss  Apache-2.0
+RYA-G08  https://github.com/VirusTotal/yara  BSD-3-Clause
+RYA-G09  https://github.com/Neo23x0/signature-base  DRL-1.1
+RYA-G10  https://github.com/lief-project/LIEF  Apache-2.0
+RYA-G11  https://github.com/OWASP/mastg  CC-BY-SA-4.0
+RYA-G12  https://github.com/mytechnotalent/Reverse-Engineering  Apache-2.0
+RYA-G13  https://github.com/ReFirmLabs/binwalk  MIT
+RYA-G14  https://github.com/morluto/rea  MIT
+RYA-C01  https://github.com/radareorg/radare2-mcp  MIT
+RYA-C02  https://github.com/morluto/rea  MIT

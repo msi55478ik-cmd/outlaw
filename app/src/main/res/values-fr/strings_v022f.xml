@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 builder #6: Tâches planifiées segmented (Actives / En pause / Terminées, ChatGPT Planifiées). -->
+<resources>
+    <string name="v022f_sched_active">Actives</string>
+    <string name="v022f_sched_paused">En pause</string>
+    <string name="v022f_sched_done">Terminées</string>
+    <string name="v022f_sched_empty">Rien ici pour l’instant.</string>
+    <string name="v022f_preview_agent">Salut ! Je peux t’aider pour quoi aujourd’hui ?</string>
+    <string name="v022f_preview_person">Trie mes mails de la semaine</string>
+</resources>

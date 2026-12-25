@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1: chat reconnections, offline, composer, messaging. -->
+    <plurals name="o11_reconnected">
+        <item quantity="other">已自动重新连接（%d 次中断）</item>
+    </plurals>
+    <string name="o11_offline_resuming">离线 — 网络恢复后我会立即继续</string>
+    <string name="o11_typing">正在输入…</string>
+    <string name="o11_reply">回复</string>
+    <string name="o11_reply_to_you">你</string>
+    <string name="o11_reply_to_agent">智能体</string>
+    <string name="o11_reply_cancel">取消回复</string>
+</resources>

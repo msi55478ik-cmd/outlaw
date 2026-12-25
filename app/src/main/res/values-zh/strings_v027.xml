@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.7 polish (Guest, Nov 9 « pas pro »): the quiet work line on the agent side. -->
+<resources>
+    <string name="v027_what_i_did">我做了什么</string>
+    <string name="v027_open">已展开</string>
+    <string name="v027_folded">已收起</string>
+    <string name="v027_step_failed">%1$s — 未成功</string>
+</resources>

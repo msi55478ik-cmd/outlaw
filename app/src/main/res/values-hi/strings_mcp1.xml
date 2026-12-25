@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">अंतर्निहित</string>
+    <string name="mcp1_section_online">ऑनलाइन</string>
+    <string name="mcp1_section_mine">मेरे सर्वर</string>
+    <string name="mcp1_fs">फ़ाइलें</string>
+    <string name="mcp1_fetch">वेब पेज</string>
+    <string name="mcp1_memory">मेमोरी</string>
+    <string name="mcp1_thinking">चरण-दर-चरण सोच</string>
+    <string name="mcp1_time">समय</string>
+    <string name="mcp1_search">वेब खोज</string>
+    <string name="mcp1_search_key_missing">कुंजी ज़रूरी</string>
+    <string name="mcp1_key_set">कुंजी सहेजी गई</string>
+    <string name="mcp1_key_missing">टोकन ज़रूरी</string>
+    <string name="mcp1_github_readonly">सिर्फ़ पढ़ना</string>
+    <string name="mcp1_key_title">%1$s कुंजी</string>
+    <string name="mcp1_key_hint">अपनी कुंजी चिपकाएँ</string>
+    <string name="mcp1_save">सहेजें</string>
+    <string name="mcp1_remove">कुंजी हटाएँ</string>
+    <string name="mcp1_cancel">रद्द करें</string>
+    <string name="mcp1_search_title">वेब खोज इंजन</string>
+    <string name="mcp1_no_key">कुंजी की ज़रूरत नहीं</string>
+</resources>

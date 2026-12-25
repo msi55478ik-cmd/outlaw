@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">Завершить без проверки</string>
+    <string name="outlaw_run_restore_best">Вернуться к лучшей точке</string>
+    <string name="outlaw_run_best_none">Для этой задачи нет лучшей точки для восстановления.</string>
+    <string name="outlaw_run_best_restored">Лучшая точка восстановлена (файлов: %1$d).</string>
+    <string name="outlaw_selfimprove_no_linux">Linux не установлен: стенд не может работать.</string>
+    <string name="outlaw_selfimprove_outcome_off">самоулучшение выключено</string>
+    <string name="outlaw_selfimprove_outcome_refused">отклонено (%1$s)</string>
+    <string name="outlaw_selfimprove_outcome_tampered">отброшено: %1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">не лучше (стенд %1$s → %2$s)</string>
+    <string name="outlaw_selfimprove_outcome_declined">не одобрено</string>
+    <string name="outlaw_selfimprove_outcome_kept">сохранено</string>
+    <string name="outlaw_selfimprove_outcome_stale">нужна перепроверка</string>
+    <string name="outlaw_keys_checking">Проверка…</string>
+    <string name="outlaw_run_steering_back">Ваше непрочитанное сообщение вернулось в поле ввода.</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">Outlaw перезапустился во время вашей задачи. Продолжите ровно с того места, где остановились. Если ожидалось разрешение, оно НЕ было дано: запросите его снова.</string>
+</resources>

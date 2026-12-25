@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">I stopped before finishing.</string>
+    <string name="v027d_welcome_value">Your agent that works for you, right on your phone.</string>
+    <string name="v027d_value_1">Writes and fixes code on your phone</string>
+    <string name="v027d_value_2">Your agents work while you do something else</string>
+    <string name="v027d_value_3">Nothing leaves without your OK</string>
+    <string name="v027d_close">Close</string>
+    <string name="v027d_notif_on">On</string>
+    <string name="v027d_notif_off">Off</string>
+    <string name="v027d_background_row">Background</string>
+    <string name="v027d_what_i_started">What I started</string>
+</resources>

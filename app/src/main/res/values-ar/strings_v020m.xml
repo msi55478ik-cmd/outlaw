@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v020m_soul">الروح</string>
+    <string name="v020m_read_line">تُقرأ في بداية كل محادثة · تُرتَّب كل يوم</string>
+    <string name="v020m_list">قائمة</string>
+    <string name="v020m_graph">رسم بياني</string>
+    <string name="v020m_forget">نسيان</string>
+    <string name="v020m_forget_ask">هل تريد نسيان هذه الملاحظة؟</string>
+    <string name="v020m_forget_note">نسيان: %1$s</string>
+    <string name="v020m_soul_empty">لم تُكتب بعد</string>
+    <string name="v020m_dot">%1$s: %2$s</string>
+    <string name="v020m_kind_person">شخص</string>
+    <string name="v020m_kind_project">مشروع</string>
+    <string name="v020m_kind_preference">تفضيل</string>
+    <string name="v020m_kind_note">ملاحظة</string>
+    <string name="v020m_kind_group">موضوع</string>
+    <string name="v020m_all">كل ذاكرته</string>
+    <string name="v020m_see_all">عرض الكل (%1$d)</string>
+</resources>

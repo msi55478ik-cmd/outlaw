@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L, 0.4 (L5): sessions, background runs, notifications. -->
+<resources>
+    <string name="l5_attachments_only_prompt">Look at the attached files.</string>
+    <string name="l5_sent_in_other_chat">Message sent in “%1$s”</string>
+    <string name="l5_queued_behind_chat">Queued</string>
+    <string name="l5_resume_prompt">Your previous run was interrupted before it finished (the phone stopped the app). Check the current state of the files, then continue the task where you stopped.</string>
+    <string name="l5_notif_working">Outlaw is working… · %1$s</string>
+    <string name="l5_notif_done">Done · %1$s</string>
+    <string name="l5_notif_failed">Failed · %1$s</string>
+    <string name="l5_notif_open">Tap to open the conversation.</string>
+    <string name="l5_notif_ask_title">Get notified when it’s done?</string>
+    <string name="l5_notif_ask_allow">Allow</string>
+    <string name="l5_notif_ask_later">Not now</string>
+    <plurals name="l5_notif_queued">
+        <item quantity="one">%d message waiting</item>
+        <item quantity="other">%d messages waiting</item>
+    </plurals>
+
+    <!-- L6: Ubuntu 24.04 upgrade -->
+    <string name="l04_linux_upgrade_title">Linux update available</string>
+    <string name="l04_linux_upgrade_action">Update</string>
+    <string name="l04_linux_upgrade_later">Later</string>
+    <string name="l04_linux_upgrade_switching">Switching to the new Linux…</string>
+    <string name="l04_linux_upgrade_done">%1$s is ready</string>
+    <string name="l04_linux_upgrade_rolled_back">The update didn\'t work, so your previous Linux is back, unchanged. Details: %1$s</string>
+    <string name="l04_linux_upgrade_no_space">Not enough space: %1$s must be free (you have %2$s).</string>
+    <string name="l04_linux_upgrade_failed">Update stopped: %1$s. Nothing was changed.</string>
+    <string name="l04_linux_upgrade_stacks_failed">%1$s is ready, but %2$s couldn\'t be reinstalled. Try again from Settings.</string>
+    <string name="l04_linux_upgrade_busy">Stop the agent, the terminal or the build before updating.</string>
+    <string name="l04_linux_env_label">%1$s (no root needed)</string>
+    <string name="l04_linux_upgrade_wait">Updating…</string>
+    <string name="l8_restore_waiting_approval">Was waiting for your permission</string>
+    <string name="l8_older_messages">Earlier messages (%1$d)</string>
+    <string name="fl4_guard_failed">\"Ask before commands\" is on, but its protection couldn\'t be put back in this project. Nothing was started. Turn the mode off or try again.</string>
+    <string name="fl4_linux_upgrade_notice">Upgrading Linux…</string>
+    <string name="fl4_trust_needed">This project comes with its own automatic rules, which start with the agent. Review them and trust this project, then try again. Nothing was started.</string>
+    <string name="fl4_trust_title">Trust this project?</string>
+    <string name="fl4_trust_action">Trust</string>
+    <string name="fl4_new_chat_while_running">The other chat keeps running; your message will wait its turn</string>
+    <string name="fl5_block_title_verify">Google needs to verify your account before you can use Antigravity</string>
+    <string name="fl5_block_title">Google is refusing access to Antigravity for now</string>
+    <string name="fl5_block_body">Access refused by Google</string>
+    <string name="fl5_block_no_link">No verification link in Antigravity\'s log: this button opens your Google account.</string>
+    <string name="fl5_block_verify">Verify my account</string>
+    <string name="fl5_block_switch">Switch account</string>
+    <string name="fl5_block_retry_checked">I\'ve verified, retry</string>
+    <string name="fl5_show_all">Show all</string>
+    <string name="fl5_show_less">Show less</string>
+    <string name="fl5_link_copied">No browser: link copied</string>
+    <string name="fl5_stop_not_eligible">Google needs to verify your account before you can use Antigravity.</string>
+    <string name="fl5_custom_model">Custom model…</string>
+    <string name="fl5_custom_model_hint">Model ID</string>
+    <string name="fl5_custom_model_use">Use</string>
+    <string name="fl5_block_how">Open it in your browser with the same Google account, finish the verification, then come back and tap “I\'ve verified, retry”.</string>
+    <string name="fl5_account_check">Checking the account…</string>
+    <string name="fl5_account_check_skip">Skip</string>
+    <string name="fl5_block_more">If Google shows a QR code, scan it with another phone or tap “Send SMS”. It may also ask for your age (myaccount.google.com/age-verification) or a security alert (myaccount.google.com/security).</string>
+    <string name="rel043_claude_approvals_unavailable">Claude Code now asks you before each command or file change, but Outlaw\'s approvals aren\'t ready yet. Nothing was started. Wait for Linux to finish starting, then try again.</string>
+</resources>

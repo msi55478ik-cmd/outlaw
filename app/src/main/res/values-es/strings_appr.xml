@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">El agente quiere %1$s</string>
+    <string name="appr_always_project">7 días en este proyecto</string>
+    <string name="appr_kind_read">leer archivos</string>
+    <string name="appr_kind_web">buscar en la web</string>
+    <string name="appr_kind_git_local">usar git en el proyecto</string>
+    <string name="appr_kind_edit">modificar archivos del proyecto</string>
+    <string name="appr_kind_delete_in">eliminar un archivo del proyecto</string>
+    <string name="appr_kind_test">ejecutar pruebas o una compilación</string>
+    <string name="appr_kind_install">instalar paquetes en el proyecto</string>
+    <string name="appr_kind_render">renderizar con Blender</string>
+    <string name="appr_kind_ssh">ejecutar un comando en un ordenador</string>
+    <string name="appr_kind_network">acceder a Internet</string>
+    <string name="appr_kind_local">usar una de sus herramientas</string>
+    <string name="appr_kind_read_private">leer un archivo privado</string>
+    <string name="appr_kind_secret_edit">modificar un archivo de secretos</string>
+    <string name="appr_kind_write_outside">escribir o modificar un archivo fuera del proyecto</string>
+    <string name="appr_kind_delete_outside">eliminar archivos fuera del proyecto</string>
+    <string name="appr_kind_delete_recursive">eliminar una carpeta entera</string>
+    <string name="appr_kind_push">enviar al repositorio remoto (push)</string>
+    <string name="appr_kind_git_destructive">descartar cambios de git</string>
+    <string name="appr_kind_send">enviar un mensaje o publicar</string>
+    <string name="appr_kind_payment">pagar</string>
+    <string name="appr_kind_ssh_sensitive">ejecutar un comando delicado en un ordenador</string>
+    <string name="appr_kind_vault">leer un secreto de la Caja fuerte</string>
+    <string name="appr_kind_upload">subir archivos a internet</string>
+    <string name="appr_kind_system_pkg">instalar o quitar un paquete del sistema</string>
+    <string name="appr_kind_memory_write">cambiar su memoria</string>
+    <string name="appr_kind_mcp_write">actuar a través de un conector</string>
+    <string name="appr_kind_browser">actuar en el navegador</string>
+    <string name="appr_kind_kill">detener un proceso</string>
+    <string name="appr_kind_other">ejecutar un comando</string>
+    <string name="appr_kind_protected">cambiar sus propias instrucciones</string>
+    <string name="appr_kind_secret_exfil">mostrar o enviar un secreto</string>
+    <string name="appr_kind_outside_sandbox">escribir fuera de la app</string>
+    <string name="appr_kind_kill_foreign">detener otras apps</string>
+    <string name="appr_done_auto">Hecho automáticamente</string>
+    <string name="appr_done_denied">Bloqueado: acción prohibida</string>
+    <string name="appr_level_prudent">Prudente</string>
+    <string name="appr_level_auto">Auto</string>
+    <string name="appr_level_libre">Libre</string>
+    <string name="appr_default_section">Por defecto</string>
+    <string name="appr_default_row">Proyectos y chats nuevos</string>
+    <string name="appr_follow_default">Seguir el valor por defecto (%1$s)</string>
+    <string name="appr_libre_warn_title">¿Pasar a Libre?</string>
+    <string name="appr_libre_warn_body">El agente actuará sin preguntarte: comandos, envíos, push, borrados. Las acciones prohibidas siguen bloqueadas cuando están escritas tal cual en el comando; lo que después haga un script, una compilación o una variable definida antes no se comprueba. Sus archivos de instrucciones siguen preguntando. Se guarda un punto de restauración antes de cada turno.</string>
+    <string name="appr_libre_warn_ok">Pasar a Libre</string>
+    <string name="appr_always_section">Permitido 7 días</string>
+    <string name="appr_always_none">Ninguna regla por ahora</string>
+    <string name="appr_revoke_cd">Quitar la regla %1$s</string>
+    <string name="appr_family_project">todo %1$s</string>
+    <string name="appr_always_family">7 días: %1$s</string>
+</resources>

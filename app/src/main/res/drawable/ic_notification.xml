@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- beta2 status-bar icon: the Outlaw ring + dot, white on transparent (monochrome). -->
+    <group android:translateX="-9.5233" android:translateY="-9.5233" android:scaleX="0.124069" android:scaleY="0.124069">
+        <path android:pathData="M818.73,428.09 A318,318 0 1 1 452.96,199.53" android:strokeColor="#FFFFFFFF" android:strokeWidth="170" android:strokeLineCap="round" android:fillColor="#00000000"/>
+        <path android:pathData="M594.22,236.38 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" android:fillColor="#FFFFFFFF"/>
+    </group>
+</vector>

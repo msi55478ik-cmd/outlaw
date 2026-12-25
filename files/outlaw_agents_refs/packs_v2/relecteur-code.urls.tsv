@@ -1,0 +1,155 @@
+verdict	statut	via	url	mots_trouves	retenu
+OK	200	direct	https://www.imperialviolet.org/2014/02/22/applebug.html	goto fail|SSLVerifySignedServerKeyExchange	oui
+OK	200	direct	https://www.gnutls.org/security.html	GNUTLS-SA-2014-2|certificate	oui
+WEAK	200	direct	https://wiki.debian.org/SSLkeys		non
+OK	200	direct	https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/	Ragel|buffer|==	oui
+OK	200	direct	https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/	regular expression|backtracking|WAF	oui
+OK	200	direct	https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf	21|20|Content Interpreter	oui
+OK	200	direct	https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW	Service Control|null pointer|feature flag	oui
+DEAD	ERR SSLError	-	https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf		non
+OK	200	direct	https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html	Ariane 5|conversion|horizontal velocity	oui
+OK	200	direct	https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf	English|metric|Mars Climate Orbiter	oui
+OK	200	direct	https://lwn.net/Articles/57135/	wait4|uid	oui
+OK	200	direct	https://lwn.net/Articles/853717/	University of Minnesota	oui
+OK	200	direct	https://bugs.php.net/bug.php?id=55439	crypt|MD5|salt	oui
+OK	200	direct	https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/	binary search|overflow	oui
+OK	200	direct	https://ercim-news.ercim.eu/en102/r-i/fixing-the-sorting-algorithm-for-android-java-and-python	TimSort|KeY	oui
+OK	200	direct	https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/	leap|certificate|February 29	oui
+OK	200	direct	https://www.proskauer.com/blog/when-smart-contracts-are-outsmarted-the-parity-wallet-freeze-and-software-liability-in-the-internet-of-value	Parity|library|freeze	oui
+OK	200	direct	https://blog.cloudflare.com/18-november-2025-outage/	feature file|Bot Management|ClickHouse	oui
+OK	200	direct	https://heartbleed.com/	heartbeat|CVE-2014-0160	oui
+WEAK	200	direct	https://nvd.nist.gov/vuln/detail/CVE-2014-6271		non
+OK	200	direct	https://logging.apache.org/log4j/2.x/security.html	JNDI|CVE-2021-44228	oui
+OK	200	direct	https://research.swtch.com/xz-timeline	Jia Tan|liblzma	oui
+OK	200	direct	https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591	CAA|rechecking|revoke	oui
+OK	200	direct	https://go.dev/blog/loopvar-preview	loop variable|per-iteration	oui
+OK	200	direct	https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123	rm -rf|/usr	oui
+OK	200	direct	https://github.com/valvesoftware/steam-for-linux/issues/3671	STEAMROOT|rm -rf	non
+OK	200	direct	https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm	left-pad|kik|unpublish	oui
+OK	200	direct	https://github.com/dominictarr/event-stream/issues/116	flatmap-stream|copay	oui
+DEAD	ERR SSLError	-	https://users.csc.calpoly.edu/~jdalbey/SWE/Papers/att_collapse.html		non
+OK	200	se-api	https://stackoverflow.com/questions/1132941/least-astonishment-and-the-mutable-default-argument	def	oui
+OK	200	se-api	https://stackoverflow.com/questions/1700081/why-is-128-128-false-but-127-127-is-true-when-comparing-integer-wrappers-in-ja	127	non
+OK	200	se-api	https://stackoverflow.com/questions/750486/javascript-closure-inside-loops-simple-practical-example	let	oui
+OK	200	se-api	https://stackoverflow.com/questions/6840803/why-is-javas-simpledateformat-not-thread-safe	SimpleDateFormat|thread	non
+OK	200	direct	https://www.cs.umd.edu/~pugh/java/memoryModel/DoubleCheckedLocking.html	Double-Checked Locking|volatile	oui
+OK	200	direct	https://www.qualys.com/2024/07/01/cve-2024-6387/regresshion.txt	CVE-2024-6387|signal handler|8.5p1	oui
+OK	200	direct	https://github.blog/news-insights/the-library/public-key-security-vulnerability-and-mitigation/	public key	oui
+OK	200	direct	https://github.com/nodejs/node/issues/4660	Buffer|zero-fill|uninitialized	non
+OK	200	direct	https://lwn.net/Articles/342330/	NULL|tun	oui
+OK	200	direct	https://blog.regehr.org/archives/213	undefined behavior|signed	oui
+OK	200	direct	https://google.github.io/eng-practices/review/reviewer/standard.html	code health|improves	oui
+OK	200	direct	https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/	400|60 minutes|lines of code	oui
+OK	200	direct	https://www.microsoft.com/en-us/research/publication/expectations-outcomes-and-challenges-of-modern-code-review/	code review|defects|understanding	oui
+OK	200	direct	https://research.google/pubs/modern-code-review-a-case-study-at-google/	code review|Google	oui
+OK	200	direct	https://blog.ethereum.org/2016/06/17/critical-update-re-dao-vulnerability	DAO|recursive	oui
+OK	200	direct	https://trojansource.codes/	bidirectional|CVE-2021-42574	oui
+OK	200	direct	https://news-web.php.net/php.internals/113838	git.php.net|GitHub	oui
+OK	200	direct	https://googleprojectzero.blogspot.com/2021/12/this-shouldnt-have-happened.html	NSS|fuzz|memory corruption	oui
+OK	200	direct	https://security.snyk.io/research/zip-slip-vulnerability	Zip Slip	oui
+OK	200	direct	https://www.moserware.com/2008/02/does-your-code-pass-turkey-test.html	Turkey|dotless	oui
+OK	206	direct	https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/	Falsehoods|names	oui
+OK	200	direct	https://www.ocert.org/advisories/ocert-2011-003.html	hash|collision	oui
+DEAD	ERR SSLError	-	https://cacm.acm.org/research/a-few-billion-lines-of-code-later/		non
+OK	200	direct	https://research.google/pubs/tricorder-building-a-program-analysis-ecosystem/	Tricorder|program analysis	non
+OK	200	direct	https://www.sqlite.org/testing.html	MC/DC|branch	oui
+OK	200	direct	https://research.google/pubs/state-of-mutation-testing-at-google/	mutation testing|Google	oui
+OK	200	direct	https://engineering.atspotify.com/2013/06/creative-usernames/	canonical|nodeprep|username	oui
+OK	200	direct	https://en.bitcoin.it/wiki/Value_overflow_incident	184|overflow|CVE-2010-5139	oui
+OK	200	direct	https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html	assert|optimi	oui
+OK	200	direct	https://go.dev/doc/faq	nil error|interface	oui
+OK	200	direct	https://errorprone.info/	Error Prone|compile	oui
+WEAK	200	direct	https://www.debian.org/security/2008/dsa-1571		non
+OK	200	direct	https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/	Knight|Power Peg|SMARS	oui
+OK	200	direct	https://google.github.io/eng-practices/review/developer/small-cls.html	small CLs|reviewed	oui
+OK	200	direct	https://www.microsoft.com/en-us/research/publication/characteristics-of-useful-code-reviews-an-empirical-study-at-microsoft/	useful|code review|Microsoft	oui
+OK	200	direct	https://www.bbc.com/news/world-asia-30288542	Gangnam|2,147,483,647	oui
+OK	200	direct	https://github.com/Marak/colors.js/issues/285	colors|zalgo|liberty	non
+OK	200	direct	https://github.com/then/is-promise/issues/13	is-promise|exports	non
+OK	200	direct	https://seclists.org/oss-sec/2014/q3/650	bash|function|environment	oui
+OK	200	direct	https://github.com/Kotlin/kotlinx.coroutines/issues/1814	runCatching|CancellationException	oui
+OK	200	direct	https://docs.python.org/3/library/asyncio-task.html	create_task|garbage	oui
+DEAD	429	-	https://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time		non
+OK	200	se-api	https://stackoverflow.com/questions/129077/null-values-inside-not-in-clause	NOT IN|NULL	oui
+OK	200	se-api	https://stackoverflow.com/questions/1063007/how-to-sort-an-array-of-integers-correctly	sort	non
+OK	200	se-api	https://stackoverflow.com/questions/223918/iterating-through-a-collection-avoiding-concurrentmodificationexception-when-re	ConcurrentModificationException	non
+OK	200	direct	https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-global-scope/	GlobalScope|delicate	oui
+OK	200	direct	https://chromium.googlesource.com/chromium/src/+/main/docs/security/rule-of-2.md	Rule of 2|untrustworthy|unsafe	oui
+OK	200	direct	https://blog.qualys.com/vulnerabilities-threat-research/2021/01/26/cve-2021-3156-heap-based-buffer-overflow-in-sudo-baron-samedit	Baron Samedit|sudo|heap	oui
+OK	200	direct	https://www.hyrumslaw.com/	observable|behaviors|depend	oui
+OK	200	direct	https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf	error handling|catastrophic|92%	oui
+OK	200	direct	https://research.swtch.com/openssl	Debian|OpenSSL|valgrind	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Zune_30	leap year|2008	oui
+OK	200	direct	https://en.wikipedia.org/wiki/Zune	leap year|December 31, 2008	non
+OK	200	direct	http://www.saurik.com/id/17	Master Key|zip|signature	oui
+OK	200	direct	https://siguza.github.io/psychicpaper/	plist|entitlements|parser	oui
+OK	200	direct	https://fbinfer.com/	Infer|static analyzer	oui
+OK	200	direct	https://www.schneier.com/blog/archives/2008/05/random_number_b.html	Debian|OpenSSL|random	non
+extra:OK	200	extra	https://www.shellcheck.net/	shellcheck	oui
+extra:OK	200	extra	https://github.com/BurntSushi/ripgrep	ripgrep	oui
+extra:OK	200	extra	https://github.com/dandavison/delta	git-delta	oui
+extra:OK	200	extra	https://github.com/Wilfred/difftastic	difftastic	oui
+extra:OK	200	extra	https://github.com/semgrep/semgrep	semgrep	oui
+extra:OK	200	extra	https://github.com/astral-sh/ruff	ruff	oui
+extra:OK	200	extra	https://github.com/PyCQA/bandit	bandit	oui
+extra:OK	200	extra	https://github.com/codespell-project/codespell	codespell	oui
+extra:OK	200	extra	https://github.com/terryyin/lizard	lizard	oui
+extra:OK	200	extra	https://pre-commit.com/	pre-commit	oui
+extra:OK	200	extra	https://github.com/ast-grep/ast-grep	cli	oui
+extra:OK	200	extra	https://github.com/kucherenko/jscpd	jscpd	oui
+extra:OK	200	extra	https://github.com/gitleaks/gitleaks	gitleaks	oui
+extra:OK	200	extra	https://github.com/google/osv-scanner	osv-scanner	oui
+extra:OK	200	extra	https://github.com/pinterest/ktlint	ktlint	oui
+extra:OK	200	extra	https://github.com/hadolint/hadolint	hadolint	oui
+extra:OK	200	extra	https://github.com/crate-ci/typos	typos	oui
+extra:OK	200	extra	https://ctags.io/	ctags	oui
+extra:OK	200	extra	https://github.com/google/eng-practices	eng-practices	oui
+extra:OK	200	extra	https://github.com/mgreiler/code-review-checklist	code-review-checklist	oui
+extra:OK	200	extra	https://github.com/OWASP/CheatSheetSeries	CheatSheetSeries	oui
+extra:OK	200	extra	https://github.com/OWASP/ASVS	ASVS	oui
+extra:OK	200	extra	https://github.com/google/styleguide	styleguide	oui
+extra:OK	200	extra	https://github.com/ast-grep/ast-grep	cli	oui
+extra:OK	200	extra	https://github.com/PyCQA/bandit	bandit	oui
+extra:OK	200	extra	https://github.com/astral-sh/ruff	ruff	oui
+extra:OK	200	extra	https://github.com/google/osv-scanner	osv-scanner	oui
+extra:OK	200	extra	https://github.com/gitleaks/gitleaks	gitleaks	oui
+extra:OK	200	extra	https://github.com/github/github-mcp-server	mcp	oui
+extra:OK	200	extra	https://github.com/modelcontextprotocol/servers/tree/main/src/git	mcp-server-git	oui
+extra:OK	200	extra	https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp	mcp	oui
+extra:OK	200	extra	https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem	filesystem	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	shellcheck 0.9.0-1 arm64; licence GPL-3+ (https://changelogs.ubuntu.com/changelogs/pool/universe/s/shellcheck/shellcheck_0.9.0-1/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	ripgrep 14.1.0-1 arm64; licence Unlicense or MIT (https://changelogs.ubuntu.com/changelogs/pool/universe/r/rust-ripgrep/rust-ripgrep_14.1.0-1/copyright)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	git-delta 0.16.5-5 arm64; licence Expat (https://changelogs.ubuntu.com/changelogs/pool/universe/g/git-delta/git-delta_0.16.5-5/copyright)	oui
+extra:PKG-OK	200	extra	https://github.com/Wilfred/difftastic/releases/tag/0.71.0	asset difft-0.71.0-aarch64-unknown-linux-gnu.tar.gz; licence MIT (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/semgrep/json	semgrep 1.182.1; roue aarch64; licence LGPL-2.1-or-later	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/ruff/json	ruff 0.17.3; roue aarch64; licence MIT	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/bandit/json	bandit 1.9.4; roue pure Python; licence Apache-2.0	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/codespell/json	codespell 2.4.3; roue pure Python; licence GPL-2.0-only	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/lizard/json	lizard 1.24.3; roue pure Python; licence Freeware	oui
+extra:PKG-OK	200	extra	https://pypi.org/pypi/pre-commit/json	pre-commit 4.7.0; roue pure Python; licence MIT	oui
+extra:PKG-OK	200	extra	https://registry.npmjs.org/@ast-grep/cli	@ast-grep/cli 0.51.0; optionnel @ast-grep/cli-linux-arm64-gnu; licence MIT	oui
+extra:PKG-OK	200	extra	https://registry.npmjs.org/jscpd	jscpd 5.4.2; optionnel jscpd-linux-arm64-gnu; licence MIT	oui
+extra:PKG-OK	200	extra	https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1	asset gitleaks_8.30.1_linux_arm64.tar.gz; licence MIT (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://github.com/google/osv-scanner/releases/tag/v2.7.0	asset osv-scanner_linux_arm64; licence Apache-2.0 (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://github.com/pinterest/ktlint/releases/tag/1.8.0	asset ktlint; licence MIT (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://github.com/hadolint/hadolint/releases/tag/v2.15.1	asset hadolint-linux-arm64; licence GPL-3.0 (détection GitHub)	oui
+extra:PKG-OK	200	extra	https://github.com/crate-ci/typos/releases/tag/v1.51.1	asset typos-v1.51.1-aarch64-unknown-linux-musl.tar.gz; licence Apache-2.0 (détection GitHub)	oui
+extra:PKG-OK	200	extra	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.gz	universal-ctags 5.9.20210829.0-1 arm64; licence GPL-2+ (https://changelogs.ubuntu.com/changelogs/pool/universe/u/universal-ctags/universal-ctags_5.9.20210829.0-1/copyright)	oui
+extra:REPO-OK	200	extra	https://github.com/google/eng-practices	licence CC-BY-3.0; archived=True; lire_dabord https://github.com/google/eng-practices/blob/HEAD/review/reviewer/looking-for.md	oui
+extra:REPO-OK	200	extra	https://github.com/mgreiler/code-review-checklist	licence MIT; archived=False; lire_dabord https://github.com/mgreiler/code-review-checklist/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/OWASP/CheatSheetSeries	licence CC-BY-SA-4.0; archived=False; lire_dabord https://github.com/OWASP/CheatSheetSeries/blob/HEAD/cheatsheets/Input_Validation_Cheat_Sheet.md	oui
+extra:REPO-OK	200	extra	https://github.com/OWASP/ASVS	licence CC-BY-SA-4.0; archived=False; lire_dabord https://github.com/OWASP/ASVS/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/google/styleguide	licence CC-BY-3.0; archived=False; lire_dabord https://github.com/google/styleguide/blob/HEAD/pyguide.md	oui
+extra:REPO-OK	200	extra	https://github.com/ast-grep/ast-grep	licence MIT; archived=False; lire_dabord https://github.com/ast-grep/ast-grep/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/PyCQA/bandit	licence Apache-2.0; archived=False; lire_dabord https://github.com/PyCQA/bandit/blob/HEAD/README.rst	oui
+extra:REPO-OK	200	extra	https://github.com/astral-sh/ruff	licence MIT; archived=False; lire_dabord https://github.com/astral-sh/ruff/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/google/osv-scanner	licence Apache-2.0; archived=False; lire_dabord https://github.com/google/osv-scanner/blob/HEAD/README.md	oui
+extra:REPO-OK	200	extra	https://github.com/gitleaks/gitleaks	licence MIT; archived=False; lire_dabord https://github.com/gitleaks/gitleaks/blob/HEAD/README.md	oui
+extra:MCP-OK	200	extra	https://github.com/github/github-mcp-server/releases/tag/v2.0.3	github/github-mcp-server v2.0.3; github-mcp-server_Linux_arm64.tar.gz; licence MIT	oui
+extra:MCP-OK	200	extra	https://pypi.org/pypi/mcp-server-git/json	mcp-server-git 2026.10.28; roue pure Python; licence MIT License	oui
+extra:MCP-OK	200	extra	https://pypi.org/pypi/semgrep/json	semgrep 1.182.1; roue aarch64; licence LGPL-2.1-or-later	oui
+extra:MCP-OK	200	extra	https://registry.npmjs.org/@modelcontextprotocol/server-filesystem	@modelcontextprotocol/server-filesystem 2.1.0; JS pur; licence NOASSERTION (licence du dépôt modelcontextprotocol/servers)	oui
+extra:REPO-RETIRE	200	extra	https://github.com/thoughtbot/guides	aucune licence détectée	non
+extra:REPO-RETIRE	200	extra	https://github.com/joho/awesome-code-review	aucune licence détectée	non
+extra:REPO-RETIRE	200	extra	https://github.com/semgrep/semgrep-rules	Semgrep Rules License v1.0, non permissive	non
+extra:REPO-RETIRE	200	extra	https://github.com/koalaman/shellcheck	GPL-3.0, non permissive	non

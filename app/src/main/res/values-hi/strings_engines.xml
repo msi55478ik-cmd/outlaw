@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane S1 « Moteurs » (ui/engines). Brand names (Outlaw, Antigravity, Claude, DeepSeek, OpenCode, Cursor, Copilot, GitHub, Google, Gemini) stay untranslated. -->
+<resources>
+    <string name="engines_title">इंजन</string>
+    <string name="engines_in_use">उपयोग में: %1$s</string>
+    <string name="engines_check_updates">अपडेट जाँचें</string>
+    <string name="engines_checking_updates">जाँच हो रही है…</string>
+    <string name="engine_state_builtin">अंतर्निहित</string>
+    <string name="engine_state_installed">इंस्टॉल है</string>
+    <string name="engine_state_not_installed">इंस्टॉल नहीं</string>
+    <string name="engine_state_installing">इंस्टॉल हो रहा है…</string>
+    <string name="engine_state_connected">कनेक्टेड</string>
+    <string name="engine_state_to_connect">कनेक्ट करना है</string>
+    <string name="engine_state_account_blocked">खाता सत्यापित करें</string>
+    <string name="engine_state_key_refused">कुंजी अस्वीकृत</string>
+    <string name="engine_badge_active">उपयोग में</string>
+    <string name="engine_action_install">%1$s इंस्टॉल करें</string>
+    <string name="engine_action_update">अपडेट करें</string>
+    <string name="engine_action_use">%1$s उपयोग करें</string>
+    <string name="engine_action_remove">अनइंस्टॉल करें</string>
+    <string name="engine_updating">अपडेट हो रहा है…</string>
+    <string name="engine_opencode_where">प्रोजेक्ट खोलें</string>
+    <string name="engine_opencode_running">OpenCode चल रहा है</string>
+</resources>

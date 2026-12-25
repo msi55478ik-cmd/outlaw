@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">الذاكرة والمهارات العامة</string>
+    <string name="hm_title">الذاكرة والمهارات</string>
+    <string name="hm_back">رجوع</string>
+    <string name="hm_mem_section">الذاكرة</string>
+    <string name="hm_mem_agent">ملاحظات الوكيل</string>
+    <string name="hm_mem_user">ملفك الشخصي</string>
+    <string name="hm_usage">%1$d / %2$d حرف</string>
+    <string name="hm_entries">الإدخالات: %1$d</string>
+    <string name="hm_skills_section">المهارات</string>
+    <string name="hm_skills_empty">لا مهارات</string>
+    <string name="hm_badge_agent">أنشأه الوكيل</string>
+    <plurals name="hm_uses">
+        <item quantity="zero">لم يُستخدم</item>
+        <item quantity="one">استخدام واحد</item>
+        <item quantity="two">استخدامان</item>
+        <item quantity="few">%1$d استخدامات</item>
+        <item quantity="many">%1$d استخدامًا</item>
+        <item quantity="other">%1$d استخدام</item>
+    </plurals>
+    <string name="hm_curator_section">تنظيف</string>
+    <string name="hm_curator_run">اقتراح تنظيف</string>
+    <string name="hm_curator_none">لا شيء للتنظيف.</string>
+    <string name="hm_prune">حذف «%1$s»</string>
+    <string name="hm_merge">حذف «%1$s» (نسخة مكررة من «%2$s»)</string>
+    <string name="hm_edit_title">تعديل: %1$s</string>
+    <string name="hm_edit_hint">مدخل واحد لكل §</string>
+    <string name="hm_save">حفظ</string>
+    <string name="hm_cancel">إلغاء</string>
+    <string name="hm_confirm">حذف</string>
+    <string name="hm_confirm_title">تأكيد التنظيف</string>
+    <string name="hm_confirm_body">سيتم حذف الملف %1$s. لا يمكن التراجع عن ذلك.</string>
+    <string name="hm_merge_reason">%1$d٪ مشترك</string>
+    <string name="hm_apply_failed">فشل الحذف: تعذّر حذف الملف. لم يتغير شيء.</string>
+    <string name="hm_preview_failed">تعذّر تجهيز هذا التنظيف (%1$s). لن يُحذف أي شيء.</string>
+    <string name="hm_err_unsafe_path">مسار غير آمن</string>
+    <string name="hm_err_missing_file">الملف غير موجود</string>
+</resources>

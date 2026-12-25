@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">Укажи команду, которая запускается после каждого изменения.</string>
+    <string name="v022e_signin_retry">Повторить</string>
+    <string name="v022e_signin_back">Назад</string>
+    <string name="v022e_signin_why_refused">Код не принят. Он быстро истекает: начни заново и вставь новый код.</string>
+    <string name="v022e_signin_why_no_claude">Claude Code ещё не установлен. Установи его и попробуй снова.</string>
+    <string name="v022e_signin_why_timeout">Вход занял слишком много времени. Попробуй снова, когда будешь готов.</string>
+    <string name="v022e_signin_why_not_saved">Вход выполнен, но сохранить его не удалось. Попробуй снова.</string>
+    <string name="v022e_signin_why_failed">Вход не удался. Попробуй ещё раз чуть позже.</string>
+    <string name="v022e_not_installed">Не установлено</string>
+    <string name="v022e_stopped">Остановлено</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane B (débrander): RuntimeInstaller literals moved to resources. -->
+<resources>
+    <string name="rt_dsh_incompatible">DeepSeek Harness 与此 Outlaw 版本不兼容</string>
+    <string name="rt_dsh_invalid_version">无效的 DeepSeek Harness 版本</string>
+    <string name="rt_dsh_activate">激活 DeepSeek Harness</string>
+    <string name="rt_dsh_restore_previous">恢复之前的 DeepSeek Harness</string>
+    <string name="rt_bundle_checksum_mismatch">%1$s 软件包未通过完整性校验</string>
+    <string name="rt_bundle_stage_failed">无法准备 %1$s 软件包</string>
+    <string name="rt_activate_failed">无法激活 %1$s</string>
+    <string name="rt_install_no_space">可用存储空间不足：需要 %1$d MB，剩余 %2$d MB。请释放一些空间后重试。</string>
+</resources>

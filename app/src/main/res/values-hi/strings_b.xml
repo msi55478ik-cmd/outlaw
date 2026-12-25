@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane B (débrander): RuntimeInstaller literals moved to resources. -->
+<resources>
+    <string name="rt_dsh_incompatible">DeepSeek Harness इस Outlaw बिल्ड के साथ संगत नहीं है</string>
+    <string name="rt_dsh_invalid_version">अमान्य DeepSeek Harness संस्करण</string>
+    <string name="rt_dsh_activate">DeepSeek Harness सक्रिय करें</string>
+    <string name="rt_dsh_restore_previous">पिछला DeepSeek Harness बहाल करें</string>
+    <string name="rt_bundle_checksum_mismatch">%1$s पैकेज की अखंडता जाँच विफल रही</string>
+    <string name="rt_bundle_stage_failed">%1$s पैकेज तैयार नहीं हो सका</string>
+    <string name="rt_activate_failed">%1$s सक्रिय नहीं हो सका</string>
+    <string name="rt_install_no_space">पर्याप्त खाली स्टोरेज नहीं है: %1$d MB चाहिए, %2$d MB खाली है। कुछ जगह खाली करें, फिर दोबारा कोशिश करें।</string>
+</resources>

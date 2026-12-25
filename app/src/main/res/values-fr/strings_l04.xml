@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L, 0.4 (L5): sessions, background runs, notifications. -->
+<resources>
+    <string name="l5_attachments_only_prompt">Regarde les fichiers joints.</string>
+    <string name="l5_sent_in_other_chat">Message envoyé dans « %1$s »</string>
+    <string name="l5_queued_behind_chat">En file d’attente</string>
+    <string name="l5_resume_prompt">Ton exécution précédente a été interrompue avant la fin (le téléphone a arrêté l’appli). Vérifie l’état actuel des fichiers, puis reprends la tâche là où tu t’es arrêté.</string>
+    <string name="l5_notif_working">Outlaw travaille… · %1$s</string>
+    <string name="l5_notif_done">Terminé · %1$s</string>
+    <string name="l5_notif_failed">Échec · %1$s</string>
+    <string name="l5_notif_open">Touche pour ouvrir la conversation.</string>
+    <string name="l5_notif_ask_title">Te prévenir quand c’est fini ?</string>
+    <string name="l5_notif_ask_allow">Autoriser</string>
+    <string name="l5_notif_ask_later">Plus tard</string>
+    <plurals name="l5_notif_queued">
+        <item quantity="one">%d message en attente</item>
+        <item quantity="other">%d messages en attente</item>
+    </plurals>
+
+    <!-- L6: Ubuntu 24.04 upgrade -->
+    <string name="l04_linux_upgrade_title">Mise à jour de Linux disponible</string>
+    <string name="l04_linux_upgrade_action">Mettre à jour</string>
+    <string name="l04_linux_upgrade_later">Plus tard</string>
+    <string name="l04_linux_upgrade_switching">Passage au nouveau Linux…</string>
+    <string name="l04_linux_upgrade_done">%1$s est prêt</string>
+    <string name="l04_linux_upgrade_rolled_back">La mise à jour n’a pas marché : ton ancien Linux est revenu tel quel. Détail : %1$s</string>
+    <string name="l04_linux_upgrade_no_space">Pas assez d’espace : il faut %1$s de libre (tu as %2$s).</string>
+    <string name="l04_linux_upgrade_failed">Mise à jour interrompue : %1$s. Rien n’a changé.</string>
+    <string name="l04_linux_upgrade_stacks_failed">%1$s est prêt, mais %2$s n’a pas pu être réinstallé. Réessaie depuis les Réglages.</string>
+    <string name="l04_linux_upgrade_busy">Arrête l’agent, le terminal ou la compilation avant la mise à jour.</string>
+    <string name="l04_linux_env_label">%1$s (sans root)</string>
+    <string name="l04_linux_upgrade_wait">Mise à jour…</string>
+    <string name="l8_restore_waiting_approval">Attendait ton autorisation</string>
+    <string name="l8_older_messages">Messages précédents (%1$d)</string>
+    <string name="fl4_guard_failed">Le mode « Demander avant les commandes » est activé, mais sa protection n’a pas pu être remise dans ce projet. Rien n’a été lancé. Désactive le mode ou réessaie.</string>
+    <string name="fl4_linux_upgrade_notice">Mise à niveau de Linux…</string>
+    <string name="fl4_trust_needed">Ce projet contient ses propres règles automatiques, qui se lancent avec l’agent. Vérifie-les et fais confiance à ce projet, puis réessaie. Rien n’a été lancé.</string>
+    <string name="fl4_trust_title">Faire confiance à ce projet ?</string>
+    <string name="fl4_trust_action">Faire confiance</string>
+    <string name="fl4_new_chat_while_running">L’autre conversation continue ; ton message attendra son tour</string>
+    <string name="fl5_block_title_verify">Google doit vérifier ton compte avant d’utiliser Antigravity</string>
+    <string name="fl5_block_title">Google refuse l’accès à Antigravity pour l’instant</string>
+    <string name="fl5_block_body">Accès refusé par Google</string>
+    <string name="fl5_block_no_link">Lien de vérification introuvable dans le journal d’Antigravity : ce bouton ouvre ton compte Google.</string>
+    <string name="fl5_block_verify">Vérifier mon compte</string>
+    <string name="fl5_block_switch">Changer de compte</string>
+    <string name="fl5_block_retry_checked">J’ai vérifié, réessayer</string>
+    <string name="fl5_show_all">Afficher tout</string>
+    <string name="fl5_show_less">Réduire</string>
+    <string name="fl5_link_copied">Pas de navigateur : lien copié</string>
+    <string name="fl5_stop_not_eligible">Google doit vérifier ton compte avant d’utiliser Antigravity.</string>
+    <string name="fl5_custom_model">Modèle personnalisé…</string>
+    <string name="fl5_custom_model_hint">ID du modèle</string>
+    <string name="fl5_custom_model_use">Utiliser</string>
+    <string name="fl5_block_how">Ouvre-le dans ton navigateur avec le même compte Google, termine la vérification, puis reviens et touche « J’ai vérifié, réessayer ».</string>
+    <string name="fl5_account_check">Vérification du compte…</string>
+    <string name="fl5_account_check_skip">Passer</string>
+    <string name="fl5_block_more">Si Google montre un QR code, scanne-le avec un autre téléphone ou touche « Envoyer le SMS ». Il peut aussi demander ton âge (myaccount.google.com/age-verification) ou une alerte de sécurité (myaccount.google.com/security).</string>
+    <string name="rel043_claude_approvals_unavailable">Claude Code te demande désormais ton accord avant chaque commande ou modification de fichier, mais les validations d’Outlaw ne sont pas encore prêtes. Rien n’a été lancé. Attends que Linux ait fini de démarrer, puis réessaie.</string>
+</resources>

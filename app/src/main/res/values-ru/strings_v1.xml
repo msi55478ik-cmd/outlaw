@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane V1: French voice input, voice commands, read-aloud (FINAL_SCOPE 18, MASTER_SPEC 6.6). -->
+<resources>
+    <string name="v1_mic_start">Диктовать</string>
+    <string name="v1_mic_stop">Остановить диктовку</string>
+    <string name="v1_mic_unavailable">Диктовка недоступна</string>
+    <string name="v1_listening">Слушаю…</string>
+    <string name="v1_heard">«%1$s»: %2$s</string>
+    <string name="v1_did_allow">разрешено один раз</string>
+    <string name="v1_did_deny">отклонено</string>
+    <string name="v1_did_stop">остановка</string>
+    <string name="v1_did_resume">продолжаю</string>
+    <string name="v1_nothing_no_card">на экране нет запроса, ничего не сделано</string>
+    <string name="v1_nothing_card_changed">запрос изменился, пока вы говорили, ничего не сделано: нажмите на карточку</string>
+    <string name="v1_nothing_several_cards">на экране несколько запросов, ничего не сделано: нажмите нужную карточку</string>
+    <string name="v1_nothing_no_run">ничего не выполняется</string>
+    <string name="v1_nothing_no_resume">нечего продолжать</string>
+    <string name="v1_err_no_match">Не расслышал. Нажмите на микрофон и повторите.</string>
+    <string name="v1_err_network">Сеть слишком медленная для диктовки. Установите офлайн-голос в настройках Android.</string>
+    <string name="v1_err_busy">Служба распознавания занята. Повторите чуть позже.</string>
+    <string name="v1_err_audio">Не удалось использовать микрофон.</string>
+    <string name="v1_err_language">Этот язык недоступен для диктовки на этом телефоне.</string>
+    <string name="v1_err_other">Диктовка остановлена.</string>
+    <string name="v1_no_recognizer">На телефоне нет службы распознавания речи, диктовка недоступна.</string>
+    <string name="v1_mic_denied">Для диктовки нужен микрофон.</string>
+    <string name="v1_mic_denied_forever">Микрофон заблокирован. Разрешите его в настройках приложения.</string>
+    <string name="v1_open_settings">Настройки</string>
+    <string name="v1_mic_rationale_title">Микрофон для диктовки</string>
+    <string name="v1_mic_rationale_body">Outlaw слушает, только пока включена кнопка микрофона. Голос обрабатывает распознавание речи телефона (офлайн, если голос установлен). Когда на экране карточка запроса, можно сказать «autorise», «refuse», «stop» или «reprends» — это то же самое, что нажать кнопку.</string>
+    <string name="v1_mic_rationale_continue">Продолжить</string>
+    <string name="v1_mic_rationale_later">Не сейчас</string>
+    <string name="v1_read_aloud">Прочитать вслух</string>
+    <string name="v1_read_stop">Остановить чтение</string>
+    <string name="v1_read_unavailable">На телефоне нет голоса синтеза речи.</string>
+    <string name="v1_install_speech">Установить</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspb_engines_all">كل المحركات</string>
+    <string name="dspb_more">المزيد</string>
+    <string name="dspb_update_badge">تحديث</string>
+    <string name="dspb_linux">Linux</string>
+    <string name="dspb_linux_update_available">يتوفر تحديث</string>
+    <string name="dspb_set_sec_agent">الوكيل</string>
+    <string name="dspb_set_sec_automation">الأتمتة</string>
+    <string name="dspb_set_sec_developer">المطوّر</string>
+    <string name="dspb_set_lang_auto">تلقائي</string>
+    <string name="dspb_engine_version">الإصدار</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX-B S4 (chat-first): attach a conversation to a project or to nothing. -->
+<resources>
+    <string name="uxb_attach_title">Привязать к проекту</string>
+    <string name="uxb_attach_none">Без проекта</string>
+    <string name="uxb_attach_none_hint">Свободный чат</string>
+    <string name="uxb_attach_busy">Чат занят</string>
+    <string name="uxb_attach_asking">Чат занят</string>
+    <string name="uxb_attach_failed">Не удалось переместить чат. Ничего не потеряно.</string>
+    <string name="uxb_attach_selected">Выбрано</string>
+    <string name="uxb_chat_moving">Этот чат сейчас перемещается. Попробуйте ещё раз через минуту.</string>
+    <string name="uxb_attach_queued">Чат занят</string>
+    <string name="uxb_attach_files_kept">Чат перемещён, но его вложения остались на прежнем месте.</string>
+</resources>

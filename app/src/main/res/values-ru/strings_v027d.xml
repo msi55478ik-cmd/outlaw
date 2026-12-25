@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">Я остановился, не закончив.</string>
+    <string name="v027d_welcome_value">Твой агент, который работает за тебя, прямо в телефоне.</string>
+    <string name="v027d_value_1">Пишет и исправляет код на телефоне</string>
+    <string name="v027d_value_2">Твои агенты работают, пока ты занят другим</string>
+    <string name="v027d_value_3">Ничего не уходит без твоего согласия</string>
+    <string name="v027d_close">Закрыть</string>
+    <string name="v027d_notif_on">Включены</string>
+    <string name="v027d_notif_off">Выключены</string>
+    <string name="v027d_background_row">Фоновая работа</string>
+    <string name="v027d_what_i_started">Что я начал</string>
+</resources>

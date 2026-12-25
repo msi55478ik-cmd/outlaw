@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">تحديث متاح</string>
+    <string name="f3_vault_save_failed">لم يتم الحفظ</string>
+    <string name="f3_acp_key_refused">%1$s: تم رفض المفتاح. استبدله في المحركات.</string>
+    <string name="f3_acp_quota">%1$s: تم بلوغ الحد لهذا المفتاح.</string>
+    <string name="f3_acp_key_missing">%1$s: أضف مفتاحك في المحركات.</string>
+    <string name="f3_acp_policy_blocked">%1$s: قاعدة في النظام تمنع التشغيل.</string>
+    <string name="f3_acp_settings_unwritable">%1$s: تعذّر حفظ الإعدادات.</string>
+</resources>

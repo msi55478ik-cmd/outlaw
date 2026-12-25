@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">Оставить только некоторые части</string>
+    <string name="uxh_allow_hunks">Разрешить части: %1$d/%2$d</string>
+    <string name="uxh_todo_title">Задачи · %1$d/%2$d</string>
+    <string name="uxh_recap_title">Итог</string>
+    <string name="uxh_budget_reached">Бюджет исчерпан · продолжить?</string>
+    <string name="uxh_budget_continue">Продолжить</string>
+    <string name="uxh_suggestions_label">Предлагаемые ответы</string>
+    <string name="uxh_tools_title">Инструменты проекта</string>
+    <string name="uxh_tools_cmd">Экспорт, импорт, навыки, плагины</string>
+    <string name="uxh_skillify">Сделать из этого навык</string>
+    <string name="uxh_skill_done">Навык создан: %1$s</string>
+    <string name="uxh_plugins">Плагины репозитория</string>
+    <string name="uxh_plugin_allow">Разрешить</string>
+    <string name="uxh_plugin_revoke">Убрать</string>
+    <string name="uxh_plugins_none">Нет плагинов</string>
+    <string name="uxh_import_rules">Импортировать правила других агентов</string>
+    <string name="uxh_import_done">Импортировано элементов: %1$d</string>
+    <string name="uxh_export">Экспортировать последнюю сессию</string>
+    <string name="uxh_import_session">Импортировать сессию</string>
+    <string name="uxh_export_done">Сессия экспортирована</string>
+    <string name="uxh_export_none">Нет сессии для экспорта</string>
+    <string name="uxh_import_failed">Файл сессии не читается</string>
+    <string name="uxh_close">Закрыть</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">Продолжи с того места, где остановился.</string>
+    <string name="uxh_budget_cap">Лимит</string>
+    <string name="uxh_budget_cap_set">Лимит включён</string>
+    <string name="uxh_budget_cap_title">Лимит бюджета проекта</string>
+    <string name="uxh_budget_cap_tokens">Токены (тыс.)</string>
+    <string name="uxh_budget_cap_cost">Стоимость ($)</string>
+    <string name="uxh_budget_cap_mb">Данные (МБ)</string>
+    <string name="uxh_budget_cap_save">Сохранить</string>
+    <string name="uxh_specs">Спецификации</string>
+    <string name="uxh_specs_none">Нет спецификаций</string>
+    <string name="uxh_spec_progress">« %1$s » · %2$s задач</string>
+    <string name="uxh_spec_run">Задача %1$d: %2$s</string>
+</resources>

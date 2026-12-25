@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane S1 « Moteurs » (ui/engines). Brand names (Outlaw, Antigravity, Claude, DeepSeek, OpenCode, Cursor, Copilot, GitHub, Google, Gemini) stay untranslated. -->
+<resources>
+    <string name="engines_title">引擎</string>
+    <string name="engines_in_use">使用中：%1$s</string>
+    <string name="engines_check_updates">检查更新</string>
+    <string name="engines_checking_updates">正在检查…</string>
+    <string name="engine_state_builtin">内置</string>
+    <string name="engine_state_installed">已安装</string>
+    <string name="engine_state_not_installed">未安装</string>
+    <string name="engine_state_installing">正在安装…</string>
+    <string name="engine_state_connected">已连接</string>
+    <string name="engine_state_to_connect">待连接</string>
+    <string name="engine_state_account_blocked">账号待验证</string>
+    <string name="engine_state_key_refused">密钥被拒</string>
+    <string name="engine_badge_active">使用中</string>
+    <string name="engine_action_install">安装 %1$s</string>
+    <string name="engine_action_update">更新</string>
+    <string name="engine_action_use">使用 %1$s</string>
+    <string name="engine_action_remove">卸载</string>
+    <string name="engine_updating">正在更新…</string>
+    <string name="engine_opencode_where">打开一个项目</string>
+    <string name="engine_opencode_running">OpenCode 正在运行</string>
+</resources>

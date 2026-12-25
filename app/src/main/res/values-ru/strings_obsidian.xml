@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OBSIDIAN & LIQUID GLASS (Guest spec v2.0.0 + audit v3 + v3 mockups, 2026-10-24): the redesign's strings, one file per locale. -->
+<resources>
+    <string name="obs_mode_auto">Авто</string>
+    <string name="obs_mode_ask">Спрашивать</string>
+    <string name="obs_risk_low">Низкий риск</string>
+    <string name="obs_risk_medium">Средний риск</string>
+    <string name="obs_risk_high">Высокий риск</string>
+    <string name="obs_back_to_bottom">Вниз</string>
+    <string name="obs_build_title">Сборка Android</string>
+    <string name="obs_build_configure">Конфигурация</string>
+    <string name="obs_build_resolve">Зависимости и ресурсы</string>
+    <string name="obs_build_compile">Компиляция Kotlin/Java</string>
+    <string name="obs_build_package">Сборка APK</string>
+    <string name="obs_build_ready">APK готов</string>
+    <string name="obs_build_install">Установить APK</string>
+    <string name="obs_open_drawer">Открыть меню</string>
+    <string name="obs_project_menu">Проект и ветка</string>
+    <string name="obs_no_project">Без проекта</string>
+    <string name="obs_new_session">Новая сессия</string>
+    <string name="obs_island_thinking">Размышляет</string>
+    <string name="obs_island_reading">Читает файл</string>
+    <string name="obs_island_reading_file">Читает %1$s</string>
+    <string name="obs_island_command">Выполняет команду</string>
+    <string name="obs_island_gradle">Сборка</string>
+    <string name="obs_island_approval">Разрешение</string>
+    <string name="obs_drawer_search">Поиск</string>
+    <string name="obs_drawer_no_result">Ничего не найдено</string>
+    <string name="obs_drawer_no_session">Сессий пока нет</string>
+    <string name="obs_drawer_pinned">Закреплённые</string>
+    <string name="obs_drawer_today">Сегодня</string>
+    <string name="obs_drawer_yesterday">Вчера</string>
+    <string name="obs_drawer_week">На этой неделе</string>
+    <string name="obs_drawer_earlier">Раньше</string>
+    <string name="obs_bento_engines">Движки</string>
+    <string name="obs_bento_studio">Студия</string>
+    <string name="obs_self_improve">Самоулучшение Outlaw</string>
+    <string name="obs_drawer_settings">Настройки</string>
+    <string name="obs_trace_thought">Подумал</string>
+    <string name="obs_idle_title">Что строим?</string>
+    <string name="obs_review_none">Нет предложений</string>
+    <string name="obs_review_file_removed">файл удалён</string>
+    <string name="obs_review_reject">Отклонить</string>
+    <string name="obs_review_test_apply">Проверить и применить</string>
+    <string name="obs_media_save">Сохранить</string>
+    <string name="obs_media_share">Поделиться</string>
+    <string name="obs_media_open">Открыть</string>
+    <string name="obs_media_live_preview">Живой просмотр</string>
+    <string name="obs_media_saved">Сохранено</string>
+    <string name="obs_apk_ready">Debug APK готов</string>
+    <string name="obs_bento_engines_sub">%1$s активен</string>
+    <string name="obs_bento_linux_wait">Подготовка</string>
+    <string name="obs_bento_studio_none">Самоулучшение</string>
+    <plurals name="obs_files_inspected">
+        <item quantity="one">%d файл проверен</item>
+        <item quantity="few">%d файла проверено</item>
+        <item quantity="many">%d файлов проверено</item>
+        <item quantity="other">%d файла проверено</item>
+    </plurals>
+    <plurals name="obs_proposals_ready">
+        <item quantity="one">%d предложение готово</item>
+        <item quantity="few">%d предложения готовы</item>
+        <item quantity="many">%d предложений готово</item>
+        <item quantity="other">%d предложения готовы</item>
+    </plurals>
+    <plurals name="obs_trace_edited">
+        <item quantity="one">Подумал и изменил %d файл</item>
+        <item quantity="few">Подумал и изменил %d файла</item>
+        <item quantity="many">Подумал и изменил %d файлов</item>
+        <item quantity="other">Подумал и изменил %d файла</item>
+    </plurals>
+    <plurals name="obs_trace_tools">
+        <item quantity="one">Подумал и использовал %d инструмент</item>
+        <item quantity="few">Подумал и использовал %d инструмента</item>
+        <item quantity="many">Подумал и использовал %d инструментов</item>
+        <item quantity="other">Подумал и использовал %d инструмента</item>
+    </plurals>
+    <plurals name="obs_bento_studio_sub">
+        <item quantity="one">%d предложение</item>
+        <item quantity="few">%d предложения</item>
+        <item quantity="many">%d предложений</item>
+        <item quantity="other">%d предложения</item>
+    </plurals>
+    <string name="obs_plus_annotate">Скриншот с пометками</string>
+    <string name="obs_plus_screen_video">Видео экрана (6 кадров)</string>
+    <string name="obs_plus_mention">Упомянуть файл проекта</string>
+    <string name="obs_annotate_color">Цвет пера</string>
+    <string name="obs_annotate_undo">Отменить</string>
+    <string name="obs_annotate_attach">Прикрепить</string>
+    <string name="obs_media_play">Воспроизвести</string>
+    <string name="obs_media_pause">Пауза</string>
+    <string name="obs_media_diagram">Схема</string>
+    <string name="obs_media_code">Код</string>
+    <plurals name="obs_frames_extracted">
+        <item quantity="one">Извлечён %d кадр</item>
+        <item quantity="few">Извлечено %d кадра</item>
+        <item quantity="many">Извлечено %d кадров</item>
+        <item quantity="other">Извлечено %d кадра</item>
+    </plurals>
+    <string name="obs_header_model_pill">%1$s, сменить движок</string>
+    <string name="obs_plus_photo">Фото</string>
+    <string name="obs_plus_camera">Камера</string>
+    <string name="obs_plus_video">Видео</string>
+    <string name="obs_plus_audio">Аудио</string>
+    <string name="obs_plus_file">Файл</string>
+    <string name="obs_studio_probe_ok">Проверка пройдена</string>
+    <string name="obs_studio_probe_failed">Проверка не пройдена</string>
+    <string name="obs_studio_token_delta">Разница токенов: %1$s tok</string>
+    <string name="obs_studio_apply">Применить</string>
+    <string name="obs_studio_rollback">Откатить</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DRFIX14 (RV-DRFIX12 MUST 1): tool card "Show all" with its line count; Arabic takes an em dash, never a middle dot beside a digit. -->
+    <string name="l03_tool_show_all_count">عرض الكل — %1$d</string>
+</resources>

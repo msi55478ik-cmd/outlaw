@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v022_key_lock">مشفّر على هاتفك · لا يظهر أبدًا في المحادثة</string>
+    <string name="v022_key_save">حفظ</string>
+    <string name="v022_key_cancel">إلغاء</string>
+    <string name="v022_key_saved">تم حفظ مفتاح %1$s</string>
+    <string name="v022_key_edit">تعديل</string>
+    <string name="v022_key_from">طلبه %1$s</string>
+    <string name="v022_key_in_vault">في الخزنة</string>
+    <string name="v022_live_thinks">يفكّر…</string>
+    <string name="v022_live_searches">يبحث…</string>
+    <string name="v022_live_reads">ينظر في مشروعك…</string>
+    <string name="v022_live_types">يكتب…</string>
+    <string name="v022_live_edits">يجري التغييرات…</string>
+    <string name="v022_live_runs">يتولّى الأمر…</string>
+    <string name="v022_live_checks">يتحقّق…</string>
+    <string name="v022_live_browses">يتصفّح…</string>
+    <string name="v022_live_works">يعمل…</string>
+    <string name="v022_agents_home">العودة إلى Outlaw</string>
+    <string name="v022_agents_main">الوكيل الرئيسي</string>
+    <string name="v022_key_used_by">يستخدمها %1$s</string>
+    <string name="v022_key_remove">إزالة</string>
+    <string name="v022_live_reads_many">ينظر في مشروعك…</string>
+    <string name="v022_live_tests">يتأكّد أن كل شيء يعمل…</string>
+    <string name="v022_live_waits">ينتظر ردّك</string>
+    <string name="v022_step_dir">تصفّح مجلد %1$s</string>
+    <string name="v022_step_project">تصفّح المشروع</string>
+    <string name="v022_step_read">قرأ %1$s</string>
+    <string name="v022_step_search_project">بحث عن «%1$s» في المشروع</string>
+    <string name="v022_step_search_web">بحث عن «%1$s» على الويب</string>
+    <string name="v022_step_tests">شغّل الاختبارات</string>
+    <string name="v022_step_edited">عدّل %1$s</string>
+    <string name="v022_step_changes">راجع التغييرات</string>
+    <string name="v022_step_commit">حفظ التغييرات</string>
+    <string name="v022_step_fetched">فتح %1$s</string>
+    <string name="v022_step_browsed">تصفّح %1$s</string>
+    <string name="v022_step_browsed_web">تصفّح الويب</string>
+    <string name="v022_step_thought">فكّر</string>
+    <string name="v022_copy">نسخ</string>
+    <string name="v022_worked_for">عمل لمدة %1$s</string>
+    <string name="v022_steps_title">الخطوات</string>
+    <plurals name="v022_step_dirs">
+        <item quantity="zero">تصفّح %d مجلدات</item>
+        <item quantity="one">تصفّح %d مجلد</item>
+        <item quantity="two">تصفّح %d مجلدات</item>
+        <item quantity="few">تصفّح %d مجلدات</item>
+        <item quantity="many">تصفّح %d مجلدات</item>
+        <item quantity="other">تصفّح %d مجلدات</item>
+    </plurals>
+    <plurals name="v022_step_files_read">
+        <item quantity="zero">قرأ %d ملفات</item>
+        <item quantity="one">قرأ %d ملف</item>
+        <item quantity="two">قرأ %d ملفات</item>
+        <item quantity="few">قرأ %d ملفات</item>
+        <item quantity="many">قرأ %d ملفات</item>
+        <item quantity="other">قرأ %d ملفات</item>
+    </plurals>
+    <plurals name="v022_step_searches">
+        <item quantity="zero">بحث %d مرات في المشروع</item>
+        <item quantity="one">بحث %d مرة في المشروع</item>
+        <item quantity="two">بحث %d مرات في المشروع</item>
+        <item quantity="few">بحث %d مرات في المشروع</item>
+        <item quantity="many">بحث %d مرات في المشروع</item>
+        <item quantity="other">بحث %d مرات في المشروع</item>
+    </plurals>
+    <plurals name="v022_step_web_searches">
+        <item quantity="zero">بحث %d مرات على الويب</item>
+        <item quantity="one">بحث %d مرة على الويب</item>
+        <item quantity="two">بحث %d مرات على الويب</item>
+        <item quantity="few">بحث %d مرات على الويب</item>
+        <item quantity="many">بحث %d مرات على الويب</item>
+        <item quantity="other">بحث %d مرات على الويب</item>
+    </plurals>
+    <plurals name="v022_step_files_edited">
+        <item quantity="zero">عدّل %d ملفات</item>
+        <item quantity="one">عدّل %d ملف</item>
+        <item quantity="two">عدّل %d ملفات</item>
+        <item quantity="few">عدّل %d ملفات</item>
+        <item quantity="many">عدّل %d ملفات</item>
+        <item quantity="other">عدّل %d ملفات</item>
+    </plurals>
+    <plurals name="v022_step_pages">
+        <item quantity="zero">فتح %d صفحات</item>
+        <item quantity="one">فتح %d صفحة</item>
+        <item quantity="two">فتح %d صفحات</item>
+        <item quantity="few">فتح %d صفحات</item>
+        <item quantity="many">فتح %d صفحات</item>
+        <item quantity="other">فتح %d صفحات</item>
+    </plurals>
+    <plurals name="v022_step_commands">
+        <item quantity="zero">شغّل %d أوامر</item>
+        <item quantity="one">شغّل %d أمر</item>
+        <item quantity="two">شغّل %d أوامر</item>
+        <item quantity="few">شغّل %d أوامر</item>
+        <item quantity="many">شغّل %d أوامر</item>
+        <item quantity="other">شغّل %d أوامر</item>
+    </plurals>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Critic R3 N1: how old saved /usage rows are. The number sits in an LTR isolate (U+2066…U+2069). -->
+<resources>
+    <plurals name="ag_report_age_minutes">
+        <item quantity="one">&#x2066;%d&#x2069; min ago</item>
+        <item quantity="other">&#x2066;%d&#x2069; min ago</item>
+    </plurals>
+    <plurals name="ag_report_age_hours">
+        <item quantity="one">&#x2066;%d&#x2069; h ago</item>
+        <item quantity="other">&#x2066;%d&#x2069; h ago</item>
+    </plurals>
+    <plurals name="ag_report_age_days">
+        <item quantity="one">&#x2066;%d&#x2069; day ago</item>
+        <item quantity="other">&#x2066;%d&#x2069; days ago</item>
+    </plurals>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Gemini API कुंजी</string>
+    <string name="fl6_key_field_label">Gemini API कुंजी</string>
+    <string name="fl6_key_field_placeholder">अपनी कुंजी पेस्ट करें (AIza…)</string>
+    <string name="fl6_key_get">कुंजी पाएँ</string>
+    <string name="fl6_key_verify">जाँचें</string>
+    <string name="fl6_key_verifying">कुंजी जाँची जा रही है…</string>
+    <string name="fl6_key_ok">कुंजी ठीक</string>
+    <string name="fl6_key_saved">कुंजी सहेजी गई ····%1$s</string>
+    <string name="fl6_key_active_title">Gemini API कुंजी</string>
+    <string name="fl6_key_active_sub">सिर्फ़ Gemini</string>
+    <string name="fl6_key_use_google">Google साइन-इन पर लौटें</string>
+    <string name="fl6_key_forget">कुंजी मिटाएँ</string>
+    <string name="fl6_key_hint_shape">यह Gemini कुंजी जैसी नहीं दिखती (यह AIza से शुरू होती है)।</string>
+    <string name="fl6_key_show_details">विवरण देखें</string>
+    <string name="fl6_key_error_empty">पहले अपनी कुंजी पेस्ट करें।</string>
+    <string name="fl6_key_error_busy">चल रहे काम के खत्म होने का इंतज़ार करें, फिर जाँचें।</string>
+    <string name="fl6_key_error_invalid">Google ने यह कुंजी अस्वीकार की। इसे जाँचें या नई बनाएँ।</string>
+    <string name="fl6_key_error_permission">इस कुंजी को Gemini API की अनुमति नहीं है। AI Studio में कुंजी बनाएँ।</string>
+    <string name="fl6_key_error_quota">कुंजी का कोटा खत्म हो गया। बाद में कोशिश करें या दूसरी कुंजी लें।</string>
+    <string name="fl6_key_error_region">Gemini API आपके क्षेत्र में उपलब्ध नहीं है।</string>
+    <string name="fl6_key_error_network">Google से कनेक्शन नहीं। नेटवर्क जाँचें और फिर कोशिश करें।</string>
+    <string name="fl6_key_error_timeout">30 सेकंड में जवाब नहीं। फिर कोशिश करें (धीमा नेटवर्क?)।</string>
+    <string name="fl6_key_error_old_agy">Antigravity का यह संस्करण कुंजियाँ नहीं समझता। इसे अपडेट करें।</string>
+    <string name="fl6_key_error_unknown">जाँच विफल रही। विवरण देखें।</string>
+</resources>

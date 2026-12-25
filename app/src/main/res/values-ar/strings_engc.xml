@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-C: Codync (experimental engine, opened in Outlaw's terminal). Brand names stay untranslated. -->
+<resources>
+    <string name="engc_not_installed">غير مثبّت — %1$d ميغابايت</string>
+    <string name="engc_no_web">يفتح في الطرفية</string>
+    <string name="engc_size">%1$d ميغابايت للتنزيل — ≈ %2$d ميغابايت بعد التثبيت</string>
+    <string name="engc_untested">غير مختبر</string>
+    <string name="engc_enable">تفعيل Codync</string>
+    <string name="engc_open">فتح Codync</string>
+    <string name="engc_remove_confirm">إلغاء تثبيت Codync؟ تبقى بوتاتك وإعداداتك في الهاتف.</string>
+    <string name="engc_install_failed">توقف التثبيت. أعد المحاولة: يستأنف التنزيل من حيث توقف.</string>
+    <string name="engc_need_project">افتح مشروعًا</string>
+    <string name="engc_busy">Outlaw مشغول</string>
+</resources>

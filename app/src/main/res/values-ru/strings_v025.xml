@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.5 steps card (CopilotKit human in the loop): heading above the plan steps. -->
+    <string name="v025_steps_title">Отметьте шаги для выполнения</string>
+    <!-- 0.2.5 steps card: one step, « number. step ». -->
+    <string name="v025_step_line">%1$d. %2$s</string>
+    <!-- 0.2.5 steps card: primary button, ticked/total steps. -->
+    <string name="v025_steps_run">Выполнить шаги: %1$d/%2$d</string>
+    <!-- 0.2.5 drawer (Guest 11:16): the group rooms section. -->
+    <string name="v025_drawer_rooms">Комнаты</string>
+    <!-- 0.2.5 drawer: the agents' private conversations section. -->
+    <string name="v025_drawer_privates">Личные сообщения</string>
+    <!-- 0.2.5 drawer: the one list of chats (no date sections). -->
+    <string name="v025_drawer_chats">Чаты</string>
+    <!-- 0.2.5 drawer: the new-chat glyph beside the search (TalkBack). -->
+    <string name="v025_drawer_new_chat">Новый чат</string>
+    <!-- 0.2.5 drawer: long press menu, rename a chat. -->
+    <string name="v025_drawer_rename">Переименовать</string>
+    <!-- 0.2.5 drawer: a room's member count (TalkBack). -->
+    <plurals name="v025_drawer_members">
+        <item quantity="one">%d участник</item>
+        <item quantity="few">%d участника</item>
+        <item quantity="many">%d участников</item>
+        <item quantity="other">%d участников</item>
+    </plurals>
+    <string name="v025_key_title">API-ключ %1$s</string>
+    <string name="v025_key_placeholder">Вставьте ключ сюда</string>
+    <string name="v025_key_save">Сохранить</string>
+    <string name="v025_key_checking">Проверка…</string>
+    <string name="v025_key_footer">Защищено Outlaw · агент его никогда не видит</string>
+    <string name="v025_key_saved">Ключ %1$s сохранён %2$s</string>
+    <string name="v025_key_replace">Заменить</string>
+    <string name="v025_key_rejected">Этот ключ не работает с %1$s (отклонён). Проверьте его или вставьте другой.</string>
+    <string name="v025_key_unreachable">Сейчас проверить не удаётся. Всё равно сохранить?</string>
+    <string name="v025_key_save_anyway">Всё равно сохранить</string>
+    <string name="v025_key_retry">Повторить</string>
+    <string name="v025_key_vault_failed">Ключ не сохранён. Попробуйте ещё раз.</string>
+    <string name="v025_key_declined">Нет ключа для %1$s</string>
+    <string name="v025_key_expired">Запрос истёк</string>
+    <string name="v025_key_close">Не сейчас</string>
+    <string name="v025_key_show">Показать ввод</string>
+    <string name="v025_key_hide">Скрыть ввод</string>
+    <string name="v025_key_paste">Вставить</string>
+    <string name="v025_key_replace_auth">Заменить ключ %1$s</string>
+    <string name="v025_key_tool_saved">Ключ %1$s сохранён %2$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_tab_activity">Активность</string>
+    <string name="v025_page_tab_approvals">Одобрения</string>
+    <string name="v025_page_tab_computer">Компьютер</string>
+    <string name="v025_page_tab_scheduled">Запланированные задачи</string>
+    <string name="v025_page_tab_identity">Личность</string>
+    <string name="v025_page_today">Сегодня</string>
+    <string name="v025_page_earlier">Ранее</string>
+    <string name="v025_page_activity_empty">Сегодня пока ничего</string>
+    <string name="v025_page_running">Выполняется</string>
+    <string name="v025_page_approvals_title">История одобрений</string>
+    <string name="v025_page_approvals_empty">Одобрений пока нет</string>
+    <string name="v025_page_outcome_allowed">Одобрено</string>
+    <string name="v025_page_outcome_always">Всегда разрешено</string>
+    <string name="v025_page_outcome_refused">Отклонено</string>
+    <string name="v025_page_outcome_expired">Истекло</string>
+    <string name="v025_page_outcome_line">%1$s · %2$s</string>
+    <string name="v025_page_open_browser">Открыть браузер</string>
+    <string name="v025_page_computer_idle">Браузер агента %1$s отдыхает</string>
+    <string name="v025_page_group_daily">Ежедневно</string>
+    <string name="v025_page_group_interval">Интервал</string>
+    <string name="v025_page_group_weekly">Еженедельно</string>
+    <string name="v025_page_group_once">Один раз</string>
+    <string name="v025_page_every_hour">Каждый час</string>
+    <string name="v025_page_every_day">Каждый день</string>
+    <string name="v025_page_weekdays">С понедельника по пятницу</string>
+    <string name="v025_page_scheduled_empty">Нет запланированных задач</string>
+    <string name="v025_page_new_task">Новая задача по расписанию</string>
+    <string name="v025_page_modify">Изменить</string>
+    <string name="v025_page_soul">ДУША</string>
+    <string name="v025_page_memory">ПАМЯТЬ</string>
+    <string name="v025_page_handle_with_care">ОБРАЩАТЬСЯ БЕРЕЖНО</string>
+    <string name="v025_page_online">в сети</string>
+    <string name="v025_page_working">работает</string>
+    <string name="v025_page_close">Закрыть</string>
+    <string name="v025_page_share">Поделиться</string>
+    <string name="v025_page_edit_avatar">Изменить изображение %1$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_lineage">Происхождение</string>
+    <string name="v025_page_subagents">Субагенты</string>
+    <string name="v025_page_state_working">Работает</string>
+    <string name="v025_page_state_done">Готово</string>
+    <string name="v025_page_state_idle">Простаивает</string>
+    <string name="v025_routine_pause">Пауза</string>
+    <string name="v025_routine_resume">Возобновить</string>
+    <string name="v025_routine_test">Проверить</string>
+    <string name="v025_routine_delete">Удалить</string>
+    <string name="v025_routine_at">%1$s в %2$s</string>
+    <string name="v025_routine_paused">На паузе</string>
+    <!-- 0.2.5 item 5 A: Buzz threads and « Prendre à part ». -->
+    <string name="v025_thread_reply">Ответить в ветке</string>
+    <string name="v025_thread_title">Ветка</string>
+    <string name="v025_thread_take_aside">Обсудить отдельно</string>
+    <string name="v025_thread_aside_hint">С кем? (до %1$d)</string>
+    <string name="v025_thread_aside_private">Личный чат</string>
+    <string name="v025_thread_aside_group">Небольшая группа</string>
+    <string name="v025_thread_you">Вы</string>
+    <string name="v025_thread_hint">Ответить в ветке…</string>
+    <string name="v025_thread_send">Отправить</string>
+    <string name="v025_thread_aside_seed">Продолжение ветки « %1$s » из комнаты %2$s.</string>
+    <plurals name="v025_thread_replies">
+        <item quantity="one">%d ответ</item>
+        <item quantity="few">%d ответа</item>
+        <item quantity="many">%d ответов</item>
+        <item quantity="other">%d ответов</item>
+    </plurals>
+    <!-- 0.2.5 item 5 B: go-ahead by reaction and room automations. -->
+    <string name="v025_gate_title">Нужно разрешение</string>
+    <string name="v025_gate_hint">Ничего не произойдёт до вашего ответа.</string>
+    <string name="v025_gate_yes">Одобрить</string>
+    <string name="v025_gate_no">Отклонить</string>
+    <string name="v025_gate_always">Всегда для таких действий здесь</string>
+    <string name="v025_gate_never_always">Платёж или отправка всегда требуют вашего согласия.</string>
+    <string name="v025_gate_approved">Одобрено</string>
+    <string name="v025_gate_always_done">Одобрено навсегда</string>
+    <string name="v025_gate_refused">Отклонено</string>
+    <string name="v025_react_with">Реакция %1$s</string>
+    <string name="v025_wf_title">Автоматизации</string>
+    <string name="v025_wf_new">Новая автоматизация</string>
+    <string name="v025_wf_edit">Автоматизация</string>
+    <string name="v025_wf_when_message_line">Сообщение содержит « %1$s » → %2$s</string>
+    <string name="v025_wf_when_reaction_line">Реакция %1$s → %2$s</string>
+    <string name="v025_wf_when_time_line">Каждый день в %1$s → %2$s</string>
+    <string name="v025_wf_when_hook_line">Вебхук → %1$s</string>
+    <string name="v025_wf_name">Название</string>
+    <string name="v025_wf_name_hint">Вечерний обзор</string>
+    <string name="v025_wf_when">Когда</string>
+    <string name="v025_wf_when_message">Сообщение содержит</string>
+    <string name="v025_wf_when_reaction">Реакция</string>
+    <string name="v025_wf_when_time">Каждый день</string>
+    <string name="v025_wf_when_hook">Вебхук</string>
+    <string name="v025_wf_words">Слова</string>
+    <string name="v025_wf_words_hint">выложено</string>
+    <string name="v025_wf_time">Время</string>
+    <string name="v025_wf_hook_how">Другое приложение (Tasker, Automate…) запускает эту автоматизацию, отправив этот токен в Outlaw.</string>
+    <string name="v025_wf_hook_copy">Скопировать токен</string>
+    <string name="v025_wf_who">Кто</string>
+    <string name="v025_wf_what">Что</string>
+    <string name="v025_wf_what_hint">Просмотри последний коммит и скажи, что не так</string>
+    <string name="v025_wf_ask">Сначала спросить моё одобрение</string>
+    <string name="v025_wf_save">Сохранить</string>
+    <string name="v025_wf_test">Проверить</string>
+    <string name="v025_wf_delete">Удалить автоматизацию</string>
+    <string name="v025_wf_err_name">Дайте ей название.</string>
+    <string name="v025_wf_err_member">Выберите исполнителя.</string>
+    <string name="v025_wf_err_instruction">Напишите, что сделать.</string>
+    <string name="v025_wf_err_match">Укажите, что её запускает.</string>
+    <string name="v025_wf_err_time">Напишите время как 08:30.</string>
+    <string name="v025_wf_err_emoji">Выберите реакцию.</string>
+    <string name="v025_wf_err_no_room">Сначала напишите сообщение в комнате.</string>
+    <string name="v025_wf_run">« %1$s »: %2$s</string>
+    <!-- 0.2.5 item 5 C: the room canvas. -->
+    <string name="v025_canvas_title">Холст</string>
+    <string name="v025_canvas_updated">Обновил холст</string>
+    <string name="v025_canvas_by">Изменил(а) %1$s · %2$s</string>
+    <string name="v025_canvas_empty">Пока пусто. Вы или участник можете записать здесь план, список, решения.</string>
+    <string name="v025_canvas_edit">Изменить</string>
+    <string name="v025_canvas_save">Сохранить</string>
+    <string name="v025_canvas_versions">Версии</string>
+    <string name="v025_canvas_restore">Вернуть</string>
+    <string name="v025_canvas_you">вы</string>
+    <string name="v025_canvas_hint">План, список, решения…</string>
+    <string name="v025_canvas_open">Холст комнаты</string>
+    <!-- 0.2.5 item 5 D: private message to one member of a room. -->
+    <string name="v025_dm_menu">Личное сообщение</string>
+    <string name="v025_dm_opened">Личный чат с %1$s. Комната %2$s его не видит.</string>
+    <string name="v025_dm_task">Личное сообщение из %1$s</string>
+    <!-- 0.2.5 item 6: the threebot ask card. -->
+    <string name="v025_ask_send">Отправить</string>
+    <string name="v025_ask_later">Пока нет</string>
+    <string name="v025_ask_other">Другое</string>
+    <string name="v025_ask_yes_message">Да, давай: %1$s</string>
+    <string name="v025_ask_later_message">Пока нет, жди моего сигнала.</string>
+    <string name="v025_ask_done_sent">Выбрано: %1$s</string>
+    <string name="v025_ask_done_later">Пока нет</string>
+    <string name="v025_ask_done_other">Ответил своими словами</string>
+    <!-- 0.2.5 item 6: dangerous approvals behind the phone lock. -->
+    <string name="v025_danger_unlock_title">Разрешить рискованное действие</string>
+    <string name="v025_danger_changed">Запрос изменился: ничего не запущено.</string>
+    <string name="v025_danger_nolock_title">Нет блокировки экрана</string>
+    <string name="v025_danger_nolock_body">Это рискованное действие. Проверьте его дословно:</string>
+    <string name="v025_danger_allow">Разрешить</string>
+    <!-- 0.2.5 item 6: model and tokens per answer. -->
+    <string name="v025_usage_setting">Модель и токены под ответами</string>
+    <string name="v025_usage_tokens">%1$s → %2$s токенов</string>
+    <string name="v025_usage_decimal_comma">1</string>
+    <!-- 0.2.5 item 6: conversation only. -->
+    <string name="v025_conversation_only">Только разговор (скрыть завершённые шаги)</string>
+    <!-- 0.2.5 item 6: accent palettes. -->
+    <string name="v025_accent_title">Цвет акцента</string>
+    <string name="v025_accent_nasa">Синий NASA</string>
+    <string name="v025_accent_indigo">Индиго</string>
+    <string name="v025_accent_violet">Фиолетовый</string>
+    <!-- 0.2.5 item 7: A2UI. -->
+    <string name="v025_a2ui_unknown">%1$d элемент(ов) не показано (нет в каталоге Outlaw)</string>
+    <!-- 0.2.5 item 6 (root steer Nov 7): no screen lock, a typed word. -->
+    <string name="v025_danger_confirm_word">ПОДТВЕРДИТЬ</string>
+    <string name="v025_danger_type_word">Чтобы подтвердить, введите %1$s</string>
+    <string name="v025_danger_touch_sensor">Коснитесь сканера отпечатка</string>
+    <!-- 0.2.5 item 7: MausBot in the background, its inbox in Outlaw. -->
+    <string name="v025_mausbot_background">Оставлять MausBot работать в фоне</string>
+    <string name="v025_mausbot_background_hint">Его запросы приходят в уведомления, даже когда приложение закрыто.</string>
+    <string name="v025_mausbot_inbox_channel">Запросы MausBot</string>
+    <string name="v025_mausbot_inbox_ask">%1$s ждёт вашего ответа</string>
+    <string name="v025_mausbot_inbox_new">%1$s · MausBot</string>
+    <string name="v025_mausbot_inbox_title">Ждут вас (%1$d)</string>
+    <string name="v025_herdr_channel">Herdr</string>
+    <string name="v025_herdr_channel_changes">Новости агентов</string>
+    <string name="v025_herdr_running">Herdr держит ваших агентов в работе</string>
+    <string name="v025_herdr_working">Работает</string>
+    <string name="v025_herdr_blocked">Заблокирован</string>
+    <string name="v025_herdr_question">Вопрос</string>
+    <string name="v025_herdr_done">Готово</string>
+    <string name="v025_herdr_idle">Простаивает</string>
+    <string name="v025_herdr_all">Все %1$d</string>
+    <string name="v025_herdr_empty">Здесь нет агентов.</string>
+    <string name="v025_herdr_now_working">%1$s работает</string>
+    <string name="v025_herdr_now_blocked">%1$s заблокирован</string>
+    <string name="v025_herdr_now_question">У %1$s вопрос к вам</string>
+    <string name="v025_herdr_now_done">%1$s закончил</string>
+    <string name="v025_herdr_now_idle">%1$s простаивает</string>
+    <string name="v025_herdr_title">Агенты</string>
+    <string name="v025_herdr_sub">Ваши агенты для кода работают и при закрытом Outlaw — каждый в своём терминале и своей копии проекта.</string>
+    <string name="v025_herdr_enable">Запускать Herdr</string>
+    <string name="v025_herdr_size">Около %1$d МБ для загрузки</string>
+    <string name="v025_herdr_install">Установить Herdr</string>
+    <string name="v025_herdr_remove">Удалить Herdr</string>
+    <string name="v025_team_goal">Цель команды</string>
+    <string name="v025_team_goal_set">Задать цель</string>
+    <string name="v025_team_goal_hint">Чего должна добиться команда</string>
+    <string name="v025_team_tickets">Тикеты</string>
+    <string name="v025_team_st_todo">Сделать</string>
+    <string name="v025_team_st_doing">В работе</string>
+    <string name="v025_team_st_blocked">Заблокирован</string>
+    <string name="v025_team_st_done">Готово</string>
+    <string name="v025_team_new_ticket">Новый тикет</string>
+    <string name="v025_team_ticket_hint">Что нужно сделать</string>
+    <string name="v025_team_assignee">Кому</string>
+    <string name="v025_team_nobody">Никому</string>
+    <string name="v025_team_comment_hint">Написать комментарий</string>
+    <string name="v025_team_send">Отправить</string>
+    <string name="v025_team_watchdog">Наблюдатель</string>
+    <string name="v025_team_wd_done">Готово, судя по последнему ответу %1$s.</string>
+    <string name="v025_team_wd_ping">%1$s остановился, не закончив: напомнил.</string>
+    <string name="v025_team_wd_gave_up">%1$s дважды остановился, не закончив: решать вам.</string>
+    <string name="v025_team_brief">Тикет команды: «%1$s».%2$s Сделай это и скажи «готово», когда закончишь, или скажи, что мешает.</string>
+    <string name="v025_team_goal_line">Цель команды: %1$s.</string>
+    <string name="v025_team_ping">Тикет «%1$s» не закончен, а ты остановился. Продолжи с того места или скажи, что мешает.</string>
+    <string name="v025_team_notif_blocked">Тикет заблокирован: %1$s</string>
+    <string name="v025_team_channel">Команда</string>
+    <string name="v025_team_you">Вы</string>
+    <string name="v025_team_save">Сохранить</string>
+    <string name="v025_scope_title">Границы</string>
+    <string name="v025_scope_folder">Папка: %1$s</string>
+    <string name="v025_scope_hosts">Разрешённые сайты</string>
+    <string name="v025_scope_none">Нет: каждый сайт запрашивается</string>
+    <string name="v025_scope_else">За этими границами Outlaw всегда спрашивает вас, даже в режиме Авто.</string>
+    <string name="v025_scope_add">Добавить</string>
+    <string name="v025_scope_confined">Оставаться в этих границах</string>
+    <string name="v025_scope_no_project">Проекта ещё нет: границы применятся к его первой папке.</string>
+    <string name="v025_dict_offer_title">Диктовка, которая остаётся на телефоне?</string>
+    <string name="v025_dict_offer_body">Outlaw может слушать без интернета: ничего из сказанного не покидает телефон. Нужно один раз скачать модель (%1$s, %2$d МБ).</string>
+    <string name="v025_dict_offer_yes">Скачать</string>
+    <string name="v025_dict_offer_no">Не сейчас</string>
+    <string name="v025_agent_budget_park">Дневной бюджет агента исчерпан · продолжить?</string>
+    <string name="v025_agent_budget_title">Бюджет на день</string>
+    <string name="v025_agent_budget_today">Сегодня</string>
+    <string name="v025_agent_budget_cap">Лимит</string>
+    <string name="v025_agent_budget_none">Без лимита</string>
+    <string name="v025_agent_budget_edit">Задать</string>
+    <string name="v025_mausbot_inbox_from">%1$s</string>
+    <string name="v025_dur_s">%1$d с</string>
+    <string name="v025_dur_min">%1$d мин</string>
+    <string name="v025_dur_h">%1$d ч</string>
+    <string name="v025_herdr_chip">%1$s %2$d</string>
+    <string name="v025_scope_host_hint">example.com</string>
+</resources>

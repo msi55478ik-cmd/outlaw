@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s jetons · %2$.1f Mo · %3$.2f $</string>
+    <string name="pb1_meter_cache">cache %1$d</string>
+    <string name="pb1_over_tokens">jetons</string>
+    <string name="pb1_over_cost">coût</string>
+    <string name="pb1_over_data">données</string>
+    <string name="pb1_cmd_cost">Compteur de la session : %1$s</string>
+    <string name="pb1_not_measured">non mesuré</string>
+    <string name="pb1_cmd_compact">/compact : le contexte est résumé automatiquement à l’approche de la limite ; utilise « Résumer » dans le menu du fil pour le faire maintenant.</string>
+    <string name="pb1_cmd_undo">/undo : utilise « Annuler » sur la dernière modification (point de reprise) dans le fil.</string>
+    <string name="pb1_cmd_model">/model : choisis le modèle dans le sélecteur du compositeur.</string>
+    <string name="pb1_bang_refused">(refusé : la commande n’a pas été lancée)</string>
+    <string name="pb1_shell_unavailable">shell indisponible</string>
+    <string name="pb1_refused">Refusé</string>
+    <string name="pb1_error">Erreur</string>
+    <string name="pb1_hunks_all_rejected">Modification refusée (%1$d blocs)</string>
+    <string name="pb1_hunks_some_rejected">%1$d bloc(s) refusé(s)</string>
+    <string name="pb1_hunks_stale">Modification non appliquée : fichier modifié depuis la revue</string>
+    <string name="pb1_disk_free">%1$.1f Go libres</string>
+    <string name="pb1_disk_freed">%1$.0f Mo libérés</string>
+    <string name="pb1_disk_free_of">%1$.1f Go libres sur %2$.1f</string>
+    <string name="pb1_compact_busy">Résumé impossible pendant une exécution : relance /compact quand elle sera finie.</string>
+</resources>

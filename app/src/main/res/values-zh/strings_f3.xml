@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">有可用更新</string>
+    <string name="f3_vault_save_failed">未保存</string>
+    <string name="f3_acp_key_refused">%1$s：密钥被拒绝。在“引擎”中更换。</string>
+    <string name="f3_acp_quota">%1$s：此密钥已达到限额。</string>
+    <string name="f3_acp_key_missing">%1$s：在“引擎”中添加密钥。</string>
+    <string name="f3_acp_policy_blocked">%1$s：一条系统规则阻止了启动。</string>
+    <string name="f3_acp_settings_unwritable">%1$s：无法写入设置。</string>
+</resources>

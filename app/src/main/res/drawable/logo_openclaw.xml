@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- logo_openclaw: OpenClaw's mascot mark, apps/linux/src-tauri/icons/icon.svg of github.com/openclaw/openclaw (MIT), paths unmodified;
+     the SVG's objectBoundingBox gradient is set per shape on each shape's own box. Source and licence in
+     assets/licenses/THIRD_PARTY_NOTICES.txt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="24dp" android:height="24dp" android:viewportWidth="120" android:viewportHeight="120">
+    <path android:pathData="M60 10 C30 10 15 35 15 55 C15 75 30 95 45 100 L45 110 L55 110 L55 100 C55 100 60 102 65 100 L65 110 L75 110 L75 100 C90 95 105 75 105 55 C105 35 90 10 60 10Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="15" android:startY="10" android:endX="105" android:endY="110">
+                <item android:offset="0" android:color="#FFFF4D4D" />
+                <item android:offset="1" android:color="#FF991B1B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M20 45 C5 40 0 50 5 60 C10 70 20 65 25 55 C28 48 25 45 20 45Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="2" android:startY="43" android:endX="27" android:endY="66">
+                <item android:offset="0" android:color="#FFFF4D4D" />
+                <item android:offset="1" android:color="#FF991B1B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M100 45 C115 40 120 50 115 60 C110 70 100 65 95 55 C92 48 95 45 100 45Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="93" android:startY="43" android:endX="118" android:endY="66">
+                <item android:offset="0" android:color="#FFFF4D4D" />
+                <item android:offset="1" android:color="#FF991B1B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M45 15 Q35 5 30 8" android:strokeColor="#FFFF4D4D" android:strokeWidth="3" android:strokeLineCap="round" />
+    <path android:pathData="M75 15 Q85 5 90 8" android:strokeColor="#FFFF4D4D" android:strokeWidth="3" android:strokeLineCap="round" />
+    <path android:fillColor="#FF050810" android:pathData="M39 35A6 6 0 1 0 51 35A6 6 0 1 0 39 35Z" />
+    <path android:fillColor="#FF050810" android:pathData="M69 35A6 6 0 1 0 81 35A6 6 0 1 0 69 35Z" />
+    <path android:fillColor="#FF00E5CC" android:pathData="M43.5 34A2.5 2.5 0 1 0 48.5 34A2.5 2.5 0 1 0 43.5 34Z" />
+    <path android:fillColor="#FF00E5CC" android:pathData="M73.5 34A2.5 2.5 0 1 0 78.5 34A2.5 2.5 0 1 0 73.5 34Z" />
+</vector>

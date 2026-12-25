@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.2 item 3: « Créer une appli » on the home. -->
+    <string name="app_create_entry">Create an app</string>
+    <string name="app_create_field">Describe your app</string>
+    <string name="app_create_go">Create</string>
+</resources>

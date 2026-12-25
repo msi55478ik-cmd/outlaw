@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.3: the team space (Clawboo), streaming dictation. -->
+<resources>
+    <string name="v023_team_title">टीम</string>
+    <string name="v023_team_needs_you">आपकी बारी</string>
+    <string name="v023_team_in_progress">जारी है</string>
+    <string name="v023_team_graph">कौन क्या करता है</string>
+    <string name="v023_team_lead">टीम लीड</string>
+    <string name="v023_team_room">टीम चैट</string>
+    <string name="v023_team_room_sub">टीम के सभी एजेंट एक ही बातचीत में</string>
+    <string name="v023_team_quiet">अभी कुछ नहीं। जो एजेंट काम कर रहा है या आपका इंतज़ार कर रहा है, वह यहाँ दिखेगा।</string>
+    <!-- 0.2.3 (8): draft card, routine offer. -->
+    <string name="v023_draft_title">ड्राफ़्ट</string>
+    <string name="v023_draft_to">को</string>
+    <string name="v023_draft_send">भेजें</string>
+    <string name="v023_draft_ignore">छोड़ें</string>
+    <string name="v023_draft_send_message">यह ड्राफ़्ट भेजो।</string>
+    <string name="v023_draft_sent">भेजने को कहा — तुम एक बार और मंज़ूरी दोगे</string>
+    <string name="v023_draft_ignored">ड्राफ़्ट छोड़ा गया</string>
+    <string name="v023_routine_create">रूटीन बनाएँ</string>
+    <string name="v023_routine_not_now">अभी नहीं</string>
+    <string name="v023_routine_created">रूटीन बन गया · %1$s</string>
+    <string name="v023_routine_later">अभी नहीं — बाद में माँग सकते हो</string>
+    <string name="v023_cadence_daily">हर दिन · %1$s</string>
+    <string name="v023_cadence_weekdays">कार्यदिवस · %1$s</string>
+    <string name="v023_cadence_weekly">हर %1$s · %2$s</string>
+    <!-- 0.2.3 (9): phone control (Phone Harness). -->
+    <string name="v023_phone_service_label">Outlaw · फ़ोन नियंत्रण</string>
+    <string name="v023_phone_service_description">जब तुम कहो, तुम्हारे एजेंट स्क्रीन पढ़ सकते हैं, टैप, टाइप और स्क्रॉल कर सकते हैं। हर कार्रवाई पहले तुम्हारी मंज़ूरी माँगती है; पासवर्ड फ़ील्ड कभी नहीं पढ़े जाते।</string>
+    <!-- 0.2.3 (9): phone control row. -->
+    <string name="v023_phone_header">फ़ोन</string>
+    <string name="v023_phone_control">फ़ोन नियंत्रण</string>
+    <string name="v023_phone_turn_on">चालू करें</string>
+    <!-- 0.2.3 (11): Hermes Bot Mode sheet. -->
+    <string name="v023_mode_review_short">करने से पहले पूछता है</string>
+</resources>

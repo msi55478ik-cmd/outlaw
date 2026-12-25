@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5: plain durations (« depuis 2 h », « depuis 3 j »). -->
+<resources>
+    <plurals name="v022e_since_hours">
+        <item quantity="one">desde hace %d h</item>
+        <item quantity="other">desde hace %d h</item>
+    </plurals>
+    <plurals name="v022e_since_days">
+        <item quantity="one">desde hace %d d</item>
+        <item quantity="other">desde hace %d d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-gem: Gemini CLI engine row and key card. -->
+<resources>
+    <string name="engine_gemini_key_title">Gemini API कुंजी</string>
+    <string name="engine_gemini_size">21 MB</string>
+    <string name="engine_gemini_model_title">मॉडल</string>
+    <string name="engine_gemini_model_auto">स्वचालित</string>
+</resources>

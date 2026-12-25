@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">此步骤结束后发送</string>
+    <string name="v021_send_now">立即发送</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">恢复到上一个版本</string>
+    <string name="v021_update_all">全部更新</string>
+    <string name="v021_rolled_back">%1$s 已恢复到上一个版本</string>
+    <string name="v021_rollback_failed">%1$s 无法恢复，已保留当前版本</string>
+    <string name="v021_auto_chip_a11y">%1$s 模式已开启：操作无需询问即执行。轻点可关闭</string>
+    <string name="v021_cmd_grill">不断提问，直到想法清晰</string>
+    <string name="v021_cmd_schedule">按计划运行任务</string>
+    <string name="v021_cmd_btw">顺带一问，不打断工作</string>
+    <string name="v021_cmd_compact">总结对话并继续</string>
+    <string name="v021_btw_title">顺带一问</string>
+    <string name="v021_btw_after_step">当前步骤结束后立即回答</string>
+    <string name="v021_btw_thinking">正在查看…</string>
+    <string name="v021_btw_none">这次没有回答。稍后再问一次。</string>
+    <string name="v021_btw_note">不会加入对话</string>
+    <string name="v021_btw_close">关闭</string>
+    <string name="v021_shield_a11y">权限：%1$s。轻点可更改</string>
+    <string name="v021_level_plan">规划</string>
+    <string name="v021_hint_prudent">每次操作前询问</string>
+    <string name="v021_hint_auto">安全操作直接执行；有风险的仍会询问</string>
+    <string name="v021_hint_plan">只写计划，不做更改</string>
+    <string name="v021_recommended_option">%1$s · 推荐</string>
+    <string name="v021_running_one">1 个任务进行中</string>
+    <string name="v021_running_many">%1$d 个任务进行中</string>
+    <string name="v021_expanded">已展开</string>
+    <string name="v021_collapsed">已收起</string>
+    <string name="v021_stop">停止</string>
+    <string name="v021_stop_named">停止：%1$s</string>
+    <string name="v021_running_summary">正在总结对话</string>
+    <string name="v021_running_review">复查回答</string>
+</resources>

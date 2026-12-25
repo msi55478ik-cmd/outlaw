@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw Studio (Atelier level 1): change cards and live logs in the chat, Réglages › Outlaw Studio -->
+    <string name="atelier_title">Outlaw Studio</string>
+    <string name="atelier_card_applied">Изменение применено</string>
+    <string name="atelier_card_undone">Изменение отменено</string>
+    <string name="atelier_undo">Отменить</string>
+    <string name="atelier_by_you">вы</string>
+    <string name="atelier_path_all">Весь Atelier</string>
+    <string name="atelier_path_theme">Тема</string>
+    <string name="atelier_path_loop">Цикл агента</string>
+    <string name="atelier_path_prompt">Промпт %1$s</string>
+    <string name="atelier_path_skill">Навык %1$s</string>
+    <string name="atelier_section_history">История</string>
+    <string name="atelier_empty">Нет изменений</string>
+    <string name="atelier_factory">Исходный Atelier</string>
+    <string name="atelier_current">Текущая</string>
+    <string name="atelier_revert">Вернуться к этой версии</string>
+    <string name="atelier_revert_confirm_title">Вернуться к этой версии?</string>
+    <string name="atelier_revert_confirm_body">Тема, настройки цикла, промпты и навыки вернутся к этой версии.</string>
+    <string name="atelier_revert_ok">Вернуться</string>
+    <string name="atelier_section_files">Файлы</string>
+    <string name="atelier_file_modified">Изменён</string>
+    <string name="atelier_file_original">Исходный</string>
+    <string name="atelier_path_rules">Правила %1$s</string>
+    <string name="atelier_path_script">Скрипт %1$s</string>
+    <string name="atelier_log_live">В реальном времени · %1$s</string>
+    <string name="atelier_log_done">Готово · %1$s (код %2$d)</string>
+    <string name="atelier_kind_generic">Общий</string>
+</resources>

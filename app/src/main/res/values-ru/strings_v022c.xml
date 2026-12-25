@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #3 (lane v021): steps sheet, search cards, engine page, agents list, audit 3. -->
+<resources>
+    <string name="v022c_step_subagent">Субагент · %1$s</string>
+    <string name="v022c_step_subagent_plain">Субагент</string>
+    <string name="v022c_step_memory">Память обновлена</string>
+    <string name="v022c_search_running">Поиск…</string>
+    <string name="v022c_search_done_title">Поиск</string>
+    <string name="v022c_searched">Искал</string>
+    <plurals name="v022c_lines">
+        <item quantity="one">%1$s строка</item>
+        <item quantity="few">%1$s строки</item>
+        <item quantity="many">%1$s строк</item>
+        <item quantity="other">%1$s строк</item>
+    </plurals>
+    <plurals name="v022c_searched_sources">
+        <item quantity="one">Искал · %1$d источник</item>
+        <item quantity="few">Искал · %1$d источника</item>
+        <item quantity="many">Искал · %1$d источников</item>
+        <item quantity="other">Искал · %1$d источников</item>
+    </plurals>
+    <plurals name="v022c_more_sources">
+        <item quantity="one">+%1$d источник</item>
+        <item quantity="few">+%1$d источника</item>
+        <item quantity="many">+%1$d источников</item>
+        <item quantity="other">+%1$d источников</item>
+    </plurals>
+</resources>

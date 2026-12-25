@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">مدمجة</string>
+    <string name="mcp1_section_online">عبر الإنترنت</string>
+    <string name="mcp1_section_mine">خوادمي</string>
+    <string name="mcp1_fs">الملفات</string>
+    <string name="mcp1_fetch">صفحة ويب</string>
+    <string name="mcp1_memory">الذاكرة</string>
+    <string name="mcp1_thinking">التفكير خطوة بخطوة</string>
+    <string name="mcp1_time">الوقت</string>
+    <string name="mcp1_search">البحث في الويب</string>
+    <string name="mcp1_search_key_missing">المفتاح مطلوب</string>
+    <string name="mcp1_key_set">تم حفظ المفتاح</string>
+    <string name="mcp1_key_missing">الرمز مطلوب</string>
+    <string name="mcp1_github_readonly">قراءة فقط</string>
+    <string name="mcp1_key_title">مفتاح %1$s</string>
+    <string name="mcp1_key_hint">الصق مفتاحك</string>
+    <string name="mcp1_save">حفظ</string>
+    <string name="mcp1_remove">إزالة المفتاح</string>
+    <string name="mcp1_cancel">إلغاء</string>
+    <string name="mcp1_search_title">محرك البحث في الويب</string>
+    <string name="mcp1_no_key">لا حاجة إلى مفتاح</string>
+</resources>

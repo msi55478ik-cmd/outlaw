@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). Strings marked
+     tools:ignore=UnusedResources are rendered by other wave lanes (Poste « Tout voir », the mode chip's Auto scope line,
+     the notification-permission card) at integration. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="a_header">Outlaw is asking</string>
+    <string name="a_title_shell">Run this command in %1$s?</string>
+    <string name="a_title_network">Open %1$s?</string>
+    <string name="a_title_trust">Trust this project?</string>
+    <string name="a_title_mcp">Use %1$s on mobile data?</string>
+    <string name="a_title_expired">Request expired</string>
+    <string name="a_expired_app_killed">Outlaw was closed while the agent was waiting. Nothing was allowed.</string>
+    <string name="a_expired_agent_stopped">The agent stopped before you answered. Nothing was allowed.</string>
+    <string name="a_allow">Allow</string>
+    <string name="a_refuse">Refuse</string>
+    <string name="a_trust">Trust</string>
+    <string name="a_resume">Resume</string>
+    <string name="a_reply">Reply</string>
+    <string name="a_always">Allow %1$s for 7 days in this project</string>
+    <string name="a_always_confirm_title">Allow %1$s for 7 days?</string>
+    <string name="a_always_confirm_body">The agent can do it again in this project without asking you. You can remove it in Settings → Approvals.</string>
+    <string name="a_cancel">Cancel</string>
+    <string name="a_see_all" tools:ignore="UnusedResources">See all</string>
+    <string name="a_trust_body">It will be able to run its own settings:</string>
+    <string name="a_trust_body_none">It runs nothing on its own. The agent will work in it.</string>
+    <string name="a_mcp_body">Internet on mobile data</string>
+    <string name="a_andon_hint">Your answer</string>
+    <string name="a_andon_timeout_note">Without an answer in 10 min, the agent picks the safest option and says so.</string>
+    <string name="a_done_allowed">Allowed · %1$s</string>
+    <string name="a_done_refused">Refused · %1$s</string>
+    <string name="a_done_answered">Answered · %1$s</string>
+    <string name="a_auto_scope" tools:ignore="UnusedResources">In Auto mode, the agent acts without asking you.</string>
+    <string name="a_channel_name">Agent requests</string>
+    <string name="a_channel_desc">When an agent waits for your OK or your answer.</string>
+    <string name="a_notif_title">%1$s is asking</string>
+    <string name="a_notif_private">An agent is waiting for your answer</string>
+    <string name="a_perm_card" tools:ignore="UnusedResources">Turn on notifications to answer from the lock screen</string>
+    <string name="a_perm_turn_on" tools:ignore="UnusedResources">Turn on</string>
+    <string name="a_perm_open_settings" tools:ignore="UnusedResources">Open settings</string>
+    <plurals name="a_title_edit">
+        <item quantity="one">Edit %1$d file in %2$s?</item>
+        <item quantity="other">Edit %1$d files in %2$s?</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="one">Delete %1$d file in %2$s?</item>
+        <item quantity="other">Delete %1$d files in %2$s?</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="one">+%1$d line</item>
+        <item quantity="other">+%1$d lines</item>
+    </plurals>
+    <string name="a_mig_title">Ask mode on</string>
+    <string name="a_mig_agy_kept_value">Antigravity · mode unchanged</string>
+    <string name="a_mig_restore">Back to Auto</string>
+    <string name="a_mig_restore_all">Back to Auto everywhere</string>
+    <string name="a_mig_ok">Got it</string>
+</resources>

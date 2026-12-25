@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">المخرجات طويلة جدًا</string>
+    <string name="rob_storage_full_banner">مساحة التخزين ممتلئة — لم تعد المحادثة تُحفظ. حرّر بعض المساحة للمتابعة.</string>
+    <string name="rob_storage_full_new_chat">مساحة التخزين ممتلئة — تعذّر إنشاء محادثة جديدة. حرّر بعض المساحة ثم حاول مجددًا.</string>
+    <string name="rob_chat_damaged">محادثة تالفة: تعذّرت قراءتها. احتفظنا بنسخة احتياطية داخل التطبيق.</string>
+    <string name="rob_build_failed_hint">أصلِح الخطأ أدناه، ثم أعد البناء.</string>
+    <string name="rob_build_failed_reason">سبب الفشل</string>
+    <string name="rob_storage_full_new_project">مساحة التخزين ممتلئة — تعذّر إنشاء المشروع. حرّر بعض المساحة ثم حاول مجددًا.</string>
+    <string name="rob_storage_full_move">مساحة التخزين ممتلئة — تعذّر نقل هذه المحادثة. حرّر بعض المساحة ثم حاول مجددًا.</string>
+    <string name="rob_storage_full_delete_chat">مساحة التخزين ممتلئة — لم تُحذف المحادثة. حرّر بعض المساحة ثم حاول مجددًا.</string>
+</resources>

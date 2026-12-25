@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">Встроенные</string>
+    <string name="mcp1_section_online">Онлайн</string>
+    <string name="mcp1_section_mine">Мои серверы</string>
+    <string name="mcp1_fs">Файлы</string>
+    <string name="mcp1_fetch">Веб-страница</string>
+    <string name="mcp1_memory">Память</string>
+    <string name="mcp1_thinking">Пошаговое мышление</string>
+    <string name="mcp1_time">Время</string>
+    <string name="mcp1_search">Веб-поиск</string>
+    <string name="mcp1_search_key_missing">Нужен ключ</string>
+    <string name="mcp1_key_set">Ключ сохранён</string>
+    <string name="mcp1_key_missing">Нужен токен</string>
+    <string name="mcp1_github_readonly">Только чтение</string>
+    <string name="mcp1_key_title">Ключ %1$s</string>
+    <string name="mcp1_key_hint">Вставьте ключ</string>
+    <string name="mcp1_save">Сохранить</string>
+    <string name="mcp1_remove">Удалить ключ</string>
+    <string name="mcp1_cancel">Отмена</string>
+    <string name="mcp1_search_title">Поисковый движок</string>
+    <string name="mcp1_no_key">Ключ не нужен</string>
+</resources>

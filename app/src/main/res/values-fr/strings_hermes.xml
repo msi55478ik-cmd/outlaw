@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HM1b: Mémoire et skills (Hermes lot 1) -->
+<resources>
+    <string name="hm_title_global">Mémoire et skills globaux</string>
+    <string name="hm_title">Mémoire et skills</string>
+    <string name="hm_back">Retour</string>
+    <string name="hm_mem_section">Mémoire</string>
+    <string name="hm_mem_agent">Notes de l’agent</string>
+    <string name="hm_mem_user">Ton profil</string>
+    <string name="hm_usage">%1$d / %2$d car.</string>
+    <string name="hm_entries">Entrées : %1$d</string>
+    <string name="hm_skills_section">Skills</string>
+    <string name="hm_skills_empty">Aucun skill</string>
+    <string name="hm_badge_agent">Proposé par l’agent</string>
+    <plurals name="hm_uses">
+        <item quantity="one">%1$d utilisation</item>
+        <item quantity="many">%1$d utilisations</item>
+        <item quantity="other">%1$d utilisations</item>
+    </plurals>
+    <string name="hm_curator_section">Nettoyage</string>
+    <string name="hm_curator_run">Proposer un nettoyage</string>
+    <string name="hm_curator_none">Rien à nettoyer.</string>
+    <string name="hm_prune">Supprimer « %1$s »</string>
+    <string name="hm_merge">Supprimer « %1$s » (doublon de « %2$s »)</string>
+    <string name="hm_edit_title">Modifier : %1$s</string>
+    <string name="hm_edit_hint">Une entrée par §</string>
+    <string name="hm_save">Enregistrer</string>
+    <string name="hm_cancel">Annuler</string>
+    <string name="hm_confirm">Supprimer</string>
+    <string name="hm_confirm_title">Confirmer le nettoyage</string>
+    <string name="hm_confirm_body">Le fichier %1$s sera supprimé. C’est définitif.</string>
+    <string name="hm_merge_reason">%1$d %% en commun</string>
+    <string name="hm_apply_failed">La suppression a échoué : le fichier n’a pas pu être supprimé. Rien n’a changé.</string>
+    <string name="hm_preview_failed">Impossible de préparer ce nettoyage (%1$s). Rien ne sera supprimé.</string>
+    <string name="hm_err_unsafe_path">chemin non sûr</string>
+    <string name="hm_err_missing_file">fichier introuvable</string>
+</resources>

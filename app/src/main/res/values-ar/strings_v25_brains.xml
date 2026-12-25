@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v25 vrais cerveaux: the agent's Mémoire (what it learned, its invented life, the real cases) and what Outlaw learned on the phone. -->
+<resources>
+    <string name="v25_learned_title">ما تعلّمته</string>
+    <string name="v25_learned_none">لا شيء بعد</string>
+    <string name="v25_learning_switch">التعلّم من مهامي</string>
+    <string name="v25_lesson_error">خطأ مُصحَّح</string>
+    <string name="v25_forget">نسيان</string>
+    <string name="v25_souvenirs_title">الذكريات</string>
+    <string name="v25_invented_life">حياة متخيَّلة</string>
+    <string name="v25_souvenir_retained">ما خرجتُ به</string>
+    <string name="v25_souvenir_unless">باستثناء</string>
+    <string name="v25_real_cases">حالات حقيقية</string>
+    <string name="v25_learned_here">ما تمّ تعلّمه على هذا الهاتف</string>
+    <string name="v25_fact_use">%1$s بدلًا من %2$s</string>
+    <string name="v25_fact_private">%1$s: قيمة خاصة</string>
+    <string name="v25_fact_value">%1$s: %2$s</string>
+    <string name="v25_forget_confirm">نسيان هذه الذكرى؟</string>
+    <string name="v25_read_all">قراءة الكل</string>
+    <plurals name="v25_learned_new">
+        <item quantity="zero">%d جديدة هذا الأسبوع</item>
+        <item quantity="one">%d جديدة هذا الأسبوع</item>
+        <item quantity="two">%d جديدتان هذا الأسبوع</item>
+        <item quantity="few">%d جديدة هذا الأسبوع</item>
+        <item quantity="many">%d جديدة هذا الأسبوع</item>
+        <item quantity="other">%d جديدة هذا الأسبوع</item>
+    </plurals>
+</resources>

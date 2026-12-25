@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">output too long</string>
+    <string name="rob_storage_full_banner">Storage full — this chat is no longer being saved. Free up space to resume.</string>
+    <string name="rob_storage_full_new_chat">Storage full — couldn’t start a new chat. Free up space, then try again.</string>
+    <string name="rob_chat_damaged">Damaged chat: it couldn’t be read. A backup copy is kept in the app.</string>
+    <string name="rob_build_failed_hint">Fix the error below, then build again.</string>
+    <string name="rob_build_failed_reason">Why it failed</string>
+    <string name="rob_storage_full_new_project">Storage full — couldn’t create the project. Free up space, then try again.</string>
+    <string name="rob_storage_full_move">Storage full — couldn’t move this chat. Free up space, then try again.</string>
+    <string name="rob_storage_full_delete_chat">Storage full — the chat wasn’t deleted. Free up space, then try again.</string>
+</resources>

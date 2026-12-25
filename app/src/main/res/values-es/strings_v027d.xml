@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">Me detuve antes de terminar.</string>
+    <string name="v027d_welcome_value">Tu agente que trabaja para ti, en tu teléfono.</string>
+    <string name="v027d_value_1">Escribe y corrige código en tu teléfono</string>
+    <string name="v027d_value_2">Tus agentes trabajan mientras haces otra cosa</string>
+    <string name="v027d_value_3">Nada sale sin tu permiso</string>
+    <string name="v027d_close">Cerrar</string>
+    <string name="v027d_notif_on">Activadas</string>
+    <string name="v027d_notif_off">Desactivadas</string>
+    <string name="v027d_background_row">Segundo plano</string>
+    <string name="v027d_what_i_started">Lo que empecé</string>
+</resources>

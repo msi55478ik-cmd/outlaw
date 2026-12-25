@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">المحرك والنموذج</string>
+    <string name="picker_state_in_use">قيد الاستخدام</string>
+    <string name="picker_state_connected">متصل</string>
+    <string name="picker_state_to_connect">غير متصل</string>
+    <string name="picker_state_blocked">الحساب مرفوض</string>
+    <string name="picker_state_key_refused">المفتاح مرفوض</string>
+    <string name="picker_state_not_installed">غير مثبّت</string>
+    <string name="picker_state_own_tab">يُفتح في علامة تبويبه</string>
+    <string name="picker_connect">تسجيل الدخول</string>
+    <string name="picker_install">تثبيت</string>
+    <string name="picker_manage">إدارة</string>
+    <string name="picker_provider_empty">لا نماذج</string>
+    <string name="picker_outlaw_add_key">إضافة مفتاح</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">يعمل</string>
+    <string name="picker_key_no_quota">نفدت الحصة</string>
+    <string name="picker_key_unreachable">تعذّر الوصول</string>
+    <string name="picker_key_unchecked">لم يُتحقّق بعد</string>
+    <string name="picker_managed">يديره %1$s</string>
+    <string name="picker_provider_discovered">القائمة مقروءة من المزوّد.</string>
+    <string name="picker_provider_loading">جارٍ قراءة نماذج المزوّد…</string>
+    <string name="picker_engine_row">المحرك</string>
+    <string name="picker_engine_change">تغيير المحرك</string>
+    <string name="picker_model_change">تغيير النموذج</string>
+    <string name="picker_outlaw_manage_keys">إدارة المفاتيح</string>
+</resources>

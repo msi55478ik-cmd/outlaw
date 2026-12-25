@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dspb_engines_all">全部引擎</string>
+    <string name="dspb_more">更多</string>
+    <string name="dspb_update_badge">更新</string>
+    <string name="dspb_linux">Linux</string>
+    <string name="dspb_linux_update_available">有可用更新</string>
+    <string name="dspb_set_sec_agent">智能体</string>
+    <string name="dspb_set_sec_automation">自动化</string>
+    <string name="dspb_set_sec_developer">开发者</string>
+    <string name="dspb_set_lang_auto">自动</string>
+    <string name="dspb_engine_version">版本</string>
+</resources>

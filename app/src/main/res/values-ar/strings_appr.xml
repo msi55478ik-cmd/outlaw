@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">يريد الوكيل %1$s</string>
+    <string name="appr_always_project">7 أيام في هذا المشروع</string>
+    <string name="appr_kind_read">قراءة ملفات</string>
+    <string name="appr_kind_web">البحث في الويب</string>
+    <string name="appr_kind_git_local">استخدام git في المشروع</string>
+    <string name="appr_kind_edit">تعديل ملفات المشروع</string>
+    <string name="appr_kind_delete_in">حذف ملف من المشروع</string>
+    <string name="appr_kind_test">تشغيل اختبارات أو بناء</string>
+    <string name="appr_kind_install">تثبيت حزم في المشروع</string>
+    <string name="appr_kind_render">التصيير باستخدام Blender</string>
+    <string name="appr_kind_ssh">تشغيل أمر على حاسوب</string>
+    <string name="appr_kind_network">الوصول إلى الإنترنت</string>
+    <string name="appr_kind_local">استخدام إحدى أدواته</string>
+    <string name="appr_kind_read_private">قراءة ملف خاص</string>
+    <string name="appr_kind_secret_edit">تعديل ملف أسرار</string>
+    <string name="appr_kind_write_outside">كتابة أو تعديل ملف خارج المشروع</string>
+    <string name="appr_kind_delete_outside">حذف ملفات خارج المشروع</string>
+    <string name="appr_kind_delete_recursive">حذف مجلد كامل</string>
+    <string name="appr_kind_push">الدفع إلى المستودع البعيد (push)</string>
+    <string name="appr_kind_git_destructive">تجاهل تغييرات git</string>
+    <string name="appr_kind_send">إرسال رسالة أو النشر</string>
+    <string name="appr_kind_payment">الدفع</string>
+    <string name="appr_kind_ssh_sensitive">تشغيل أمر حساس على حاسوب</string>
+    <string name="appr_kind_vault">قراءة سر من الخزنة</string>
+    <string name="appr_kind_upload">رفع ملفات إلى الإنترنت</string>
+    <string name="appr_kind_system_pkg">تثبيت حزمة نظام أو إزالتها</string>
+    <string name="appr_kind_memory_write">تغيير ذاكرته</string>
+    <string name="appr_kind_mcp_write">التصرف عبر موصل</string>
+    <string name="appr_kind_browser">التصرف في المتصفح</string>
+    <string name="appr_kind_kill">إيقاف عملية</string>
+    <string name="appr_kind_other">تشغيل أمر</string>
+    <string name="appr_kind_protected">تغيير تعليماته الخاصة</string>
+    <string name="appr_kind_secret_exfil">عرض سر أو إرساله</string>
+    <string name="appr_kind_outside_sandbox">الكتابة خارج التطبيق</string>
+    <string name="appr_kind_kill_foreign">إيقاف تطبيقات أخرى</string>
+    <string name="appr_done_auto">تم تلقائيًا</string>
+    <string name="appr_done_denied">محظور: إجراء ممنوع</string>
+    <string name="appr_level_prudent">حذر</string>
+    <string name="appr_level_auto">تلقائي</string>
+    <string name="appr_level_libre">حر</string>
+    <string name="appr_default_section">الافتراضي</string>
+    <string name="appr_default_row">المشاريع والمحادثات الجديدة</string>
+    <string name="appr_follow_default">اتباع الافتراضي (%1$s)</string>
+    <string name="appr_libre_warn_title">التبديل إلى حر؟</string>
+    <string name="appr_libre_warn_body">سيتصرف الوكيل دون سؤالك: أوامر، إرسال، push، حذف. تبقى الإجراءات الممنوعة محظورة عندما تُكتب صراحةً في الأمر نفسه؛ أما ما يفعله لاحقًا سكربت أو بناء أو متغير عُيّن من قبل فلا يُفحص. تظل ملفات تعليماته تسأل. تُحفظ نقطة استعادة قبل كل دور.</string>
+    <string name="appr_libre_warn_ok">التبديل إلى حر</string>
+    <string name="appr_always_section">مسموح لمدة 7 أيام</string>
+    <string name="appr_always_none">لا توجد قواعد بعد</string>
+    <string name="appr_revoke_cd">إزالة القاعدة %1$s</string>
+    <string name="appr_family_project">كل %1$s</string>
+    <string name="appr_always_family">7 أيام: %1$s</string>
+</resources>

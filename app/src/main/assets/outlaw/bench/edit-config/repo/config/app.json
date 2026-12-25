@@ -1,0 +1,8 @@
+{
+  "name": "shop",
+  "port": 8080,
+  "logLevel": "info",
+  "features": {
+    "search": true
+  }
+}

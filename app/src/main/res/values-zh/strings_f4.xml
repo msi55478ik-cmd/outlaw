@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4: Réinitialiser Linux (Ordinateur). -->
+<resources>
+    <string name="f4_lx_reset">重置 Linux</string>
+    <string name="f4_lx_reset_confirm_title">要重置 Linux 吗？</string>
+    <string name="f4_lx_reset_confirm_body">Ubuntu 会被清除并重新安装。Linux 中项目以外的一切都会被删除：引擎及其登录、软件包、设置以及 Linux 主目录中的文件。你的项目会保留。</string>
+    <string name="f4_lx_reset_confirm_action">重置</string>
+    <string name="f4_lx_reset_cancel">取消</string>
+    <string name="f4_lx_reset_counting">正在准备…</string>
+    <string name="f4_lx_reset_running">正在清除 Linux… %1$d%%</string>
+    <string name="f4_lx_reset_busy">请先停止正在运行的任务。</string>
+    <string name="f4_lx_reset_refused">Linux 未重置（%1$s），未清除任何内容。</string>
+    <string name="f4_lx_reset_partial">Linux 只清除了一部分（%1$d%%）。请再次重置以完成。</string>
+    <string name="f4_ok">好</string>
+    <string name="f4_si_bench">基准 %1$d%% → %2$d%%（训练 %3$d%% → %4$d%%）</string>
+    <string name="f4_si_touches_tests">涉及测试或评分</string>
+    <string name="f4_si_validate">确认改进：%1$s</string>
+    <string name="f4_hm_skill_delete">删除</string>
+    <string name="f4_hm_skill_delete_title">删除技能「%1$s」？</string>
+    <string name="f4_hm_skill_delete_body">它的文件会被清除，无法撤销。</string>
+    <string name="f4_hm_skill_save_failed">技能未保存。</string>
+    <string name="f4_hm_skill_delete_failed">技能未删除。</string>
+    <string name="f4_hm_skill_too_long">太长：最多 %1$d 个字符。</string>
+    <string name="f4_hm_skill_unreadable">无法打开这个技能。</string>
+    <string name="f4_hm_load_failed">无法读取记忆和技能。</string>
+    <string name="f4_hm_retry">重试</string>
+    <string name="f4_hm_curate_failed">整理器无法读取技能。</string>
+    <string name="f4_proj_engine_to_install">%1$s · 待安装</string>
+    <string name="f4_lx_why_link">Linux 文件夹是一个链接</string>
+    <string name="f4_lx_why_unreadable">无法读取 Linux 文件夹</string>
+    <string name="f4_lx_why_overlap">保留的文件夹位于 Linux 中</string>
+    <string name="f4_lx_why_move">无法移动 Linux 文件夹</string>
+    <string name="f4_si_busy">已有测试在运行</string>
+    <string name="f4_si_gone">此提议已不在等待中</string>
+    <string name="f4_picker_auto">自动</string>
+    <string name="f4_picker_no_key">没有密钥</string>
+    <string name="f4_lx_why_outside">Linux 文件夹不在应用的文件夹内</string>
+    <string name="f4_lx_why_running">部分 Linux 进程无法停止</string>
+</resources>

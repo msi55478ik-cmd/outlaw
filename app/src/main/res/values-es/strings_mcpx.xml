@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">Clave solicitada</string>
+    <string name="mcpx_vault_card_title">Clave para %1$s</string>
+    <string name="mcpx_vault_card_field">Pega la clave aquí</string>
+    <string name="mcpx_vault_card_save">Guardar en la bóveda</string>
+    <string name="mcpx_vault_card_cancel">Cancelar</string>
+    <string name="mcpx_vault_card_oauth">Iniciar sesión en %1$s</string>
+    <string name="mcpx_vault_title">Bóveda</string>
+    <string name="mcpx_vault_empty">Sin claves</string>
+    <string name="mcpx_vault_remove">Quitar</string>
+    <string name="mcpx_vault_section">Claves guardadas</string>
+    <string name="mcpx_vault_back">Ajustes</string>
+    <string name="mcpx_vault_card_header_from">Clave solicitada por %1$s</string>
+    <string name="mcpx_vault_remove_confirm_title">¿Quitar «%1$s»?</string>
+    <string name="mcpx_vault_remove_confirm_body">La clave se borra de este teléfono. Un servidor que la use tendrá que pedirla de nuevo.</string>
+    <string name="mcpx_vault_notif_title">Clave solicitada · %1$s</string>
+    <string name="mcpx_vault_notif_text">Falta la clave de %1$s</string>
+    <string name="sec12_vault_card_oauth_unavailable">No es posible iniciar sesión en %1$s aquí. Si es un servidor MCP, conéctalo en Ajustes › Conectores y vuelve a intentarlo.</string>
+</resources>

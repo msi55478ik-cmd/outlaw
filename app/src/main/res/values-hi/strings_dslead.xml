@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">काँच प्रभाव</string>
+    <string name="ds_glass_effects_on">चालू</string>
+    <string name="ds_glass_effects_reduced">कम</string>
+    <string name="ds_glass_reason_power_save">बैटरी सेवर</string>
+    <string name="ds_glass_reason_thermal">फ़ोन गरम है</string>
+    <string name="ds_glass_reason_contrast">उच्च कंट्रास्ट टेक्स्ट</string>
+    <string name="ds_glass_reason_teinte">रंगीन काँच चुना गया</string>
+    <string name="ds_glass_reason_old_android">धुंधलेपन के लिए Android बहुत पुराना</string>
+    <string name="ds_glass_reason_jank">रुकावट मापी गई</string>
+    <string name="ds_glass_reason_setting">आपकी सेटिंग</string>
+    <string name="ds_glass_reason_battery">बैटरी 50% से कम</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">इस फ़ोन पर पूरा उपलब्ध नहीं है</string>
+</resources>

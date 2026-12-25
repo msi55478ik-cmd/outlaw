@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v0251_boot_title">Outlaw закрылся при запуске</string>
+    <string name="v0251_boot_body">Ваши проекты и настройки целы. Безопасный режим открывает Outlaw без фоновых помощников и отрисовки формул, только в этот раз.</string>
+    <string name="v0251_boot_safe">Открыть в безопасном режиме</string>
+    <string name="v0251_boot_retry">Попробовать как обычно</string>
+    <string name="v0251_boot_share">Отправить отчёт</string>
+</resources>

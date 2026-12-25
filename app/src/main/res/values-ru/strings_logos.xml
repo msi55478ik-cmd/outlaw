@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LOGOS2-d: licences dialog entry for the engine/provider logos -->
+    <string name="licences_logos">Логотипы движков и провайдеров: товарные знаки их владельцев (Anthropic, Google, OpenAI…)</string>
+    <string name="licences_logos_kind">Товарные знаки</string>
+</resources>

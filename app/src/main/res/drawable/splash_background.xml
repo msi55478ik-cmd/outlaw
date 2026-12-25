@@ -1,0 +1,9 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pre-Android 12 launch window: Warm Paper / Cosmic Carbon (2.0.0-beta2) with the Outlaw mark centred. -->
+    <item android:drawable="@color/outlaw_splash_bg" />
+    <!-- The mark's own dark plate (the white ring would vanish on Warm Paper). -->
+    <item android:width="112dp" android:height="112dp" android:gravity="center">
+        <shape android:shape="oval"><solid android:color="@color/outlaw_icon_plate" /></shape>
+    </item>
+    <item android:width="160dp" android:height="160dp" android:gravity="center" android:drawable="@drawable/ic_launcher_foreground" />
+</layer-list>

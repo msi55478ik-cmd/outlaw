@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OBSIDIAN & LIQUID GLASS (Guest spec v2.0.0 + audit v3 + v3 mockups, 2026-10-24): the redesign's strings, one file per locale. -->
+<resources>
+    <string name="obs_mode_auto">Auto</string>
+    <string name="obs_mode_ask">Demander</string>
+    <string name="obs_risk_low">Risque faible</string>
+    <string name="obs_risk_medium">Risque moyen</string>
+    <string name="obs_risk_high">Risque élevé</string>
+    <string name="obs_back_to_bottom">Revenir en bas</string>
+    <string name="obs_build_title">Compilation Android</string>
+    <string name="obs_build_configure">Configuration</string>
+    <string name="obs_build_resolve">Résolution &amp; ressources</string>
+    <string name="obs_build_compile">Compilation Kotlin/Java</string>
+    <string name="obs_build_package">Packaging APK</string>
+    <string name="obs_build_ready">APK prêt</string>
+    <string name="obs_build_install">Installer l’APK</string>
+    <string name="obs_open_drawer">Ouvrir le menu</string>
+    <string name="obs_project_menu">Projet et branche</string>
+    <string name="obs_no_project">Sans projet</string>
+    <string name="obs_new_session">Nouvelle session</string>
+    <string name="obs_island_thinking">Réflexion</string>
+    <string name="obs_island_reading">Lecture de fichier</string>
+    <string name="obs_island_reading_file">Lecture %1$s</string>
+    <string name="obs_island_command">Commande en cours</string>
+    <string name="obs_island_gradle">Build</string>
+    <string name="obs_island_approval">Autorisation</string>
+    <string name="obs_drawer_search">Rechercher</string>
+    <string name="obs_drawer_no_result">Aucun résultat</string>
+    <string name="obs_drawer_no_session">Aucune session pour l’instant</string>
+    <string name="obs_drawer_pinned">Épinglées</string>
+    <string name="obs_drawer_today">Aujourd’hui</string>
+    <string name="obs_drawer_yesterday">Hier</string>
+    <string name="obs_drawer_week">Cette semaine</string>
+    <string name="obs_drawer_earlier">Plus ancien</string>
+    <string name="obs_bento_engines">Moteurs</string>
+    <string name="obs_bento_studio">Studio</string>
+    <string name="obs_self_improve">Auto-amélioration Outlaw</string>
+    <string name="obs_drawer_settings">Réglages</string>
+    <string name="obs_trace_thought">A réfléchi</string>
+    <string name="obs_idle_title">Que construit-on\u202F?</string>
+    <string name="obs_review_none">Aucune proposition</string>
+    <string name="obs_review_file_removed">fichier supprimé</string>
+    <string name="obs_review_reject">Rejeter</string>
+    <string name="obs_review_test_apply">Tester &amp; appliquer</string>
+    <string name="obs_media_save">Enregistrer</string>
+    <string name="obs_media_share">Partager</string>
+    <string name="obs_media_open">Ouvrir</string>
+    <string name="obs_media_live_preview">Aperçu Live</string>
+    <string name="obs_media_saved">Enregistré</string>
+    <string name="obs_apk_ready">APK Debug prêt</string>
+    <string name="obs_bento_engines_sub">%1$s actif</string>
+    <string name="obs_bento_linux_wait">Préparation</string>
+    <string name="obs_bento_studio_none">Auto-amélioration</string>
+    <plurals name="obs_files_inspected">
+        <item quantity="one">%d fichier inspecté</item>
+        <item quantity="other">%d fichiers inspectés</item>
+    </plurals>
+    <plurals name="obs_proposals_ready">
+        <item quantity="one">%d proposition prête</item>
+        <item quantity="other">%d propositions prêtes</item>
+    </plurals>
+    <plurals name="obs_trace_edited">
+        <item quantity="one">A modifié %d fichier</item>
+        <item quantity="other">A modifié %d fichiers</item>
+    </plurals>
+    <plurals name="obs_trace_tools">
+        <item quantity="one">A réfléchi et utilisé %d outil</item>
+        <item quantity="other">A réfléchi et utilisé %d outils</item>
+    </plurals>
+    <plurals name="obs_bento_studio_sub">
+        <item quantity="one">%d proposition</item>
+        <item quantity="other">%d propositions</item>
+    </plurals>
+    <string name="obs_plus_annotate">Capture annotée</string>
+    <string name="obs_plus_screen_video">Vidéo d’écran (6 images)</string>
+    <string name="obs_plus_mention">Citer un fichier du projet</string>
+    <string name="obs_annotate_color">Couleur du trait</string>
+    <string name="obs_annotate_undo">Annuler</string>
+    <string name="obs_annotate_attach">Joindre</string>
+    <string name="obs_media_play">Lire</string>
+    <string name="obs_media_pause">Pause</string>
+    <string name="obs_media_diagram">Schéma</string>
+    <string name="obs_media_code">Code</string>
+    <plurals name="obs_frames_extracted">
+        <item quantity="one">%d image extraite</item>
+        <item quantity="many">%d images extraites</item>
+        <item quantity="other">%d images extraites</item>
+    </plurals>
+    <string name="obs_header_model_pill">%1$s, changer de moteur</string>
+    <string name="obs_plus_photo">Photo</string>
+    <string name="obs_plus_camera">Caméra</string>
+    <string name="obs_plus_video">Vidéo</string>
+    <string name="obs_plus_audio">Audio</string>
+    <string name="obs_plus_file">Fichier</string>
+    <string name="obs_studio_probe_ok">Probe validée</string>
+    <string name="obs_studio_probe_failed">Probe échouée</string>
+    <string name="obs_studio_token_delta">Token delta : %1$s tok</string>
+    <string name="obs_studio_apply">Appliquer</string>
+    <string name="obs_studio_rollback">Rollback</string>
+</resources>

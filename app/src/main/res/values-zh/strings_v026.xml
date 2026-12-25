@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v026_room_channel">群聊</string>
+    <string name="v026_room_loop_title">%1$s 和 %2$s 在原地打转</string>
+    <string name="v026_room_loop_text">他们互相回复了三次，没有进展。由你决定。</string>
+    <string name="v026_team_mention_agent">%1$s 在工单「%2$s」上把工作交给你：%3$s</string>
+    <string name="v026_team_mention_person">在团队工单「%1$s」上，有人请你：%2$s</string>
+    <string name="v026_copy_title">项目副本</string>
+    <string name="v026_copy_where">分支 %1$s · 文件夹 %2$s</string>
+    <string name="v026_copy_none">还没有副本。%1$s 第一次在由 git 管理的项目里工作时会创建。</string>
+    <string name="v026_copy_create">创建副本</string>
+    <string name="v026_copy_changes">已更改文件：%1$d · 行 +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">尚未保存：%1$d</string>
+    <string name="v026_copy_up_to_date">没有可合并的内容：副本与项目一致。</string>
+    <string name="v026_copy_compare">比较</string>
+    <string name="v026_copy_merge">合并</string>
+    <string name="v026_copy_merge_title">将 %1$s 的工作合并到项目中？</string>
+    <string name="v026_copy_merge_body">它的更改会以它的名义保存，然后合并为一次提交。不会上传任何内容。</string>
+    <string name="v026_copy_later">暂不</string>
+    <string name="v026_copy_merged">已合并：%1$d 个文件。</string>
+    <string name="v026_copy_conflict">%1$s 有冲突：没有合并任何内容。请让 %2$s 从项目重新开始。</string>
+    <string name="v026_copy_no_git">此项目未使用 git，因此没有副本。</string>
+    <string name="v026_copy_no_commit">项目还没有提交：先保存一次，之后才能创建副本。</string>
+    <string name="v026_copy_no_linux">尚未安装 Linux：副本需要它。</string>
+    <string name="v026_copy_git_failed">Git 拒绝了操作，没有任何更改。</string>
+    <string name="v026_copy_brief">你的项目副本：%1$s（分支 %2$s）。只在该文件夹中工作和提交；由用户来合并你的工作。</string>
+    <string name="v026_copy_delete_too">同时删除它的项目副本（未合并的工作保留在它的分支上）</string>
+    <string name="v026_copy_commit">%1$s 的工作</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="other">还有 %d 行</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">允许</string>
+    <string name="v026_mausbot_deny">拒绝</string>
+    <string name="v026_mausbot_reply">回复</string>
+    <string name="v026_mausbot_done">完成</string>
+    <string name="v026_mausbot_answer_hint">你的回答</string>
+    <string name="v026_mausbot_send">发送</string>
+    <string name="v026_mausbot_sent">已发送给 %1$s</string>
+    <string name="v026_mausbot_not_sent">未发送：MausBot 未接受。请重试，或打开 MausBot。</string>
+</resources>

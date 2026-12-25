@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.0: running card « depuis 2 min » (minutes only). -->
+    <plurals name="v020_since_minutes">
+        <item quantity="one">%d मिनट से</item>
+        <item quantity="other">%d मिनट से</item>
+    </plurals>
+    <!-- 0.2.0 P3: under a message with several files. -->
+    <plurals name="v020_save_all">
+        <item quantity="one">सब सहेजें (%d)</item>
+        <item quantity="other">सब सहेजें (%d)</item>
+    </plurals>
+    <!-- 0.2.0 U4: after a password CSV import. -->
+    <plurals name="v020_vault_imported">
+        <item quantity="one">%d लॉगिन सहेजे गए</item>
+        <item quantity="other">%d लॉगिन सहेजे गए</item>
+    </plurals>
+    <plurals name="v020_goals_more">
+        <item quantity="one">%d और देखें</item>
+        <item quantity="other">%d और देखें</item>
+    </plurals>
+</resources>

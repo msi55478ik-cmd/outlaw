@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #3 (lane v021): steps sheet, search cards, engine page, agents list, audit 3. -->
+<resources>
+    <string name="v022c_step_subagent">Subagente · %1$s</string>
+    <string name="v022c_step_subagent_plain">Subagente</string>
+    <string name="v022c_step_memory">Memoria actualizada</string>
+    <string name="v022c_search_running">Buscando…</string>
+    <string name="v022c_search_done_title">Búsqueda</string>
+    <string name="v022c_searched">Buscó</string>
+    <plurals name="v022c_lines">
+        <item quantity="one">%1$s línea</item>
+        <item quantity="many">%1$s líneas</item>
+        <item quantity="other">%1$s líneas</item>
+    </plurals>
+    <plurals name="v022c_searched_sources">
+        <item quantity="one">Buscó · %1$d fuente</item>
+        <item quantity="many">Buscó · %1$d fuentes</item>
+        <item quantity="other">Buscó · %1$d fuentes</item>
+    </plurals>
+    <plurals name="v022c_more_sources">
+        <item quantity="one">+%1$d fuente</item>
+        <item quantity="many">+%1$d fuentes</item>
+        <item quantity="other">+%1$d fuentes</item>
+    </plurals>
+</resources>

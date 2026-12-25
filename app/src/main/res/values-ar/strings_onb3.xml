@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding V3 (Guest 2026-10-26 11:27Z, il est confus): Bienvenue, IA, Ubuntu, launch. -->
+<resources>
+    <string name="onb3_welcome_title">مرحبًا بك في Outlaw</string>
+    <string name="onb3_start">ابدأ</string>
+    <string name="onb3_language">اللغة: %1$s</string>
+    <string name="onb3_back">رجوع</string>
+    <string name="onb3_ai_title">كيف تريد تشغيل الذكاء الاصطناعي؟</string>
+    <string name="onb3_ai_key_title">لصق مفتاح API</string>
+    <string name="onb3_recommended">موصى به</string>
+    <string name="onb3_ai_key_field">مفتاح API الخاص بك</string>
+    <string name="onb3_ai_key_ok">تم التعرّف على مفتاح %1$s</string>
+    <string name="onb3_ai_key_unknown">هذا ليس مفتاح Anthropic ‏(sk-ant-…) ولا OpenRouter ‏(sk-or-…).</string>
+    <string name="onb3_ai_account_title">تسجيل الدخول بحساب</string>
+    <string name="onb3_account_claude">Claude</string>
+    <string name="onb3_account_google">Google</string>
+    <string name="onb3_continue">متابعة</string>
+    <string name="onb3_later">سأقرر لاحقًا</string>
+    <string name="onb3_ubuntu_title">تثبيت Ubuntu</string>
+    <string name="onb3_ubuntu_size">%1$s للتنزيل</string>
+    <string name="onb3_ubuntu_free">%1$s متاحة على هذا الهاتف</string>
+    <string name="onb3_ubuntu_once">يستأنف تلقائيًا إذا انقطعت الشبكة</string>
+    <string name="onb3_ubuntu_low_space">المساحة قليلة: حرّر بعض المساحة إذا توقف التثبيت.</string>
+    <string name="onb3_ubuntu_install">تثبيت (%1$s)</string>
+    <string name="onb3_ubuntu_install_plain">تثبيت</string>
+    <string name="onb3_ubuntu_downloading">جارٍ التنزيل…</string>
+    <string name="onb3_ubuntu_unpacking">جارٍ التثبيت…</string>
+    <string name="onb3_ubuntu_background">المتابعة في الخلفية</string>
+    <string name="onb3_ubuntu_pause">إيقاف مؤقت</string>
+    <string name="onb3_ubuntu_error_title">توقف التثبيت</string>
+    <string name="onb3_ubuntu_error_offline">لا يوجد اتصال بالإنترنت. أعد الاتصال وسيستأنف من حيث توقف.</string>
+    <string name="onb3_ubuntu_kept">تم الاحتفاظ بـ %1$s التي نُزّلت.</string>
+    <string name="onb3_ubuntu_paused">متوقف مؤقتًا، تم تنزيل %1$s.</string>
+    <string name="onb3_retry">إعادة المحاولة</string>
+    <string name="onb3_resume">استئناف</string>
+    <string name="onb3_connect_title">اربط حسابك في %1$s</string>
+    <string name="onb3_launch_starting">جارٍ البدء…</string>
+    <!-- Round 2 (critic CRITIC_ONB_R1 M2/S1/S2/S3/N2): friendly startup errors, key paste/eye/help, step dots. -->
+    <string name="onb3_err_space">المساحة غير كافية: يلزم %1$s والمتاح %2$s. حرّر بعض المساحة ثم أعد المحاولة.</string>
+    <string name="onb3_err_space_free">المساحة غير كافية على هذا الهاتف (المتاح %1$s). حرّر بعض المساحة ثم أعد المحاولة.</string>
+    <string name="onb3_err_space_plain">المساحة غير كافية على هذا الهاتف. حرّر بعض المساحة ثم أعد المحاولة.</string>
+    <string name="onb3_err_network">انقطع الاتصال أثناء التنزيل. أعد المحاولة: سيستأنف من حيث توقف.</string>
+    <string name="onb3_err_server">خادم التنزيل لا يستجيب الآن. أعد المحاولة بعد بضع دقائق.</string>
+    <string name="onb3_err_cert">رُفض الاتصال الآمن. تحقّق من تاريخ الهاتف ووقته، أو افتح صفحة تسجيل الدخول إلى شبكة Wi-Fi، ثم أعد المحاولة.</string>
+    <string name="onb3_err_corrupt">الملف الذي تم تنزيله تالف. أعد المحاولة للحصول على نسخة جديدة.</string>
+    <string name="onb3_err_other">أوقفت مشكلة غير متوقعة التثبيت. أعد المحاولة؛ وإن تكررت فافتح التفاصيل.</string>
+    <string name="onb3_err_details">التفاصيل</string>
+    <string name="onb3_err_details_hide">إخفاء التفاصيل</string>
+    <string name="onb3_err_copy">نسخ</string>
+    <string name="onb3_err_copied">تم النسخ</string>
+    <string name="onb3_key_paste">لصق</string>
+    <string name="onb3_key_show">إظهار المفتاح</string>
+    <string name="onb3_key_hide">إخفاء المفتاح</string>
+    <string name="onb3_key_placeholder">sk-ant-… أو sk-or-…</string>
+    <string name="onb3_key_where">من أين أحصل على مفتاح؟</string>
+    <string name="onb3_key_where_title">احصل على مفتاح API</string>
+    <string name="onb3_key_where_anthropic">Anthropic (Claude)</string>
+    <string name="onb3_key_where_openrouter">OpenRouter (نماذج كثيرة)</string>
+    <string name="onb3_step">الخطوة %1$d من %2$d</string>
+    <string name="onb3_dl_left_minutes">متبقٍ نحو %1$d دقيقة</string>
+    <string name="onb3_bg_on">مفعّلة</string>
+    <string name="onb3_bg_off">معطّلة</string>
+</resources>

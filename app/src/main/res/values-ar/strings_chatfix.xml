@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="zero">%d إجراءات</item>
+        <item quantity="one">%d إجراء</item>
+        <item quantity="two">%d إجراءان</item>
+        <item quantity="few">%d إجراءات</item>
+        <item quantity="many">%d إجراءً</item>
+        <item quantity="other">%d إجراء</item>
+    </plurals>
+    <string name="chatfix_group_open">موسّع</string>
+    <string name="chatfix_group_closed">مطوي</string>
+    <string name="chatfix_group_show">إظهار الخطوات</string>
+    <string name="chatfix_group_hide">إخفاء الخطوات</string>
+    <string name="chatfix_tool_subagent">وكيل فرعي</string>
+    <string name="chatfix_tool_subagents">الوكلاء الفرعيون</string>
+    <string name="chatfix_tool_task">مهمة</string>
+    <string name="chatfix_fail_refused">مرفوض: لم يُسمح بهذا الإجراء.</string>
+    <string name="chatfix_fail_permission">رفض النظام الوصول.</string>
+    <string name="chatfix_fail_not_found">الملف أو المجلد غير موجود.</string>
+    <string name="chatfix_fail_command_not_found">الأمر غير موجود في لينكس.</string>
+    <string name="chatfix_fail_timeout">استغرق وقتًا طويلًا: أُوقف عند انتهاء المهلة.</string>
+    <string name="chatfix_fail_no_space">لا توجد مساحة كافية على الهاتف.</string>
+    <string name="chatfix_fail_network">لا توجد شبكة، أو تعذّر الوصول إلى الخادم.</string>
+    <string name="chatfix_fail_killed">أوقفه النظام (الذاكرة أو الإلغاء).</string>
+    <string name="chatfix_fail_task_gone">كانت هذه المهمة قد انتهت بالفعل.</string>
+    <string name="chatfix_fail_exit_code" formatted="true">فشل الأمر (الرمز %1$d).</string>
+    <string name="chatfix_fail_unknown">فشل. السبب في التفاصيل.</string>
+    <string name="chatfix_action_list">قائمة</string>
+    <string name="chatfix_action_status">الحالة</string>
+    <string name="chatfix_action_stop">إيقاف</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v026_room_channel">Комнаты</string>
+    <string name="v026_room_loop_title">%1$s и %2$s ходят по кругу</string>
+    <string name="v026_room_loop_text">Они ответили друг другу три раза и не сдвинулись. Решать тебе.</string>
+    <string name="v026_team_mention_agent">%1$s передаёт тебе тикет «%2$s»: %3$s</string>
+    <string name="v026_team_mention_person">В тикете команды «%1$s» тебя просят: %2$s</string>
+    <string name="v026_copy_title">Копия проекта</string>
+    <string name="v026_copy_where">Ветка %1$s · папка %2$s</string>
+    <string name="v026_copy_none">Копии пока нет. Она создаётся, когда %1$s впервые работает в проекте под git.</string>
+    <string name="v026_copy_create">Создать копию</string>
+    <string name="v026_copy_changes">Изменено файлов: %1$d · строк +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">Ещё не сохранено: %1$d</string>
+    <string name="v026_copy_up_to_date">Нечего объединять: копия совпадает с проектом.</string>
+    <string name="v026_copy_compare">Сравнить</string>
+    <string name="v026_copy_merge">Объединить</string>
+    <string name="v026_copy_merge_title">Объединить работу %1$s с проектом?</string>
+    <string name="v026_copy_merge_body">Изменения сохраняются от его имени и объединяются одним коммитом. В сеть ничего не отправляется.</string>
+    <string name="v026_copy_later">Не сейчас</string>
+    <string name="v026_copy_merged">Объединено: файлов %1$d.</string>
+    <string name="v026_copy_conflict">Конфликт в %1$s: ничего не объединено. Попроси %2$s начать заново от проекта.</string>
+    <string name="v026_copy_no_git">Этот проект не под git, поэтому копии нет.</string>
+    <string name="v026_copy_no_commit">В проекте ещё нет коммитов: сохрани его один раз, и копию можно будет создать.</string>
+    <string name="v026_copy_no_linux">Linux ещё не установлен: он нужен для копии.</string>
+    <string name="v026_copy_git_failed">Git отказал, ничего не изменилось.</string>
+    <string name="v026_copy_brief">Твоя копия проекта: %1$s (ветка %2$s). Работай и делай коммиты только в этой папке; человек сам объединит твою работу.</string>
+    <string name="v026_copy_delete_too">Удалить и его копию проекта (необъединённая работа останется в его ветке)</string>
+    <string name="v026_copy_commit">Работа %1$s</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="one">Ещё %d строка</item>
+        <item quantity="few">Ещё %d строки</item>
+        <item quantity="many">Ещё %d строк</item>
+        <item quantity="other">Ещё %d строки</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">Разрешить</string>
+    <string name="v026_mausbot_deny">Отклонить</string>
+    <string name="v026_mausbot_reply">Ответить</string>
+    <string name="v026_mausbot_done">Готово</string>
+    <string name="v026_mausbot_answer_hint">Ваш ответ</string>
+    <string name="v026_mausbot_send">Отправить</string>
+    <string name="v026_mausbot_sent">Отправлено: %1$s</string>
+    <string name="v026_mausbot_not_sent">Не отправлено: MausBot не принял ответ. Попробуйте снова или откройте MausBot.</string>
+</resources>

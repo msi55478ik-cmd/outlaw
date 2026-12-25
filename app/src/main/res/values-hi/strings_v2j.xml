@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">फ़ोन के नेटवर्क ने कनेक्शन काट दिया। फिर से कोशिश करें, या Wi-Fi/4G बदलें।</string>
+    <string name="v21_verify_key_refused">कमांड में कुंजी न डालें: वह खुले रूप में सहेजी जाएगी। उसे तिजोरी में रखें और एक एनवायरनमेंट वेरिएबल से पढ़ें।</string>
+    <string name="v21_stop_still_winding_down">रोका गया काम अभी बंद हो रहा है। थोड़ी देर में फिर कोशिश करें।</string>
+</resources>

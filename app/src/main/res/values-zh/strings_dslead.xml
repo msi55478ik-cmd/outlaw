@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">玻璃效果</string>
+    <string name="ds_glass_effects_on">已开启</string>
+    <string name="ds_glass_effects_reduced">已降低</string>
+    <string name="ds_glass_reason_power_save">省电模式</string>
+    <string name="ds_glass_reason_thermal">手机过热</string>
+    <string name="ds_glass_reason_contrast">高对比度文字</string>
+    <string name="ds_glass_reason_teinte">已选择着色玻璃</string>
+    <string name="ds_glass_reason_old_android">Android 版本过旧，无法模糊</string>
+    <string name="ds_glass_reason_jank">检测到卡顿</string>
+    <string name="ds_glass_reason_setting">你的设置</string>
+    <string name="ds_glass_reason_battery">电量低于 50%</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">此手机不支持“完整”</string>
+</resources>

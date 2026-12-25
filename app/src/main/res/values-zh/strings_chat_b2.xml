@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.0.0-beta2 chat polish (Guest refs Oct 25: iMessage, Dot, Duet, Muse, Grok Bot). -->
+<resources>
+    <string name="b2chat_status">%1$s%2$s…</string>
+    <string name="b2chat_typing">正在输入…</string>
+    <string name="b2chat_verb_thinks">正在思考</string>
+    <string name="b2chat_verb_reads">正在阅读</string>
+    <string name="b2chat_verb_writes">正在编写</string>
+    <string name="b2chat_verb_runs">正在运行命令</string>
+    <string name="b2chat_verb_searches">正在搜索</string>
+    <string name="b2chat_verb_checks">正在检查</string>
+    <string name="b2chat_verb_works">正在工作</string>
+    <plurals name="b2chat_new_messages">
+        <item quantity="other">%d 条新消息</item>
+    </plurals>
+    <!-- 2.2.0-beta2 (critic R4 N4): the open live row's header while its card shows the step's verb. -->
+    <string name="v22_live_working">工作中</string>
+</resources>

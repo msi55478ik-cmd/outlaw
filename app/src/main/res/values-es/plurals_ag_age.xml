@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Critic R3 N1: how old saved /usage rows are. The number sits in an LTR isolate (U+2066…U+2069). -->
+<resources>
+    <plurals name="ag_report_age_minutes">
+        <item quantity="one">hace &#x2066;%d&#x2069; min</item>
+        <item quantity="many">hace &#x2066;%d&#x2069; min</item>
+        <item quantity="other">hace &#x2066;%d&#x2069; min</item>
+    </plurals>
+    <plurals name="ag_report_age_hours">
+        <item quantity="one">hace &#x2066;%d&#x2069; h</item>
+        <item quantity="many">hace &#x2066;%d&#x2069; h</item>
+        <item quantity="other">hace &#x2066;%d&#x2069; h</item>
+    </plurals>
+    <plurals name="ag_report_age_days">
+        <item quantity="one">hace &#x2066;%d&#x2069; día</item>
+        <item quantity="many">hace &#x2066;%d&#x2069; días</item>
+        <item quantity="other">hace &#x2066;%d&#x2069; días</item>
+    </plurals>
+</resources>

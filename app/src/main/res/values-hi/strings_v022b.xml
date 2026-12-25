@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 B: the approval card (ChatGPT / Claude / Gemini style). -->
+<resources>
+    <string name="v022b_ap_pay">अपने कार्ड से भुगतान करें?</string>
+    <string name="v022b_ap_send_mail">%1$s को ईमेल भेजें?</string>
+    <string name="v022b_ap_send_via">%1$s से संदेश भेजें?</string>
+    <string name="v022b_ap_send">संदेश भेजें?</string>
+    <string name="v022b_ap_secret">अपनी किसी कुंजी का उपयोग करें?</string>
+    <string name="v022b_ap_delete_folder">फ़ोल्डर %1$s हटाएँ?</string>
+    <string name="v022b_ap_delete">%1$s हटाएँ?</string>
+    <string name="v022b_ap_write_outside">प्रोजेक्ट के बाहर की फ़ाइल बदलें?</string>
+    <string name="v022b_ap_edit">%1$s बदलें?</string>
+    <string name="v022b_ap_read_phone">अपने फ़ोन की फ़ाइल खोलें?</string>
+    <string name="v022b_ap_phone_data">अपने फ़ोन के डेटा तक पहुँचें?</string>
+    <string name="v022b_ap_upload">%1$s को फ़ाइल भेजें?</string>
+    <string name="v022b_ap_network_host">%1$s को डेटा भेजें?</string>
+    <string name="v022b_ap_network">इंटरनेट से जुड़ें?</string>
+    <string name="v022b_ap_push">कोड ऑनलाइन प्रकाशित करें?</string>
+    <string name="v022b_ap_install">%1$s इंस्टॉल करें?</string>
+    <string name="v022b_ap_system">Linux सिस्टम बदलें?</string>
+    <string name="v022b_ap_command">%1$s चलाएँ?</string>
+    <string name="v022b_ap_ssh">%1$s पर कमांड चलाएँ?</string>
+    <string name="v022b_ap_app">%1$s में काम करें?</string>
+    <string name="v022b_ap_browser">ब्राउज़र खोलें?</string>
+    <string name="v022b_ap_kill">कोई प्रोग्राम रोकें?</string>
+    <string name="v022b_ap_git_undo">Git बदलाव पूर्ववत करें?</string>
+    <string name="v022b_ap_protected">एजेंट के निर्देश बदलें?</string>
+    <string name="v022b_ap_memory">आपके बारे में कुछ याद रखें?</string>
+    <string name="v022b_ap_other">यह कार्रवाई जारी रखें?</string>
+    <string name="v022b_ap_sensitive">संवेदनशील</string>
+    <string name="v022b_ap_details">विवरण ›</string>
+    <string name="v022b_ap_hide">छिपाएँ</string>
+    <string name="v022b_ap_allow">एक बार अनुमति दें</string>
+    <string name="v022b_ap_refuse">मना करें</string>
+    <string name="v022b_ap_always">हमेशा अनुमति दें</string>
+    <string name="v022b_ap_allowed">अनुमति दी · %1$s</string>
+    <string name="v022b_ap_refused">मना किया · %1$s</string>
+    <plurals name="v022b_ap_delete_outside">
+        <item quantity="one">प्रोजेक्ट के बाहर %1$d फ़ाइल हटाएँ?</item>
+        <item quantity="other">प्रोजेक्ट के बाहर %1$d फ़ाइलें हटाएँ?</item>
+    </plurals>
+    <string name="v022b_ui_validate">पुष्टि करें</string>
+    <string name="v022b_ui_validate_n">पुष्टि करें (%1$d)</string>
+    <string name="v022b_ui_copy">कॉपी करें</string>
+    <string name="v022b_ui_copied">कॉपी हो गया</string>
+    <string name="v022b_ui_pick_date">तारीख चुनें</string>
+    <string name="v022b_ui_pick_time">समय चुनें</string>
+</resources>

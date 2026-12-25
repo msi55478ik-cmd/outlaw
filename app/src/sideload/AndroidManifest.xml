@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F4 (critic F4 S9): sideloaded builds only. « Fiabilité en arrière-plan » asks Android's own dialog for Outlaw (long
+     missions), not the general battery list. A Play build (-PplayBuild=true) never merges this file, so it does not
+     declare the permission Play restricts to listed app kinds, and the row opens the list instead. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+</manifest>

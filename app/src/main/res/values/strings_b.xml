@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane B (débrander): RuntimeInstaller literals moved to resources. -->
+<resources>
+    <string name="rt_dsh_incompatible">DeepSeek Harness is not compatible with this Outlaw build</string>
+    <string name="rt_dsh_invalid_version">Invalid DeepSeek Harness version</string>
+    <string name="rt_dsh_activate">Activate DeepSeek Harness</string>
+    <string name="rt_dsh_restore_previous">Restore previous DeepSeek Harness</string>
+    <string name="rt_bundle_checksum_mismatch">The %1$s package failed its integrity check</string>
+    <string name="rt_bundle_stage_failed">Could not prepare the %1$s package</string>
+    <string name="rt_activate_failed">Could not activate %1$s</string>
+    <string name="rt_install_no_space">Not enough free storage: %1$d MB needed, %2$d MB free. Free up some space, then try again.</string>
+</resources>

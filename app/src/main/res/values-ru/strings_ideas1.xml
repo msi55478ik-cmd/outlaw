@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDEAS-1b: the five « 1.0 » items (C85-R1). -->
+<resources>
+    <string name="ideas_idle_compaction">Сжимать в простое</string>
+    <string name="ideas_idle_compaction_body">Wi-Fi или зарядка</string>
+    <string name="ideas_idle_compacted">Беседа сжата в простое (Wi-Fi или зарядка)</string>
+    <string name="ideas_sched_run_line">%1$s&#160;· %2$s&#160;· режим&#160;%3$s</string>
+    <string name="ideas_sched_launched">запущено</string>
+    <string name="ideas_sched_delivered">результат получен</string>
+    <string name="ideas_sched_failed">ошибка</string>
+    <string name="ideas_sched_interrupted_relaunched">прервана · перезапущена</string>
+    <string name="ideas_sched_interrupted">прервана</string>
+    <string name="ideas_mode_ask">Спрашивать</string>
+    <string name="ideas_mode_plan">План</string>
+    <string name="ideas_mode_auto">Авто</string>
+    <string name="ideas_shell_detach">Перевести в фон</string>
+    <string name="ideas_loaded_title">Что загрузил агент</string>
+    <string name="ideas_loaded_rules">Правила</string>
+    <string name="ideas_loaded_skills">Навыки</string>
+    <string name="ideas_loaded_agents">Агенты</string>
+    <string name="ideas_loaded_hooks">Автоправила</string>
+    <string name="ideas_loaded_plugins">Плагины</string>
+    <string name="ideas_loaded_mcp">MCP-серверы проекта</string>
+    <string name="ideas_loaded_empty">Ничего не загружено</string>
+    <string name="ideas_loaded_not_approved">не одобрен</string>
+</resources>

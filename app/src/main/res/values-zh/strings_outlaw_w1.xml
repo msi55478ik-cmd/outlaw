@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane W1: « Outlaw » engine wiring (run buttons, « Auto-amélioration », key re-check). -->
+<resources>
+    <string name="outlaw_run_finish_unverified">不验证直接结束</string>
+    <string name="outlaw_run_restore_best">回到最佳点</string>
+    <string name="outlaw_run_best_none">此任务没有可恢复的最佳点。</string>
+    <string name="outlaw_run_best_restored">已恢复最佳点（%1$d 个文件）。</string>
+    <string name="outlaw_selfimprove_no_linux">未安装 Linux：测试台无法运行。</string>
+    <string name="outlaw_selfimprove_outcome_off">自我改进已关闭</string>
+    <string name="outlaw_selfimprove_outcome_refused">已拒绝（%1$s）</string>
+    <string name="outlaw_selfimprove_outcome_tampered">已驳回：%1$s</string>
+    <string name="outlaw_selfimprove_outcome_not_better">没有更好（测试台 %1$s → %2$s）</string>
+    <string name="outlaw_selfimprove_outcome_declined">未批准</string>
+    <string name="outlaw_selfimprove_outcome_kept">已保留</string>
+    <string name="outlaw_selfimprove_outcome_stale">待重新测试</string>
+    <string name="outlaw_keys_checking">检查中…</string>
+    <string name="outlaw_run_steering_back">你未读的消息已放回输入框。</string>
+    <!-- RV-H6a SHOULD 3 (W1b): the turn a chat resumes with after Outlaw restarted (shown as the person's bubble). -->
+    <string name="run_resume_prompt">Outlaw 在你的任务进行中重启了。请从中断的地方继续。如果有待批准的操作，它并未获得批准：请重新请求。</string>
+</resources>

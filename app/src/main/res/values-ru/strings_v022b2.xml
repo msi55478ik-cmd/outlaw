@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 builder B2 -->
+<resources>
+    <string name="v022b2_quote_jump">Перейти к цитируемому сообщению</string>
+    <string name="v022b2_plus_camera">Камера</string>
+    <string name="v022b2_plus_photos">Фото</string>
+    <string name="v022b2_plus_files">Файлы</string>
+    <string name="v022b2_emoji">Эмодзи</string>
+    <string name="v022b2_perm_t_always">Всегда разрешено</string>
+    <string name="v022b2_perm_t_blocked">Недавно заблокировано</string>
+    <string name="v022b2_perm_t_history">История</string>
+    <string name="v022b2_perm_o_allowed">Разрешено</string>
+    <string name="v022b2_perm_o_always">Всегда разрешено</string>
+    <string name="v022b2_perm_o_refused">Отклонено</string>
+    <string name="v022b2_perm_o_expired">Истекло</string>
+    <string name="v022b2_perm_retry">Разрешить и повторить</string>
+</resources>

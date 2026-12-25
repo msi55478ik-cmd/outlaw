@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ds_glass_effects_title">Эффекты стекла</string>
+    <string name="ds_glass_effects_on">Включены</string>
+    <string name="ds_glass_effects_reduced">Снижены</string>
+    <string name="ds_glass_reason_power_save">Экономия заряда</string>
+    <string name="ds_glass_reason_thermal">Телефон перегрет</string>
+    <string name="ds_glass_reason_contrast">Высококонтрастный текст</string>
+    <string name="ds_glass_reason_teinte">Выбрано тонированное стекло</string>
+    <string name="ds_glass_reason_old_android">Android слишком старый для размытия</string>
+    <string name="ds_glass_reason_jank">Обнаружены рывки</string>
+    <string name="ds_glass_reason_setting">Ваша настройка</string>
+    <string name="ds_glass_reason_battery">Заряд ниже 50 %</string>
+    <!-- beta2.1: a real-time glass effect failed on this phone; the look stays Allégé (Light). -->
+    <string name="ds_glass_reason_unavailable">Полное недоступно на этом телефоне</string>
+</resources>

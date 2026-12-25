@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCP1 « MCP préinstallés » -->
+<resources>
+    <string name="mcp1_section_builtin">Built in</string>
+    <string name="mcp1_section_online">Online</string>
+    <string name="mcp1_section_mine">My servers</string>
+    <string name="mcp1_fs">Files</string>
+    <string name="mcp1_git" translatable="false">Git</string>
+    <string name="mcp1_fetch">Web page</string>
+    <string name="mcp1_memory">Memory</string>
+    <string name="mcp1_thinking">Step-by-step thinking</string>
+    <string name="mcp1_time">Time</string>
+    <string name="mcp1_sqlite" translatable="false">SQLite</string>
+    <string name="mcp1_search">Web search</string>
+    <string name="mcp1_search_key_missing">Key required</string>
+    <string name="mcp1_key_set">Key saved</string>
+    <string name="mcp1_key_missing">Token required</string>
+    <string name="mcp1_github_readonly">Read only</string>
+    <string name="mcp1_key_title">%1$s key</string>
+    <string name="mcp1_key_hint">Paste your key</string>
+    <string name="mcp1_save">Save</string>
+    <string name="mcp1_remove">Remove key</string>
+    <string name="mcp1_cancel">Cancel</string>
+    <string name="mcp1_search_title">Web search engine</string>
+    <string name="mcp1_no_key">No key needed</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f8_tier_title">المستوى</string>
+    <string name="f8_tier_eco">اقتصادي</string>
+    <string name="f8_tier_normal">عادي</string>
+    <string name="f8_tier_max">أقصى</string>
+    <string name="f8_claude_signin">تسجيل الدخول</string>
+    <string name="f8_claude_signin_opening">جارٍ الفتح…</string>
+    <string name="f8_claude_signin_waiting">المتصفح مفتوح</string>
+    <string name="f8_claude_signin_checking">جارٍ التحقق…</string>
+    <string name="f8_claude_signin_done">متصل</string>
+    <string name="f8_claude_signin_code">الرمز</string>
+    <string name="f8_claude_signin_send">تأكيد</string>
+    <string name="f8_claude_signin_no_claude">Claude Code غير مثبّت</string>
+    <string name="f8_claude_signin_refused">الرمز مرفوض</string>
+    <string name="f8_claude_signin_timeout">انتهت المهلة</string>
+    <string name="f8_claude_signin_not_saved">لم يُحفظ الرمز المميز</string>
+    <string name="f8_claude_signin_failed">فشل تسجيل الدخول</string>
+</resources>

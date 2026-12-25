@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">مفتاح Gemini API</string>
+    <string name="fl6_key_field_label">مفتاح Gemini API</string>
+    <string name="fl6_key_field_placeholder">الصق مفتاحك (AIza…)</string>
+    <string name="fl6_key_get">احصل على مفتاح</string>
+    <string name="fl6_key_verify">تحقّق</string>
+    <string name="fl6_key_verifying">جارٍ التحقق من المفتاح…</string>
+    <string name="fl6_key_ok">المفتاح صالح</string>
+    <string name="fl6_key_saved">المفتاح محفوظ …%1$s</string>
+    <string name="fl6_key_active_title">مفتاح Gemini API</string>
+    <string name="fl6_key_active_sub">Gemini فقط</string>
+    <string name="fl6_key_use_google">العودة إلى تسجيل الدخول بـ Google</string>
+    <string name="fl6_key_forget">احذف المفتاح</string>
+    <string name="fl6_key_hint_shape">لا يبدو هذا مفتاح Gemini (يبدأ بـ AIza).</string>
+    <string name="fl6_key_show_details">عرض التفاصيل</string>
+    <string name="fl6_key_error_empty">الصق مفتاحك أولًا.</string>
+    <string name="fl6_key_error_busy">انتظر انتهاء المهمة الحالية ثم تحقّق.</string>
+    <string name="fl6_key_error_invalid">ترفض Google هذا المفتاح. تحقّق منه أو أنشئ مفتاحًا جديدًا.</string>
+    <string name="fl6_key_error_permission">هذا المفتاح لا يملك صلاحية Gemini API. أنشئ مفتاحًا في AI Studio.</string>
+    <string name="fl6_key_error_quota">نفدت حصة المفتاح. حاول لاحقًا أو استخدم مفتاحًا آخر.</string>
+    <string name="fl6_key_error_region">واجهة Gemini API غير متاحة في منطقتك.</string>
+    <string name="fl6_key_error_network">لا اتصال بـ Google. تحقّق من الشبكة وحاول مجددًا.</string>
+    <string name="fl6_key_error_timeout">لا رد خلال 30 ث. حاول مجددًا (شبكة بطيئة؟).</string>
+    <string name="fl6_key_error_old_agy">هذا الإصدار من Antigravity لا يدعم المفاتيح. حدّثه.</string>
+    <string name="fl6_key_error_unknown">فشل التحقق. راجع التفاصيل.</string>
+</resources>

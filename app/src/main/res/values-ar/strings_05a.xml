@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). -->
+<resources>
+    <string name="a_header">Outlaw يطلب منك</string>
+    <string name="a_title_shell">تشغيل هذا الأمر في %1$s؟</string>
+    <string name="a_title_network">فتح %1$s؟</string>
+    <string name="a_title_trust">هل تثق بهذا المشروع؟</string>
+    <string name="a_title_mcp">استخدام %1$s عبر بيانات الجوال؟</string>
+    <string name="a_title_expired">انتهت صلاحية الطلب</string>
+    <string name="a_expired_app_killed">أُغلق Outlaw بينما كان الوكيل ينتظر. لم يُسمح بأي شيء.</string>
+    <string name="a_expired_agent_stopped">توقف الوكيل قبل ردك. لم يُسمح بأي شيء.</string>
+    <string name="a_allow">سماح</string>
+    <string name="a_refuse">رفض</string>
+    <string name="a_trust">ثقة</string>
+    <string name="a_resume">استئناف</string>
+    <string name="a_reply">رد</string>
+    <string name="a_always">السماح بـ %1$s لمدة 7 أيام في هذا المشروع</string>
+    <string name="a_always_confirm_title">السماح بـ %1$s لمدة 7 أيام؟</string>
+    <string name="a_always_confirm_body">سيتمكن الوكيل من تكراره في هذا المشروع دون أن يسألك. يمكنك إزالته من الإعدادات ‏←‏ الموافقات.</string>
+    <string name="a_cancel">إلغاء</string>
+    <string name="a_see_all">عرض الكل</string>
+    <string name="a_trust_body">سيتمكن من تشغيل إعداداته الخاصة:</string>
+    <string name="a_trust_body_none">لا يشغّل شيئًا بمفرده. سيعمل الوكيل فيه.</string>
+    <string name="a_mcp_body">إنترنت عبر بيانات الجوال</string>
+    <string name="a_andon_hint">إجابتك</string>
+    <string name="a_andon_timeout_note">إن لم تجب خلال 10 دقائق، يختار الوكيل الخيار الأكثر حذرًا ويذكر ذلك.</string>
+    <string name="a_done_allowed">مسموح — %1$s</string>
+    <string name="a_done_refused">مرفوض — %1$s</string>
+    <string name="a_done_answered">تم الرد — %1$s</string>
+    <string name="a_auto_scope">في وضع Auto، يتصرف الوكيل دون أن يسألك.</string>
+    <string name="a_channel_name">طلبات الوكلاء</string>
+    <string name="a_channel_desc">عندما ينتظر وكيل موافقتك أو إجابتك.</string>
+    <string name="a_notif_title">%1$s يطلب منك</string>
+    <string name="a_notif_private">وكيل ينتظر إجابتك</string>
+    <string name="a_perm_card">فعّل الإشعارات للرد من شاشة القفل</string>
+    <string name="a_perm_turn_on">تفعيل</string>
+    <string name="a_perm_open_settings">فتح الإعدادات</string>
+    <plurals name="a_title_edit">
+        <item quantity="zero">تعديل %1$d ملفات في %2$s؟</item>
+        <item quantity="one">تعديل %1$d ملف في %2$s؟</item>
+        <item quantity="two">تعديل ملفين في %2$s؟</item>
+        <item quantity="few">تعديل %1$d ملفات في %2$s؟</item>
+        <item quantity="many">تعديل %1$d ملفات في %2$s؟</item>
+        <item quantity="other">تعديل %1$d ملفات في %2$s؟</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="zero">حذف %1$d ملفات في %2$s؟</item>
+        <item quantity="one">حذف %1$d ملف في %2$s؟</item>
+        <item quantity="two">حذف ملفين في %2$s؟</item>
+        <item quantity="few">حذف %1$d ملفات في %2$s؟</item>
+        <item quantity="many">حذف %1$d ملفات في %2$s؟</item>
+        <item quantity="other">حذف %1$d ملفات في %2$s؟</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="zero">+%1$d سطر</item>
+        <item quantity="one">+%1$d سطر</item>
+        <item quantity="two">+%1$d سطر</item>
+        <item quantity="few">+%1$d أسطر</item>
+        <item quantity="many">+%1$d سطرًا</item>
+        <item quantity="other">+%1$d سطر</item>
+    </plurals>
+    <string name="a_mig_title">وضع «اسأل» مفعّل</string>
+    <string name="a_mig_agy_kept_value">‏Antigravity · الوضع دون تغيير</string>
+    <string name="a_mig_restore">العودة إلى Auto</string>
+    <string name="a_mig_restore_all">العودة إلى Auto في كل مكان</string>
+    <string name="a_mig_ok">فهمت</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 builder B2 -->
+<resources>
+    <string name="v022b2_quote_jump">उद्धृत संदेश पर जाएँ</string>
+    <string name="v022b2_plus_camera">कैमरा</string>
+    <string name="v022b2_plus_photos">फ़ोटो</string>
+    <string name="v022b2_plus_files">फ़ाइलें</string>
+    <string name="v022b2_emoji">इमोजी</string>
+    <string name="v022b2_perm_t_always">हमेशा अनुमति</string>
+    <string name="v022b2_perm_t_blocked">हाल ही में रोका गया</string>
+    <string name="v022b2_perm_t_history">इतिहास</string>
+    <string name="v022b2_perm_o_allowed">अनुमति दी</string>
+    <string name="v022b2_perm_o_always">हमेशा अनुमति</string>
+    <string name="v022b2_perm_o_refused">अस्वीकृत</string>
+    <string name="v022b2_perm_o_expired">समय समाप्त</string>
+    <string name="v022b2_perm_retry">अनुमति दें और फिर से करें</string>
+</resources>

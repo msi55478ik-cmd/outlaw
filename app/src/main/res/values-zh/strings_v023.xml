@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.3: the team space (Clawboo), streaming dictation. -->
+<resources>
+    <string name="v023_team_title">团队</string>
+    <string name="v023_team_needs_you">轮到你了</string>
+    <string name="v023_team_in_progress">进行中</string>
+    <string name="v023_team_graph">分工</string>
+    <string name="v023_team_lead">团队负责人</string>
+    <string name="v023_team_room">团队聊天</string>
+    <string name="v023_team_room_sub">团队的所有智能体在同一个对话里</string>
+    <string name="v023_team_quiet">暂时没有事项。正在工作或等你回复的智能体会出现在这里。</string>
+    <!-- 0.2.3 (8): draft card, routine offer. -->
+    <string name="v023_draft_title">草稿</string>
+    <string name="v023_draft_to">收件人</string>
+    <string name="v023_draft_send">发送</string>
+    <string name="v023_draft_ignore">忽略</string>
+    <string name="v023_draft_send_message">发送这份草稿。</string>
+    <string name="v023_draft_sent">已请求发送——你还会再确认一次</string>
+    <string name="v023_draft_ignored">已忽略草稿</string>
+    <string name="v023_routine_create">创建例行任务</string>
+    <string name="v023_routine_not_now">以后再说</string>
+    <string name="v023_routine_created">已创建例行任务 · %1$s</string>
+    <string name="v023_routine_later">以后再说——之后随时可以再要</string>
+    <string name="v023_cadence_daily">每天 · %1$s</string>
+    <string name="v023_cadence_weekdays">工作日 · %1$s</string>
+    <string name="v023_cadence_weekly">每%1$s · %2$s</string>
+    <!-- 0.2.3 (9): phone control (Phone Harness). -->
+    <string name="v023_phone_service_label">Outlaw · 手机控制</string>
+    <string name="v023_phone_service_description">在你要求时，让你的智能体读取屏幕、点按、输入和滚动。每个操作都会先征得你的同意；绝不读取密码字段。</string>
+    <!-- 0.2.3 (9): phone control row. -->
+    <string name="v023_phone_header">手机</string>
+    <string name="v023_phone_control">手机控制</string>
+    <string name="v023_phone_turn_on">开启</string>
+    <!-- 0.2.3 (11): Hermes Bot Mode sheet. -->
+    <string name="v023_mode_review_short">行动前先询问</string>
+</resources>

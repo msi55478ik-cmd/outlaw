@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.5 steps card (CopilotKit human in the loop): heading above the plan steps. -->
+    <string name="v025_steps_title">勾选要执行的步骤</string>
+    <!-- 0.2.5 steps card: one step, « number. step ». -->
+    <string name="v025_step_line">%1$d. %2$s</string>
+    <!-- 0.2.5 steps card: primary button, ticked/total steps. -->
+    <string name="v025_steps_run">执行 %1$d/%2$d 个步骤</string>
+    <!-- 0.2.5 drawer (Guest 11:16): the group rooms section. -->
+    <string name="v025_drawer_rooms">群聊</string>
+    <!-- 0.2.5 drawer: the agents' private conversations section. -->
+    <string name="v025_drawer_privates">私信</string>
+    <!-- 0.2.5 drawer: the one list of chats (no date sections). -->
+    <string name="v025_drawer_chats">聊天</string>
+    <!-- 0.2.5 drawer: the new-chat glyph beside the search (TalkBack). -->
+    <string name="v025_drawer_new_chat">新聊天</string>
+    <!-- 0.2.5 drawer: long press menu, rename a chat. -->
+    <string name="v025_drawer_rename">重命名</string>
+    <!-- 0.2.5 drawer: a room's member count (TalkBack). -->
+    <plurals name="v025_drawer_members">
+        <item quantity="one">%d 位成员</item>
+        <item quantity="other">%d 位成员</item>
+    </plurals>
+    <string name="v025_key_title">%1$s API 密钥</string>
+    <string name="v025_key_placeholder">在此粘贴你的密钥</string>
+    <string name="v025_key_save">保存</string>
+    <string name="v025_key_checking">正在验证…</string>
+    <string name="v025_key_footer">由 Outlaw 保护 · 从不向智能体显示</string>
+    <string name="v025_key_saved">%1$s 密钥已保存 %2$s</string>
+    <string name="v025_key_replace">替换</string>
+    <string name="v025_key_rejected">此密钥无法用于 %1$s（被拒绝）。请检查或粘贴另一个。</string>
+    <string name="v025_key_unreachable">暂时无法验证。仍然保存？</string>
+    <string name="v025_key_save_anyway">仍然保存</string>
+    <string name="v025_key_retry">重试</string>
+    <string name="v025_key_vault_failed">密钥未保存。请重试。</string>
+    <string name="v025_key_declined">%1$s 没有密钥</string>
+    <string name="v025_key_expired">请求已过期</string>
+    <string name="v025_key_close">暂不</string>
+    <string name="v025_key_show">显示输入内容</string>
+    <string name="v025_key_hide">隐藏输入内容</string>
+    <string name="v025_key_paste">粘贴</string>
+    <string name="v025_key_replace_auth">替换 %1$s 密钥</string>
+    <string name="v025_key_tool_saved">%1$s 密钥已保存 %2$s</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_tab_activity">活动</string>
+    <string name="v025_page_tab_approvals">审批</string>
+    <string name="v025_page_tab_computer">电脑</string>
+    <string name="v025_page_tab_scheduled">定时任务</string>
+    <string name="v025_page_tab_identity">身份</string>
+    <string name="v025_page_today">今天</string>
+    <string name="v025_page_earlier">更早</string>
+    <string name="v025_page_activity_empty">今天还没有内容</string>
+    <string name="v025_page_running">进行中</string>
+    <string name="v025_page_approvals_title">审批记录</string>
+    <string name="v025_page_approvals_empty">暂无审批</string>
+    <string name="v025_page_outcome_allowed">已批准</string>
+    <string name="v025_page_outcome_always">始终允许</string>
+    <string name="v025_page_outcome_refused">已拒绝</string>
+    <string name="v025_page_outcome_expired">已过期</string>
+    <string name="v025_page_outcome_line">%1$s · %2$s</string>
+    <string name="v025_page_open_browser">打开浏览器</string>
+    <string name="v025_page_computer_idle">%1$s 的浏览器正在休息</string>
+    <string name="v025_page_group_daily">每天</string>
+    <string name="v025_page_group_interval">间隔</string>
+    <string name="v025_page_group_weekly">每周</string>
+    <string name="v025_page_group_once">一次</string>
+    <string name="v025_page_every_hour">每小时</string>
+    <string name="v025_page_every_day">每天</string>
+    <string name="v025_page_weekdays">周一至周五</string>
+    <string name="v025_page_scheduled_empty">没有定时任务</string>
+    <string name="v025_page_new_task">新建定时任务</string>
+    <string name="v025_page_modify">编辑</string>
+    <string name="v025_page_soul">灵魂</string>
+    <string name="v025_page_memory">记忆</string>
+    <string name="v025_page_handle_with_care">谨慎访问</string>
+    <string name="v025_page_online">在线</string>
+    <string name="v025_page_working">工作中</string>
+    <string name="v025_page_close">关闭</string>
+    <string name="v025_page_share">分享</string>
+    <string name="v025_page_edit_avatar">更换 %1$s 的头像</string>
+    <!-- 0.2.5 item 4: the agent page (Bluey refs): header, five tabs and their sections. -->
+    <string name="v025_page_lineage">谱系</string>
+    <string name="v025_page_subagents">子代理</string>
+    <string name="v025_page_state_working">工作中</string>
+    <string name="v025_page_state_done">完成</string>
+    <string name="v025_page_state_idle">空闲</string>
+    <string name="v025_routine_pause">暂停</string>
+    <string name="v025_routine_resume">继续</string>
+    <string name="v025_routine_test">测试</string>
+    <string name="v025_routine_delete">删除</string>
+    <string name="v025_routine_at">%1$s %2$s</string>
+    <string name="v025_routine_paused">已暂停</string>
+    <!-- 0.2.5 item 5 A: Buzz threads and « Prendre à part ». -->
+    <string name="v025_thread_reply">在话题中回复</string>
+    <string name="v025_thread_title">话题</string>
+    <string name="v025_thread_take_aside">单独聊</string>
+    <string name="v025_thread_aside_hint">和谁？（最多 %1$d 个）</string>
+    <string name="v025_thread_aside_private">私聊</string>
+    <string name="v025_thread_aside_group">小组</string>
+    <string name="v025_thread_you">你</string>
+    <string name="v025_thread_hint">在话题中回复…</string>
+    <string name="v025_thread_send">发送</string>
+    <string name="v025_thread_aside_seed">接续群组 %2$s 中的话题「%1$s」。</string>
+    <plurals name="v025_thread_replies">
+        <item quantity="one">%d 条回复</item>
+        <item quantity="other">%d 条回复</item>
+    </plurals>
+    <!-- 0.2.5 item 5 B: go-ahead by reaction and room automations. -->
+    <string name="v025_gate_title">请求批准</string>
+    <string name="v025_gate_hint">你回答之前不会执行任何操作。</string>
+    <string name="v025_gate_yes">批准</string>
+    <string name="v025_gate_no">拒绝</string>
+    <string name="v025_gate_always">此处此类操作始终允许</string>
+    <string name="v025_gate_never_always">付款或发送始终会先征求你的同意。</string>
+    <string name="v025_gate_approved">已批准</string>
+    <string name="v025_gate_always_done">已批准（始终）</string>
+    <string name="v025_gate_refused">已拒绝</string>
+    <string name="v025_react_with">用 %1$s 回应</string>
+    <string name="v025_wf_title">自动化</string>
+    <string name="v025_wf_new">新建自动化</string>
+    <string name="v025_wf_edit">自动化</string>
+    <string name="v025_wf_when_message_line">消息包含「%1$s」→ %2$s</string>
+    <string name="v025_wf_when_reaction_line">回应 %1$s → %2$s</string>
+    <string name="v025_wf_when_time_line">每天 %1$s → %2$s</string>
+    <string name="v025_wf_when_hook_line">Webhook → %1$s</string>
+    <string name="v025_wf_name">名称</string>
+    <string name="v025_wf_name_hint">晚间回顾</string>
+    <string name="v025_wf_when">何时</string>
+    <string name="v025_wf_when_message">消息包含</string>
+    <string name="v025_wf_when_reaction">回应</string>
+    <string name="v025_wf_when_time">每天</string>
+    <string name="v025_wf_when_hook">Webhook</string>
+    <string name="v025_wf_words">词语</string>
+    <string name="v025_wf_words_hint">已部署</string>
+    <string name="v025_wf_time">时间</string>
+    <string name="v025_wf_hook_how">其他应用（Tasker、Automate…）向 Outlaw 发送此令牌即可启动此自动化。</string>
+    <string name="v025_wf_hook_copy">复制令牌</string>
+    <string name="v025_wf_who">谁</string>
+    <string name="v025_wf_what">做什么</string>
+    <string name="v025_wf_what_hint">检查最近一次提交并指出问题</string>
+    <string name="v025_wf_ask">先征求我的同意</string>
+    <string name="v025_wf_save">保存</string>
+    <string name="v025_wf_test">测试</string>
+    <string name="v025_wf_delete">删除自动化</string>
+    <string name="v025_wf_err_name">请命名。</string>
+    <string name="v025_wf_err_member">请选择负责人。</string>
+    <string name="v025_wf_err_instruction">请写明要做什么。</string>
+    <string name="v025_wf_err_match">请写明触发条件。</string>
+    <string name="v025_wf_err_time">请按 08:30 的格式填写时间。</string>
+    <string name="v025_wf_err_emoji">请选择一个回应。</string>
+    <string name="v025_wf_err_no_room">请先在群聊中发一条消息。</string>
+    <string name="v025_wf_run">「%1$s」：%2$s</string>
+    <!-- 0.2.5 item 5 C: the room canvas. -->
+    <string name="v025_canvas_title">画布</string>
+    <string name="v025_canvas_updated">更新了画布</string>
+    <string name="v025_canvas_by">%1$s 修改 · %2$s</string>
+    <string name="v025_canvas_empty">暂时为空。你或成员可以在这里写计划、清单或决定。</string>
+    <string name="v025_canvas_edit">编辑</string>
+    <string name="v025_canvas_save">保存</string>
+    <string name="v025_canvas_versions">版本</string>
+    <string name="v025_canvas_restore">恢复</string>
+    <string name="v025_canvas_you">你</string>
+    <string name="v025_canvas_hint">计划、清单、决定…</string>
+    <string name="v025_canvas_open">群聊画布</string>
+    <!-- 0.2.5 item 5 D: private message to one member of a room. -->
+    <string name="v025_dm_menu">私信</string>
+    <string name="v025_dm_opened">与 %1$s 的私聊。群聊 %2$s 看不到。</string>
+    <string name="v025_dm_task">来自 %1$s 的私信</string>
+    <!-- 0.2.5 item 6: the threebot ask card. -->
+    <string name="v025_ask_send">发送</string>
+    <string name="v025_ask_later">暂不</string>
+    <string name="v025_ask_other">其他</string>
+    <string name="v025_ask_yes_message">好的，继续：%1$s</string>
+    <string name="v025_ask_later_message">先别，等我信号。</string>
+    <string name="v025_ask_done_sent">已选：%1$s</string>
+    <string name="v025_ask_done_later">暂不</string>
+    <string name="v025_ask_done_other">已用自己的话回答</string>
+    <!-- 0.2.5 item 6: dangerous approvals behind the phone lock. -->
+    <string name="v025_danger_unlock_title">允许高风险操作</string>
+    <string name="v025_danger_changed">请求已变化：未执行任何操作。</string>
+    <string name="v025_danger_nolock_title">未设置锁屏</string>
+    <string name="v025_danger_nolock_body">此操作有风险。请逐字核对：</string>
+    <string name="v025_danger_allow">允许</string>
+    <!-- 0.2.5 item 6: model and tokens per answer. -->
+    <string name="v025_usage_setting">在回复下显示模型和 token</string>
+    <string name="v025_usage_tokens">%1$s → %2$s token</string>
+    <string name="v025_usage_decimal_comma">0</string>
+    <!-- 0.2.5 item 6: conversation only. -->
+    <string name="v025_conversation_only">仅对话（隐藏已完成的步骤）</string>
+    <!-- 0.2.5 item 6: accent palettes. -->
+    <string name="v025_accent_title">强调色</string>
+    <string name="v025_accent_nasa">NASA 蓝</string>
+    <string name="v025_accent_indigo">靛蓝</string>
+    <string name="v025_accent_violet">紫罗兰</string>
+    <!-- 0.2.5 item 7: A2UI. -->
+    <string name="v025_a2ui_unknown">%1$d 个部分未显示（不在 Outlaw 目录中）</string>
+    <!-- 0.2.5 item 6 (root steer Nov 7): no screen lock, a typed word. -->
+    <string name="v025_danger_confirm_word">确认</string>
+    <string name="v025_danger_type_word">请输入「%1$s」以确认</string>
+    <string name="v025_danger_touch_sensor">请触摸指纹传感器</string>
+    <!-- 0.2.5 item 7: MausBot in the background, its inbox in Outlaw. -->
+    <string name="v025_mausbot_background">让 MausBot 在后台保持运行</string>
+    <string name="v025_mausbot_background_hint">即使应用已关闭，它的请求也会出现在通知中。</string>
+    <string name="v025_mausbot_inbox_channel">MausBot 请求</string>
+    <string name="v025_mausbot_inbox_ask">%1$s 正在等你回复</string>
+    <string name="v025_mausbot_inbox_new">%1$s · MausBot</string>
+    <string name="v025_mausbot_inbox_title">待处理（%1$d）</string>
+    <string name="v025_herdr_channel">Herdr</string>
+    <string name="v025_herdr_channel_changes">智能体动态</string>
+    <string name="v025_herdr_running">Herdr 正让你的智能体保持运行</string>
+    <string name="v025_herdr_working">工作中</string>
+    <string name="v025_herdr_blocked">受阻</string>
+    <string name="v025_herdr_question">提问</string>
+    <string name="v025_herdr_done">完成</string>
+    <string name="v025_herdr_idle">空闲</string>
+    <string name="v025_herdr_all">全部 %1$d</string>
+    <string name="v025_herdr_empty">这里没有智能体。</string>
+    <string name="v025_herdr_now_working">%1$s 正在工作</string>
+    <string name="v025_herdr_now_blocked">%1$s 受阻了</string>
+    <string name="v025_herdr_now_question">%1$s 有问题问你</string>
+    <string name="v025_herdr_now_done">%1$s 已完成</string>
+    <string name="v025_herdr_now_idle">%1$s 空闲</string>
+    <string name="v025_herdr_title">智能体</string>
+    <string name="v025_herdr_sub">即使关闭 Outlaw，你的编程智能体也会继续运行，各自在自己的终端和项目副本中。</string>
+    <string name="v025_herdr_enable">运行 Herdr</string>
+    <string name="v025_herdr_size">约 %1$d MB 下载</string>
+    <string name="v025_herdr_install">安装 Herdr</string>
+    <string name="v025_herdr_remove">移除 Herdr</string>
+    <string name="v025_team_goal">团队目标</string>
+    <string name="v025_team_goal_set">设定目标</string>
+    <string name="v025_team_goal_hint">团队要完成的事</string>
+    <string name="v025_team_tickets">工单</string>
+    <string name="v025_team_st_todo">待办</string>
+    <string name="v025_team_st_doing">进行中</string>
+    <string name="v025_team_st_blocked">受阻</string>
+    <string name="v025_team_st_done">完成</string>
+    <string name="v025_team_new_ticket">新工单</string>
+    <string name="v025_team_ticket_hint">要做的事</string>
+    <string name="v025_team_assignee">交给</string>
+    <string name="v025_team_nobody">无人</string>
+    <string name="v025_team_comment_hint">写评论</string>
+    <string name="v025_team_send">发送</string>
+    <string name="v025_team_watchdog">看守</string>
+    <string name="v025_team_wd_done">根据 %1$s 的最后回复，已完成。</string>
+    <string name="v025_team_wd_ping">%1$s 未完成就停下了：已提醒。</string>
+    <string name="v025_team_wd_gave_up">%1$s 两次未完成就停下：由你决定。</string>
+    <string name="v025_team_brief">团队工单：「%1$s」。%2$s 去完成它，完成后说「完成」，或说明遇到的阻碍。</string>
+    <string name="v025_team_goal_line">团队目标：%1$s。</string>
+    <string name="v025_team_ping">工单「%1$s」尚未完成，而你停下了。请从停下的地方继续，或说明遇到的阻碍。</string>
+    <string name="v025_team_notif_blocked">工单受阻：%1$s</string>
+    <string name="v025_team_channel">团队</string>
+    <string name="v025_team_you">你</string>
+    <string name="v025_team_save">保存</string>
+    <string name="v025_scope_title">范围</string>
+    <string name="v025_scope_folder">文件夹：%1$s</string>
+    <string name="v025_scope_hosts">允许的网站</string>
+    <string name="v025_scope_none">无：每个网站都会询问</string>
+    <string name="v025_scope_else">超出此范围时，Outlaw 总会询问你，即使在自动模式下。</string>
+    <string name="v025_scope_add">添加</string>
+    <string name="v025_scope_confined">限制在此范围内</string>
+    <string name="v025_scope_no_project">尚无项目：范围将应用于它的第一个文件夹。</string>
+    <string name="v025_dict_offer_title">只在手机上进行的听写？</string>
+    <string name="v025_dict_offer_body">Outlaw 可以离线聆听：你说的话不会离开手机。只需下载一次%1$s模型（%2$d MB）。</string>
+    <string name="v025_dict_offer_yes">下载</string>
+    <string name="v025_dict_offer_no">以后再说</string>
+    <string name="v025_agent_budget_park">智能体今日预算已用完 · 继续？</string>
+    <string name="v025_agent_budget_title">每日预算</string>
+    <string name="v025_agent_budget_today">今天</string>
+    <string name="v025_agent_budget_cap">上限</string>
+    <string name="v025_agent_budget_none">无上限</string>
+    <string name="v025_agent_budget_edit">设置</string>
+    <string name="v025_mausbot_inbox_from">%1$s</string>
+    <string name="v025_dur_s">%1$d 秒</string>
+    <string name="v025_dur_min">%1$d 分钟</string>
+    <string name="v025_dur_h">%1$d 小时</string>
+    <string name="v025_herdr_chip">%1$s %2$d</string>
+    <string name="v025_scope_host_hint">example.com</string>
+</resources>

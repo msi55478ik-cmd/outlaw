@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OBSIDIAN & LIQUID GLASS (Guest spec v2.0.0 + audit v3 + v3 mockups, 2026-10-24): the redesign's strings, one file per locale. -->
+<resources>
+    <string name="obs_mode_auto">自动</string>
+    <string name="obs_mode_ask">询问</string>
+    <string name="obs_risk_low">低风险</string>
+    <string name="obs_risk_medium">中等风险</string>
+    <string name="obs_risk_high">高风险</string>
+    <string name="obs_back_to_bottom">回到底部</string>
+    <string name="obs_build_title">Android 构建</string>
+    <string name="obs_build_configure">配置</string>
+    <string name="obs_build_resolve">解析与资源</string>
+    <string name="obs_build_compile">Kotlin/Java 编译</string>
+    <string name="obs_build_package">APK 打包</string>
+    <string name="obs_build_ready">APK 已就绪</string>
+    <string name="obs_build_install">安装 APK</string>
+    <string name="obs_open_drawer">打开菜单</string>
+    <string name="obs_project_menu">项目和分支</string>
+    <string name="obs_no_project">无项目</string>
+    <string name="obs_new_session">新会话</string>
+    <string name="obs_island_thinking">思考中</string>
+    <string name="obs_island_reading">读取文件</string>
+    <string name="obs_island_reading_file">读取 %1$s</string>
+    <string name="obs_island_command">运行命令</string>
+    <string name="obs_island_gradle">构建</string>
+    <string name="obs_island_approval">需要授权</string>
+    <string name="obs_drawer_search">搜索</string>
+    <string name="obs_drawer_no_result">无结果</string>
+    <string name="obs_drawer_no_session">暂无会话</string>
+    <string name="obs_drawer_pinned">已置顶</string>
+    <string name="obs_drawer_today">今天</string>
+    <string name="obs_drawer_yesterday">昨天</string>
+    <string name="obs_drawer_week">本周</string>
+    <string name="obs_drawer_earlier">更早</string>
+    <string name="obs_bento_engines">引擎</string>
+    <string name="obs_bento_studio">工作室</string>
+    <string name="obs_self_improve">Outlaw 自我改进</string>
+    <string name="obs_drawer_settings">设置</string>
+    <string name="obs_trace_thought">已思考</string>
+    <string name="obs_idle_title">我们要做什么？</string>
+    <string name="obs_review_none">没有提议</string>
+    <string name="obs_review_file_removed">文件已删除</string>
+    <string name="obs_review_reject">拒绝</string>
+    <string name="obs_review_test_apply">测试并应用</string>
+    <string name="obs_media_save">保存</string>
+    <string name="obs_media_share">分享</string>
+    <string name="obs_media_open">打开</string>
+    <string name="obs_media_live_preview">实时预览</string>
+    <string name="obs_media_saved">已保存</string>
+    <string name="obs_apk_ready">调试 APK 已就绪</string>
+    <string name="obs_bento_engines_sub">%1$s 已启用</string>
+    <string name="obs_bento_linux_wait">准备中</string>
+    <string name="obs_bento_studio_none">自我改进</string>
+    <plurals name="obs_files_inspected">
+        <item quantity="other">已检查 %d 个文件</item>
+    </plurals>
+    <plurals name="obs_proposals_ready">
+        <item quantity="other">%d 个提案已就绪</item>
+    </plurals>
+    <plurals name="obs_trace_edited">
+        <item quantity="other">已思考并修改 %d 个文件</item>
+    </plurals>
+    <plurals name="obs_trace_tools">
+        <item quantity="other">已思考并使用 %d 个工具</item>
+    </plurals>
+    <plurals name="obs_bento_studio_sub">
+        <item quantity="other">%d 个提案</item>
+    </plurals>
+    <string name="obs_plus_annotate">带标注的截图</string>
+    <string name="obs_plus_screen_video">屏幕视频（6 帧）</string>
+    <string name="obs_plus_mention">引用项目文件</string>
+    <string name="obs_annotate_color">画笔颜色</string>
+    <string name="obs_annotate_undo">撤销</string>
+    <string name="obs_annotate_attach">附加</string>
+    <string name="obs_media_play">播放</string>
+    <string name="obs_media_pause">暂停</string>
+    <string name="obs_media_diagram">图表</string>
+    <string name="obs_media_code">代码</string>
+    <plurals name="obs_frames_extracted">
+        <item quantity="other">已提取 %d 帧</item>
+    </plurals>
+    <string name="obs_header_model_pill">%1$s，更换引擎</string>
+    <string name="obs_plus_photo">照片</string>
+    <string name="obs_plus_camera">相机</string>
+    <string name="obs_plus_video">视频</string>
+    <string name="obs_plus_audio">音频</string>
+    <string name="obs_plus_file">文件</string>
+    <string name="obs_studio_probe_ok">探测通过</string>
+    <string name="obs_studio_probe_failed">探测未通过</string>
+    <string name="obs_studio_token_delta">令牌差值：%1$s tok</string>
+    <string name="obs_studio_apply">应用</string>
+    <string name="obs_studio_rollback">回滚</string>
+</resources>

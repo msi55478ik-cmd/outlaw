@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-mcp: Connecteurs (one page: search, chips, rows with a 3-6 word line, Ajouter une URL). -->
+<resources>
+    <string name="v22mcp_chip_all">All</string>
+    <string name="v22mcp_chip_connected">Connected</string>
+    <string name="v22mcp_add_url">Add a URL</string>
+    <string name="v22mcp_empty">No connectors</string>
+    <string name="v22mcp_open">Open</string>
+    <string name="v22mcp_shelf_creative">Creative</string>
+    <string name="v22mcp_shelf_commerce">Commerce</string>
+</resources>

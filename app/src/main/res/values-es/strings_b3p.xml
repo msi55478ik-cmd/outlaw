@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3p_tab_available">Disponibles</string>
+    <string name="b3p_tab_connected">Conectados</string>
+    <string name="b3p_sec_web">En la web</string>
+    <string name="b3p_web">Búsqueda web</string>
+    <string name="b3p_weather">Tiempo</string>
+    <string name="b3p_maps">Mapas</string>
+    <string name="b3p_on">Activo</string>
+    <string name="b3p_builtin">Integrado · siempre activo</string>
+    <string name="b3p_examples">Prueba a pedir</string>
+    <string name="b3p_consent">Das el acceso una sola vez, aquí. Tus agentes leen luego %1$s sin volver a preguntar; enviar o cambiar algo siempre te lo preguntarán antes.</string>
+    <string name="b3p_copied">Copiado: pégalo en un chat</string>
+    <string name="b3p_d_mail">Leer, ordenar y redactar tus correos</string>
+    <string name="b3p_d_calendar">Ver tus próximos eventos</string>
+    <string name="b3p_d_notion">Buscar en tus páginas y notas</string>
+    <string name="b3p_d_github">Repositorios, incidencias y pull requests</string>
+    <string name="b3p_d_slack">Publicar en tus canales</string>
+    <string name="b3p_d_telegram">Enviarte un mensaje al terminar</string>
+    <string name="b3p_d_discord">Publicar en tu servidor</string>
+    <string name="b3p_d_ai">Otro modelo para tus agentes</string>
+    <string name="b3p_d_composio">Cientos de apps en una conexión</string>
+    <string name="b3p_d_web">Buscar y leer páginas</string>
+    <string name="b3p_d_weather">Previsión para cualquier ciudad</string>
+    <string name="b3p_d_maps">Encontrar un lugar y su dirección</string>
+    <string name="b3p_ex_mail_1">Resume mis correos no leídos de hoy</string>
+    <string name="b3p_ex_mail_2">Busca la última factura que recibí</string>
+    <string name="b3p_ex_mail_3">Redacta una respuesta amable al último correo</string>
+    <string name="b3p_ex_calendar_1">¿Qué tengo esta semana?</string>
+    <string name="b3p_ex_calendar_2">¿Estoy libre mañana por la tarde?</string>
+    <string name="b3p_ex_calendar_3">Enumera mis reuniones del lunes</string>
+    <string name="b3p_ex_notion_1">Busca mis notas sobre el lanzamiento</string>
+    <string name="b3p_ex_notion_2">Resume mi página de hoja de ruta</string>
+    <string name="b3p_ex_notion_3">¿Qué páginas mencionan el presupuesto?</string>
+    <string name="b3p_ex_github_1">Enumera las incidencias abiertas de mi repositorio</string>
+    <string name="b3p_ex_github_2">¿Qué cambió en el último pull request?</string>
+    <string name="b3p_ex_github_3">Abre una incidencia para el error de inicio de sesión</string>
+    <string name="b3p_ex_slack_1">Publica las notas de la versión en #general</string>
+    <string name="b3p_ex_slack_2">Dile al equipo que la versión está lista</string>
+    <string name="b3p_ex_slack_3">Comparte el resumen de hoy en #updates</string>
+    <string name="b3p_ex_telegram_1">Escríbeme cuando pasen las pruebas</string>
+    <string name="b3p_ex_telegram_2">Envíame el resumen de hoy</string>
+    <string name="b3p_ex_telegram_3">Avísame si el sitio se cae</string>
+    <string name="b3p_ex_discord_1">Anuncia la nueva versión en el servidor</string>
+    <string name="b3p_ex_discord_2">Publica el registro de cambios</string>
+    <string name="b3p_ex_discord_3">Comparte la captura de la nueva pantalla</string>
+    <string name="b3p_ex_web_1">¿Cuál es la última versión de Kotlin?</string>
+    <string name="b3p_ex_web_2">Compara los tres mejores móviles baratos</string>
+    <string name="b3p_ex_web_3">Resúmeme este artículo</string>
+    <string name="b3p_ex_weather_1">¿Lloverá mañana en Abiyán?</string>
+    <string name="b3p_ex_weather_2">El tiempo en París este fin de semana</string>
+    <string name="b3p_ex_weather_3">¿Necesito chaqueta esta noche?</string>
+    <string name="b3p_ex_maps_1">¿Dónde está la farmacia más cercana a Cocody?</string>
+    <string name="b3p_ex_maps_2">Busca la dirección del Louvre</string>
+    <string name="b3p_ex_maps_3">Muéstrame dónde está este restaurante</string>
+</resources>

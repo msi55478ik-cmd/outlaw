@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder #5 (lane v021): audit 3 rest, polish, design pass. -->
+<resources>
+    <string name="v022e_verify_needs_command">Type the command to run after each change.</string>
+    <string name="v022e_signin_retry">Try again</string>
+    <string name="v022e_signin_back">Back</string>
+    <string name="v022e_signin_why_refused">The code wasn’t accepted. Codes expire quickly: start again and paste the new one.</string>
+    <string name="v022e_signin_why_no_claude">Claude Code isn’t installed yet. Install it, then try again.</string>
+    <string name="v022e_signin_why_timeout">Signing in took too long. Try again when you’re ready.</string>
+    <string name="v022e_signin_why_not_saved">You signed in, but it couldn’t be saved. Try again.</string>
+    <string name="v022e_signin_why_failed">Signing in didn’t go through. Try again in a moment.</string>
+    <string name="v022e_not_installed">Not installed</string>
+    <string name="v022e_stopped">Stopped</string>
+</resources>

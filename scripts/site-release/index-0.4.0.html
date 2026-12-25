@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Outlaw — ton atelier de code IA sur Android</title>
+<meta name="description" content="Outlaw : un agent de code IA sur ton téléphone Android, avec un vrai Linux intégré. Version 0.4.0.">
+<meta property="og:title" content="Outlaw — ton atelier de code IA sur Android">
+<meta property="og:description" content="Version 0.4.0 · APK 7 Mo · Antigravity (connexion Google ou clé API Gemini), OpenCode Web, Claude Code, DeepSeek. En français.">
+<meta name="theme-color" content="#0B0B0C">
+<style>
+:root{--bg:#FFFFFF;--surface:#F5F5F3;--border:#E2E2DE;--text:#111111;--text2:#55554F;--accent:#F76707;--accent-text:#B84A00;--on-accent:#0B0B0C;--warn:#8A5A00;--code:#F5F5F3}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0B0C;--surface:#161618;--border:#2C2C30;--text:#F4F4F2;--text2:#A8A8A3;--accent:#FF6A1A;--accent-text:#FF6A1A;--on-accent:#0B0B0C;--warn:#F5B83D;--code:#111113}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif}
+main{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:30px;line-height:36px;font-weight:800;margin:8px 0 8px;letter-spacing:-.02em}
+h2{font-size:18px;line-height:24px;font-weight:700;margin:32px 0 12px}
+p{margin:0 0 12px;color:var(--text2)}
+.lead{font-size:17px;color:var(--text2)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin:16px 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:28px;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:17px;text-decoration:none;padding:0 24px}
+.btn.secondary{background:transparent;color:var(--accent-text);border:1px solid var(--border);min-height:48px;font-size:15px;font-weight:650;margin-top:12px;text-align:center}
+.meta{font-size:13px;color:var(--text2);margin-top:8px;text-align:center}
+ol{padding-left:20px;margin:0}ol li{margin:0 0 12px}ol li b{color:var(--text)}
+ul{padding-left:20px;margin:0}ul li{margin:0 0 8px;color:var(--text2)}ul li b{color:var(--text)}
+.badge{display:inline-block;font-size:13px;font-weight:600;border-radius:8px;padding:2px 8px;background:var(--code);border:1px solid var(--border);color:var(--text2)}
+.warn{border-color:var(--warn)}.warn b{color:var(--warn)}
+code{font:13px/1.4 ui-monospace,"JetBrains Mono",monospace;background:var(--code);border-radius:8px;padding:2px 6px;word-break:break-all}
+footer{margin-top:40px;font-size:13px;color:var(--text2)}a{color:var(--accent-text)}
+</style>
+</head>
+<body>
+<main>
+<span class="badge">Version 0.4.0 · test</span>
+<h1>Outlaw</h1>
+<p class="lead">Ton atelier de code IA, entièrement sur Android. Un vrai Linux intégré, Antigravity, Claude Code, DeepSeek et OpenCode Web. Sans PC, sans Termux.</p>
+
+<div class="card">
+  <a class="btn" href="/files/outlaw-latest.apk">Télécharger l’APK · 7 Mo</a>
+  <div class="meta">Android 9 ou plus récent · processeur 64 bits (arm64)</div>
+  <a class="btn secondary" href="/files/outlaw-0.4.0-full.apk">Version complète (non optimisée, 51 Mo) si l’autre ne démarre pas</a>
+</div>
+
+<h2>Nouveautés de la 0.4.0</h2>
+<ul>
+<li><b>Nouveau : clé API Gemini.</b> Si Google bloque ta connexion avec « Verify your account », passe par une clé gratuite : « Paramètres » → « Antigravity » → « Autre méthode : clé API Gemini », colle ta clé puis « Vérifier ». Modèles Gemini seulement, ta clé reste chiffrée sur le téléphone.</li>
+<li><b>Linux Ubuntu 24.04</b> en option, avec retour arrière automatique si la mise à jour échoue. Tes projets, ta connexion et tes outils sont gardés.</li>
+<li><b>Autorisations avant les commandes</b> (« Demander avant les commandes ») : l’agent attend ton accord avant de lancer une commande, même depuis la notification.</li>
+<li><b>Serveurs MCP</b> : ajoute, teste et active tes serveurs MCP pour l’agent.</li>
+<li><b>Panneau Git</b> (état, diff, branches, commit), <b>Fichiers</b> et <b>Terminal</b> refaits.</li>
+<li><b>Les tâches continuent en arrière-plan</b> : quitte l’appli, une notification te prévient à la fin. Après une fermeture forcée, tu reprends là où tu en étais.</li>
+<li><b>Accueil en français</b> pour bien démarrer, et une meilleure <b>accessibilité</b> (lecteur d’écran, grandes polices).</li>
+<li>La correction de connexion Google de la 0.1.2 est conservée.</li>
+</ul>
+
+<h2>À tester sur ton téléphone</h2>
+<ol>
+  <li>Installe par-dessus l’ancienne version (rien à désinstaller), puis connecte-toi avec Google et envoie une requête simple en <b>Auto</b>.</li>
+  <li>« Paramètres » → « Hooks et approbations » : active « Demander avant les commandes », puis touche « Autoriser » quand l’agent veut lancer une commande.</li>
+  <li>Lance une tâche, quitte l’appli et attends la notification de fin.</li>
+  <li>Clé API Gemini : « Paramètres » → « Antigravity » → « Autre méthode : clé API Gemini ». Colle ta clé, touche « Vérifier », puis envoie une requête.</li>
+  <li>« Paramètres » → « Ubuntu 24.04 disponible » → « Mettre à jour » (en Wi-Fi, 74 Mo).</li>
+  <li>Si quelque chose échoue : « Copier le journal » et envoie-le-moi.</li>
+</ol>
+
+<div class="card warn">
+  <p><b>Version de test.</b> Elle a été compilée et vérifiée automatiquement (1871 tests), mais pas encore essayée sur un vrai téléphone. Si l’app ne démarre pas, installe la <a href="/files/outlaw-0.4.0-full.apk">version complète</a> par-dessus : même app, mêmes données, juste plus lourde.</p>
+</div>
+
+<h2>Installer</h2>
+<ol>
+  <li><b>Télécharge l’APK</b> avec le bouton ci-dessus. Si le téléchargement coupe, relance-le : il reprend où il s’était arrêté.</li>
+  <li><b>Autorise l’installation.</b> Ouvre le fichier téléchargé. Android demande l’autorisation pour ton navigateur : touche <b>Paramètres</b>, active <b>Autoriser cette source</b>, puis reviens.</li>
+  <li><b>Installe.</b> Tu as déjà Outlaw ? Il se met à jour par-dessus, tes projets et ta connexion restent. Outlaw s’installe <b>à côté</b> de Mobile Harness, sans le remplacer.</li>
+</ol>
+
+<h2>Au premier lancement</h2>
+<ul>
+  <li><b>Environ 130 Mo à télécharger une seule fois</b> : Ubuntu 24.04 avec Node.js et Git (74 Mo, hébergé ici), puis Antigravity CLI directement depuis Google (59 Mo). Wi-Fi conseillé ; une coupure reprend automatiquement.</li>
+  <li><b>OpenCode Web</b> (60 Mo) se télécharge seulement si tu ouvres son onglet dans un projet.</li>
+  <li><b>Connexion Google</b> pour Antigravity : dès que tu es connecté, la liste de <b>tes</b> modèles se charge toute seule et reste mémorisée.</li>
+  <li><b>Batterie</b> : accepte l’exemption d’optimisation de batterie proposée par l’app, sinon Android peut couper un agent en plein travail (fréquent sur les téléphones itel, Tecno et Infinix).</li>
+</ul>
+
+<h2>Vérifier le fichier</h2>
+<p>SHA-256 de <code>outlaw-0.4.0.apk</code> :<br><code>855612b528b64b02b5d1ab8a0b956482589857bb102502fdca44d74e1e0451f6</code></p>
+<p>SHA-256 de <code>outlaw-0.4.0-full.apk</code> :<br><code>3491a18933e03d574b553501b14c10fd9cdd99245ae19528453c3052b9af3f7e</code></p>
+<p>Certificat de signature (SHA-256), le même depuis la 0.1.0 :<br><code>5613405185018697a0fdc61eff9bee5da1093ff6ee118203784f16268dc1cf82</code></p>
+
+<h2>Code source et licences</h2>
+<p>Outlaw est un fork de <a href="https://github.com/techjarves/Mobile-Harness">Mobile Harness</a> (licence MIT, © techjarves). Il inclut PRoot (GPL-2.0), talloc (LGPL-3.0), libandroid-shmem (BSD-3) et zstd-jni (BSD-2). Les polices Inter et JetBrains Mono sont sous licence OFL-1.1. Le Linux Ubuntu 24.04 (avec Node.js et Git) est construit par nous et hébergé ici ; comme les autres paquets, il est vérifié par empreinte SHA-256. Le correctif PRoot est dans le code source. Antigravity CLI vient directement de Google, OpenCode directement de ses versions officielles.</p>
+<a class="btn secondary" href="/files/outlaw-0.4.0-source.zip">Télécharger le code source · 12,4 Mo</a>
+
+<footer>
+  <p><a href="/confidentialite.html">Confidentialité</a> · Outlaw 0.4.0 · build 2026-10-14</p>
+</footer>
+</main>
+</body>
+</html>

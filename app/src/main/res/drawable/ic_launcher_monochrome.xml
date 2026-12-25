@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- beta2 themed-icon layer: ring + dot, one colour. -->
+    <group android:translateX="26.0494" android:translateY="26.0494" android:scaleX="0.054591" android:scaleY="0.054591">
+        <path android:pathData="M818.73,428.09 A318,318 0 1 1 452.96,199.53" android:strokeColor="#FF000000" android:strokeWidth="170" android:strokeLineCap="round" android:fillColor="#00000000"/>
+        <path android:pathData="M594.22,236.38 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" android:fillColor="#FF000000"/>
+    </group>
+</vector>

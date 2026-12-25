@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw Studio (Atelier level 1): change cards and live logs in the chat, Réglages › Outlaw Studio -->
+    <string name="atelier_title">Outlaw Studio</string>
+    <string name="atelier_card_applied">更改已应用</string>
+    <string name="atelier_card_undone">更改已撤销</string>
+    <string name="atelier_undo">撤销</string>
+    <string name="atelier_by_you">你</string>
+    <string name="atelier_path_all">整个 Atelier</string>
+    <string name="atelier_path_theme">主题</string>
+    <string name="atelier_path_loop">代理循环</string>
+    <string name="atelier_path_prompt">提示词 %1$s</string>
+    <string name="atelier_path_skill">技能 %1$s</string>
+    <string name="atelier_section_history">历史</string>
+    <string name="atelier_empty">没有更改</string>
+    <string name="atelier_factory">原始 Atelier</string>
+    <string name="atelier_current">当前</string>
+    <string name="atelier_revert">回到此版本</string>
+    <string name="atelier_revert_confirm_title">回到此版本？</string>
+    <string name="atelier_revert_confirm_body">主题、循环设置、提示词和技能将回到该版本。</string>
+    <string name="atelier_revert_ok">回到</string>
+    <string name="atelier_section_files">文件</string>
+    <string name="atelier_file_modified">已修改</string>
+    <string name="atelier_file_original">原始</string>
+    <string name="atelier_path_rules">规则 %1$s</string>
+    <string name="atelier_path_script">脚本 %1$s</string>
+    <string name="atelier_log_live">实时 · %1$s</string>
+    <string name="atelier_log_done">完成 · %1$s（代码 %2$d）</string>
+    <string name="atelier_kind_generic">通用</string>
+</resources>

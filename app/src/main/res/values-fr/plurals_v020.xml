@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.0: running card, minutes since the start (minutes only). -->
+    <plurals name="v020_since_minutes">
+        <item quantity="one">depuis %d\u00A0min</item>
+        <item quantity="other">depuis %d\u00A0min</item>
+    </plurals>
+    <!-- 0.2.0 P3: under a message with several files. -->
+    <plurals name="v020_save_all">
+        <item quantity="one">Tout enregistrer (%d)</item>
+        <item quantity="other">Tout enregistrer (%d)</item>
+    </plurals>
+    <!-- 0.2.0 U4: after a password CSV import. -->
+    <plurals name="v020_vault_imported">
+        <item quantity="one">%d connexion rangée</item>
+        <item quantity="other">%d connexions rangées</item>
+    </plurals>
+    <plurals name="v020_goals_more">
+        <item quantity="one">Voir %d de plus</item>
+        <item quantity="other">Voir %d de plus</item>
+    </plurals>
+</resources>

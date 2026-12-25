@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Clé API Gemini</string>
+    <string name="fl6_key_field_label">Clé API Gemini</string>
+    <string name="fl6_key_field_placeholder">Colle ta clé (AIza…)</string>
+    <string name="fl6_key_get">Obtenir une clé</string>
+    <string name="fl6_key_verify">Vérifier</string>
+    <string name="fl6_key_verifying">Vérification de la clé…</string>
+    <string name="fl6_key_ok">Clé OK</string>
+    <string name="fl6_key_saved">Clé enregistrée ····%1$s</string>
+    <string name="fl6_key_active_title">Clé API Gemini</string>
+    <string name="fl6_key_active_sub">Gemini seulement</string>
+    <string name="fl6_key_use_google">Revenir à la connexion Google</string>
+    <string name="fl6_key_forget">Effacer la clé</string>
+    <string name="fl6_key_hint_shape">Ça ne ressemble pas à une clé Gemini (elle commence par AIza).</string>
+    <string name="fl6_key_show_details">Voir le détail</string>
+    <string name="fl6_key_error_empty">Colle d’abord ta clé.</string>
+    <string name="fl6_key_error_busy">Attends la fin de la tâche en cours, puis vérifie.</string>
+    <string name="fl6_key_error_invalid">Google refuse cette clé. Vérifie-la ou crées-en une nouvelle.</string>
+    <string name="fl6_key_error_permission">Cette clé n’a pas accès à l’API Gemini. Crée une clé sur AI Studio.</string>
+    <string name="fl6_key_error_quota">Quota de la clé épuisé. Réessaie plus tard ou utilise une autre clé.</string>
+    <string name="fl6_key_error_region">L’API Gemini n’est pas disponible depuis ta région.</string>
+    <string name="fl6_key_error_network">Pas de connexion à Google. Vérifie ton réseau et réessaie.</string>
+    <string name="fl6_key_error_timeout">Pas de réponse en 30 s. Réessaie (réseau lent ?).</string>
+    <string name="fl6_key_error_old_agy">Cette version d’Antigravity ne gère pas les clés. Mets-la à jour.</string>
+    <string name="fl6_key_error_unknown">La vérification a échoué. Regarde le détail.</string>
+</resources>

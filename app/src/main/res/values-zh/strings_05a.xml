@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.5 lane A: Te demande card, approvals notifications, andon (WORK_BREAKDOWN §3 A). -->
+<resources>
+    <string name="a_header">Outlaw 在请求你</string>
+    <string name="a_title_shell">在 %1$s 中运行此命令？</string>
+    <string name="a_title_network">打开 %1$s？</string>
+    <string name="a_title_trust">信任此项目？</string>
+    <string name="a_title_mcp">使用移动数据运行 %1$s？</string>
+    <string name="a_title_expired">请求已过期</string>
+    <string name="a_expired_app_killed">代理等待时 Outlaw 被关闭了。未授权任何操作。</string>
+    <string name="a_expired_agent_stopped">你回答前代理已停止。未授权任何操作。</string>
+    <string name="a_allow">允许</string>
+    <string name="a_refuse">拒绝</string>
+    <string name="a_trust">信任</string>
+    <string name="a_resume">继续</string>
+    <string name="a_reply">回复</string>
+    <string name="a_always">在此项目中允许 %1$s 7 天</string>
+    <string name="a_always_confirm_title">允许 %1$s 7 天？</string>
+    <string name="a_always_confirm_body">代理可在此项目中再次执行而不询问你。可在 设置 → 审批 中移除。</string>
+    <string name="a_cancel">取消</string>
+    <string name="a_see_all">查看全部</string>
+    <string name="a_trust_body">它将能运行自己的设置：</string>
+    <string name="a_trust_body_none">它不会自行运行任何内容。代理将在其中工作。</string>
+    <string name="a_mcp_body">使用移动数据联网</string>
+    <string name="a_andon_hint">你的回答</string>
+    <string name="a_andon_timeout_note">10 分钟内未回答，代理会选择最稳妥的选项并说明。</string>
+    <string name="a_done_allowed">已允许 · %1$s</string>
+    <string name="a_done_refused">已拒绝 · %1$s</string>
+    <string name="a_done_answered">已回答 · %1$s</string>
+    <string name="a_auto_scope">在 Auto 模式下，代理会直接操作而不询问你。</string>
+    <string name="a_channel_name">代理请求</string>
+    <string name="a_channel_desc">当代理等待你的同意或回答时。</string>
+    <string name="a_notif_title">%1$s 在请求你</string>
+    <string name="a_notif_private">有代理在等你回答</string>
+    <string name="a_perm_card">开启通知，即可在锁屏上回答</string>
+    <string name="a_perm_turn_on">开启</string>
+    <string name="a_perm_open_settings">打开设置</string>
+    <plurals name="a_title_edit">
+        <item quantity="other">修改 %2$s 中的 %1$d 个文件？</item>
+    </plurals>
+    <plurals name="a_title_delete">
+        <item quantity="other">删除 %2$s 中的 %1$d 个文件？</item>
+    </plurals>
+    <plurals name="a_more_lines">
+        <item quantity="other">+%1$d 行</item>
+    </plurals>
+    <string name="a_mig_title">已开启“询问”模式</string>
+    <string name="a_mig_agy_kept_value">Antigravity · 模式未变</string>
+    <string name="a_mig_restore">恢复 Auto</string>
+    <string name="a_mig_restore_all">全部恢复 Auto</string>
+    <string name="a_mig_ok">知道了</string>
+</resources>

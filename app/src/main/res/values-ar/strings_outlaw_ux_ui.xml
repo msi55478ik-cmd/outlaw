@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">الاحتفاظ ببعض الأجزاء فقط</string>
+    <string name="uxh_allow_hunks">السماح بـ %1$d/%2$d أجزاء</string>
+    <string name="uxh_todo_title">المهام — %1$d/%2$d</string>
+    <string name="uxh_recap_title">الملخص</string>
+    <string name="uxh_budget_reached">تم بلوغ الميزانية · متابعة؟</string>
+    <string name="uxh_budget_continue">متابعة</string>
+    <string name="uxh_suggestions_label">ردود مقترحة</string>
+    <string name="uxh_tools_title">أدوات المشروع</string>
+    <string name="uxh_tools_cmd">تصدير، استيراد، مهارات، إضافات</string>
+    <string name="uxh_skillify">اجعل هذا مهارة</string>
+    <string name="uxh_skill_done">تم إنشاء المهارة: %1$s</string>
+    <string name="uxh_plugins">إضافات المستودع</string>
+    <string name="uxh_plugin_allow">السماح</string>
+    <string name="uxh_plugin_revoke">إزالة</string>
+    <string name="uxh_plugins_none">لا إضافات</string>
+    <string name="uxh_import_rules">استيراد قواعد الوكلاء الآخرين</string>
+    <string name="uxh_import_done">تم استيراد %1$d عناصر</string>
+    <string name="uxh_export">تصدير آخر جلسة</string>
+    <string name="uxh_import_session">استيراد جلسة</string>
+    <string name="uxh_export_done">تم تصدير الجلسة</string>
+    <string name="uxh_export_none">لا توجد جلسة للتصدير</string>
+    <string name="uxh_import_failed">ملف الجلسة غير قابل للقراءة</string>
+    <string name="uxh_close">إغلاق</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">تابع من حيث توقفت.</string>
+    <string name="uxh_budget_cap">الحد</string>
+    <string name="uxh_budget_cap_set">الحد مفعّل</string>
+    <string name="uxh_budget_cap_title">حد ميزانية المشروع</string>
+    <string name="uxh_budget_cap_tokens">الرموز (بالآلاف)</string>
+    <string name="uxh_budget_cap_cost">التكلفة ($)</string>
+    <string name="uxh_budget_cap_mb">البيانات (ميغابايت)</string>
+    <string name="uxh_budget_cap_save">حفظ</string>
+    <string name="uxh_specs">المواصفات</string>
+    <string name="uxh_specs_none">لا مواصفات</string>
+    <string name="uxh_spec_progress">« %1$s » — %2$s مهام</string>
+    <string name="uxh_spec_run">المهمة %1$d: %2$s</string>
+</resources>

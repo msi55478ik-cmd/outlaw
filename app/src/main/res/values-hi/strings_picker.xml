@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_title">इंजन और मॉडल</string>
+    <string name="picker_state_in_use">उपयोग में</string>
+    <string name="picker_state_connected">कनेक्टेड</string>
+    <string name="picker_state_to_connect">कनेक्ट नहीं</string>
+    <string name="picker_state_blocked">खाता अस्वीकृत</string>
+    <string name="picker_state_key_refused">कुंजी अस्वीकृत</string>
+    <string name="picker_state_not_installed">इंस्टॉल नहीं</string>
+    <string name="picker_state_own_tab">अपने टैब में खुलता है</string>
+    <string name="picker_connect">साइन इन करें</string>
+    <string name="picker_install">इंस्टॉल करें</string>
+    <string name="picker_manage">प्रबंधित करें</string>
+    <string name="picker_provider_empty">कोई मॉडल नहीं</string>
+    <string name="picker_outlaw_add_key">कुंजी जोड़ें</string>
+    <string name="picker_key_line">%1$s •••• %2$s</string>
+    <string name="picker_key_ok">काम करती है</string>
+    <string name="picker_key_no_quota">कोटा ख़त्म</string>
+    <string name="picker_key_unreachable">पहुँच से बाहर</string>
+    <string name="picker_key_unchecked">अभी जाँची नहीं</string>
+    <string name="picker_managed">%1$s द्वारा प्रबंधित</string>
+    <string name="picker_provider_discovered">सूची प्रदाता से पढ़ी गई।</string>
+    <string name="picker_provider_loading">प्रदाता के मॉडल पढ़े जा रहे हैं…</string>
+    <string name="picker_engine_row">इंजन</string>
+    <string name="picker_engine_change">इंजन बदलें</string>
+    <string name="picker_model_change">मॉडल बदलें</string>
+    <string name="picker_outlaw_manage_keys">कुंजियाँ प्रबंधित करें</string>
+</resources>

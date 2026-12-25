@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v026_room_channel">Salons</string>
+    <string name="v026_room_loop_title">%1$s et %2$s tournent en rond</string>
+    <string name="v026_room_loop_text">Ils se sont répondu trois fois sans avancer. À toi de trancher.</string>
+    <string name="v026_team_mention_agent">%1$s te passe la main sur le ticket « %2$s » : %3$s</string>
+    <string name="v026_team_mention_person">Sur le ticket de l’équipe « %1$s », on te demande : %2$s</string>
+    <string name="v026_copy_title">Copie du projet</string>
+    <string name="v026_copy_where">Branche %1$s · dossier %2$s</string>
+    <string name="v026_copy_none">Pas encore de copie. Elle est créée la première fois que %1$s travaille dans un projet suivi par git.</string>
+    <string name="v026_copy_create">Créer sa copie</string>
+    <string name="v026_copy_changes">Fichiers changés : %1$d · lignes +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">Pas encore enregistrés : %1$d</string>
+    <string name="v026_copy_up_to_date">Rien à fusionner : la copie est à jour.</string>
+    <string name="v026_copy_compare">Comparer</string>
+    <string name="v026_copy_merge">Fusionner</string>
+    <string name="v026_copy_merge_title">Fusionner le travail de %1$s dans le projet ?</string>
+    <string name="v026_copy_merge_body">Ses changements sont enregistrés à son nom, puis fusionnés en un seul commit. Rien n’est envoyé en ligne.</string>
+    <string name="v026_copy_later">Pas encore</string>
+    <string name="v026_copy_merged">Fusionné : %1$d fichiers.</string>
+    <string name="v026_copy_conflict">Conflit sur %1$s : rien n’a été fusionné. Demande à %2$s de repartir du projet.</string>
+    <string name="v026_copy_no_git">Ce projet n’est pas suivi par git, donc pas de copie.</string>
+    <string name="v026_copy_no_commit">Le projet n’a pas encore de commit : enregistre-le une fois, puis la copie pourra être créée.</string>
+    <string name="v026_copy_no_linux">Linux n’est pas encore installé : la copie en a besoin.</string>
+    <string name="v026_copy_git_failed">Git a refusé l’opération, rien n’a changé.</string>
+    <string name="v026_copy_brief">Ta copie du projet : %1$s (branche %2$s). Travaille et fais tes commits uniquement dans ce dossier ; la personne fusionnera ton travail.</string>
+    <string name="v026_copy_delete_too">Supprimer aussi sa copie du projet (le travail non fusionné reste sur sa branche)</string>
+    <string name="v026_copy_commit">Travail de %1$s</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="one">%d ligne de plus</item>
+        <item quantity="many">%d lignes de plus</item>
+        <item quantity="other">%d lignes de plus</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">Autoriser</string>
+    <string name="v026_mausbot_deny">Refuser</string>
+    <string name="v026_mausbot_reply">Répondre</string>
+    <string name="v026_mausbot_done">Fait</string>
+    <string name="v026_mausbot_answer_hint">Ta réponse</string>
+    <string name="v026_mausbot_send">Envoyer</string>
+    <string name="v026_mausbot_sent">Envoyé à %1$s</string>
+    <string name="v026_mausbot_not_sent">Pas envoyé : MausBot ne l’a pas pris. Réessaie, ou ouvre MausBot.</string>
+</resources>

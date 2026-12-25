@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 builder B2 -->
+<resources>
+    <string name="v022b2_quote_jump">跳到被引用的消息</string>
+    <string name="v022b2_plus_camera">相机</string>
+    <string name="v022b2_plus_photos">照片</string>
+    <string name="v022b2_plus_files">文件</string>
+    <string name="v022b2_emoji">表情符号</string>
+    <string name="v022b2_perm_t_always">始终允许</string>
+    <string name="v022b2_perm_t_blocked">最近被阻止</string>
+    <string name="v022b2_perm_t_history">历史记录</string>
+    <string name="v022b2_perm_o_allowed">已允许</string>
+    <string name="v022b2_perm_o_always">始终允许</string>
+    <string name="v022b2_perm_o_refused">已拒绝</string>
+    <string name="v022b2_perm_o_expired">已过期</string>
+    <string name="v022b2_perm_retry">允许并重试</string>
+</resources>

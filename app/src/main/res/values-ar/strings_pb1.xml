@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s رمز — %2$.1f م.ب — %3$.2f $</string>
+    <string name="pb1_meter_cache">ذاكرة مؤقتة %1$d</string>
+    <string name="pb1_over_tokens">الرموز</string>
+    <string name="pb1_over_cost">التكلفة</string>
+    <string name="pb1_over_data">البيانات</string>
+    <string name="pb1_cmd_cost">عداد الجلسة: %1$s</string>
+    <string name="pb1_not_measured">غير مقيس</string>
+    <string name="pb1_cmd_compact">/compact: يُلخَّص السياق تلقائيًا عند الاقتراب من الحد؛ استخدم «تلخيص» في قائمة المحادثة لتفعل ذلك الآن.</string>
+    <string name="pb1_cmd_undo">/undo: استخدم «تراجع» على آخر تعديل (نقطة الاستعادة) في المحادثة.</string>
+    <string name="pb1_cmd_model">/model: اختر النموذج من منتقي أداة الكتابة.</string>
+    <string name="pb1_bang_refused">(مرفوض: لم يُنفَّذ الأمر)</string>
+    <string name="pb1_shell_unavailable">الصدفة غير متاحة</string>
+    <string name="pb1_refused">مرفوض</string>
+    <string name="pb1_error">خطأ</string>
+    <string name="pb1_hunks_all_rejected">رُفض التعديل (%1$d أجزاء)</string>
+    <string name="pb1_hunks_some_rejected">رُفض %1$d جزء</string>
+    <string name="pb1_hunks_stale">لم يُطبَّق التعديل: تغيّر الملف بعد المراجعة</string>
+    <string name="pb1_disk_free">%1$.1f غ.ب متاحة</string>
+    <string name="pb1_disk_freed">حُرِّر %1$.0f م.ب</string>
+    <string name="pb1_disk_free_of">%1$.1f غ.ب متاحة من %2$.1f</string>
+    <string name="pb1_compact_busy">لا يمكن التلخيص أثناء تشغيل جارٍ: أرسل /compact مرة أخرى بعد انتهائه.</string>
+</resources>

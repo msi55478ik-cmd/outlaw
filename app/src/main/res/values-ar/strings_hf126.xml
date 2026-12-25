@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HF126 SEC-DSH -->
+    <string name="md_reason_dsh_auto_only">يعمل DeepSeek Harness دون أن يسأل، لذا لا يعمل إلا في المشاريع المضبوطة على «Auto». اضبط هذا المشروع على «Auto» أو اختر محركًا آخر.</string>
+    <string name="engine_state_auto_only">Auto فقط</string>
+</resources>

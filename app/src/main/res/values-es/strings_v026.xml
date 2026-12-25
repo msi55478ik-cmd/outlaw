@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v026_room_channel">Salas</string>
+    <string name="v026_room_loop_title">%1$s y %2$s dan vueltas en círculo</string>
+    <string name="v026_room_loop_text">Se respondieron tres veces sin avanzar. Tú decides.</string>
+    <string name="v026_team_mention_agent">%1$s te pasa el relevo en el ticket «%2$s»: %3$s</string>
+    <string name="v026_team_mention_person">En el ticket del equipo «%1$s», te piden: %2$s</string>
+    <string name="v026_copy_title">Copia del proyecto</string>
+    <string name="v026_copy_where">Rama %1$s · carpeta %2$s</string>
+    <string name="v026_copy_none">Aún no hay copia. Se crea la primera vez que %1$s trabaja en un proyecto con git.</string>
+    <string name="v026_copy_create">Crear su copia</string>
+    <string name="v026_copy_changes">Archivos cambiados: %1$d · líneas +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">Sin guardar aún: %1$d</string>
+    <string name="v026_copy_up_to_date">Nada que fusionar: la copia está al día.</string>
+    <string name="v026_copy_compare">Comparar</string>
+    <string name="v026_copy_merge">Fusionar</string>
+    <string name="v026_copy_merge_title">¿Fusionar el trabajo de %1$s en el proyecto?</string>
+    <string name="v026_copy_merge_body">Sus cambios se guardan a su nombre y se fusionan en un solo commit. No se envía nada en línea.</string>
+    <string name="v026_copy_later">Todavía no</string>
+    <string name="v026_copy_merged">Fusionado: %1$d archivos.</string>
+    <string name="v026_copy_conflict">Conflicto en %1$s: no se fusionó nada. Pide a %2$s que vuelva a partir del proyecto.</string>
+    <string name="v026_copy_no_git">Este proyecto no usa git, así que no hay copia.</string>
+    <string name="v026_copy_no_commit">El proyecto aún no tiene commits: guárdalo una vez y se podrá crear la copia.</string>
+    <string name="v026_copy_no_linux">Linux aún no está instalado: la copia lo necesita.</string>
+    <string name="v026_copy_git_failed">Git rechazó la operación; no cambió nada.</string>
+    <string name="v026_copy_brief">Tu copia del proyecto: %1$s (rama %2$s). Trabaja y haz commits solo en esa carpeta; la persona fusionará tu trabajo.</string>
+    <string name="v026_copy_delete_too">Borrar también su copia del proyecto (el trabajo sin fusionar queda en su rama)</string>
+    <string name="v026_copy_commit">Trabajo de %1$s</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="one">%d fila más</item>
+        <item quantity="many">%d filas más</item>
+        <item quantity="other">%d filas más</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">Permitir</string>
+    <string name="v026_mausbot_deny">Denegar</string>
+    <string name="v026_mausbot_reply">Responder</string>
+    <string name="v026_mausbot_done">Hecho</string>
+    <string name="v026_mausbot_answer_hint">Tu respuesta</string>
+    <string name="v026_mausbot_send">Enviar</string>
+    <string name="v026_mausbot_sent">Enviado a %1$s</string>
+    <string name="v026_mausbot_not_sent">No enviado: MausBot no lo aceptó. Inténtalo de nuevo o abre MausBot.</string>
+</resources>

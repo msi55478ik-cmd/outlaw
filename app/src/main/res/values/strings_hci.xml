@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the Outlaw fork. -->
+<resources>
+    <string name="hci_antigravity_sign_in_for_models">Google sign-in required</string>
+    <string name="hci_models_loading">Loading your models…</string>
+    <string name="hci_models_not_loaded">Models not loaded</string>
+    <string name="hci_models_retry">Retry</string>
+    <string name="hci_agy_auto_updated">Antigravity is back on the stable version</string>
+    <string name="tab_opencode" translatable="false">OpenCode</string>
+    <string name="hci_opencode_title">OpenCode Web</string>
+    <string name="hci_opencode_install_title">Add OpenCode to this project</string>
+    <string name="hci_opencode_install_action">Download OpenCode</string>
+    <string name="hci_opencode_install_failed">OpenCode couldn\'t be installed. Check your connection and try again.</string>
+    <string name="hci_opencode_not_installed">OpenCode isn\'t installed yet.</string>
+    <string name="hci_opencode_starting">Starting OpenCode…</string>
+    <string name="hci_opencode_start_failed">OpenCode didn\'t start.</string>
+    <string name="hci_opencode_reload">Reload</string>
+    <string name="hci_opencode_stop">Stop OpenCode</string>
+    <string name="hci_opencode_channel">OpenCode Web</string>
+    <string name="hci_opencode_running_title">OpenCode is running</string>
+    <string name="hci_opencode_running_text">Local server for your project, only reachable from this phone.</string>
+    <string name="hci_opencode_settings_title">OpenCode Web</string>
+    <string name="hci_opencode_settings_missing">Not installed · about 60 MB</string>
+    <string name="hci_opencode_update_available">Update</string>
+    <string name="hci_opencode_remove">Remove</string>
+    <string name="hci_size_progress">%1$.1f / %2$.1f MB</string>
+    <string name="hci_opencode_stopped">OpenCode is stopped.</string>
+    <string name="hci_opencode_start">Start OpenCode</string>
+    <string name="hci_opencode_paused_memory">OpenCode paused</string>
+    <string name="hci_agy_code_rejected">Google refused this code (expired or already used). Tap Reconnect with Google and paste the new code.</string>
+    <string name="hci_agy_login_no_confirmation">Antigravity did not confirm the sign-in within 3 minutes. Check your connection, then try again.</string>
+    <string name="hci_agy_session_expired">Antigravity says your Google session has ended. Sign in again.</string>
+    <string name="hci_diag_title">Sign-in log</string>
+    <string name="hci_diag_open">View sign-in log</string>
+    <string name="hci_diag_empty">Empty log</string>
+    <string name="hci_diag_copy">Copy</string>
+    <string name="hci_diag_copied">Log copied</string>
+    <string name="hci_close">Close</string>
+    <string name="hci_composer_signin_needed">Sign in with Google to send requests to Antigravity.</string>
+    <string name="hci_composer_signin_checking">Checking your Google session…</string>
+    <string name="hci_agy_credential_not_saved">Google accepted the sign-in, but Antigravity did not save it on this phone. Tap Reconnect with Google. If it happens again, send the sign-in log.</string>
+    <string name="chat_run_plan_prompt">Go ahead and carry out the plan you proposed.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="other">%d 个操作</item>
+    </plurals>
+    <string name="chatfix_group_open">已展开</string>
+    <string name="chatfix_group_closed">已收起</string>
+    <string name="chatfix_group_show">显示步骤</string>
+    <string name="chatfix_group_hide">隐藏步骤</string>
+    <string name="chatfix_tool_subagent">子代理</string>
+    <string name="chatfix_tool_subagents">子代理管理</string>
+    <string name="chatfix_tool_task">任务</string>
+    <string name="chatfix_fail_refused">已拒绝：此操作未获允许。</string>
+    <string name="chatfix_fail_permission">系统拒绝了访问。</string>
+    <string name="chatfix_fail_not_found">找不到文件或文件夹。</string>
+    <string name="chatfix_fail_command_not_found">Linux 中找不到该命令。</string>
+    <string name="chatfix_fail_timeout">耗时过长：已在时限到达时停止。</string>
+    <string name="chatfix_fail_no_space">手机剩余空间不足。</string>
+    <string name="chatfix_fail_network">没有网络，或无法连接服务器。</string>
+    <string name="chatfix_fail_killed">被系统停止（内存不足或已取消）。</string>
+    <string name="chatfix_fail_task_gone">该任务已经结束。</string>
+    <string name="chatfix_fail_exit_code" formatted="true">命令失败（代码 %1$d）。</string>
+    <string name="chatfix_fail_unknown">失败。原因见详情。</string>
+    <string name="chatfix_action_list">列表</string>
+    <string name="chatfix_action_status">状态</string>
+    <string name="chatfix_action_stop">停止</string>
+</resources>

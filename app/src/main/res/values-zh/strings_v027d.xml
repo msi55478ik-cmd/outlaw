@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v027d_stopped_early">我在完成之前停下了。</string>
+    <string name="v027d_welcome_value">在你的手机里，为你做事的智能体。</string>
+    <string name="v027d_value_1">在手机上编写和修复代码</string>
+    <string name="v027d_value_2">你忙别的时，你的智能体在工作</string>
+    <string name="v027d_value_3">未经你同意，什么都不会发出</string>
+    <string name="v027d_close">关闭</string>
+    <string name="v027d_notif_on">已开启</string>
+    <string name="v027d_notif_off">已关闭</string>
+    <string name="v027d_background_row">后台运行</string>
+    <string name="v027d_what_i_started">我开始做的事</string>
+</resources>

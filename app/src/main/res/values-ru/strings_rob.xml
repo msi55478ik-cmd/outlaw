@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">слишком длинный вывод</string>
+    <string name="rob_storage_full_banner">Хранилище заполнено — чат больше не сохраняется. Освободи место, чтобы продолжить.</string>
+    <string name="rob_storage_full_new_chat">Хранилище заполнено — не удалось создать новый чат. Освободи место и попробуй снова.</string>
+    <string name="rob_chat_damaged">Чат повреждён: его не удалось прочитать. Резервная копия сохранена в приложении.</string>
+    <string name="rob_build_failed_hint">Исправь ошибку ниже и запусти сборку снова.</string>
+    <string name="rob_build_failed_reason">Причина ошибки</string>
+    <string name="rob_storage_full_new_project">Хранилище заполнено — не удалось создать проект. Освободи место и попробуй снова.</string>
+    <string name="rob_storage_full_move">Хранилище заполнено — не удалось переместить чат. Освободи место и попробуй снова.</string>
+    <string name="rob_storage_full_delete_chat">Хранилище заполнено — чат не удалён. Освободи место и попробуй снова.</string>
+</resources>

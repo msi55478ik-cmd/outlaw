@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane D (0.3 design) strings. Every key exists in all 7 locales. -->
+<resources>
+    <string name="d03_tab_web">Web</string>
+    <string name="d03_runtime_subtitle">Linux privado · ARM64</string>
+    <string name="d03_runtime_environment">Ubuntu (sin root)</string>
+    <string name="d03_tools_subtitle">Herramientas instaladas: %1$d</string>
+    <string name="d03_sheet_remembered">Guardado</string>
+    <!-- Chunk 3: conversation drawer (M12). -->
+    <string name="d03_drawer_search_hint">Buscar chats</string>
+    <string name="d03_drawer_search_clear">Borrar búsqueda</string>
+    <string name="d03_drawer_pinned">Fijados</string>
+    <string name="d03_drawer_last_7_days">Últimos 7 días</string>
+    <string name="d03_drawer_archived">Archivados</string>
+    <string name="d03_drawer_archived_empty">No hay chats archivados.</string>
+    <string name="d03_drawer_back">Volver</string>
+    <string name="d03_drawer_empty">Aún no hay chats en este proyecto.</string>
+    <string name="d03_drawer_results">Resultados</string>
+    <string name="d03_drawer_no_results">Sin resultados para «%1$s»</string>
+    <string name="d03_drawer_no_results_hint">Prueba con otra palabra. Se buscan títulos y texto de los mensajes.</string>
+    <string name="d03_chat_rename">Cambiar nombre</string>
+    <string name="d03_chat_rename_title">Cambiar nombre del chat</string>
+    <string name="d03_chat_rename_save">Guardar</string>
+    <string name="d03_chat_pin">Fijar</string>
+    <string name="d03_chat_unpin">Dejar de fijar</string>
+    <string name="d03_chat_archive">Archivar</string>
+    <string name="d03_chat_unarchive">Desarchivar</string>
+    <string name="d03_chat_delete">Eliminar</string>
+    <string name="d03_chat_delete_title">¿Eliminar este chat?</string>
+    <string name="d03_chat_delete_body">«%1$s» y sus mensajes se borrarán de este teléfono. Los archivos del proyecto no cambian.</string>
+    <string name="d03_chat_deleted">Chat eliminado</string>
+    <string name="d03_chat_archived">Chat archivado</string>
+    <string name="d03_chat_archived_label">Archivado</string>
+    <string name="d03_undo">Deshacer</string>
+    <string name="d03_chat_working">El agente está trabajando</string>
+    <string name="d03_chat_options">Opciones</string>
+    <string name="d03_plan_run">Ejecutar</string>
+    <string name="d03_new_chat_after_run">Disponible cuando termine la respuesta actual</string>
+    <string name="d03_nav_chat">Chat</string>
+</resources>

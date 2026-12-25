@@ -1,0 +1,6 @@
+config_version=5
+"autoload\u002fX"="*res://m.gd"
+
+[application]
+
+config/name="t"

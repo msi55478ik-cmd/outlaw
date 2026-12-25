@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane V1: French voice input, voice commands, read-aloud (FINAL_SCOPE 18, MASTER_SPEC 6.6). -->
+<resources>
+    <string name="v1_mic_start">बोलकर लिखें</string>
+    <string name="v1_mic_stop">बोलकर लिखना रोकें</string>
+    <string name="v1_mic_unavailable">बोलकर लिखना उपलब्ध नहीं</string>
+    <string name="v1_listening">सुन रहा हूँ…</string>
+    <string name="v1_heard">“%1$s”: %2$s</string>
+    <string name="v1_did_allow">एक बार अनुमति दी</string>
+    <string name="v1_did_deny">मना किया</string>
+    <string name="v1_did_stop">रोका जा रहा है</string>
+    <string name="v1_did_resume">फिर शुरू</string>
+    <string name="v1_nothing_no_card">स्क्रीन पर कोई अनुरोध नहीं, कुछ नहीं किया</string>
+    <string name="v1_nothing_card_changed">आपके बोलते समय अनुरोध बदल गया, कुछ नहीं किया: कार्ड पर टैप करें</string>
+    <string name="v1_nothing_several_cards">स्क्रीन पर कई अनुरोध, कुछ नहीं किया: सही कार्ड पर टैप करें</string>
+    <string name="v1_nothing_no_run">कुछ नहीं चल रहा</string>
+    <string name="v1_nothing_no_resume">फिर शुरू करने को कुछ नहीं</string>
+    <string name="v1_err_no_match">समझ नहीं आया। माइक पर टैप करके फिर कोशिश करें।</string>
+    <string name="v1_err_network">बोलकर लिखने के लिए नेटवर्क बहुत धीमा है। बिना नेटवर्क के लिए Android सेटिंग में ऑफ़लाइन आवाज़ इंस्टॉल करें।</string>
+    <string name="v1_err_busy">वाक् सेवा व्यस्त है। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="v1_err_audio">माइक्रोफ़ोन इस्तेमाल नहीं हो सका।</string>
+    <string name="v1_err_language">इस फ़ोन पर यह भाषा बोलकर लिखने के लिए उपलब्ध नहीं है।</string>
+    <string name="v1_err_other">बोलकर लिखना रुक गया।</string>
+    <string name="v1_no_recognizer">इस फ़ोन पर वाक् पहचान सेवा नहीं है, इसलिए बोलकर लिखना उपलब्ध नहीं।</string>
+    <string name="v1_mic_denied">बोलकर लिखने के लिए माइक्रोफ़ोन चाहिए।</string>
+    <string name="v1_mic_denied_forever">माइक्रोफ़ोन अवरुद्ध है। बोलकर लिखने के लिए ऐप सेटिंग में अनुमति दें।</string>
+    <string name="v1_open_settings">सेटिंग</string>
+    <string name="v1_mic_rationale_title">बोलकर लिखने के लिए माइक्रोफ़ोन</string>
+    <string name="v1_mic_rationale_body">Outlaw केवल तब सुनता है जब माइक बटन चालू हो। आपकी आवाज़ इस फ़ोन की वाक् पहचान को जाती है (आवाज़ इंस्टॉल हो तो ऑफ़लाइन)। अनुरोध कार्ड स्क्रीन पर हो तो आप «autorise», «refuse», «stop» या «reprends» भी कह सकते हैं: यह ठीक उस बटन को दबाने जैसा है।</string>
+    <string name="v1_mic_rationale_continue">जारी रखें</string>
+    <string name="v1_mic_rationale_later">अभी नहीं</string>
+    <string name="v1_read_aloud">पढ़कर सुनाएँ</string>
+    <string name="v1_read_stop">पढ़ना रोकें</string>
+    <string name="v1_read_unavailable">इस फ़ोन पर टेक्स्ट-टू-स्पीच आवाज़ नहीं है।</string>
+    <string name="v1_install_speech">इंस्टॉल करें</string>
+</resources>

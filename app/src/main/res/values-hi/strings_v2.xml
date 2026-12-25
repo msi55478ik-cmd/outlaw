@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 2.0 (Guest 2026-10-25): Apple-grade redesign, Agents space, action cards -->
+    <string name="v2_agents_title">एजेंट</string>
+    <string name="v2_agents_back">Outlaw</string>
+    <string name="v2_agents_tab_chat">चैट</string>
+    <string name="v2_agents_tab_tasks">कार्य</string>
+    <string name="v2_agents_footer">हर एजेंट की अपनी मेमोरी है और वह बैकग्राउंड में काम करता है। उसके टूल अब भी अनुमति माँगते हैं।</string>
+    <string name="v2_agents_running">चल रहा है</string>
+    <string name="v2_agents_running_bg">चल रहा है</string>
+    <string name="v2_agents_idle">आराम में</string>
+    <string name="v2_agents_empty_title">तुम्हारे एजेंट</string>
+    <string name="v2_agents_create_first">एजेंट बनाएँ</string>
+    <string name="v2_agents_no_task">कोई कार्य नहीं</string>
+    <string name="v2_agents_running_header">चल रहे</string>
+    <string name="v2_agents_done_header">पहले</string>
+    <string name="v2_agent_tpl_review_name">समीक्षक</string>
+    <string name="v2_agent_tpl_review_role">हर बदलाव की समीक्षा करता है, बग और जोखिम भरे बदलाव ढूँढता है, सुधार सुझाता है।</string>
+    <string name="v2_agent_tpl_tests_name">टेस्टर</string>
+    <string name="v2_agent_tpl_tests_role">टेस्ट लिखता और चलाता है, बताता है क्या फेल हुआ और क्यों।</string>
+    <string name="v2_agent_tpl_watch_name">पहरेदार</string>
+    <string name="v2_agent_tpl_watch_role">बिल्ड और डिपेंडेंसी पर नज़र रखता है, टूटने से पहले चेताता है।</string>
+    <string name="v2_agent_name_hint">एजेंट का नाम</string>
+    <string name="v2_agents_create_title">नया एजेंट</string>
+    <string name="v2_agents_templates">इससे शुरू करें</string>
+    <string name="v2_agents_identity">पहचान</string>
+    <string name="v2_agent_name_label">नाम</string>
+    <string name="v2_agent_role_label">भूमिका</string>
+    <string name="v2_agent_role_hint">भूमिका</string>
+    <string name="v2_agents_look">अवतार</string>
+    <string name="v2_agents_create_button">एजेंट बनाएँ</string>
+    <string name="v2_agent_task_hint">%1$s के लिए कार्य</string>
+    <string name="v2_agent_memory">मेमोरी</string>
+    <string name="v2_agent_memory_empty">अभी कुछ नहीं</string>
+    <string name="v2_agent_memory_save">मेमोरी सहेजें</string>
+    <string name="v2_agent_delete">एजेंट हटाएँ</string>
+    <string name="v2_agent_send">कार्य दें</string>
+    <string name="v2_action_proposed">एजेंट का प्रस्ताव</string>
+    <string name="v2_action_to">प्रति: %1$s</string>
+    <string name="v2_action_later">अभी नहीं</string>
+    <string name="v2_action_send">भेजें</string>
+    <string name="v2_action_sent">स्वीकृत, एजेंट आगे बढ़ता है</string>
+    <string name="v2_action_postponed">बाद के लिए रखा</string>
+    <string name="v2_memory_note_title">याद रखें</string>
+    <string name="v2_action_go">स्वीकृत: %1$s. आगे बढ़ो।</string>
+</resources>

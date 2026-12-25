@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane PB1 (PB1-3): the native engine's own words (EngineTexts). -->
+<resources>
+    <string name="pb1_meter_k">%1$.1f k</string>
+    <string name="pb1_meter">%1$s 个令牌 · %2$.1f MB · $%3$.2f</string>
+    <string name="pb1_meter_cache">缓存 %1$d</string>
+    <string name="pb1_over_tokens">令牌</string>
+    <string name="pb1_over_cost">费用</string>
+    <string name="pb1_over_data">数据</string>
+    <string name="pb1_cmd_cost">会话计量：%1$s</string>
+    <string name="pb1_not_measured">未计量</string>
+    <string name="pb1_cmd_compact">/compact：接近上限时会自动总结上下文；要立即总结，请在对话菜单中使用“总结”。</string>
+    <string name="pb1_cmd_undo">/undo：在对话中对最近的修改（恢复点）使用“撤销”。</string>
+    <string name="pb1_cmd_model">/model：在输入框的选择器中选择模型。</string>
+    <string name="pb1_bang_refused">（已拒绝：命令未运行）</string>
+    <string name="pb1_shell_unavailable">Shell 不可用</string>
+    <string name="pb1_refused">已拒绝</string>
+    <string name="pb1_error">错误</string>
+    <string name="pb1_hunks_all_rejected">修改已拒绝（%1$d 个块）</string>
+    <string name="pb1_hunks_some_rejected">已拒绝 %1$d 个块</string>
+    <string name="pb1_hunks_stale">修改未应用：审阅后文件已更改</string>
+    <string name="pb1_disk_free">可用 %1$.1f GB</string>
+    <string name="pb1_disk_freed">已释放 %1$.0f MB</string>
+    <string name="pb1_disk_free_of">可用 %1$.1f GB，共 %2$.1f GB</string>
+    <string name="pb1_compact_busy">运行进行中无法总结：运行结束后请再次发送 /compact。</string>
+</resources>

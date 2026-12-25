@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L, 0.4 (L5): sessions, background runs, notifications. -->
+<resources>
+    <string name="l5_attachments_only_prompt">Посмотри прикреплённые файлы.</string>
+    <string name="l5_sent_in_other_chat">Сообщение отправлено в «%1$s»</string>
+    <string name="l5_queued_behind_chat">В очереди</string>
+    <string name="l5_resume_prompt">Предыдущий запуск прервался до завершения (телефон остановил приложение). Проверь текущее состояние файлов и продолжи задачу с того места, где остановился.</string>
+    <string name="l5_notif_working">Outlaw работает… · %1$s</string>
+    <string name="l5_notif_done">Готово · %1$s</string>
+    <string name="l5_notif_failed">Ошибка · %1$s</string>
+    <string name="l5_notif_open">Нажми, чтобы открыть беседу.</string>
+    <string name="l5_notif_ask_title">Сообщить, когда закончит?</string>
+    <string name="l5_notif_ask_allow">Разрешить</string>
+    <string name="l5_notif_ask_later">Не сейчас</string>
+    <plurals name="l5_notif_queued">
+        <item quantity="one">%d сообщение ждёт</item>
+        <item quantity="few">%d сообщения ждут</item>
+        <item quantity="many">%d сообщений ждут</item>
+        <item quantity="other">%d сообщения ждут</item>
+    </plurals>
+
+    <!-- L6: Ubuntu 24.04 upgrade -->
+    <string name="l04_linux_upgrade_title">Доступно обновление Linux</string>
+    <string name="l04_linux_upgrade_action">Обновить</string>
+    <string name="l04_linux_upgrade_later">Позже</string>
+    <string name="l04_linux_upgrade_switching">Переход на новый Linux…</string>
+    <string name="l04_linux_upgrade_done">%1$s готова</string>
+    <string name="l04_linux_upgrade_rolled_back">Обновление не удалось, прежний Linux возвращён без изменений. Подробности: %1$s</string>
+    <string name="l04_linux_upgrade_no_space">Недостаточно места: нужно %1$s свободных (сейчас %2$s).</string>
+    <string name="l04_linux_upgrade_failed">Обновление прервано: %1$s. Ничего не изменилось.</string>
+    <string name="l04_linux_upgrade_stacks_failed">%1$s готова, но %2$s не удалось переустановить. Повторите в настройках.</string>
+    <string name="l04_linux_upgrade_busy">Остановите агента, терминал или сборку перед обновлением.</string>
+    <string name="l04_linux_env_label">%1$s (без root)</string>
+    <string name="l04_linux_upgrade_wait">Обновление…</string>
+    <string name="l8_restore_waiting_approval">Ждал твоего разрешения</string>
+    <string name="l8_older_messages">Предыдущие сообщения (%1$d)</string>
+    <string name="fl4_guard_failed">Режим «Спрашивать перед командами» включён, но его защиту не удалось вернуть в этом проекте. Ничего не запущено. Выключи режим или попробуй снова.</string>
+    <string name="fl4_linux_upgrade_notice">Обновление Linux…</string>
+    <string name="fl4_trust_needed">В этом проекте есть свои автоправила, которые запускаются вместе с агентом. Проверь их и доверься проекту, затем попробуй снова. Ничего не запущено.</string>
+    <string name="fl4_trust_title">Доверять этому проекту?</string>
+    <string name="fl4_trust_action">Доверять</string>
+    <string name="fl4_new_chat_while_running">Другой чат продолжает работу; твоё сообщение подождёт своей очереди</string>
+    <string name="fl5_block_title_verify">Google должен подтвердить ваш аккаунт, прежде чем вы сможете пользоваться Antigravity</string>
+    <string name="fl5_block_title">Google пока не даёт доступ к Antigravity</string>
+    <string name="fl5_block_body">Google отказал в доступе</string>
+    <string name="fl5_block_no_link">В журнале Antigravity нет ссылки для подтверждения: кнопка откроет ваш аккаунт Google.</string>
+    <string name="fl5_block_verify">Подтвердить аккаунт</string>
+    <string name="fl5_block_switch">Сменить аккаунт</string>
+    <string name="fl5_block_retry_checked">Я подтвердил, повторить</string>
+    <string name="fl5_show_all">Показать всё</string>
+    <string name="fl5_show_less">Свернуть</string>
+    <string name="fl5_link_copied">Нет браузера: ссылка скопирована</string>
+    <string name="fl5_stop_not_eligible">Google должен подтвердить ваш аккаунт, прежде чем вы сможете пользоваться Antigravity.</string>
+    <string name="fl5_custom_model">Своя модель…</string>
+    <string name="fl5_custom_model_hint">ID модели</string>
+    <string name="fl5_custom_model_use">Использовать</string>
+    <string name="fl5_block_how">Откройте её в браузере с тем же аккаунтом Google, завершите подтверждение, вернитесь и нажмите «Я подтвердил, повторить».</string>
+    <string name="fl5_account_check">Проверка аккаунта…</string>
+    <string name="fl5_account_check_skip">Пропустить</string>
+    <string name="fl5_block_more">Если Google показывает QR-код, отсканируйте его другим телефоном или нажмите «Отправить SMS». Он может также запросить возраст (myaccount.google.com/age-verification) или проверку оповещения безопасности (myaccount.google.com/security).</string>
+    <string name="rel043_claude_approvals_unavailable">Теперь Claude Code спрашивает тебя перед каждой командой или правкой файла, но подтверждения Outlaw ещё не готовы. Ничего не запущено. Дождись, пока Linux запустится, и попробуй снова.</string>
+</resources>

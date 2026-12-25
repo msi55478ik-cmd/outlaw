@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.1, lane V (résultats) : plein écran, lecteur PDF, export PDF, navigateur intégré, commenter une capture, graphiques. -->
+<resources>
+    <string name="v021v_full_screen">全屏</string>
+    <string name="v021v_export_pdf">导出为 PDF</string>
+    <string name="v021v_share">分享</string>
+    <string name="v021v_close">关闭</string>
+    <string name="v021v_reply_title">回复</string>
+    <string name="v021v_pdf_page">第 %1$d 页，共 %2$d 页</string>
+    <string name="v021v_pdf_unreadable">此 PDF 无法在这里打开。</string>
+    <string name="v021v_open_with">用其他应用打开</string>
+    <string name="v021v_web_back">后退</string>
+    <string name="v021v_web_forward">前进</string>
+    <string name="v021v_web_reload">重新加载</string>
+    <string name="v021v_web_open_out">在浏览器中打开</string>
+    <string name="v021v_web_secure">安全连接</string>
+    <string name="v021v_web_not_secure">连接不安全</string>
+    <string name="v021v_web_loading">加载中…</string>
+    <string name="v021v_web_cite">引用</string>
+    <string name="v021v_web_cite_empty">请先选择一段文字</string>
+    <string name="v021v_comment">评论</string>
+    <string name="v021v_comment_hint">拖动以框选区域</string>
+    <string name="v021v_comment_note_hint">你对这个区域的备注</string>
+    <string name="v021v_comment_add">添加到消息</string>
+    <string name="v021v_comment_cancel">取消</string>
+    <string name="v021v_zone_tl">左上</string>
+    <string name="v021v_zone_tc">上方中间</string>
+    <string name="v021v_zone_tr">右上</string>
+    <string name="v021v_zone_ml">左侧中间</string>
+    <string name="v021v_zone_c">中间</string>
+    <string name="v021v_zone_mr">右侧中间</string>
+    <string name="v021v_zone_bl">左下</string>
+    <string name="v021v_zone_bc">下方中间</string>
+    <string name="v021v_zone_br">右下</string>
+    <string name="v021v_quote_image">截图中%1$s区域：%2$s</string>
+    <string name="v021v_quote_image_named">截图 %1$s 中%2$s区域：%3$s</string>
+    <string name="v021v_quote_page">在页面 %1$s 上：“%2$s”</string>
+    <string name="v021v_chart_bar">柱状图</string>
+    <string name="v021v_chart_line">折线图</string>
+    <string name="v021v_chart_pie">饼图</string>
+    <string name="v021v_chart_a11y">%1$s：%2$s。%3$s</string>
+    <string name="v021v_chart_open">全屏打开图表</string>
+    <string name="v021v_export_failed">导出失败，请重试。</string>
+    <string name="v021v_pdf_title">回复</string>
+    <string name="v021v_web_page_a11y">网页：%1$s</string>
+    <string name="v021v_quote_whole">截图中：%1$s</string>
+    <string name="v021v_quote_whole_named">截图 %1$s 中：%2$s</string>
+</resources>

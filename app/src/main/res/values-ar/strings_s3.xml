@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane S3 « Feuilles + MCP »: the project's tools as Outlaw sheets over the Fil; the project's own MCP servers. -->
+<resources>
+    <string name="s3_tool_mcp">خوادم MCP</string>
+    <string name="s3_sheet_close">إغلاق</string>
+    <string name="s3_sheet_opencode">OpenCode ويب</string>
+</resources>

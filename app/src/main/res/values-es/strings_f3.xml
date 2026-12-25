@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f3_update_available">Actualización disponible</string>
+    <string name="f3_vault_save_failed">No se ha guardado</string>
+    <string name="f3_acp_key_refused">%1$s: clave rechazada. Cámbiala en Motores.</string>
+    <string name="f3_acp_quota">%1$s: límite alcanzado para esta clave.</string>
+    <string name="f3_acp_key_missing">%1$s: añade tu clave en Motores.</string>
+    <string name="f3_acp_policy_blocked">%1$s: una regla del sistema bloquea el inicio.</string>
+    <string name="f3_acp_settings_unwritable">%1$s: no se pudieron guardar los ajustes.</string>
+</resources>

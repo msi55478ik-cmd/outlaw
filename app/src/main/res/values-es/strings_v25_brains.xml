@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v25 vrais cerveaux: the agent's Mémoire (what it learned, its invented life, the real cases) and what Outlaw learned on the phone. -->
+<resources>
+    <string name="v25_learned_title">Lo que aprendí</string>
+    <string name="v25_learned_none">Nada por ahora</string>
+    <string name="v25_learning_switch">Aprender de mis tareas</string>
+    <string name="v25_lesson_error">Error corregido</string>
+    <string name="v25_forget">Olvidar</string>
+    <string name="v25_souvenirs_title">Recuerdos</string>
+    <string name="v25_invented_life">Vida inventada</string>
+    <string name="v25_souvenir_retained">Lo que me llevé</string>
+    <string name="v25_souvenir_unless">Salvo</string>
+    <string name="v25_real_cases">Casos reales</string>
+    <string name="v25_learned_here">Aprendido en este teléfono</string>
+    <string name="v25_fact_use">%1$s en lugar de %2$s</string>
+    <string name="v25_fact_private">%1$s: valor privado</string>
+    <string name="v25_fact_value">%1$s: %2$s</string>
+    <string name="v25_forget_confirm">¿Olvidar este recuerdo?</string>
+    <string name="v25_read_all">Leer todo</string>
+    <plurals name="v25_learned_new">
+        <item quantity="one">%d nueva esta semana</item>
+        <item quantity="many">%d nuevas esta semana</item>
+        <item quantity="other">%d nuevas esta semana</item>
+    </plurals>
+</resources>

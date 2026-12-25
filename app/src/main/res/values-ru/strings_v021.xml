@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">Отправится после этого шага</string>
+    <string name="v021_send_now">Отправить сейчас</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">Вернуть предыдущую версию</string>
+    <string name="v021_update_all">Обновить все</string>
+    <string name="v021_rolled_back">%1$s возвращён к предыдущей версии</string>
+    <string name="v021_rollback_failed">%1$s не удалось вернуть; текущая версия сохранена</string>
+    <string name="v021_auto_chip_a11y">Режим «%1$s» включён: действия выполняются без вопросов. Нажмите, чтобы выключить</string>
+    <string name="v021_cmd_grill">Задаёт вопросы, пока идея не станет ясной</string>
+    <string name="v021_cmd_schedule">Запускает задачу по расписанию</string>
+    <string name="v021_cmd_btw">Вопрос в сторону, не прерывая работу</string>
+    <string name="v021_cmd_compact">Сжимает разговор и продолжает</string>
+    <string name="v021_btw_title">Вопрос в сторону</string>
+    <string name="v021_btw_after_step">Отвечу, как только закончится текущий шаг</string>
+    <string name="v021_btw_thinking">Смотрю…</string>
+    <string name="v021_btw_none">Ответа нет. Спросите ещё раз чуть позже.</string>
+    <string name="v021_btw_note">Не добавляется в разговор</string>
+    <string name="v021_btw_close">Закрыть</string>
+    <string name="v021_shield_a11y">Разрешения: %1$s. Нажмите, чтобы изменить</string>
+    <string name="v021_level_plan">План</string>
+    <string name="v021_hint_prudent">Спрашивает перед каждым действием</string>
+    <string name="v021_hint_auto">Безопасное выполняется; рискованное спрашивает</string>
+    <string name="v021_hint_plan">Пишет план, ничего не меняет</string>
+    <string name="v021_recommended_option">%1$s · рекомендуется</string>
+    <string name="v021_running_one">Выполняется 1 задача</string>
+    <string name="v021_running_many">Выполняется задач: %1$d</string>
+    <string name="v021_expanded">развёрнуто</string>
+    <string name="v021_collapsed">свёрнуто</string>
+    <string name="v021_stop">Остановить</string>
+    <string name="v021_stop_named">Остановить: %1$s</string>
+    <string name="v021_running_summary">Сжатие разговора</string>
+    <string name="v021_running_review">Повторная проверка ответа</string>
+</resources>

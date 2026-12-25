@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-B: MCP OAuth (Higgsfield) and Blender (PC) -->
+<resources>
+    <string name="mcpxb_oauth_connected_as">متصل — %1$s</string>
+    <string name="mcpxb_oauth_connected">متصل</string>
+    <string name="mcpxb_oauth_disconnected">غير متصل</string>
+    <string name="mcpxb_oauth_reauth">سجّل الدخول مجددًا</string>
+    <string name="mcpxb_oauth_unavailable">تسجيل الدخول غير متاح حاليًا</string>
+    <string name="mcpxb_oauth_connecting">جارٍ الاتصال…</string>
+    <string name="mcpxb_oauth_account">الحساب</string>
+    <string name="mcpxb_oauth_server">الخادم</string>
+    <string name="mcpxb_oauth_connect">تسجيل الدخول</string>
+    <string name="mcpxb_oauth_reconnect">تسجيل الدخول مجددًا</string>
+    <string name="mcpxb_oauth_retry">إعادة المحاولة</string>
+    <string name="mcpxb_oauth_disconnect">تسجيل الخروج</string>
+    <string name="mcpxb_oauth_close">إغلاق</string>
+    <string name="mcpxb_oauth_failed">لم يكتمل تسجيل الدخول. حاول مجددًا.</string>
+    <string name="mcpxb_oauth_unavailable_note">لا يقبل Higgsfield تسجيل دخول Outlaw بعد. لم يُحفظ شيء.</string>
+    <string name="mcpxb_oauth_ask">كل استدعاء لـ %1$s يطلب موافقتك.</string>
+    <string name="mcpxb_blender_title">Blender (الحاسوب)</string>
+    <string name="mcpxb_blender_not_set">العنوان مطلوب</string>
+    <string name="mcpxb_blender_section_address">عنوان الحاسوب</string>
+    <string name="mcpxb_blender_host">المضيف</string>
+    <string name="mcpxb_blender_port">المنفذ</string>
+    <string name="mcpxb_blender_address_footnote">عنوان Tailscale — 100.x.y.z</string>
+    <string name="mcpxb_blender_test">اختبار الاتصال</string>
+    <string name="mcpxb_blender_testing">جارٍ الاختبار…</string>
+    <string name="mcpxb_blender_test_ok">متصل · الأدوات: %1$d</string>
+    <string name="mcpxb_blender_test_failed">لا رد: تأكد من أن الجسر يعمل على الحاسوب وأن الهاتف على الشبكة نفسها.</string>
+    <string name="mcpxb_blender_section_howto">كيف تربط Blender</string>
+    <string name="mcpxb_blender_step1">إضافة MCP ‏←‏ Connect</string>
+    <string name="mcpxb_blender_step2">شغّل الجسر</string>
+    <string name="mcpxb_blender_step_tailscale">‏Tailscale فقط، وليس Wi-Fi أبدًا</string>
+    <string name="mcpxb_blender_step3">عنوان Tailscale</string>
+    <string name="mcpxb_blender_safe_mode">يستطيع Blender تشغيل كود Python على حاسوبك. لا تشغّل الجسر أبدًا على 0.0.0.0 ولا تفتحه لشبكة Wi-Fi: يمكن لأي شخص على تلك الشبكة استخدامه دون أن يسألك. أبقِ BLENDER_MCP_SAFE_MODE=1، وشاركه عبر Tailscale فقط (أو نفق SSH)، وأطفئ « Blender (الحاسوب) » حين لا تستخدمه.</string>
+    <string name="mcpxb_copy">نسخ</string>
+</resources>

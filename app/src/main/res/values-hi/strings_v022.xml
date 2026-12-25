@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v022_key_lock">आपके फ़ोन पर एन्क्रिप्टेड · चैट में कभी नहीं दिखती</string>
+    <string name="v022_key_save">सहेजें</string>
+    <string name="v022_key_cancel">रद्द करें</string>
+    <string name="v022_key_saved">%1$s की कुंजी सहेजी गई</string>
+    <string name="v022_key_edit">बदलें</string>
+    <string name="v022_key_from">%1$s ने माँगी</string>
+    <string name="v022_key_in_vault">तिजोरी में</string>
+    <string name="v022_live_thinks">सोच रहा है…</string>
+    <string name="v022_live_searches">खोज रहा है…</string>
+    <string name="v022_live_reads">आपका प्रोजेक्ट देख रहा है…</string>
+    <string name="v022_live_types">लिख रहा है…</string>
+    <string name="v022_live_edits">बदलाव कर रहा है…</string>
+    <string name="v022_live_runs">इस पर काम कर रहा है…</string>
+    <string name="v022_live_checks">जाँच रहा है…</string>
+    <string name="v022_live_browses">ब्राउज़ कर रहा है…</string>
+    <string name="v022_live_works">काम कर रहा है…</string>
+    <string name="v022_agents_home">Outlaw पर वापस</string>
+    <string name="v022_agents_main">मुख्य एजेंट</string>
+    <string name="v022_key_used_by">%1$s इस्तेमाल करता है</string>
+    <string name="v022_key_remove">हटाएँ</string>
+    <string name="v022_live_reads_many">आपका प्रोजेक्ट देख रहा है…</string>
+    <string name="v022_live_tests">जाँच रहा है कि सब चलता है…</string>
+    <string name="v022_live_waits">आपके जवाब का इंतज़ार</string>
+    <string name="v022_step_dir">%1$s फ़ोल्डर देखा</string>
+    <string name="v022_step_project">प्रोजेक्ट देखा</string>
+    <string name="v022_step_read">%1$s पढ़ा</string>
+    <string name="v022_step_search_project">प्रोजेक्ट में “%1$s” खोजा</string>
+    <string name="v022_step_search_web">वेब पर “%1$s” खोजा</string>
+    <string name="v022_step_tests">टेस्ट चलाए</string>
+    <string name="v022_step_edited">%1$s बदला</string>
+    <string name="v022_step_changes">बदलाव देखे</string>
+    <string name="v022_step_commit">बदलाव सहेजे</string>
+    <string name="v022_step_fetched">%1$s खोला</string>
+    <string name="v022_step_browsed">%1$s ब्राउज़ किया</string>
+    <string name="v022_step_browsed_web">वेब ब्राउज़ किया</string>
+    <string name="v022_step_thought">सोचा</string>
+    <string name="v022_copy">कॉपी करें</string>
+    <string name="v022_worked_for">%1$s काम किया</string>
+    <string name="v022_steps_title">चरण</string>
+    <plurals name="v022_step_dirs">
+        <item quantity="one">%d फ़ोल्डर देखा</item>
+        <item quantity="other">%d फ़ोल्डर देखे</item>
+    </plurals>
+    <plurals name="v022_step_files_read">
+        <item quantity="one">%d फ़ाइल पढ़ी</item>
+        <item quantity="other">%d फ़ाइलें पढ़ीं</item>
+    </plurals>
+    <plurals name="v022_step_searches">
+        <item quantity="one">प्रोजेक्ट में %d बार खोजा</item>
+        <item quantity="other">प्रोजेक्ट में %d बार खोजा</item>
+    </plurals>
+    <plurals name="v022_step_web_searches">
+        <item quantity="one">वेब पर %d बार खोजा</item>
+        <item quantity="other">वेब पर %d बार खोजा</item>
+    </plurals>
+    <plurals name="v022_step_files_edited">
+        <item quantity="one">%d फ़ाइल बदली</item>
+        <item quantity="other">%d फ़ाइलें बदलीं</item>
+    </plurals>
+    <plurals name="v022_step_pages">
+        <item quantity="one">%d पेज खोला</item>
+        <item quantity="other">%d पेज खोले</item>
+    </plurals>
+    <plurals name="v022_step_commands">
+        <item quantity="one">%d कमांड चलाई</item>
+        <item quantity="other">%d कमांड चलाईं</item>
+    </plurals>
+</resources>

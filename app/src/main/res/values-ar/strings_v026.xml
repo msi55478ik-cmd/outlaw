@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v026_room_channel">الغرف</string>
+    <string name="v026_room_loop_title">%1$s و%2$s يدوران في حلقة</string>
+    <string name="v026_room_loop_text">تبادلا الردّ ثلاث مرات دون تقدّم. القرار لك.</string>
+    <string name="v026_team_mention_agent">%1$s يسلّمك العمل على التذكرة «%2$s»: %3$s</string>
+    <string name="v026_team_mention_person">في تذكرة الفريق «%1$s»، يُطلب منك: %2$s</string>
+    <string name="v026_copy_title">نسخة من المشروع</string>
+    <string name="v026_copy_where">الفرع %1$s، المجلد %2$s</string>
+    <string name="v026_copy_none">لا توجد نسخة بعد. تُنشأ في أول مرة يعمل فيها %1$s على مشروع يتتبّعه git.</string>
+    <string name="v026_copy_create">إنشاء نسخته</string>
+    <string name="v026_copy_changes">الملفات المعدّلة: %1$d، الأسطر +%2$d −%3$d</string>
+    <string name="v026_copy_dirty">غير محفوظ بعد: %1$d</string>
+    <string name="v026_copy_up_to_date">لا شيء للدمج: النسخة مطابقة للمشروع.</string>
+    <string name="v026_copy_compare">مقارنة</string>
+    <string name="v026_copy_merge">دمج</string>
+    <string name="v026_copy_merge_title">دمج عمل %1$s في المشروع؟</string>
+    <string name="v026_copy_merge_body">تُحفظ تغييراته باسمه ثم تُدمج في إيداع واحد. لا يُرسل شيء عبر الإنترنت.</string>
+    <string name="v026_copy_later">ليس الآن</string>
+    <string name="v026_copy_merged">تم الدمج: %1$d ملفات.</string>
+    <string name="v026_copy_conflict">تعارض في %1$s: لم يُدمج أي شيء. اطلب من %2$s البدء من جديد انطلاقًا من المشروع.</string>
+    <string name="v026_copy_no_git">هذا المشروع لا يتتبّعه git، لذا لا توجد نسخة.</string>
+    <string name="v026_copy_no_commit">لا يوجد إيداع في المشروع بعد: احفظه مرة واحدة ثم يمكن إنشاء النسخة.</string>
+    <string name="v026_copy_no_linux">لم يُثبَّت Linux بعد: النسخة تحتاج إليه.</string>
+    <string name="v026_copy_git_failed">رفض git العملية، ولم يتغيّر شيء.</string>
+    <string name="v026_copy_brief">نسختك من المشروع: %1$s (الفرع %2$s). اعمل وأودِع فقط في هذا المجلد؛ سيدمج الشخص عملك.</string>
+    <string name="v026_copy_delete_too">احذف أيضًا نسخته من المشروع (يبقى العمل غير المدموج في فرعه)</string>
+    <string name="v026_copy_commit">عمل %1$s</string>
+    <!-- 0.2.6 item 2: rows of a dashboard table beyond the first ten. -->
+    <plurals name="v026_table_more">
+        <item quantity="zero">لا صفوف أخرى</item>
+        <item quantity="one">صف واحد آخر</item>
+        <item quantity="two">صفان آخران</item>
+        <item quantity="few">%d صفوف أخرى</item>
+        <item quantity="many">%d صفًا آخر</item>
+        <item quantity="other">%d صف آخر</item>
+    </plurals>
+    <!-- 0.2.6 item 3: answering MausBot from its notification and from « À traiter ». -->
+    <string name="v026_mausbot_allow">سماح</string>
+    <string name="v026_mausbot_deny">رفض</string>
+    <string name="v026_mausbot_reply">ردّ</string>
+    <string name="v026_mausbot_done">تم</string>
+    <string name="v026_mausbot_answer_hint">إجابتك</string>
+    <string name="v026_mausbot_send">إرسال</string>
+    <string name="v026_mausbot_sent">أُرسل إلى %1$s</string>
+    <string name="v026_mausbot_not_sent">لم يُرسل: لم يقبله MausBot. أعد المحاولة أو افتح MausBot.</string>
+</resources>

@@ -1,0 +1,237 @@
+verdict	statut	via	url	mots_trouves	mots_testes	retenu
+OK	200	direct	https://about.codecov.io/security-update/	Codecov|Bash Uploader	Codecov|Bash Uploader	oui
+OK	200	direct	https://circleci.com/blog/jan-4-2023-incident-report/	CircleCI|rotate	CircleCI|session token|rotate	oui
+OK	200	direct	https://github.blog/news-insights/company-news/security-alert-stolen-oauth-user-tokens/	OAuth|Heroku|Travis	OAuth|Heroku|Travis	oui
+OK	200	direct	https://www.capitalone.com/digital/facts2019/	Capital One|2019	Capital One|2019	oui
+OK	200	direct	https://logging.apache.org/security.html	Log4j|JNDI	Log4j|JNDI	oui
+OK	200	direct	https://github.com/Marak/colors.js/issues/285	colors|liberty	colors|liberty	oui
+OK	200	direct	https://github.com/advisories/GHSA-97m3-w2cp-4xx6	node-ipc	node-ipc|peacenotwar	oui
+OK	200	direct	https://github.com/dominictarr/event-stream/issues/116	flatmap-stream|event-stream	flatmap-stream|event-stream	oui
+OK	200	direct	https://www.openwall.com/lists/oss-security/2024/03/29/4	xz|liblzma|sshd	xz|liblzma|sshd	oui
+OK	200	direct	https://pytorch.org/blog/compromised-nightly-dependency/	torchtriton|PyPI	torchtriton|PyPI	oui
+OK	200	direct	https://heartbleed.com/	Heartbleed|OpenSSL	Heartbleed|OpenSSL	oui
+OK	200	direct	https://github.blog/news-insights/company-news/we-updated-our-rsa-ssh-host-key/	RSA|host key	RSA|host key	oui
+OK	200	direct	https://www.cisa.gov/news-events/alerts/2025/03/18/supply-chain-compromise-third-party-tj-actionschanged-files-cve-2025-30066-and-reviewdogaction	tj-actions|CVE-2025-30066	tj-actions|CVE-2025-30066	oui
+OK	200	direct	https://blog.gitguardian.com/toyota-accidently-exposed-a-secret-key-publicly-on-github-for-five-years/	Toyota|GitHub|T-Connect	Toyota|GitHub|T-Connect	oui
+OK	200	direct	https://github.com/advisories/GHSA-4x49-vf9v-38px	debug|chalk	debug|chalk	oui
+OK	200	direct	https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/	Okta|service account|Chrome	Okta|service account|Chrome	oui
+OK	200	direct	https://blog.cloudflare.com/thanksgiving-2023-security-incident/	Okta|Atlassian|rotate	Okta|Atlassian|rotate	oui
+OK	200	direct	https://www.cisa.gov/sites/default/files/2025-03/CSRBReviewOfTheSummer2023MEOIntrusion508.pdf	Storm-0558|signing key	Storm-0558|signing key	oui
+OK	200	direct	https://www.wiz.io/blog/38-terabytes-of-private-data-accidentally-exposed-by-microsoft-ai-researchers	38TB|SAS	38TB|SAS	oui
+OK	200	direct	https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a	MOVEit|CL0P	MOVEit|CL0P	oui
+OK	200	direct	https://blog.cloudflare.com/2022-07-sms-phishing-attacks/	Twilio|FIDO2|security keys	Twilio|FIDO2|security keys	oui
+WEAK	200	direct	https://www.mandiant.com/resources/blog/unc5537-snowflake-data-theft-extortion		Snowflake|UNC5537|MFA	non
+OK	200	direct	https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion	Snowflake|UNC5537|MFA	Snowflake|UNC5537|MFA	oui
+WEAK	200	direct	https://msrc.microsoft.com/blog/2024/01/microsoft-actions-following-attack-by-nation-state-actor-midnight-blizzard/		Midnight Blizzard|password spray|legacy	non
+DEAD	ERR SSLError	-	https://blog.lastpass.com/posts/notice-of-recent-security-incident		LastPass|DevOps	non
+DEAD	429	-	https://support.lastpass.com/s/document-item?language=en_US&bundleId=lastpass&topicId=LastPass/incident-2-additional-details.html		DevOps|Plex|keylogger	non
+DEAD	429	-	https://www.gao.gov/products/gao-18-559		Equifax|Apache Struts|certificate	non
+DEAD	ERR SSLError	-	https://www.ftc.gov/news-events/news/press-releases/2018/04/uber-agrees-expanded-settlement-ftc-related-privacy-security-claims		Uber|GitHub	non
+DEAD	ERR SSLError	-	https://www.dfs.ny.gov/Twitter_Report		Twitter|social engineering	non
+OK	200	direct	https://about.fb.com/news/2018/09/security-update/	View As|access tokens	View As|access tokens	oui
+OK	200	direct	https://about.fb.com/news/2019/03/keeping-passwords-secure/	passwords|plain text	passwords|plain text	oui
+DEAD	429	-	https://blog.x.com/official/en_us/topics/company/2018/keeping-your-account-secure.html		password|bug|log	non
+OK	200	direct	https://www.bleepingcomputer.com/news/security/github-accidentally-recorded-some-plaintext-passwords-in-its-internal-logs/	GitHub|plaintext|logs	GitHub|plaintext|logs	oui
+OK	200	direct	https://github.blog/news-insights/company-news/public-key-security-vulnerability-and-mitigation/	public key|Rails	mass assignment|public key|Rails	oui
+OK	200	direct	https://www.imperialviolet.org/2014/02/22/applebug.html	goto fail|SSLVerifySignedServerKeyExchange	goto fail|SSLVerifySignedServerKeyExchange	oui
+WEAK	200	direct	https://www.debian.org/security/2008/dsa-1571		openssl|predictable|random	non
+OK	200	direct	https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/	Ragel|parser	Cloudbleed|Ragel|parser	oui
+OK	200	direct	https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/	pull_request_target|untrusted	pull_request_target|untrusted	oui
+OK	200	direct	https://github.com/advisories/GHSA-pjwm-rvh2-c87w	ua-parser-js	ua-parser-js	non
+OK	200	direct	https://www.ncsc.gov.uk/guidance/vulnerability-management	vulnerability	vulnerability	non
+OK	200	direct	https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a	Citrix Bleed|CVE-2023-4966|session	Citrix Bleed|CVE-2023-4966|session	non
+OK	200	direct	https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-060b	Ivanti|Integrity Checker	Ivanti|Integrity Checker	non
+OK	200	direct	https://www.barracuda.com/company/legal/esg-vulnerability	ESG|replace|CVE-2023-2868	ESG|replace|CVE-2023-2868	oui
+OK	200	direct	https://www.microsoft.com/en-us/security/blog/2022/08/31/vulnerability-in-tiktok-android-app-could-lead-to-one-click-account-hijacking/	TikTok|deeplink|WebView	TikTok|deeplink|WebView	oui
+OK	200	direct	https://www.microsoft.com/en-us/security/blog/2024/05/01/dirty-stream-attack-discovering-and-mitigating-a-common-vulnerability-pattern-in-android-apps/	Dirty Stream|content provider|path traversal	Dirty Stream|content provider|path traversal	oui
+OK	200	direct	https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/	alg|none|HS256	alg|none|HS256	oui
+OK	200	direct	https://security.snyk.io/research/zip-slip-vulnerability	Zip Slip|archive|directory traversal	Zip Slip|archive|directory traversal	oui
+OK	200	direct	https://snyk.io/research/zip-slip-vulnerability	Zip Slip|archive	Zip Slip|archive	non
+OK	200	direct	https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/	regular expression|WAF|backtracking	regular expression|WAF|backtracking	non
+DEAD	ERR SSLError	-	https://stackstatus.tumblr.com/post/147710624694/outage-postmortem-july-20-2016		regular expression|backtracking	non
+OK	200	direct	https://trust.okta.com/security-advisories/okta-ad-ldap-delegated-authentication-username/	bcrypt|52 characters|cache	bcrypt|52 characters|cache	oui
+OK	200	direct	https://www.qualys.com/2024/07/01/cve-2024-6387/regresshion.txt	regreSSHion|signal handler|LoginGraceTime	regreSSHion|signal handler|LoginGraceTime	non
+OK	200	direct	https://blog.qualys.com/vulnerabilities-threat-research/2024/07/01/regresshion-remote-unauthenticated-code-execution-vulnerability-in-openssh-server	regreSSHion|CVE-2024-6387|LoginGraceTime	regreSSHion|CVE-2024-6387|LoginGraceTime	oui
+OK	200	direct	https://krebsonsecurity.com/2018/07/google-security-keys-neutralized-employee-phishing/	security keys|phishing|85,000	security keys|phishing|85,000	oui
+OK	200	direct	https://krebsonsecurity.com/2019/05/first-american-financial-corp-leaked-hundreds-of-millions-of-title-insurance-records/	First American|885 million	First American|885 million	oui
+OK	200	direct	https://krebsonsecurity.com/2018/11/usps-site-exposed-data-on-60-million-users/	USPS|Informed Visibility|API	USPS|Informed Visibility|API	oui
+OK	200	direct	https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus	Optus|2022	Optus|2022	oui
+DEAD	429	-	https://medium.com/@jonathan.leitschuh/zoom-zero-day-4-million-webcams-maybe-an-rce-just-get-them-to-visit-your-website-ac75c83f4ef5		Zoom|localhost|web server	non
+OK	200	direct	https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-174a	VMware|Log4Shell	VMware|Log4Shell	non
+DEAD	ERR SSLError	-	https://letsencrypt.org/2020/02/29/caa-rechecking-bug		CAA|revoke	non
+OK	200	direct	https://community.letsencrypt.org/t/2020-02-29-caa-rechecking-bug/114591	CAA|revoke	CAA|revoke	oui
+OK	200	direct	https://www.ncsc.gov.uk/blog-post/log4j-vulnerability-what-should-boards-be-asking	board	Log4j|board	non
+OK	200	direct	https://www.rapid7.com/blog/post/2022/03/30/spring4shell-zero-day-vulnerability-in-spring-framework/	Spring4Shell|CVE-2022-22965	Spring4Shell|CVE-2022-22965	oui
+OK	200	direct	https://confluence.atlassian.com/doc/confluence-security-advisory-2022-06-02-1130377146.html	CVE-2022-26134|OGNL	CVE-2022-26134|OGNL	oui
+OK	200	direct	https://www.cisa.gov/news-events/news/attack-colonial-pipeline-what-weve-learned-what-weve-done-over-past-two-years	Colonial Pipeline|ransomware	Colonial Pipeline|ransomware	non
+DEAD	ERR SSLError	-	https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf		Change Healthcare|multi-factor|Citrix	non
+DEAD	ERR SSLError	-	https://www.energycommerce.house.gov/posts/what-we-learned-change-healthcare-cyber-attack		Change Healthcare|multi-factor	non
+OK	200	direct	https://slack.com/blog/news/slack-security-update	GitHub|stolen|tokens	GitHub|stolen|tokens	oui
+DEAD	ERR SSLError	-	https://dropbox.tech/security/a-recent-security-incident-involving-dropbox-email		phishing|CircleCI|GitHub	non
+OK	200	direct	https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack	smishing|Twilio|employees	smishing|Twilio|employees	oui
+DEAD	ERR SSLError	-	https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2020/10/ico-fines-british-airways-20m-for-data-breach-affecting-more-than-400-000-customers/		British Airways|20m	non
+WEAK	200	direct	https://www.mandiant.com/resources/blog/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor		SUNBURST|SolarWinds|Orion	non
+OK	200	direct	https://www.crowdstrike.com/blog/sunspot-malware-technical-analysis/	SUNSPOT|build|Orion	SUNSPOT|build|Orion	oui
+OK	200	direct	https://www.crowdstrike.com/en-us/blog/sunspot-malware-technical-analysis/	SUNSPOT|build|Orion	SUNSPOT|build|Orion	non
+OK	200	direct	https://www.redlock.io/blog/cryptojacking-tesla	Kubernetes	Tesla|Kubernetes	oui
+DEAD	ERR SSLError	-	https://unit42.paloaltonetworks.com/travis-ci-secrets/		Travis CI|secrets	non
+DEAD	ERR SSLError	-	https://blog.travis-ci.com/2021-09-13-security-bulletin		secure environment|forked	non
+WEAK	200	direct	https://nvd.nist.gov/vuln/detail/CVE-2021-41077		Travis CI|forked	non
+OK	200	direct	https://www.docker.com/blog/docker-hub-security-update/	Docker Hub	Docker Hub|unauthorized	oui
+DEAD	ERR SSLError	-	https://www.trendmicro.com/en_us/research/18/l/2018-06-01-mongodb-ransom.html		MongoDB	non
+WEAK	200	direct	https://portswigger.net/daily-swig/prototype-pollution-lodash		lodash|prototype	non
+OK	200	direct	https://github.com/advisories/GHSA-jf85-cpcp-j695	lodash|prototype pollution	lodash|prototype pollution	non
+OK	200	direct	https://www.kb.cert.org/vuls/id/252743	Shellshock|bash	Shellshock|bash	oui
+OK	200	direct	https://blog.qualys.com/vulnerabilities-threat-research/2022/01/25/pwnkit-local-privilege-escalation-vulnerability-discovered-in-polkits-pkexec-cve-2021-4034	PwnKit|pkexec	PwnKit|pkexec	oui
+OK	200	direct	https://cwe.mitre.org/top25/archive/2024/2024_cwe_top25.html	CWE	CWE	non
+WEAK	200	direct	https://owasp.org/Top10/A01_2021-Broken_Access_Control/		Broken Access Control|IDOR	non
+OK	200	direct	https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html	Argon2id|bcrypt|72	Argon2id|bcrypt|72	non
+OK	200	direct	https://www.ncsc.gov.uk/collection/passwords/updating-your-approach	password|expiry	password|expiry	oui
+OK	200	direct	https://pages.nist.gov/800-63-4/sp800-63b.html	memorized|composition	memorized|composition	non
+DEAD	ERR SSLError	-	https://www.gao.gov/assets/gao-18-559.pdf		Equifax|Struts|certificate	non
+OK	200	direct	https://oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf	Equifax|Struts|certificate	Equifax|Struts|certificate	oui
+DEAD	ERR SSLError	-	https://www.uber.com/newsroom/security-update/		contractor|MFA	non
+OK	200	direct	https://support.google.com/faqs/answer/9267555	Intent Redirection	Intent Redirection	oui
+OK	200	direct	https://support.google.com/faqs/answer/7188426	HostnameVerifier	HostnameVerifier	oui
+OK	200	direct	https://developer.android.com/privacy-and-security/security-config	cleartextTrafficPermitted|Network security configuration	cleartextTrafficPermitted|Network security configuration	oui
+WEAK	200	direct	https://www.comparitech.com/blog/information-security/firebase-misconfiguration-report/		Firebase|misconfigured	non
+DEAD	ERR SSLError	-	https://csirt.divd.nl/blog/kaseya-vsa-limited-disclosure		Kaseya|VSA	non
+OK	200	direct	https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise	3CX|X_TRADER	3CX|X_TRADER	oui
+OK	200	direct	https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/	HAFNIUM|Exchange|CVE-2021-26855	HAFNIUM|Exchange|CVE-2021-26855	oui
+OK	200	direct	https://python-security.readthedocs.io/pypi-vuln/index-2022-05-24-ctx-domain-takeover.html	ctx|domain	ctx|domain	oui
+OK	200	direct	https://www.ndss-symposium.org/ndss-paper/how-bad-can-it-git-characterizing-secret-leakage-in-public-github-repositories/	GitHub|secret|leak	GitHub|secret|leak	oui
+OK	200	direct	https://samy.pl/myspace/tech.html	MySpace|javascript	MySpace|javascript	oui
+WEAK	200	direct	https://www.riskiq.com/blog/labs/magecart-british-airways-breach/		British Airways|Magecart|modernizr	non
+OK	200	direct	https://blog.cloudflare.com/polyfill-io-now-available-on-cdnjs-reduce-your-supply-chain-risk/	polyfill.io|cdnjs	polyfill.io|cdnjs	non
+OK	200	direct	https://blog.cloudflare.com/inside-mirai-the-infamous-iot-botnet-a-retrospective-analysis/	Mirai|default|credentials	Mirai|default|credentials	non
+OK	200	direct	https://www.okta.com/blog/2022/03/oktas-investigation-of-the-january-2022-compromise/	Sitel|LAPSUS	Sitel|LAPSUS	oui
+OK	200	direct	https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor	SUNBURST|Orion	SUNBURST|Orion	non
+OK	200	direct	https://www.troyhunt.com/ive-just-launched-pwned-passwords-version-2/	k-Anonymity|range	k-Anonymity|range	oui
+OK	200	direct	https://research.google/pubs/beyondcorp-a-new-approach-to-enterprise-security/	BeyondCorp	BeyondCorp	oui
+OK	200	direct	https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html	Rust|memory safety|Android 13	Rust|memory safety|Android 13	oui
+DEAD	ERR SSLError	-	https://github.blog/security/supply-chain-security/npm-2fa-is-now-generally-available/		npm|2FA	non
+DEAD	ERR SSLError	-	https://www.pentestpartners.com/security-blog/tour-de-peloton-exposing-sensitive-data-in-the-peloton-api/		Peloton|API	non
+OK	200	direct	https://www.wired.com/story/parler-hack-data-public-posts-images-video/	Parler	Parler|sequential	oui
+OK	200	direct	https://www.fortinet.com/blog/psirt-blogs/malicious-actor-discloses-fortigate-ssl-vpn-credentials	CVE-2018-13379|credentials	CVE-2018-13379|credentials	oui
+OK	200	direct	https://cloud.google.com/blog/topics/threat-intelligence/accellion-fta-exploited-for-data-theft-and-extortion	Accellion|DEWMODE	Accellion|DEWMODE	oui
+OK	200	direct	https://www.netscaler.com/blog/news/cve-2023-4966-critical-security-update-now-available-for-netscaler-adc-and-netscaler-gateway/	CVE-2023-4966|sessions	CVE-2023-4966|sessions	oui
+OK	200	direct	https://www.wiz.io/blog/chaosdb-how-we-hacked-thousands-of-azure-customers-databases	ChaosDB|Cosmos DB|Jupyter	ChaosDB|Cosmos DB|Jupyter	oui
+OK	200	direct	https://www.upguard.com/breaches/verizon-cloud-leak	Verizon|S3|NICE	Verizon|S3|NICE	oui
+OK	200	direct	https://blog.pypi.org/posts/2023-05-25-securing-pypi-with-2fa/	2FA|PyPI	2FA|PyPI	oui
+OK	200	direct	https://jfrog.com/blog/leaked-pypi-secret-token-revealed-in-binary-preventing-suppy-chain-attack/	PyPI|token|Docker	PyPI|token|Docker	oui
+DEAD	ERR SSLError	-	https://www.theregister.com/2021/09/02/travis_ci_secrets_leak/		Travis CI|secrets	non
+DEAD	ERR SSLError	-	https://www.bleepingcomputer.com/news/security/travis-ci-flaw-exposed-secrets-of-thousands-of-open-source-projects/		Travis CI|secrets	non
+OK	200	direct	https://www.bleepingcomputer.com/news/security/mongodb-apocalypse-is-here-as-ransom-attacks-hit-10-000-servers/	MongoDB|ransom	MongoDB|ransom	oui
+DEAD	ERR SSLError	-	https://www.theregister.com/2022/09/16/uber_security_breach/		Uber|MFA	non
+DEAD	ERR SSLError	-	https://www.theregister.com/2008/05/21/boffin_debian_openssl_bug/		Debian|OpenSSL	non
+WEAK	200	direct	https://lists.debian.org/debian-security-announce/2008/msg00152.html		openssl|predictable	non
+DEAD	ERR SSLError	-	https://security.googleblog.com/2016/11/announcing-oss-fuzz-continuous-fuzzing.html		OSS-Fuzz	non
+OK	200	direct	https://blog.cloudflare.com/how-cloudflares-architecture-allows-us-to-scale-to-stop-the-largest-attacks/	DDoS	DDoS	non
+OK	200	direct	https://www.chromium.org/Home/chromium-security/site-isolation/	Site Isolation|Spectre	Site Isolation|Spectre	oui
+OK	200	direct	https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/	x	x	non
+OK	200	direct	https://sansec.io/research/polyfill-supply-chain-attack	polyfill	polyfill|Funnull	oui
+OK	200	direct	https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis	Mirai	Mirai	oui
+DEAD	ERR SSLError	-	https://stackstatus.net/post/147710624694/outage-postmortem-july-20-2016		regular expression|backtracking	non
+OK	200	direct	https://signal.org/bigbrother/	subpoena|data	subpoena|data	oui
+OK	200	direct	https://citizenlab.ca/2023/09/blastpass-nso-group-iphone-zero-click-zero-day-exploit-captured-in-the-wild/	BLASTPASS|Lockdown Mode	BLASTPASS|Lockdown Mode	oui
+OK	200	direct	https://www.cncf.io/blog/2019/08/06/open-sourcing-the-kubernetes-security-audit/	Kubernetes|audit|Trail of Bits	Kubernetes|audit|Trail of Bits	oui
+DEAD	ERR SSLError	-	https://security-docs.symantec.com/content/en/us/enterprise-blogs/threat-intelligence/exposed-aws-credentials-mobile-apps		AWS|credentials	non
+DEAD	ERR SSLError	-	https://www.security.com/threat-intelligence/exposed-aws-credentials-mobile-apps		AWS|credentials|apps	non
+OK	200	direct	https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases	Strava|heatmap	Strava|heatmap	oui
+OK	200	direct	https://www.404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan/	Tea|Firebase	Tea|Firebase	oui
+DEAD	ERR SSLError	-	https://www.ncsc.gov.uk/blog-post/the-problems-with-forcing-regular-password-expiry		expiry	non
+OK	200	direct	https://portswigger.net/web-security/ssrf	SSRF	SSRF|metadata	non
+OK	200	direct	https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn	desync|smuggling	desync|smuggling	non
+WEAK	200	direct	https://blog.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/		backup|pg_dump	non
+OK	200	direct	https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/	backup|pg_dump	backup|pg_dump	oui
+DEAD	ERR SSLError	-	https://www.ncsc.gov.uk/news/fact-sheet-ransomware-backups		backup	non
+DEAD	ERR SSLError	-	https://www.ic3.gov/Media/News/2023/230705.pdf		x	non
+DEAD	ERR SSLError	-	https://www.zdnet.com/article/hackers-are-actively-scanning-for-exposed-git-folders/		git	non
+DEAD	ERR SSLError	-	https://www.horizon3.ai/attack-research/disclosures/		x	non
+DEAD	ERR SSLError	-	https://blog.sucuri.net/2015/02/what-is-a-git-folder-and-why-should-i-care.html		git	non
+OK	200	direct	https://www.edgescan.com/	x	x	non
+OK	200	direct	https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html	parameterized|prepared statements	parameterized|prepared statements	non
+OK	200	direct	https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html	SSRF|169.254.169.254	SSRF|169.254.169.254	non
+OK	200	direct	https://aws.amazon.com/blogs/security/defense-in-depth-open-firewalls-reverse-proxies-ssrf-vulnerabilities-ec2-instance-metadata-service/	IMDSv2|SSRF	IMDSv2|SSRF	oui
+DEAD	ERR SSLError	-	https://www.ncsc.gov.uk/news/ncsc-statement-on-the-talktalk-incident		TalkTalk	non
+OK	200	direct	https://www.bbc.com/news/business-37565367	TalkTalk|SQL	TalkTalk|SQL	oui
+DEAD	ERR SSLError	-	https://www.bbc.co.uk/news/technology-37565367		TalkTalk	non
+DEAD	ERR SSLError	-	https://heartlandpaymentsystems.com/		x	non
+OK	200	direct	https://www.troyhunt.com/heres-how-i-verify-data-breaches/	breach|verify	breach|verify	oui
+OK	200	extra:direct	https://github.com/gitleaks/gitleaks	gitleaks	gitleaks	oui
+OK	200	extra:direct	https://github.com/google/osv-scanner	osv-scanner|osv	osv-scanner|osv	oui
+OK	200	extra:direct	https://github.com/pypa/pip-audit	pip-audit|pip	pip-audit|pip	oui
+OK	200	extra:direct	https://github.com/semgrep/semgrep	semgrep	semgrep	oui
+OK	200	extra:direct	https://github.com/PyCQA/bandit	bandit	bandit	oui
+OK	200	extra:direct	https://github.com/zizmorcore/zizmor	zizmor	zizmor	oui
+OK	200	extra:direct	https://github.com/rhysd/actionlint	actionlint	actionlint	oui
+OK	200	extra:direct	https://github.com/koalaman/shellcheck	shellcheck	shellcheck	oui
+OK	200	extra:direct	https://github.com/bridgecrewio/checkov	checkov	checkov	oui
+OK	200	extra:direct	https://github.com/Yelp/detect-secrets	detect-secrets|detect	detect-secrets|detect	oui
+OK	200	extra:direct	https://github.com/DataDog/guarddog	guarddog	guarddog	oui
+OK	200	extra:direct	https://github.com/CycloneDX/cyclonedx-python	cyclonedx-bom|cyclonedx	cyclonedx-bom|cyclonedx	oui
+OK	200	extra:direct	https://github.com/CycloneDX/cyclonedx-node-npm	cyclonedx-npm|cyclonedx	cyclonedx-npm|cyclonedx	oui
+OK	200	extra:direct	https://github.com/lirantal/lockfile-lint	lockfile-lint|lockfile	lockfile-lint|lockfile	oui
+OK	200	extra:direct	https://github.com/CISOfy/lynis	lynis	lynis	oui
+OK	200	extra:direct	https://github.com/testssl/testssl.sh	testssl.sh	testssl.sh	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/apksigner	apksigner	apksigner	oui
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/arm64/aapt	aapt	aapt	oui
+OK	200	extra:direct	https://github.com/BurntSushi/ripgrep	ripgrep	ripgrep	oui
+OK	200	extra:direct	https://github.com/jqlang/jq	jq	jq	oui
+OK	200	extra:direct	https://github.com/OWASP/CheatSheetSeries	CheatSheetSeries	CheatSheetSeries	oui
+OK	200	extra:direct	https://github.com/OWASP/ASVS	ASVS	ASVS	oui
+OK	200	extra:direct	https://github.com/OWASP/masvs	masvs	masvs	oui
+OK	200	extra:direct	https://github.com/OWASP/mastg	mastg	mastg	oui
+OK	200	extra:direct	https://github.com/ossf/scorecard	scorecard	scorecard	oui
+OK	200	extra:direct	https://github.com/ossf/wg-best-practices-os-developers	wg-best-practices-os-developers	wg-best-practices-os-developers	oui
+OK	200	extra:direct	https://github.com/google/osv-scanner	osv-scanner|osv	osv-scanner|osv	oui
+OK	200	extra:direct	https://github.com/ossf/osv-schema	osv-schema	osv-schema	oui
+OK	200	extra:direct	https://github.com/zizmorcore/zizmor	zizmor	zizmor	oui
+OK	200	extra:direct	https://github.com/github/codeql	codeql	codeql	oui
+OK	200	extra:direct	https://github.com/gitleaks/gitleaks	gitleaks	gitleaks	oui
+OK	200	extra:direct	https://github.com/PyCQA/bandit	bandit	bandit	oui
+OK	200	extra:direct	https://github.com/step-security/harden-runner	harden-runner	harden-runner	oui
+OK	200	extra:direct	https://github.com/slsa-framework/slsa	slsa	slsa	oui
+OK	200	extra:direct	https://github.com/github/github-mcp-server	github-mcp-server|MCP	github-mcp-server|MCP	oui
+OK	200	extra:direct	https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp	mcp|MCP	mcp|MCP	oui
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/git	mcp-server-git|MCP	mcp-server-git|MCP	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=gitleaks&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	gitleaks 8.16.0-1ubuntu0.24.04.3 licence(copyright Ubuntu):MIT	gitleaks	oui
+OK	200	extra:proxy.golang.org	https://proxy.golang.org/github.com/google/osv-scanner/v2/@latest	module public; licence(deps.dev):Apache-2.0	osv-scanner	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/pip-audit/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	pip-audit	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/semgrep/json	roue aarch64 ou py3-none-any; licence:LGPL-2.1-or-later	semgrep	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/bandit/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	bandit	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/zizmor/json	roue aarch64 ou py3-none-any; licence:MIT	zizmor	oui
+OK	200	extra:proxy.golang.org	https://proxy.golang.org/github.com/rhysd/actionlint/@latest	module public; licence(deps.dev):MIT	actionlint	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=shellcheck&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	shellcheck 0.9.0-1 licence(copyright Ubuntu):GPL-3.0-or-later	shellcheck	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/checkov/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	checkov	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/detect-secrets/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	detect-secrets	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/guarddog/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	guarddog	oui
+OK	200	extra:pypi-json	https://pypi.org/pypi/cyclonedx-bom/json	roue aarch64 ou py3-none-any; licence:Apache-2.0	cyclonedx-bom	oui
+OK	200	extra:npm-registry	https://registry.npmjs.org/@cyclonedx/cyclonedx-npm	licence:Apache-2.0	@cyclonedx/cyclonedx-npm	oui
+OK	200	extra:npm-registry	https://registry.npmjs.org/lockfile-lint	licence:Apache-2.0	lockfile-lint	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=lynis&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	lynis 3.0.9-1 licence(copyright Ubuntu):GPL-3.0-or-later	lynis	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=testssl.sh&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	testssl.sh 3.2~rc3+dfsg-1 licence(copyright Ubuntu):GPL-2.0-only	testssl.sh	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=apksigner&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	apksigner 31.0.2-1ubuntu1 licence(copyright Ubuntu):Apache-2.0	apksigner	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=aapt&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	aapt 1:14~beta1-2build3 licence(copyright Ubuntu):Apache-2.0	aapt	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=ripgrep&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	ripgrep 14.1.0-1 licence(copyright Ubuntu):Unlicense OR MIT	ripgrep	oui
+OK	200	extra:launchpad-noble-arm64	https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=jq&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/arm64	jq 1.7.1-3ubuntu0.24.04.2 licence(copyright Ubuntu):MIT	jq	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fowasp%2Fcheatsheetseries	licence:CC-BY-SA-4.0 (deps.dev:non-standard); archived:False; lire_dabord cheatsheets/Secrets_Management_Cheat_Sheet.md:file	OWASP/CheatSheetSeries	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fowasp%2Fasvs	licence:CC-BY-SA-4.0 (deps.dev:non-standard); archived:False; lire_dabord README.md:file	OWASP/ASVS	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fowasp%2Fmasvs	licence:CC-BY-SA-4.0 (deps.dev:non-standard); archived:False; lire_dabord Document:dir	OWASP/masvs	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fowasp%2Fmastg	licence:CC-BY-SA-4.0 (deps.dev:non-standard); archived:False; lire_dabord README.md:file	OWASP/mastg	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fossf%2Fscorecard	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord docs/checks.md:file	ossf/scorecard	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fossf%2Fwg-best-practices-os-developers	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord docs/Concise-Guide-for-Developing-More-Secure-Software.md:file	ossf/wg-best-practices-os-developers	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fgoogle%2Fosv-scanner	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	google/osv-scanner	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fossf%2Fosv-schema	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord docs/schema.md:file	ossf/osv-schema	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fzizmorcore%2Fzizmor	licence:MIT (deps.dev:MIT); archived:False; lire_dabord docs/audits.md:file	zizmorcore/zizmor	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fgithub%2Fcodeql	licence:MIT (deps.dev:MIT); archived:False; lire_dabord README.md:file	github/codeql	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fgitleaks%2Fgitleaks	licence:MIT (deps.dev:MIT); archived:False; lire_dabord config/gitleaks.toml:file	gitleaks/gitleaks	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fpycqa%2Fbandit	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.rst:file	PyCQA/bandit	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fstep-security%2Fharden-runner	licence:Apache-2.0 (deps.dev:Apache-2.0); archived:False; lire_dabord README.md:file	step-security/harden-runner	oui
+OK	200	extra:deps.dev+raw	https://api.deps.dev/v3/projects/github.com%2Fslsa-framework%2Fslsa	licence:Community-Spec-1.0 (deps.dev:non-standard); archived:False; lire_dabord README.md:file	slsa-framework/slsa	oui
+RETIRÉ	-	extra:decision	semgrep/semgrep-rules	licence Semgrep Rules License v1.0 non permissive	repo	non
+RETIRÉ	-	extra:decision	semgrep/mcp	dépôt archivé, remplacé par semgrep mcp	mcp	non
+RETIRÉ	-	extra:decision	aquasecurity/trivy-mcp	exige le binaire trivy hors apt/pip/npm/go retenus	mcp	non
+RETIRÉ	-	extra:decision	trivy/syft/grype	binaires de release seulement, gestionnaire hors liste du schéma v2	paquet	non
+RETIRÉ	-	extra:decision	hadolint	binaire de release seulement	paquet	non
+RETIRÉ	-	extra:decision	StacklokLabs/osv-mcp	installation via ToolHive, projet confidentiel (41 étoiles)	mcp	non

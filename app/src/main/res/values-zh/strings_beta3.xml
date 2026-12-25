@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta3 (Guest 2026-10-24 15:54 PDT): one interruption card, Outlaw Studio pending proposals, MCP pill -->
+    <string name="b3_relaunch">重新运行</string>
+    <string name="b3_undo_turn">撤销本轮的修改</string>
+    <string name="b3_studio_pending_title">Outlaw Studio 提案待处理</string>
+    <string name="b3_studio_pending_body">已提议 %1$d 个，已暂停</string>
+    <string name="b3_studio_activate">开启自我改进并在测试台上测试</string>
+    <string name="b3_studio_later">稍后</string>
+    <string name="b3_mcp_details">调用详情</string>
+</resources>

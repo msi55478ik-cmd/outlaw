@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added by the Outlaw fork. -->
+<resources>
+    <string name="hci_antigravity_sign_in_for_models">Нужен вход Google</string>
+    <string name="hci_models_loading">Загрузка моделей…</string>
+    <string name="hci_models_not_loaded">Модели не загружены</string>
+    <string name="hci_models_retry">Повторить</string>
+    <string name="hci_agy_auto_updated">Antigravity вернулся к стабильной версии</string>
+    <string name="hci_opencode_title">OpenCode Web</string>
+    <string name="hci_opencode_install_title">Добавить OpenCode в этот проект</string>
+    <string name="hci_opencode_install_action">Скачать OpenCode</string>
+    <string name="hci_opencode_install_failed">Не удалось установить OpenCode. Проверьте подключение и попробуйте снова.</string>
+    <string name="hci_opencode_not_installed">OpenCode ещё не установлен.</string>
+    <string name="hci_opencode_starting">Запуск OpenCode…</string>
+    <string name="hci_opencode_start_failed">OpenCode не запустился.</string>
+    <string name="hci_opencode_reload">Перезагрузить</string>
+    <string name="hci_opencode_stop">Остановить OpenCode</string>
+    <string name="hci_opencode_channel">OpenCode Web</string>
+    <string name="hci_opencode_running_title">OpenCode работает</string>
+    <string name="hci_opencode_running_text">Локальный сервер вашего проекта, доступен только с этого телефона.</string>
+    <string name="hci_opencode_settings_title">OpenCode Web</string>
+    <string name="hci_opencode_settings_missing">Не установлено · около 60 МБ</string>
+    <string name="hci_opencode_update_available">Обновить</string>
+    <string name="hci_opencode_remove">Удалить</string>
+    <string name="hci_size_progress">%1$.1f / %2$.1f МБ</string>
+    <string name="hci_opencode_stopped">OpenCode остановлен.</string>
+    <string name="hci_opencode_start">Запустить OpenCode</string>
+    <string name="hci_opencode_paused_memory">OpenCode приостановлен</string>
+    <string name="hci_agy_code_rejected">Google отклонил этот код (срок истёк или он уже использован). Нажмите «Переподключиться к Google» и вставьте новый код.</string>
+    <string name="hci_agy_login_no_confirmation">Antigravity не подтвердил вход за 3 минуты. Проверьте подключение и попробуйте снова.</string>
+    <string name="hci_agy_session_expired">Antigravity сообщает, что сессия Google завершена. Войдите снова.</string>
+    <string name="hci_diag_title">Журнал входа</string>
+    <string name="hci_diag_open">Посмотреть журнал входа</string>
+    <string name="hci_diag_empty">Журнал пуст</string>
+    <string name="hci_diag_copy">Копировать</string>
+    <string name="hci_diag_copied">Журнал скопирован</string>
+    <string name="hci_close">Закрыть</string>
+    <string name="hci_composer_signin_needed">Войдите через Google, чтобы отправлять запросы в Antigravity.</string>
+    <string name="hci_composer_signin_checking">Проверка вашей сессии Google…</string>
+    <string name="hci_agy_credential_not_saved">Google подтвердил вход, но Antigravity не сохранил его на этом телефоне. Нажмите «Переподключиться к Google». Если это повторится, отправьте журнал входа.</string>
+    <string name="chat_run_plan_prompt">Давай, выполни предложенный тобой план.</string>
+</resources>

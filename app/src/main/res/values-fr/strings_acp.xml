@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6 lane L6: ACP engines (Cursor, GitHub Copilot CLI). ar/hi/ru/zh carry the English text until translated. -->
+<resources>
+    <string name="agent_title_cursor">Cursor CLI</string>
+    <string name="agent_title_copilot">GitHub Copilot CLI</string>
+    <string name="acp_auth_title">Connexion à %1$s</string>
+    <string name="acp_auth_start_login">Se connecter</string>
+    <string name="acp_auth_open_link">Ouvrir la page de connexion</string>
+    <string name="acp_auth_code">Code : %1$s</string>
+    <string name="acp_auth_signed_in">Connecté</string>
+    <string name="acp_auth_failed">La connexion n’a pas abouti. Réessaie.</string>
+    <string name="acp_auth_token_cursor">Clé API Cursor</string>
+    <string name="acp_auth_token_copilot">Jeton GitHub</string>
+    <string name="acp_auth_save_token">Enregistrer la clé</string>
+    <string name="acp_auth_forget_token">Oublier la clé enregistrée</string>
+    <string name="acp_auth_preview_note">Aperçu</string>
+    <string name="acp_stopped_unasked">%1$s a lancé « %2$s » sans demander : le tour a été arrêté.</string>
+</resources>

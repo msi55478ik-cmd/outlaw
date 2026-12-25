@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.4: what TalkBack says a mascot is doing (its pose). -->
+<resources>
+    <string name="o14m_mood_idle">au repos</string>
+    <string name="o14m_mood_thinking">réfléchit</string>
+    <string name="o14m_mood_working">au travail</string>
+    <string name="o14m_mood_done">a fini</string>
+    <string name="o14m_mood_needs_you">t’attend</string>
+    <string name="o14m_mood_error">a un souci</string>
+</resources>

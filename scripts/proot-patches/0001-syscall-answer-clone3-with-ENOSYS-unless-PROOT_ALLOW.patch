@@ -1,0 +1,50 @@
+From 5a82f936cfed4aebba75518b295484004799162c Mon Sep 17 00:00:00 2001
+From: Outlaw build <outlaw@local>
+Date: Wed, 14 Oct 2026 12:54:12 +0000
+Subject: [PATCH] syscall: answer clone3 with ENOSYS unless PROOT_ALLOW_CLONE3
+ (Outlaw: glibc 2.39 falls back to clone; Android app seccomp may reject
+ clone3)
+
+---
+ src/syscall/enter.c | 15 ++++++++++++++-
+ 1 file changed, 14 insertions(+), 1 deletion(-)
+
+diff --git a/src/syscall/enter.c b/src/syscall/enter.c
+index 93f4306..9730387 100644
+--- a/src/syscall/enter.c
++++ b/src/syscall/enter.c
+@@ -20,6 +20,7 @@
+  * 02110-1301 USA.
+  */
+ 
++#include <stdlib.h>  /* getenv(3) */
+ #include <errno.h>       /* errno(3), E* */
+ #include <talloc.h>      /* talloc_*, */
+ #include <sys/un.h>      /* struct sockaddr_un, */
+@@ -2427,10 +2428,22 @@ int translate_syscall_enter(Tracee *tracee)
+ 		break;
+ 	}
+ 
++	/* Outlaw: answer clone3(2) with ENOSYS unless PROOT_ALLOW_CLONE3 is
++	 * set.  glibc >= 2.34 (Ubuntu 24.04) creates every thread and
++	 * posix_spawn child with clone3 and falls back to clone(2) on ENOSYS;
++	 * Android's app seccomp policy may reject clone3 with SIGSYS, which
++	 * would kill Node/Python/Bun the first time they start a thread.
++	 * clone(2) is what 20.04's glibc always used under this PRoot.  */
+ 	case PR_clone3: {
+-		word_t args_addr = peek_reg(tracee, CURRENT, SYSARG_1);
++		word_t args_addr;
+ 		word_t flags;
+ 
++		if (getenv("PROOT_ALLOW_CLONE3") == NULL) {
++			status = -ENOSYS;
++			break;
++		}
++
++		args_addr = peek_reg(tracee, CURRENT, SYSARG_1);
+ 		if (args_addr != 0) {
+ 			errno = 0;
+ 			flags = peek_word(tracee, args_addr);
+-- 
+2.39.5
+

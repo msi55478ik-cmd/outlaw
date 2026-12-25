@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-mcp: Connecteurs (one page: search, chips, rows with a 3-6 word line, Ajouter une URL). -->
+<resources>
+    <string name="v22mcp_chip_all">सभी</string>
+    <string name="v22mcp_chip_connected">जुड़े हुए</string>
+    <string name="v22mcp_add_url">URL जोड़ें</string>
+    <string name="v22mcp_empty">कोई कनेक्टर नहीं</string>
+    <string name="v22mcp_open">खोलें</string>
+    <string name="v22mcp_shelf_creative">रचनात्मक</string>
+    <string name="v22mcp_shelf_commerce">कॉमर्स</string>
+</resources>

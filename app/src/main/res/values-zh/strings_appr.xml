@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Approvals rework (Guest 2026-10-26 10:18Z): levels Prudent / Auto / Libre, the card, the auto-ran line. -->
+<resources>
+    <string name="appr_card_wants">智能体想要%1$s</string>
+    <string name="appr_always_project">此项目 7 天</string>
+    <string name="appr_kind_read">读取文件</string>
+    <string name="appr_kind_web">搜索网页</string>
+    <string name="appr_kind_git_local">在项目中使用 git</string>
+    <string name="appr_kind_edit">修改项目文件</string>
+    <string name="appr_kind_delete_in">删除项目中的文件</string>
+    <string name="appr_kind_test">运行测试或构建</string>
+    <string name="appr_kind_install">在项目中安装软件包</string>
+    <string name="appr_kind_render">用 Blender 渲染</string>
+    <string name="appr_kind_ssh">在电脑上运行命令</string>
+    <string name="appr_kind_network">访问互联网</string>
+    <string name="appr_kind_local">使用它的工具</string>
+    <string name="appr_kind_read_private">读取私密文件</string>
+    <string name="appr_kind_secret_edit">修改密钥文件</string>
+    <string name="appr_kind_write_outside">写入或修改项目外的文件</string>
+    <string name="appr_kind_delete_outside">删除项目外的文件</string>
+    <string name="appr_kind_delete_recursive">删除整个文件夹</string>
+    <string name="appr_kind_push">推送到远程仓库（push）</string>
+    <string name="appr_kind_git_destructive">丢弃 git 更改</string>
+    <string name="appr_kind_send">发送消息或发布</string>
+    <string name="appr_kind_payment">付款</string>
+    <string name="appr_kind_ssh_sensitive">在电脑上运行敏感命令</string>
+    <string name="appr_kind_vault">读取保险库中的密钥</string>
+    <string name="appr_kind_upload">将文件上传到互联网</string>
+    <string name="appr_kind_system_pkg">安装或移除系统软件包</string>
+    <string name="appr_kind_memory_write">修改它的记忆</string>
+    <string name="appr_kind_mcp_write">通过连接器执行操作</string>
+    <string name="appr_kind_browser">在浏览器中操作</string>
+    <string name="appr_kind_kill">停止一个进程</string>
+    <string name="appr_kind_other">运行命令</string>
+    <string name="appr_kind_protected">修改它自己的指令</string>
+    <string name="appr_kind_secret_exfil">显示或发送密钥</string>
+    <string name="appr_kind_outside_sandbox">在应用外写入</string>
+    <string name="appr_kind_kill_foreign">停止其他应用</string>
+    <string name="appr_done_auto">已自动完成</string>
+    <string name="appr_done_denied">已阻止：禁止的操作</string>
+    <string name="appr_level_prudent">谨慎</string>
+    <string name="appr_level_auto">自动</string>
+    <string name="appr_level_libre">自由</string>
+    <string name="appr_default_section">默认</string>
+    <string name="appr_default_row">新项目和聊天</string>
+    <string name="appr_follow_default">跟随默认（%1$s）</string>
+    <string name="appr_libre_warn_title">切换到自由？</string>
+    <string name="appr_libre_warn_body">智能体将不再询问直接执行：命令、发送、推送、删除。禁止的操作直接写在命令中时仍会被阻止；脚本、构建或之前设置的变量随后做什么不会被检查。修改指令文件仍会询问。每轮开始前都会保存还原点。</string>
+    <string name="appr_libre_warn_ok">切换到自由</string>
+    <string name="appr_always_section">允许 7 天</string>
+    <string name="appr_always_none">暂无规则</string>
+    <string name="appr_revoke_cd">移除规则 %1$s</string>
+    <string name="appr_family_project">全部 %1$s</string>
+    <string name="appr_always_family">7 天：%1$s</string>
+</resources>

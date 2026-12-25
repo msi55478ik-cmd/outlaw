@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Design loop r7 (judges r6 + r6b): the image viewer's title — who sent it, then when; "1 sur N" over several. -->
+<resources>
+    <string name="v027e_viewer_you">Вы</string>
+    <string name="v027e_viewer_count">%1$d из %2$d</string>
+</resources>

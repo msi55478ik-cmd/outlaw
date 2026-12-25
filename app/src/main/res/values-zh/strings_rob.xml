@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v21-rob: robustness + design MUSTs of the whole-app audit (C1, C8, C9, B-M*). -->
+<resources>
+    <string name="tool_output_too_long">输出过长</string>
+    <string name="rob_storage_full_banner">存储空间已满——此对话不再保存。请释放空间以继续。</string>
+    <string name="rob_storage_full_new_chat">存储空间已满——无法新建对话。请释放空间后重试。</string>
+    <string name="rob_chat_damaged">对话已损坏：无法读取。已在应用内保留一份备份。</string>
+    <string name="rob_build_failed_hint">修复下面的错误，然后重新构建。</string>
+    <string name="rob_build_failed_reason">失败原因</string>
+    <string name="rob_storage_full_new_project">存储空间已满——无法创建项目。请释放空间后重试。</string>
+    <string name="rob_storage_full_move">存储空间已满——无法移动此对话。请释放空间后重试。</string>
+    <string name="rob_storage_full_delete_chat">存储空间已满——对话未删除。请释放空间后重试。</string>
+</resources>

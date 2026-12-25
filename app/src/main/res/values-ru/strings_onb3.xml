@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Onboarding V3 (Guest 2026-10-26 11:27Z, il est confus): Bienvenue, IA, Ubuntu, launch. -->
+<resources>
+    <string name="onb3_welcome_title">Добро пожаловать в Outlaw</string>
+    <string name="onb3_start">Начать</string>
+    <string name="onb3_language">Язык: %1$s</string>
+    <string name="onb3_back">Назад</string>
+    <string name="onb3_ai_title">Как запустить ИИ?</string>
+    <string name="onb3_ai_key_title">Вставить API-ключ</string>
+    <string name="onb3_recommended">Рекомендуем</string>
+    <string name="onb3_ai_key_field">Твой API-ключ</string>
+    <string name="onb3_ai_key_ok">Ключ %1$s распознан</string>
+    <string name="onb3_ai_key_unknown">Это не ключ Anthropic (sk-ant-…) и не OpenRouter (sk-or-…).</string>
+    <string name="onb3_ai_account_title">Войти через аккаунт</string>
+    <string name="onb3_account_claude">Claude</string>
+    <string name="onb3_account_google">Google</string>
+    <string name="onb3_continue">Продолжить</string>
+    <string name="onb3_later">Решу позже</string>
+    <string name="onb3_ubuntu_title">Установить Ubuntu</string>
+    <string name="onb3_ubuntu_size">%1$s для загрузки</string>
+    <string name="onb3_ubuntu_free">%1$s свободно на телефоне</string>
+    <string name="onb3_ubuntu_once">Продолжится сам, если пропадёт сеть</string>
+    <string name="onb3_ubuntu_low_space">Места мало: освободи его, если установка остановится.</string>
+    <string name="onb3_ubuntu_install">Установить (%1$s)</string>
+    <string name="onb3_ubuntu_install_plain">Установить</string>
+    <string name="onb3_ubuntu_downloading">Загрузка…</string>
+    <string name="onb3_ubuntu_unpacking">Установка…</string>
+    <string name="onb3_ubuntu_background">Продолжить в фоне</string>
+    <string name="onb3_ubuntu_pause">Пауза</string>
+    <string name="onb3_ubuntu_error_title">Установка остановилась</string>
+    <string name="onb3_ubuntu_error_offline">Нет подключения к интернету. Подключись снова — продолжится с того же места.</string>
+    <string name="onb3_ubuntu_kept">Уже загруженные %1$s сохранены.</string>
+    <string name="onb3_ubuntu_paused">Пауза, уже загружено %1$s.</string>
+    <string name="onb3_retry">Повторить</string>
+    <string name="onb3_resume">Продолжить</string>
+    <string name="onb3_connect_title">Подключи аккаунт %1$s</string>
+    <string name="onb3_launch_starting">Запуск…</string>
+    <!-- Round 2 (critic CRITIC_ONB_R1 M2/S1/S2/S3/N2): friendly startup errors, key paste/eye/help, step dots. -->
+    <string name="onb3_err_space">Недостаточно места: нужно %1$s, свободно %2$s. Освободи место и попробуй снова.</string>
+    <string name="onb3_err_space_free">Недостаточно места на телефоне (свободно %1$s). Освободи место и попробуй снова.</string>
+    <string name="onb3_err_space_plain">Недостаточно места на телефоне. Освободи место и попробуй снова.</string>
+    <string name="onb3_err_network">Соединение прервалось во время загрузки. Попробуй снова — продолжится с того же места.</string>
+    <string name="onb3_err_server">Сервер загрузки сейчас не отвечает. Попробуй снова через несколько минут.</string>
+    <string name="onb3_err_cert">Защищённое соединение отклонено. Проверь дату и время на телефоне или открой страницу входа в Wi-Fi, затем попробуй снова.</string>
+    <string name="onb3_err_corrupt">Загруженный файл повреждён. Попробуй снова, чтобы получить новую копию.</string>
+    <string name="onb3_err_other">Установку остановила неожиданная ошибка. Попробуй снова; если повторится, открой подробности.</string>
+    <string name="onb3_err_details">Подробности</string>
+    <string name="onb3_err_details_hide">Скрыть подробности</string>
+    <string name="onb3_err_copy">Копировать</string>
+    <string name="onb3_err_copied">Скопировано</string>
+    <string name="onb3_key_paste">Вставить</string>
+    <string name="onb3_key_show">Показать ключ</string>
+    <string name="onb3_key_hide">Скрыть ключ</string>
+    <string name="onb3_key_placeholder">sk-ant-… или sk-or-…</string>
+    <string name="onb3_key_where">Где взять ключ?</string>
+    <string name="onb3_key_where_title">Получить ключ API</string>
+    <string name="onb3_key_where_anthropic">Anthropic (Claude)</string>
+    <string name="onb3_key_where_openrouter">OpenRouter (много моделей)</string>
+    <string name="onb3_step">Шаг %1$d из %2$d</string>
+    <string name="onb3_dl_left_minutes">осталось около %1$d мин</string>
+    <string name="onb3_bg_on">Включена</string>
+    <string name="onb3_bg_off">Выключена</string>
+</resources>

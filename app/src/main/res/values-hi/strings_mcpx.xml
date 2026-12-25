@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">कुंजी माँगी गई</string>
+    <string name="mcpx_vault_card_title">%1$s के लिए कुंजी</string>
+    <string name="mcpx_vault_card_field">कुंजी यहाँ चिपकाएँ</string>
+    <string name="mcpx_vault_card_save">तिजोरी में रखें</string>
+    <string name="mcpx_vault_card_cancel">रद्द करें</string>
+    <string name="mcpx_vault_card_oauth">%1$s में साइन इन करें</string>
+    <string name="mcpx_vault_title">तिजोरी</string>
+    <string name="mcpx_vault_empty">कोई कुंजी नहीं</string>
+    <string name="mcpx_vault_remove">हटाएँ</string>
+    <string name="mcpx_vault_section">सहेजी गई कुंजियाँ</string>
+    <string name="mcpx_vault_back">सेटिंग्स</string>
+    <string name="mcpx_vault_card_header_from">%1$s ने कुंजी माँगी</string>
+    <string name="mcpx_vault_remove_confirm_title">“%1$s” हटाएँ?</string>
+    <string name="mcpx_vault_remove_confirm_body">कुंजी इस फ़ोन से मिटा दी जाएगी। इसका उपयोग करने वाले सर्वर को इसे फिर से माँगना होगा।</string>
+    <string name="mcpx_vault_notif_title">कुंजी माँगी गई · %1$s</string>
+    <string name="mcpx_vault_notif_text">%1$s कुंजी चाहिए</string>
+    <string name="sec12_vault_card_oauth_unavailable">%1$s में साइन इन यहाँ नहीं होता। अगर यह MCP सर्वर है, तो इसे सेटिंग्स › कनेक्टर में जोड़ें, फिर दोबारा कोशिश करें।</string>
+</resources>

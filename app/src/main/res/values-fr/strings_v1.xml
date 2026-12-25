@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.0 lane V1: French voice input, voice commands, read-aloud (FINAL_SCOPE 18, MASTER_SPEC 6.6). -->
+<resources>
+    <string name="v1_mic_start">Dicter</string>
+    <string name="v1_mic_stop">Arrêter la dictée</string>
+    <string name="v1_mic_unavailable">Dictée indisponible</string>
+    <string name="v1_listening">J’écoute…</string>
+    <string name="v1_heard">« %1$s » : %2$s</string>
+    <string name="v1_did_allow">autorisé une fois</string>
+    <string name="v1_did_deny">refusé</string>
+    <string name="v1_did_stop">arrêt en cours</string>
+    <string name="v1_did_resume">reprise</string>
+    <string name="v1_nothing_no_card">aucune demande à l’écran, rien n’est fait</string>
+    <string name="v1_nothing_card_changed">la demande a changé pendant que tu parlais, rien n’est fait : touche la carte</string>
+    <string name="v1_nothing_several_cards">plusieurs demandes à l’écran, rien n’est fait : touche la bonne carte</string>
+    <string name="v1_nothing_no_run">rien ne tourne</string>
+    <string name="v1_nothing_no_resume">rien à reprendre</string>
+    <string name="v1_err_no_match">Je n’ai pas compris. Touche le micro et réessaie.</string>
+    <string name="v1_err_network">Réseau trop lent pour la dictée. Installe la voix hors ligne dans les réglages Android pour dicter sans réseau.</string>
+    <string name="v1_err_busy">Le service vocal est occupé. Réessaie dans un instant.</string>
+    <string name="v1_err_audio">Le micro n’a pas pu être utilisé.</string>
+    <string name="v1_err_language">Cette langue n’est pas disponible pour la dictée sur ce téléphone.</string>
+    <string name="v1_err_other">La dictée s’est arrêtée.</string>
+    <string name="v1_no_recognizer">Ce téléphone n’a pas de service de reconnaissance vocale. Installe « Speech Services by Google » pour dicter.</string>
+    <string name="v1_mic_denied">La dictée a besoin du micro.</string>
+    <string name="v1_mic_denied_forever">Micro bloqué. Autorise-le dans les réglages de l’app pour dicter.</string>
+    <string name="v1_open_settings">Réglages</string>
+    <string name="v1_mic_rationale_title">Micro pour la dictée</string>
+    <string name="v1_mic_rationale_body">Outlaw n’écoute que pendant que le bouton micro est allumé. Ta voix va à la reconnaissance vocale de ce téléphone (hors ligne si sa voix est installée). Quand une carte de demande est à l’écran, tu peux aussi dire « autorise », « refuse », « stop » ou « reprends » : c’est exactement comme toucher ce bouton.</string>
+    <string name="v1_mic_rationale_continue">Continuer</string>
+    <string name="v1_mic_rationale_later">Pas maintenant</string>
+    <string name="v1_read_aloud">Lire</string>
+    <string name="v1_read_stop">Arrêter la lecture</string>
+    <string name="v1_read_unavailable">Aucune voix de synthèse sur ce téléphone.</string>
+    <string name="v1_install_speech">Installer</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- B4.4: batch A (cost, share), C (expiring grants), D (Interface intelligente). -->
+<resources>
+    <string name="b44_gauge_cd_cost">coût %1$s</string>
+    <string name="b44_share_title">Partager</string>
+    <string name="b44_share_text">Texte</string>
+    <string name="b44_share_markdown">Markdown</string>
+    <string name="b44_share_pdf">PDF</string>
+    <string name="b44_share_you">Toi</string>
+    <string name="b44_share_speaker">%1$s :</string>
+    <string name="b44_share_failed">Impossible de partager la conversation</string>
+    <string name="b44_ui_building">Préparation de l’interface…</string>
+    <string name="b44_ui_sent">Envoyé</string>
+    <string name="b44_ui_send">Envoyer</string>
+    <string name="b44_ui_chart_cd">Graphique %1$s : %2$s</string>
+    <string name="b44_ui_step_done">fait</string>
+    <string name="b44_ui_step_active">en cours</string>
+    <string name="b44_ui_step_todo">à faire</string>
+    <string name="b44_ui_yes">Oui</string>
+    <string name="b44_ui_no">Non</string>
+    <string name="b44_ui_field_value">%1$s : %2$s</string>
+    <string name="b44_ui_chart_unit">en %1$s</string>
+    <string name="b44_ui_chart_cd_untitled">Graphique : %1$s</string>
+    <string name="b44_share_untitled">Conversation</string>
+    <plurals name="b44_grant_days_left">
+        <item quantity="one">%d jour restant</item>
+        <item quantity="other">%d jours restants</item>
+    </plurals>
+    <string name="b44_mausbot_signing_in">Connexion à MausBot…</string>
+    <string name="b44_mausbot_signin_failed">Impossible de te connecter à MausBot.</string>
+</resources>

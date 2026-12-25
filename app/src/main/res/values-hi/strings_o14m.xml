@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.4: what TalkBack says a mascot is doing (its pose). -->
+<resources>
+    <string name="o14m_mood_idle">आराम में</string>
+    <string name="o14m_mood_thinking">सोच रहा है</string>
+    <string name="o14m_mood_working">काम कर रहा है</string>
+    <string name="o14m_mood_done">पूरा हुआ</string>
+    <string name="o14m_mood_needs_you">आपका इंतज़ार</string>
+    <string name="o14m_mood_error">दिक्कत आई</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uxh_hunks_title">Keep only some parts</string>
+    <string name="uxh_allow_hunks">Allow %1$d/%2$d parts</string>
+    <string name="uxh_todo_title">Tasks · %1$d/%2$d</string>
+    <string name="uxh_recap_title">Recap</string>
+    <string name="uxh_budget_reached">Budget reached · continue?</string>
+    <string name="uxh_budget_continue">Continue</string>
+    <string name="uxh_suggestions_label">Suggested replies</string>
+    <string name="uxh_hunk_line" translatable="false">%1$s %2$s · +%3$d −%4$d</string>
+    <string name="uxh_tools_title">Project tools</string>
+    <string name="uxh_tools_cmd">Export, import, skills, plugins</string>
+    <string name="uxh_skillify">Make a skill of this</string>
+    <string name="uxh_skill_done">Skill created: %1$s</string>
+    <string name="uxh_plugins">Repository plugins</string>
+    <string name="uxh_plugin_allow">Allow</string>
+    <string name="uxh_plugin_revoke">Remove</string>
+    <string name="uxh_plugins_none">No plugins</string>
+    <string name="uxh_import_rules">Import other agents\' rules</string>
+    <string name="uxh_import_done">%1$d items imported</string>
+    <string name="uxh_export">Export the last session</string>
+    <string name="uxh_import_session">Import a session</string>
+    <string name="uxh_export_done">Session exported</string>
+    <string name="uxh_export_none">No session to export</string>
+    <string name="uxh_import_failed">Unreadable session file</string>
+    <string name="uxh_close">Close</string>
+    <!-- H8c (RV-H8 MUST 1 / 4) -->
+    <string name="uxh_budget_resume">Continue where you stopped.</string>
+    <string name="uxh_budget_cap">Cap</string>
+    <string name="uxh_budget_cap_set">Cap set</string>
+    <string name="uxh_budget_cap_title">Budget cap for this project</string>
+    <string name="uxh_budget_cap_tokens">Tokens (thousands)</string>
+    <string name="uxh_budget_cap_cost">Cost ($)</string>
+    <string name="uxh_budget_cap_mb">Data (MB)</string>
+    <string name="uxh_budget_cap_save">Save</string>
+    <string name="uxh_specs">Specs</string>
+    <string name="uxh_specs_none">No specs</string>
+    <string name="uxh_spec_progress">« %1$s » · %2$s tasks</string>
+    <string name="uxh_spec_run">Task %1$d: %2$s</string>
+</resources>

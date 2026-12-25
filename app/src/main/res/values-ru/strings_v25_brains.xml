@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v25 vrais cerveaux: the agent's Mémoire (what it learned, its invented life, the real cases) and what Outlaw learned on the phone. -->
+<resources>
+    <string name="v25_learned_title">Мои уроки</string>
+    <string name="v25_learned_none">Пока ничего</string>
+    <string name="v25_learning_switch">Учиться на моих задачах</string>
+    <string name="v25_lesson_error">Исправленная ошибка</string>
+    <string name="v25_forget">Забыть</string>
+    <string name="v25_souvenirs_title">Воспоминания</string>
+    <string name="v25_invented_life">Вымышленная жизнь</string>
+    <string name="v25_souvenir_retained">Чему это научило</string>
+    <string name="v25_souvenir_unless">Кроме</string>
+    <string name="v25_real_cases">Реальные случаи</string>
+    <string name="v25_learned_here">Изучено на этом телефоне</string>
+    <string name="v25_fact_use">%1$s вместо %2$s</string>
+    <string name="v25_fact_private">%1$s: секретное значение</string>
+    <string name="v25_fact_value">%1$s: %2$s</string>
+    <string name="v25_forget_confirm">Забыть это воспоминание?</string>
+    <string name="v25_read_all">Читать всё</string>
+    <plurals name="v25_learned_new">
+        <item quantity="one">%d новый за неделю</item>
+        <item quantity="few">%d новых за неделю</item>
+        <item quantity="many">%d новых за неделю</item>
+        <item quantity="other">%d новых за неделю</item>
+    </plurals>
+</resources>

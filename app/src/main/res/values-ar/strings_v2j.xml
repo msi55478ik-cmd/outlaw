@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v2j: the phone's network cut an open connection (ECONNABORTED / ECONNRESET / EPIPE). -->
+    <string name="v2j_stop_phone_network">قطعت شبكة الهاتف الاتصال. أعد المحاولة، أو بدّل بين Wi-Fi و4G.</string>
+    <string name="v21_verify_key_refused">لا تضع مفتاحًا في الأمر: سيُحفظ كنص واضح. ضعه في الخزنة واقرأه من متغيّر بيئة.</string>
+    <string name="v21_stop_still_winding_down">المهمة المتوقفة لا تزال تُغلق. أعد المحاولة بعد لحظة.</string>
+</resources>

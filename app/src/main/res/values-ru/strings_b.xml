@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane B (débrander): RuntimeInstaller literals moved to resources. -->
+<resources>
+    <string name="rt_dsh_incompatible">DeepSeek Harness несовместим с этой сборкой Outlaw</string>
+    <string name="rt_dsh_invalid_version">Недопустимая версия DeepSeek Harness</string>
+    <string name="rt_dsh_activate">Активировать DeepSeek Harness</string>
+    <string name="rt_dsh_restore_previous">Восстановить предыдущую версию DeepSeek Harness</string>
+    <string name="rt_bundle_checksum_mismatch">Пакет %1$s не прошёл проверку целостности</string>
+    <string name="rt_bundle_stage_failed">Не удалось подготовить пакет %1$s</string>
+    <string name="rt_activate_failed">Не удалось активировать %1$s</string>
+    <string name="rt_install_no_space">Недостаточно свободного места: нужно %1$d МБ, свободно %2$d МБ. Освободите место и повторите попытку.</string>
+</resources>

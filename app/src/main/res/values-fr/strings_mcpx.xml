@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MCPX-A: vault card + Coffre page -->
+<resources>
+    <string name="mcpx_vault_card_header">Clé demandée</string>
+    <string name="mcpx_vault_card_title">Clé pour %1$s</string>
+    <string name="mcpx_vault_card_field">Colle la clé ici</string>
+    <string name="mcpx_vault_card_save">Mettre au coffre</string>
+    <string name="mcpx_vault_card_cancel">Annuler</string>
+    <string name="mcpx_vault_card_oauth">Se connecter à %1$s</string>
+    <string name="mcpx_vault_title">Coffre</string>
+    <string name="mcpx_vault_empty">Aucune clé</string>
+    <string name="mcpx_vault_remove">Retirer</string>
+    <string name="mcpx_vault_section">Clés enregistrées</string>
+    <string name="mcpx_vault_back">Réglages</string>
+    <string name="mcpx_vault_card_header_from">Clé demandée par %1$s</string>
+    <string name="mcpx_vault_remove_confirm_title">Retirer « %1$s » ?</string>
+    <string name="mcpx_vault_remove_confirm_body">La clé est effacée de ce téléphone. Un serveur qui l’utilise devra la redemander.</string>
+    <string name="mcpx_vault_notif_title">Clé demandée · %1$s</string>
+    <string name="mcpx_vault_notif_text">Clé %1$s requise</string>
+    <string name="sec12_vault_card_oauth_unavailable">La connexion à %1$s ne se fait pas ici. Si c’est un serveur MCP, connecte-le dans Réglages › Connecteurs, puis réessaie.</string>
+</resources>

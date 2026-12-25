@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">Стекло</string>
+    <string name="m_verre_clair">Прозрачное</string>
+    <string name="m_verre_equilibre">Сбалансированное</string>
+    <string name="m_verre_teinte">Тонированное</string>
+    <string name="m_verre_forced">Задано Android</string>
+    <string name="m_verre_preview">Предпросмотр</string>
+    <string name="m_verre_preview_hint">Сообщение</string>
+    <string name="m_quality_title">Качество стекла</string>
+    <string name="m_quality_auto">Авто</string>
+    <string name="m_quality_complet">Полное</string>
+    <string name="m_quality_allege">Облегчённое</string>
+    <string name="m_quality_warning">Может замедлить этот телефон.</string>
+    <string name="m_quality_current">Сейчас: %1$s</string>
+    <string name="m_tier_a">Полное стекло</string>
+    <string name="m_tier_b">Размытие</string>
+    <string name="m_tier_c">Непрозрачное</string>
+    <string name="m_tier_teinte">Тонированное</string>
+    <string name="m_reduce_motion">Уменьшить анимацию</string>
+    <string name="m_system_anim_off">Анимация отключена в настройках Android.</string>
+    <string name="m_high_contrast_note">Задано Android</string>
+    <string name="m_section_motion">Движение и прозрачность</string>
+    <string name="m_banc_title">Стенд стекла</string>
+    <string name="m_banc_scene_defilement">Прокрутка</string>
+    <string name="m_banc_scene_streaming">Стриминг</string>
+    <string name="m_banc_scene_micro">Микро</string>
+    <string name="m_banc_scene_partout">Везде</string>
+    <string name="m_banc_start">Запустить</string>
+    <string name="m_banc_stop">Остановить</string>
+    <string name="m_banc_copy">Копировать замеры</string>
+    <string name="m_banc_copied">Замеры скопированы</string>
+    <string name="m_banc_frames">Кадров: %1$d</string>
+    <string name="m_banc_tier">Уровень</string>
+    <string name="m_pill_new">Новое</string>
+    <string name="m_pill_waiting">Ждёт вашего ответа</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.6 lane L6: ACP engines (Cursor, GitHub Copilot CLI). ar/hi/ru/zh carry the English text until translated. -->
+<resources>
+    <string name="agent_title_cursor">Cursor CLI</string>
+    <string name="agent_title_copilot">GitHub Copilot CLI</string>
+    <string name="acp_auth_title">Вход в %1$s</string>
+    <string name="acp_auth_start_login">Войти</string>
+    <string name="acp_auth_open_link">Открыть страницу входа</string>
+    <string name="acp_auth_code">Код: %1$s</string>
+    <string name="acp_auth_signed_in">Вход выполнен</string>
+    <string name="acp_auth_failed">Вход не завершён. Попробуй ещё раз.</string>
+    <string name="acp_auth_token_cursor">API-ключ Cursor</string>
+    <string name="acp_auth_token_copilot">Токен GitHub</string>
+    <string name="acp_auth_save_token">Сохранить ключ</string>
+    <string name="acp_auth_forget_token">Забыть сохранённый ключ</string>
+    <string name="acp_auth_preview_note">Предпросмотр</string>
+    <string name="acp_stopped_unasked">%1$s запустил «%2$s» без запроса, поэтому ход остановлен.</string>
+</resources>

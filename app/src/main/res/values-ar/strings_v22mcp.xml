@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-mcp: Connecteurs (one page: search, chips, rows with a 3-6 word line, Ajouter une URL). -->
+<resources>
+    <string name="v22mcp_chip_all">الكل</string>
+    <string name="v22mcp_chip_connected">المتصلة</string>
+    <string name="v22mcp_add_url">إضافة رابط</string>
+    <string name="v22mcp_empty">لا توجد موصلات</string>
+    <string name="v22mcp_open">فتح</string>
+    <string name="v22mcp_shelf_creative">الإبداع</string>
+    <string name="v22mcp_shelf_commerce">التجارة</string>
+</resources>

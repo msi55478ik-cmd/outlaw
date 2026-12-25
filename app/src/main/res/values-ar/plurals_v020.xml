@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.0: running card « depuis 2 min » (minutes only). -->
+    <plurals name="v020_since_minutes">
+        <item quantity="zero">منذ %d د</item>
+        <item quantity="one">منذ %d د</item>
+        <item quantity="two">منذ %d د</item>
+        <item quantity="few">منذ %d د</item>
+        <item quantity="many">منذ %d د</item>
+        <item quantity="other">منذ %d د</item>
+    </plurals>
+    <!-- 0.2.0 P3: under a message with several files. -->
+    <plurals name="v020_save_all">
+        <item quantity="zero">حفظ الكل (%d)</item>
+        <item quantity="one">حفظ الكل (%d)</item>
+        <item quantity="two">حفظ الكل (%d)</item>
+        <item quantity="few">حفظ الكل (%d)</item>
+        <item quantity="many">حفظ الكل (%d)</item>
+        <item quantity="other">حفظ الكل (%d)</item>
+    </plurals>
+    <!-- 0.2.0 U4: after a password CSV import. -->
+    <plurals name="v020_vault_imported">
+        <item quantity="zero">تم حفظ %d عمليات دخول</item>
+        <item quantity="one">تم حفظ %d عمليات دخول</item>
+        <item quantity="two">تم حفظ %d عمليات دخول</item>
+        <item quantity="few">تم حفظ %d عمليات دخول</item>
+        <item quantity="many">تم حفظ %d عمليات دخول</item>
+        <item quantity="other">تم حفظ %d عمليات دخول</item>
+    </plurals>
+    <plurals name="v020_goals_more">
+        <item quantity="zero">عرض %d أخرى</item>
+        <item quantity="one">عرض %d أخرى</item>
+        <item quantity="two">عرض %d أخرى</item>
+        <item quantity="few">عرض %d أخرى</item>
+        <item quantity="many">عرض %d أخرى</item>
+        <item quantity="other">عرض %d أخرى</item>
+    </plurals>
+</resources>

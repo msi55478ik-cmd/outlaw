@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Outlaw 0.1.1: chat reconnections, offline, composer, messaging. -->
+    <plurals name="o11_reconnected">
+        <item quantity="one">Переподключено автоматически (%d обрыв)</item>
+        <item quantity="few">Переподключено автоматически (%d обрыва)</item>
+        <item quantity="many">Переподключено автоматически (%d обрывов)</item>
+        <item quantity="other">Переподключено автоматически (%d обрыва)</item>
+    </plurals>
+    <string name="o11_offline_resuming">Нет сети — продолжу, как только она появится</string>
+    <string name="o11_typing">печатает…</string>
+    <string name="o11_reply">Ответить</string>
+    <string name="o11_reply_to_you">Вы</string>
+    <string name="o11_reply_to_agent">Агент</string>
+    <string name="o11_reply_cancel">Не отвечать</string>
+</resources>

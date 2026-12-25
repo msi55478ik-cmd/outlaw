@@ -1,0 +1,11 @@
+OpenAI Codex
+Copyright 2025 OpenAI
+
+This project includes code derived from [Ratatui](https://github.com/ratatui/ratatui), licensed under the MIT license.
+Copyright (c) 2016-2022 Florian Dehau
+Copyright (c) 2023-2025 The Ratatui Developers
+---
+In Outlaw (not part of the NOTICE above): portions of OpenAI Codex are used in apply_patch (since beta 2.x) and, since
+beta 4.7, in the skills support, the AGENTS.md rules, the "codex" model prompt, the /review prompt, view_image and the
+bundled skills review-agent, skill-creator and skill-installer (the SKILL.md of
+the last two changed: a short Outlaw note and plainer wording). Details: THIRD_PARTY_NOTICES.txt.

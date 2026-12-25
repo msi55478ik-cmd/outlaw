@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DRFIX10 (DR-DRFIX8 N1/SHOULD 2): one approvals-summary item « mode · count » and the separator between items. -->
+<resources>
+    <!-- DRFIX10 (RV-DRFIX8 SHOULD 2): a back link's spoken name = the visible parent name, then the extra words. -->
+    <string name="back_link_name_format">%1$s، %2$s</string>
+</resources>

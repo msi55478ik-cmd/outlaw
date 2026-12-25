@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="v021_queued_step">سيُرسل عند انتهاء هذه الخطوة</string>
+    <string name="v021_send_now">أرسل الآن</string>
+    <string name="agent_title_codex">Codex</string>
+    <string name="v021_rollback">العودة إلى الإصدار السابق</string>
+    <string name="v021_update_all">تحديث الكل</string>
+    <string name="v021_rolled_back">عاد %1$s إلى الإصدار السابق</string>
+    <string name="v021_rollback_failed">تعذّر إرجاع %1$s؛ تم الإبقاء على الإصدار الحالي</string>
+    <string name="v021_auto_chip_a11y">وضع %1$s مفعّل: تُنفَّذ الإجراءات دون سؤال. المس لإيقافه</string>
+    <string name="v021_cmd_grill">يطرح عليك أسئلة حتى تتضح الفكرة</string>
+    <string name="v021_cmd_schedule">يشغّل مهمة في موعد محدد</string>
+    <string name="v021_cmd_btw">سؤال جانبي دون إيقاف العمل</string>
+    <string name="v021_cmd_compact">يلخّص المحادثة ويتابع</string>
+    <string name="v021_btw_title">سؤال جانبي</string>
+    <string name="v021_btw_after_step">سأجيب فور انتهاء الخطوة الحالية</string>
+    <string name="v021_btw_thinking">أبحث…</string>
+    <string name="v021_btw_none">لم تصل إجابة. اسأل مرة أخرى بعد قليل.</string>
+    <string name="v021_btw_note">لا يُضاف إلى المحادثة</string>
+    <string name="v021_btw_close">إغلاق</string>
+    <string name="v021_shield_a11y">الأذونات: %1$s. المس للتغيير</string>
+    <string name="v021_level_plan">تخطيط</string>
+    <string name="v021_hint_prudent">يسأل قبل كل إجراء</string>
+    <string name="v021_hint_auto">تُنفَّذ الإجراءات الآمنة؛ والخطرة تسأل دائمًا</string>
+    <string name="v021_hint_plan">يكتب خطة ولا يغيّر شيئًا</string>
+    <string name="v021_recommended_option">%1$s (موصى به)</string>
+    <string name="v021_running_one">مهمة واحدة قيد التشغيل</string>
+    <string name="v021_running_many">%1$d مهام قيد التشغيل</string>
+    <string name="v021_expanded">مفتوح</string>
+    <string name="v021_collapsed">مغلق</string>
+    <string name="v021_stop">إيقاف</string>
+    <string name="v021_stop_named">إيقاف: %1$s</string>
+    <string name="v021_running_summary">تلخيص المحادثة</string>
+    <string name="v021_running_review">مراجعة الإجابة</string>
+</resources>

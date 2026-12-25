@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane M (0.5): glass, motion, Banc verre. -->
+<resources>
+    <string name="m_verre_title">Glass</string>
+    <string name="m_verre_clair">Clear</string>
+    <string name="m_verre_equilibre">Balanced</string>
+    <string name="m_verre_teinte">Tinted</string>
+    <string name="m_verre_forced">Set by Android</string>
+    <string name="m_verre_preview">Preview</string>
+    <string name="m_verre_preview_hint">Message</string>
+    <string name="m_quality_title">Glass quality</string>
+    <string name="m_quality_auto">Auto</string>
+    <string name="m_quality_complet">Full</string>
+    <string name="m_quality_allege">Light</string>
+    <string name="m_quality_warning">May slow this phone down.</string>
+    <string name="m_quality_current">Now: %1$s</string>
+    <string name="m_tier_a">Full glass</string>
+    <string name="m_tier_b">Blur</string>
+    <string name="m_tier_c">Opaque</string>
+    <string name="m_tier_teinte">Tinted</string>
+    <string name="m_reduce_motion">Reduce motion</string>
+    <string name="m_system_anim_off">Animations are off in Android settings.</string>
+    <string name="m_high_contrast_note">Set by Android</string>
+    <string name="m_section_motion">Motion and transparency</string>
+    <string name="m_banc_title">Glass bench</string>
+    <string name="m_banc_scene_defilement">Scrolling</string>
+    <string name="m_banc_scene_streaming">Streaming</string>
+    <string name="m_banc_scene_micro">Micro</string>
+    <string name="m_banc_scene_partout">Everywhere</string>
+    <string name="m_banc_start">Start</string>
+    <string name="m_banc_stop">Stop</string>
+    <string name="m_banc_copy">Copy measurements</string>
+    <string name="m_banc_copied">Measurements copied</string>
+    <string name="m_banc_frames">Frames: %1$d</string>
+    <string name="m_banc_tier">Tier</string>
+    <string name="m_pill_new">New</string>
+    <string name="m_pill_waiting">Waiting for you</string>
+</resources>

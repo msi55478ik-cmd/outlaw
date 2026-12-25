@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 2.0 (Guest 2026-10-25): Apple-grade redesign, Agents space, action cards -->
+    <string name="v2_agents_title">الوكلاء</string>
+    <string name="v2_agents_back">Outlaw</string>
+    <string name="v2_agents_tab_chat">دردشة</string>
+    <string name="v2_agents_tab_tasks">المهام</string>
+    <string name="v2_agents_footer">لكل وكيل ذاكرته الخاصة ويعمل في الخلفية. ما زالت أدواته تطلب الإذن كالمعتاد.</string>
+    <string name="v2_agents_running">يعمل</string>
+    <string name="v2_agents_running_bg">قيد التشغيل</string>
+    <string name="v2_agents_idle">في وضع الراحة</string>
+    <string name="v2_agents_empty_title">وكلاؤك</string>
+    <string name="v2_agents_create_first">إنشاء وكيل</string>
+    <string name="v2_agents_no_task">لا مهام</string>
+    <string name="v2_agents_running_header">قيد التنفيذ</string>
+    <string name="v2_agents_done_header">سابقاً</string>
+    <string name="v2_agent_tpl_review_name">المراجع</string>
+    <string name="v2_agent_tpl_review_role">يراجع كل تغيير ويجد الأخطاء والتعديلات الخطرة ويقترح الإصلاحات.</string>
+    <string name="v2_agent_tpl_tests_name">المختبِر</string>
+    <string name="v2_agent_tpl_tests_role">يكتب الاختبارات ويشغّلها ويقول ما يفشل ولماذا.</string>
+    <string name="v2_agent_tpl_watch_name">الحارس</string>
+    <string name="v2_agent_tpl_watch_role">يراقب عمليات البناء والاعتماديات وينبّه قبل أي عطل.</string>
+    <string name="v2_agent_name_hint">اسم الوكيل</string>
+    <string name="v2_agents_create_title">وكيل جديد</string>
+    <string name="v2_agents_templates">ابدأ من</string>
+    <string name="v2_agents_identity">الهوية</string>
+    <string name="v2_agent_name_label">الاسم</string>
+    <string name="v2_agent_role_label">الدور</string>
+    <string name="v2_agent_role_hint">الدور</string>
+    <string name="v2_agents_look">الصورة الرمزية</string>
+    <string name="v2_agents_create_button">إنشاء الوكيل</string>
+    <string name="v2_agent_task_hint">مهمة لـ %1$s</string>
+    <string name="v2_agent_memory">الذاكرة</string>
+    <string name="v2_agent_memory_empty">لا شيء بعد</string>
+    <string name="v2_agent_memory_save">حفظ الذاكرة</string>
+    <string name="v2_agent_delete">حذف الوكيل</string>
+    <string name="v2_agent_send">إسناد المهمة</string>
+    <string name="v2_action_proposed">اقتراح من الوكيل</string>
+    <string name="v2_action_to">إلى: %1$s</string>
+    <string name="v2_action_later">ليس الآن</string>
+    <string name="v2_action_send">إرسال</string>
+    <string name="v2_action_sent">تمت الموافقة، يتابع الوكيل</string>
+    <string name="v2_action_postponed">مؤجل لوقت لاحق</string>
+    <string name="v2_memory_note_title">للتذكر</string>
+    <string name="v2_action_go">تمت الموافقة: %1$s. تابع.</string>
+</resources>

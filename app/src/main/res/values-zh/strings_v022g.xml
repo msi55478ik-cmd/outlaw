@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 integration: the agent page (x-refs/a-agents/sesame-profile-01/02.jpg) — ⋯ menu and Sesame's empty cards. -->
+<resources>
+    <string name="v022g_more">更多</string>
+    <string name="v022g_empty_activity_title">还没有任务</string>
+    <string name="v022g_empty_activity">让你的智能体做点什么，它的任务会显示在这里。</string>
+    <string name="v022g_empty_scheduled_title">没有计划任务</string>
+    <string name="v022g_empty_scheduled">让它每天做个简报或每周检查一次，会显示在这里。</string>
+</resources>

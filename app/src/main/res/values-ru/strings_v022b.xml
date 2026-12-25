@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OUTLAW 0.2.2 B: the approval card (ChatGPT / Claude / Gemini style). -->
+<resources>
+    <string name="v022b_ap_pay">Оплатить картой?</string>
+    <string name="v022b_ap_send_mail">Отправить письмо на %1$s?</string>
+    <string name="v022b_ap_send_via">Отправить сообщение через %1$s?</string>
+    <string name="v022b_ap_send">Отправить сообщение?</string>
+    <string name="v022b_ap_secret">Использовать один из ваших ключей?</string>
+    <string name="v022b_ap_delete_folder">Удалить папку %1$s?</string>
+    <string name="v022b_ap_delete">Удалить %1$s?</string>
+    <string name="v022b_ap_write_outside">Изменить файл вне проекта?</string>
+    <string name="v022b_ap_edit">Изменить %1$s?</string>
+    <string name="v022b_ap_read_phone">Открыть файл на телефоне?</string>
+    <string name="v022b_ap_phone_data">Получить доступ к данным телефона?</string>
+    <string name="v022b_ap_upload">Отправить файл на %1$s?</string>
+    <string name="v022b_ap_network_host">Отправить данные на %1$s?</string>
+    <string name="v022b_ap_network">Подключиться к интернету?</string>
+    <string name="v022b_ap_push">Опубликовать код в сети?</string>
+    <string name="v022b_ap_install">Установить %1$s?</string>
+    <string name="v022b_ap_system">Изменить систему Linux?</string>
+    <string name="v022b_ap_command">Запустить %1$s?</string>
+    <string name="v022b_ap_ssh">Выполнить команду на %1$s?</string>
+    <string name="v022b_ap_app">Действовать в %1$s?</string>
+    <string name="v022b_ap_browser">Открыть браузер?</string>
+    <string name="v022b_ap_kill">Остановить программу?</string>
+    <string name="v022b_ap_git_undo">Отменить изменения Git?</string>
+    <string name="v022b_ap_protected">Изменить инструкции агента?</string>
+    <string name="v022b_ap_memory">Запомнить что-то о вас?</string>
+    <string name="v022b_ap_other">Продолжить это действие?</string>
+    <string name="v022b_ap_sensitive">Важно</string>
+    <string name="v022b_ap_details">Подробнее ›</string>
+    <string name="v022b_ap_hide">Скрыть</string>
+    <string name="v022b_ap_allow">Разрешить один раз</string>
+    <string name="v022b_ap_refuse">Отклонить</string>
+    <string name="v022b_ap_always">Разрешать всегда</string>
+    <string name="v022b_ap_allowed">Разрешено · %1$s</string>
+    <string name="v022b_ap_refused">Отклонено · %1$s</string>
+    <plurals name="v022b_ap_delete_outside">
+        <item quantity="one">Удалить %1$d файл вне проекта?</item>
+        <item quantity="few">Удалить %1$d файла вне проекта?</item>
+        <item quantity="many">Удалить %1$d файлов вне проекта?</item>
+        <item quantity="other">Удалить %1$d файла вне проекта?</item>
+    </plurals>
+    <string name="v022b_ui_validate">Подтвердить</string>
+    <string name="v022b_ui_validate_n">Подтвердить (%1$d)</string>
+    <string name="v022b_ui_copy">Копировать</string>
+    <string name="v022b_ui_copied">Скопировано</string>
+    <string name="v022b_ui_pick_date">Выбрать дату</string>
+    <string name="v022b_ui_pick_time">Выбрать время</string>
+</resources>

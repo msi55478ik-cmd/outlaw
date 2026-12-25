@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v22-chatfix (Guest 2026-10-26 13:03Z): quiet-step group, agy 1.3.4 tool names, failed-step reasons. -->
+<resources>
+    <plurals name="chatfix_actions">
+        <item quantity="one">%d action</item>
+        <item quantity="other">%d actions</item>
+    </plurals>
+    <string name="chatfix_group_open">expanded</string>
+    <string name="chatfix_group_closed">collapsed</string>
+    <string name="chatfix_group_show">show the steps</string>
+    <string name="chatfix_group_hide">hide the steps</string>
+    <string name="chatfix_tool_subagent">Subagent</string>
+    <string name="chatfix_tool_subagents">Subagents</string>
+    <string name="chatfix_tool_task">Task</string>
+    <string name="chatfix_fail_refused">Refused: this action was not allowed.</string>
+    <string name="chatfix_fail_permission">The system denied access.</string>
+    <string name="chatfix_fail_not_found">File or folder not found.</string>
+    <string name="chatfix_fail_command_not_found">Command not found in Linux.</string>
+    <string name="chatfix_fail_timeout">Took too long: stopped at the time limit.</string>
+    <string name="chatfix_fail_no_space">Not enough space left on the phone.</string>
+    <string name="chatfix_fail_network">No network, or the server can’t be reached.</string>
+    <string name="chatfix_fail_killed">Stopped by the system (memory or cancel).</string>
+    <string name="chatfix_fail_task_gone">That task had already finished.</string>
+    <string name="chatfix_fail_exit_code" formatted="true">The command failed (code %1$d).</string>
+    <string name="chatfix_fail_unknown">Failed. The reason is in the details.</string>
+    <string name="chatfix_action_list">list</string>
+    <string name="chatfix_action_status">status</string>
+    <string name="chatfix_action_stop">stop</string>
+</resources>

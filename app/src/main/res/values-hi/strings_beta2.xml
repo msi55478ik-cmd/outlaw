@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- beta2 (Guest 2026-10-24): one recovery card after a stop; the network-drop status line -->
+    <string name="b2_network_resuming">कनेक्शन टूट गया — अपने-आप फिर शुरू</string>
+    <string name="b2_network_resuming_detail">नेटवर्क की प्रतीक्षा</string>
+    <!-- beta2: « @ » in the composer -->
+    <string name="b2_mention_busy">व्यस्त</string>
+    <string name="b2_mention_idle">निष्क्रिय</string>
+    <string name="b2_mention_root">प्रोजेक्ट रूट</string>
+    <string name="b2_mention_list">उल्लेख के लिए फ़ाइलें और सत्र</string>
+</resources>

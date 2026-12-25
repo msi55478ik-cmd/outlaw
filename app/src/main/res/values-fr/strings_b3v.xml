@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.2 builder B3 -->
+<resources>
+    <string name="b3v_photo">Photo</string>
+    <string name="b3v_photo_pick">Choisir une photo</string>
+    <string name="b3v_photo_change">Changer la photo</string>
+</resources>

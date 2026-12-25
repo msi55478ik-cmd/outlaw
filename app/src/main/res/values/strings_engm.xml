@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ENG-M: MausBot (experimental engine) and the OpenBot link. Brand names stay untranslated. -->
+<resources>
+    <string name="engm_section_header">Experimental engines</string>
+    <string name="engm_badge">experimental</string>
+    <string name="engm_off">Off</string>
+    <string name="engm_not_installed">Not installed · ≈ %1$d MB</string>
+    <string name="engm_installing">Installing · %1$d %%</string>
+    <string name="engm_size">≈ %1$d MB to download · ≈ %2$d MB installed</string>
+    <string name="engm_enable">Turn on MausBot</string>
+    <string name="engm_install">Install</string>
+    <string name="engm_cancel">Cancel</string>
+    <string name="engm_open">Open MausBot</string>
+    <string name="engm_remove">Uninstall</string>
+    <string name="engm_openbot">Open OpenBot</string>
+    <string name="engm_openbot_sub">PC or VPS</string>
+    <string name="engm_starting">Starting MausBot…</string>
+    <string name="engm_stopped">MausBot is stopped.</string>
+    <string name="engm_start">Start</string>
+    <string name="engm_stop">Stop</string>
+    <string name="engm_retry">Try again</string>
+    <string name="engm_reinstall">Reinstall</string>
+    <string name="engm_fail_port">Port 8799 is already taken by another app: MausBot stays stopped for safety.</string>
+    <string name="engm_fail_locked">MausBot could not be locked down to Outlaw: it stays stopped for safety.</string>
+    <string name="engm_fail_timeout">MausBot did not answer in time.</string>
+    <string name="engm_fail_exited">MausBot stopped while starting.</string>
+    <string name="engm_channel">MausBot</string>
+    <string name="engm_running_title">MausBot is running</string>
+    <string name="engm_install_failed">Install interrupted. Try again: the download resumes where it stopped.</string>
+    <string name="engm_fail_patch">MausBot\'s files do not match the locked version Outlaw checked: it stays stopped for safety. Reinstall MausBot to get the checked version back.</string>
+    <string name="engm_fail_orphan">MausBot still answers on port 8799 after stopping. Restart the phone if this keeps happening.</string>
+    <string name="engm_remove_keeps_data">Your MausBot chats stay on the phone after uninstalling.</string>
+</resources>

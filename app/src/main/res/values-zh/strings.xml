@@ -1,0 +1,277 @@
+<resources>
+    <string name="app_name">Outlaw</string>
+
+    <!-- Navigation / Bottom Tabs -->
+    <string name="tab_projects">项目</string>
+
+    <!-- Workspace Tabs -->
+    <string name="tab_chat">对话</string>
+    <string name="tab_files">文件</string>
+    <string name="tab_terminal">终端</string>
+    <string name="tab_preview">预览</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">删除</string>
+    <string name="action_remove">移除</string>
+    <string name="action_add">添加</string>
+    <string name="action_close">关闭</string>
+    <string name="action_back">返回</string>
+    <string name="action_next">下一步</string>
+    <string name="action_retry">重试</string>
+    <string name="action_test">测试</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">设置</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_tools">开发工具</string>
+    <string name="settings_runtime">Linux 运行时</string>
+    <string name="settings_privacy">隐私政策</string>
+
+    <!-- Theme Modes -->
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_system">自动</string>
+
+    <!-- Language Selector -->
+    <string name="language_choose_title">选择语言</string>
+    <string name="language_system_default">系统默认</string>
+
+    <!-- Developer Tools -->
+    <string name="tools_included">已包含</string>
+    <string name="tools_installing">正在安装…</string>
+    <string name="tools_removing">正在移除…</string>
+    <string name="tools_remove_dialog_title">移除 %1$s？</string>
+    <string name="tools_remove_dialog_desc">这将移除该工具链及其运行时缓存以释放存储空间。</string>
+
+    <!-- Linux Runtime -->
+    <string name="runtime_architecture">架构</string>
+    <string name="runtime_active_agent">当前智能助手</string>
+    <string name="runtime_installed_agents">已安装智能助手</string>
+    <string name="runtime_clear_history">清除终端历史记录</string>
+    <string name="runtime_history_cleared">已清除终端历史记录</string>
+    <string name="runtime_advanced_reliability">高级运行时稳定性</string>
+
+    <!-- Provider & Connection -->
+    <string name="provider_active_connection">当前连接</string>
+    <string name="provider_label">服务商</string>
+    <string name="provider_base_url">基准地址 (Base URL)</string>
+    <string name="provider_model_id">模型 ID</string>
+    <string name="provider_api_keys">API 密钥</string>
+    <string name="provider_add_key">添加密钥</string>
+    <string name="provider_key_name">密钥名称</string>
+    <string name="provider_api_key">API 密钥</string>
+    <string name="provider_testing">正在测试…</string>
+
+    <!-- Projects -->
+
+    <!-- Chat / Workspace -->
+    <string name="chat_send">发送</string>
+    <string name="chat_stop">停止</string>
+
+    <!-- Agent -->
+    <string name="agent_google_signin">通过 Google 登录</string>
+
+    <!-- Background & Runtime Onboarding -->
+    <string name="bg_setup_title">为可靠设置做好准备</string>
+    <string name="bg_step_notifications">通知</string>
+    <string name="bg_step_background">后台</string>
+    <string name="bg_step_task_protection">任务保护</string>
+    <string name="bg_status_required">必需</string>
+    <string name="bg_status_next">下一步</string>
+    <string name="bg_status_granted">已授权</string>
+    <string name="bg_notifications_title">任务通知</string>
+    <string name="bg_notifications_allow">允许通知</string>
+    <string name="bg_notifications_settings">打开通知设置</string>
+    <string name="bg_notifications_skip">不开启通知并继续</string>
+    <string name="bg_reliability_title">后台稳定性</string>
+    <string name="bg_reliability_desc">锁屏后继续</string>
+    <string name="bg_reliability_settings">打开电池设置</string>
+    <string name="bg_reliability_skip">不设电池优化并继续</string>
+    <string name="bg_protection_title">任务保护</string>
+    <string name="bg_protection_desc">保持 CPU 运行</string>
+    <string name="bg_protection_enable">启用并完成</string>
+
+
+    <!-- Setup and Runtime Installation Screens -->
+    <string name="setup_time_minutes">%1$d–%2$d 分钟</string>
+    <string name="setup_live_terminal">实时设置终端</string>
+    <string name="startup_msg_setting_up">正在设置工作区</string>
+    <string name="startup_msg_preparing_tools">正在准备编程工具</string>
+    <string name="startup_msg_almost_ready">即将就绪</string>
+
+    <!-- Runtime Installer Dynamic Progress Messages -->
+    <string name="runtime_msg_downloading_bundle">正在下载 %1$s 软件包</string>
+    <string name="runtime_msg_loading_bundle">正在加载 %1$s 软件包</string>
+    <string name="runtime_msg_preparing_runtime">正在准备私有开发运行时</string>
+    <string name="runtime_msg_verifying_unpacking">正在验证并解包 %1$s 运行时</string>
+    <string name="runtime_msg_tools_installed">%1$s 工具已安装</string>
+    <string name="runtime_msg_checking_files">正在检查私有运行时文件</string>
+    <string name="runtime_msg_preparing_bridge">正在准备 Android 运行时桥接</string>
+    <string name="runtime_msg_runtime_ready">私有运行时已就绪</string>
+    <string name="runtime_msg_setup_complete">设置完成</string>
+    <string name="runtime_msg_resuming_setup">正在恢复 Outlaw 设置</string>
+    <string name="runtime_msg_downloading_generic">正在下载 %1$s</string>
+    <string name="runtime_msg_installing_generic">正在安装 %1$s</string>
+    <string name="theme_toggle">切换主题</string>
+    <string name="provider_title_claude">Claude 订阅</string><string name="provider_title_anthropic">Anthropic API</string><string name="provider_title_openrouter">OpenRouter</string><string name="provider_title_deepseek">DeepSeek</string><string name="provider_title_kimi">Kimi</string><string name="provider_title_opencode">OpenCode Zen</string><string name="provider_title_nvidia">NVIDIA NIM</string><string name="provider_title_custom">自定义 API</string><string name="provider_gateway_protocol">网关协议</string><string name="provider_available_models">可用模型</string><string name="provider_refresh_models">刷新模型</string>
+    <string name="provider_fixed_by">由 %1$s 固定</string><string name="provider_find_models">查找可用模型</string><string name="provider_available_models_count">可用模型（%1$d）</string><string name="provider_checking">正在检查</string>
+    <string name="provider_claude_token">Claude 设置令牌</string>
+    <string name="agent_choose_title">选择编程代理</string><string name="agent_recommended">推荐</string><string name="agent_title_claude">Claude Code</string><string name="agent_title_deepseek">DeepSeek Harness</string><string name="agent_title_antigravity">Antigravity CLI</string><string name="projects_hero_title">在手机上构建</string><string name="projects_quick_project">快速项目</string><string name="projects_new_project">新建项目</string><string name="projects_bring_existing">导入现有项目</string><string name="projects_import_expanded">导入文件或克隆完整 Git 历史</string><string name="projects_import_sources">ZIP 文件、Git 仓库或 GitHub</string><string name="projects_your_projects">你的项目</string><string name="projects_empty_title">没有项目</string>    <string name="agent_screen_title">AI 代理</string><string name="agent_provider_title">AI 服务商</string><string name="agent_custom_api_settings">自定义 API 设置</string><string name="agent_endpoint_protocol">端点和协议</string><string name="agent_model_access">模型和访问</string><string name="agent_discovering">正在发现…</string><string name="agent_discover_models">发现模型</string><string name="agent_models_count">%1$d 个模型</string><string name="agent_ai_model">AI 模型</string><string name="agent_subscription_token">订阅令牌</string><string name="agent_credentials">凭据</string><string name="agent_test_connection">测试连接</string><string name="agent_runtime_updates">运行环境更新</string><string name="agent_check_updates">检查更新</string>    <string name="projects_importing">正在导入…</string><string name="projects_zip_file">ZIP 文件</string><string name="projects_cloning">正在克隆…</string><string name="projects_git_url">Git 地址</string><string name="projects_github_account">GitHub · @%1$s</string><string name="projects_connect_github">连接 GitHub</string><string name="projects_browse_repositories">浏览公开和私有仓库</string><string name="projects_sign_in_repositories">登录以访问你的仓库</string>
+    <string name="agent_installing_binary">正在安装…</string><string name="workspace_files">文件</string><string name="workspace_no_files">还没有文件</string><string name="workspace_project_terminal">项目终端</string><string name="workspace_preview_url">预览 URL</string><string name="workspace_preview_not_running">预览未运行</string>    <string name="agent_connection_verified">%1$s 连接已验证。</string><string name="agent_status_verified">已验证</string>
+    <string name="chat_take_photo">拍照</string><string name="chat_choose_files">选择文件</string><string name="chat_camera_unavailable">没有可用的相机应用</string>
+    <string name="export_busy">请先停止任务、终端、构建或文件保存，再进行导出。</string><string name="export_success">已导出 %1$s</string><string name="export_failed">导出失败：%1$s</string><string name="unknown_error">未知错误</string><string name="file_saved">文件已保存</string><string name="file_save_failed">无法保存文件</string><string name="select_files">选择文件</string><string name="select_all">全选</string><string name="export_project_zip">将项目导出为 ZIP</string><string name="creating_zip">正在创建 ZIP…</string><string name="download_zip">下载 ZIP</string><string name="unsaved_changes">未保存的更改</string><string name="unsaved_changes_description">离开文件前保存更改吗？</string><string name="save">保存</string><string name="discard">丢弃</string><string name="keep_editing">继续编辑</string><string name="file_changed_title">文件已更改</string><string name="file_changed_description">此文件已在编辑器外更改。请重新加载，以免覆盖较新的更改。</string><string name="reload">重新加载</string><string name="cancel">取消</string><string name="close_file">关闭文件</string><string name="save_file">保存文件</string><string name="copy_file_contents">复制文件内容</string><string name="edit_file">编辑文件</string><string name="no_content">无内容</string><string name="file_could_not_read">无法读取文件。</string><string name="file_binary_description">无法显示或编辑二进制文件。</string><string name="file_invalid_utf8_description">只能编辑有效的 UTF-8 文本文件。</string><string name="file_unsafe_description">无法打开此受保护或不安全的路径。</string><string name="file_too_large_description">预览，只读</string><string name="undo">撤销</string><string name="redo">重做</string><string name="find_in_file">在文件中查找</string><string name="find">查找</string><string name="previous_match">上一个匹配项</string><string name="next_match">下一个匹配项</string><string name="unsaved">未保存</string><string name="saved">已保存</string>
+<string name="android_build_tab">构建</string><string name="android_logcat_tab">Logcat</string><string name="android_health_tab">健康检查</string><string name="close">关闭</string><string name="refresh">刷新</string><string name="more_options">更多选项</string><string name="force_rebuild">强制重新构建</string><string name="clean_project">清理项目</string><string name="build_progress">构建进度</string><string name="android_stage_idle">就绪</string><string name="android_stage_preparing">准备中</string><string name="android_stage_resolving">解析依赖</string><string name="android_stage_compiling">编译中</string><string name="android_stage_resources">处理资源</string><string name="android_stage_packaging">打包中</string><string name="android_stage_finding_apk">查找 APK</string><string name="android_stage_installing">安装中</string><string name="android_stage_launching">启动中</string><string name="android_stage_complete">已完成</string><string name="android_stage_failed">失败</string><string name="android_stage_cancelling">正在取消</string><string name="android_stage_cancelled">已取消</string><string name="android_tools_required">构建前需要安装 Android 开发工具。</string><string name="install_android_tools">安装 Android 工具</string><string name="build">构建</string><string name="install">安装</string><string name="run">运行</string><string name="build_and_run">构建并运行</string><string name="cancel_operation">取消操作</string><string name="build_issues">构建问题</string><string name="unknown_package">未知软件包</string><string name="installed">已安装</string><string name="not_installed">未安装</string><string name="stale_apk_warning">此 APK 构建后源文件已更改。</string><string name="apk_version_info">最低 SDK %1$s · 目标 SDK %2$s</string><string name="share">分享</string><string name="save_copy">保存副本</string><string name="copy_path">复制路径</string><string name="app_info">应用信息</string><string name="uninstall">卸载</string><string name="show_build_details">显示构建详情</string><string name="hide_build_details">隐藏构建详情</string><string name="copy_log">复制日志</string><string name="logcat_access_required">需要 Logcat 权限</string><string name="logcat_access_description">通过 ADB 授予一次日志权限，然后刷新此页面。</string><string name="copy_command">复制命令</string><string name="search_logs">搜索日志</string><string name="pause">暂停</string><string name="resume">继续</string><string name="clear">清除</string><string name="project_health">项目健康状态</string><string name="fix">修复</string>
+<string name="android_screen_title">Android</string><string name="android_ready_to_build">可以构建</string><string name="android_ready_to_rebuild">可以重新构建</string><string name="android_ready_to_run">可以运行</string><string name="android_ready_to_install">可以安装</string><string name="android_build_failed_title">构建失败</string><string name="android_source_changed_short">代码已更改</string><string name="android_build_current_installed">最新 · 已安装</string><string name="android_build_current_not_installed">构建已是最新 · 可以安装</string><string name="run_app">运行应用</string><string name="android_build_again">重新构建</string><string name="android_build_output">构建输出</string><string name="android_view">查看</string><string name="android_completed_in">已在 %1$s 内完成</string><string name="android_build_in_progress">已运行 %1$s</string><string name="android_no_build_yet">没有构建</string><string name="android_no_build_output">尚无构建输出。</string>
+<string name="project_type">项目类型</string><string name="project_type_general">通用</string><string name="project_type_compose">Compose</string><string name="project_type_xml">XML</string><string name="android_estimated_remaining">预计还需 %1$s</string><string name="android_finishing_build">正在完成构建…</string><string name="android_estimating_build">正在学习构建时间…</string><string name="android_usually_takes">通常约需 %1$s</string>
+<string name="diagnostics_title">开发者诊断</string><string name="diagnostics_refresh">刷新诊断</string><string name="diagnostics_memory">内存</string><string name="diagnostics_app_memory">应用内存</string><string name="diagnostics_java_heap">Java 堆</string><string name="diagnostics_processes">活动进程</string><string name="diagnostics_no_processes">没有正在运行的开发进程</string><string name="diagnostics_stop_inactive">停止非活动进程</string><string name="diagnostics_buffers">应用内缓冲区</string><string name="diagnostics_messages">聊天消息</string><string name="diagnostics_live_activity">实时活动行</string><string name="diagnostics_terminal_buffer">终端文本</string><string name="diagnostics_build_log">构建日志</string><string name="diagnostics_logcat_lines">日志行</string><string name="diagnostics_file_entries">已加载文件条目</string><string name="diagnostics_runtime_cache">运行时输出缓存</string><string name="diagnostics_cached_output">缓存输出</string><string name="diagnostics_clear_cache">清除临时输出</string><string name="diagnostics_cache_disabled">任务进行中</string><string name="diagnostics_recent_exit">最近的应用问题</string><string name="diagnostics_no_recent_exit">没有最近的崩溃或 ANR</string><string name="diagnostics_inactive_stopped">已停止非活动进程</string><string name="diagnostics_cache_busy">请等待活动任务完成后再清除</string><string name="diagnostics_cache_cleared">已清除临时运行时输出</string>
+    <string name="run_detail_resuming">重启后继续</string>
+    <string name="run_detail_interrupted_by_restart">因重启而中断</string>
+    <string name="run_detail_engine_unavailable">引擎不可用</string>
+    <string name="run_detail_resume_impossible">Outlaw 重启后无法继续</string>
+    <string name="run_detail_cancelled">已取消</string>
+    <string name="run_detail_stopped">已停止</string>
+    <string name="run_detail_interrupted">已中断</string>
+    <string name="run_detail_park_refused">已拒绝：10 分钟内无回应</string>
+    <!-- H6b autonomy (R2) -->
+    <string name="run_detail_queued">排队中</string>
+    <string name="run_wait_previous">等待上一个任务</string>
+    <string name="run_wait_network">等待网络</string>
+    <string name="run_wait_wifi">等待 Wi-Fi</string>
+    <string name="run_wait_charging">等待充电</string>
+    <string name="run_wait_battery">电量低</string>
+    <string name="run_wait_thermal">手机过热</string>
+    <string name="run_detail_previous_failed">已取消：上一个任务未通过</string>
+    <string name="run_detail_waiting_network">等待网络</string>
+    <string name="run_detail_paused_network">已暂停 · 网络</string>
+    <string name="run_detail_emergency_stop">紧急停止</string>
+    <string name="run_detail_undelivered">%1$d 条消息未送达</string>
+    <string name="run_stop_all_label">全部停止（紧急停止）</string>
+    <string name="autonomy_title">自主</string>
+    <string name="autonomy_power_low">电量低</string>
+    <string name="autonomy_power_hot">手机过热</string>
+    <string name="autonomy_schedules">定时任务</string>
+    <string name="autonomy_schedules_empty">没有例程</string>
+    <string name="autonomy_schedule_next">下次：%1$s</string>
+    <string name="autonomy_schedule_failed_off">启动失败 %1$d 次后已关闭</string>
+    <string name="autonomy_schedule_retrying">启动失败 %1$d 次 — 正在重试</string>
+    <string name="autonomy_schedule_remove">移除</string>
+    <string name="autonomy_repeat_once">一次</string>
+    <string name="autonomy_repeat_hourly">每小时</string>
+    <string name="autonomy_repeat_daily">每天</string>
+    <string name="autonomy_repeat_weekdays">工作日</string>
+    <string name="autonomy_repeat_weekly">每周</string>
+    <!-- S2: Outlaw first run + project sheet -->
+    <string name="firstrun_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="firstrun_language_title">你的语言</string>
+    <string name="firstrun_language_body">Outlaw 会在所有地方使用它：界面、通知和智能体的回答。</string>
+    <string name="firstrun_continue">继续</string>
+    <string name="firstrun_later">稍后</string>
+    <string name="firstrun_engine_title">你的引擎</string>
+    <string name="firstrun_engine_recommended">推荐</string>
+    <string name="firstrun_runtime_title">手机上的 Linux</string>
+    <string name="firstrun_runtime_body">私有 Linux，仅一次</string>
+    <string name="firstrun_runtime_size">约需下载 %1$s</string>
+    <string name="firstrun_runtime_start">下载</string>
+    <string name="firstrun_runtime_resume">继续下载</string>
+    <string name="firstrun_runtime_bytes">%1$s / %2$s</string>
+    <string name="firstrun_runtime_weak">网络较弱</string>
+    <string name="firstrun_runtime_interrupted">已暂停 · 已保留 %1$s</string>
+    <string name="firstrun_runtime_stopped">下载已停止。没有任何丢失：请重试。</string>
+    <string name="firstrun_runtime_installing">正在安装…</string>
+    <string name="firstrun_signin_title">连接 %1$s</string>
+    <string name="firstrun_project_title">你的第一个项目</string>
+    <string name="projsheet_name">名称</string>
+    <string name="projsheet_source">来源</string>
+    <string name="projsheet_source_new">新建</string>
+    <string name="projsheet_source_folder">文件夹</string>
+    <string name="projsheet_source_git">Git 克隆</string>
+    <string name="projsheet_source_zip">Zip 压缩包</string>
+    <string name="projsheet_git_url">仓库地址</string>
+    <string name="projsheet_pick_folder">选择文件夹</string>
+    <string name="projsheet_pick_zip">选择 zip 文件</string>
+    <string name="projsheet_path">项目文件夹</string>
+    <string name="projsheet_engine">引擎</string>
+    <string name="projsheet_mode">审批</string>
+    <string name="projsheet_mode_demander">询问</string>
+    <string name="projsheet_mode_plan">计划</string>
+    <string name="projsheet_mode_auto">自动</string>
+    <string name="projsheet_mode_demander_hint">执行前询问</string>
+    <string name="projsheet_mode_plan_hint">先规划，再询问</string>
+    <string name="projsheet_mode_auto_hint">直接执行</string>
+    <string name="projsheet_create">创建项目</string>
+    <string name="projsheet_error_name">请为项目命名</string>
+    <string name="projsheet_error_url">请输入 https:// 或 git@ 地址</string>
+    <string name="projsheet_error_pick">请先选择要导入的内容</string>
+    <string name="projsheet_copying">正在复制文件夹…</string>
+    <string name="projsheet_folder_failed">无法复制文件夹：%1$s</string>
+    <string name="projsheet_folder_too_large">此文件夹太大，无法复制（超过 %1$s）。</string>
+    <string name="projsheet_folder_too_deep">此文件夹层级太深，无法复制（超过 %1$d 层）。</string>
+    <string name="projsheet_folder_empty">空文件夹</string>
+    <string name="projsheet_folder_imported">项目 %1$s 已导入</string>
+    <!-- S4 Réglages -->
+    <string name="s4_sec_engines">引擎</string>
+    <string name="s4_engines_row">引擎</string>
+    <string name="s4_sec_projects">项目与审批</string>
+    <string name="s4_approvals_row">按项目设置审批</string>
+    <string name="s4_approvals_title">项目与审批</string>
+    <string name="s4_approvals_none">还没有项目</string>
+    <string name="s4_mode_demander">询问</string>
+    <string name="s4_mode_plan">计划</string>
+    <string name="s4_mode_auto">自动</string>
+    <string name="s4_sec_appearance_language">外观与语言</string>
+    <string name="s4_sec_updates">更新</string>
+    <string name="s4_update_check">检查更新</string>
+    <string name="s4_update_checking">正在检查…</string>
+    <string name="s4_update_check_failed">无法连接更新服务器。请检查网络后重试。</string>
+    <string name="s4_update_uptodate">已是最新</string>
+    <string name="s4_update_install">安装更新</string>
+    <string name="s4_update_downloading">正在下载… %1$s / %2$s</string>
+    <string name="s4_update_downloading_unknown">正在下载…</string>
+    <string name="s4_update_installing">正在打开安装程序…</string>
+    <string name="s4_update_permission">请在 Android 设置中允许 Outlaw 安装应用，然后再点一次。</string>
+    <string name="s4_sec_advanced">高级</string>
+    <string name="s4_approvals_page_title">审批</string>
+    <string name="s4_approvals_section_modes">各项目的模式</string>
+    <!-- FX111b: DEV11 item 2, private-address refusal; %3$s = settings_title -->
+    <string name="mcp_refused_private" formatted="true">%1$s 指向私有或本地地址（%2$s）；只有你在“%3$s”中亲自添加的服务器才能使用此类地址</string>
+    <string name="uxa_image_open">打开图片</string>
+    <string name="uxa_image_unavailable">图片不可用</string>
+    <string name="uxv1_engine_download">%1$d MB · 4G 约 %2$d 分钟</string>
+    <string name="uxv1_tab_discussions">首页</string>
+    <string name="uxv1_tab_agents">智能体</string>
+    <string name="uxv1_hub_engines">引擎</string>
+    <string name="uxv1_hub_engine_active">使用中</string>
+    <string name="uxv1_hub_interfaces">网页界面</string>
+    <string name="uxv1_hub_dsh_web">DeepSeek Harness</string>
+    <string name="uxv1_hub_opencode_web">OpenCode</string>
+    <string name="uxv1_hub_web_install_first">请先安装</string>
+    <string name="uxv1_hub_memory">记忆与技能</string>
+    <string name="uxv1_hub_hermes">项目记忆</string>
+    <string name="uxv1_hub_memory_global">全局记忆</string>
+    <string name="uxv1_hub_self">自我改进</string>
+    <string name="uxv1_web_need_project_title">请先打开一个项目</string>
+    <string name="uxv1_web_need_project_body">打开一个项目</string>
+    <string name="uxv1_dsh_not_installed_title">DeepSeek Harness 未安装</string>
+    <string name="uxv1_dsh_not_installed_body">未安装 · 28 MB</string>
+    <string name="uxv1_dsh_not_auto_title">将项目设为“自由”</string>
+    <string name="uxv1_dsh_failed_title">DeepSeek Harness 未能启动</string>
+    <string name="uxv1_dsh_failed_body">它的服务器已停止或启动过慢。请重试；详情中有最后几行日志。</string>
+    <string name="uxv1_dsh_starting">DeepSeek Harness 正在启动…</string>
+    <string name="uxv1_dsh_starting_body">正在启动…</string>
+    <string name="uxv1_dsh_running">运行中 · %1$s</string>
+    <string name="uxv1_web_reload">重新加载</string>
+    <string name="uxv1_web_stop">停止</string>
+    <string name="uxv1_welcome_title">欢迎使用 Outlaw</string>
+    <string name="uxv1_welcome_body">你的编程工作室，就在手机里。</string>
+    <string name="uxv1_dl_stop">停止下载</string>
+    <string name="uxv1_dl_estimate">约 %1$d 分钟</string>
+    <string name="uxv1_dl_speed">%1$s/秒</string>
+    <string name="uxv1_dl_left_seconds">不到 1 分钟</string>
+    <string name="uxv1_dl_left_minutes">剩余约 %1$d 分钟</string>
+    <!-- v23-int: F2's remote-MCP on-state still uses it (F3 had dropped it as dead) -->
+    <string name="uxv1_mcp_status_on">已启用</string>
+    <string name="v23_dsh_project_mode">项目模式</string>
+</resources>

@@ -1,0 +1,230 @@
+verdict	status	via	url	final_url	hits	kept
+OK	200	direct	https://github.com/invertase/react-native-firebase/issues/6759	https://github.com/invertase/react-native-firebase/issues/6759	FLAG_IMMUTABLE|react-native-notifications	yes
+OK	200	direct	https://github.com/MaikuB/flutter_local_notifications/issues/2223	https://github.com/MaikuB/flutter_local_notifications/issues/2223	Missing type parameter|minifyEnabled	yes
+OK	200	direct	https://github.com/auth0/JWTDecode.Android/issues/79	https://github.com/auth0/JWTDecode.Android/issues/79	TypeToken|R8	yes
+OK	200	direct	https://github.com/openid/AppAuth-Android/issues/554	https://github.com/openid/AppAuth-Android/issues/554	queries|Android 11	yes
+OK	200	direct	https://github.com/flutter/flutter/issues/65613	https://github.com/flutter/flutter/issues/65613	canLaunch	yes
+OK	200	direct	https://github.com/socketio/socket.io-client-java/issues/606	https://github.com/socketio/socket.io-client-java/issues/606	cleartext|Android 9	yes
+OK	200	direct	https://github.com/ionic-team/capacitor-plugins/issues/1116	https://github.com/ionic-team/capacitor-plugins/issues/1116	POST_NOTIFICATIONS|Android 13	yes
+OK	200	direct	https://github.com/JetBrains/compose-multiplatform/issues/338	https://github.com/JetBrains/compose-multiplatform/issues/338	LazyColumn|index	yes
+OK	200	direct	https://github.com/JetBrains/compose-multiplatform/issues/3889	https://github.com/JetBrains/compose-multiplatform/issues/3889	collectAsState|background	yes
+OK	200	direct	https://github.com/droidconKE/droidconKeKotlin/issues/61	https://github.com/droidconKE/droidconKeKotlin/issues/61	collectAsStateWithLifecycle	yes
+OK	200	direct	https://github.com/androidx/media/issues/2499	https://github.com/androidx/media/issues/2499	ForegroundServiceStartNotAllowedException	yes
+OK	200	direct	https://github.com/MaikuB/flutter_local_notifications/issues/2248	https://github.com/MaikuB/flutter_local_notifications/issues/2248	SCHEDULE_EXACT_ALARM|Android 14	yes
+OK	200	direct	https://github.com/invertase/notifee/issues/1045	https://github.com/invertase/notifee/issues/1045	foregroundServiceType	yes
+OK	200	direct	https://github.com/fluttercommunity/plus_plugins/issues/2052	https://github.com/fluttercommunity/plus_plugins/issues/2052	Duplicate class|kotlin	yes
+OK	200	direct	https://github.com/square/leakcanary/issues/2468	https://github.com/square/leakcanary/issues/2468	leakcanary|activity	yes
+OK	200	direct	https://github.com/fluttercommunity/flutter_workmanager/issues/634	https://github.com/fluttercommunity/flutter_workmanager/issues/634	WorkManager|killed	yes
+OK	200	direct	https://github.com/ionic-team/ionic-framework/issues/30090	https://github.com/ionic-team/ionic-framework/issues/30090	edge-to-edge|Android 15	yes
+OK	200	direct	https://github.com/stripe/stripe-react-native/issues/887	https://github.com/stripe/stripe-react-native/issues/887	onSaveInstanceState	yes
+OK	200	direct	https://github.com/termux/termux-app/issues/2366	https://github.com/termux/termux-app/issues/2366	phantom|signal 9	yes
+OK	200	direct	https://github.com/termux/termux-app/issues/1072	https://github.com/termux/termux-app/issues/1072	execute|W^X	yes
+OK	200	direct	https://dontkillmyapp.com/	https://dontkillmyapp.com/	Xiaomi|Huawei	yes
+OK	200	se-api	https://stackoverflow.com/questions/11451393/what-to-do-on-transactiontoolargeexception	https://api.stackexchange.com/2.3/posts/11451393?site=stackoverflow&filter=withbody	TransactionTooLargeException	yes
+OK	200	se-api	https://stackoverflow.com/questions/6343166/how-can-i-fix-android-os-networkonmainthreadexception	https://api.stackexchange.com/2.3/posts/6343166?site=stackoverflow&filter=withbody	NetworkOnMainThreadException	yes
+OK	200	se-api	https://stackoverflow.com/questions/2850573/activity-has-leaked-window-that-was-originally-added	https://api.stackexchange.com/2.3/posts/2850573?site=stackoverflow&filter=withbody	leaked window	yes
+OK	200	direct	https://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html	https://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html	commitAllowingStateLoss|onSaveInstanceState	yes
+OK	200	direct	https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html	https://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html	Handler|leak|static	yes
+OK	200	se-api	https://stackoverflow.com/questions/44425584/context-startforegroundservice-did-not-then-call-service-startforeground	https://api.stackexchange.com/2.3/posts/44425584?site=stackoverflow&filter=withbody	startForegroundService|startForeground	yes
+DEAD	ERR SSLError	-	https://elizarov.medium.com/the-reason-to-avoid-globalscope-835337445abc	https://elizarov.medium.com/the-reason-to-avoid-globalscope-835337445abc		no
+DEAD	429	-	https://elizarov.medium.com/structured-concurrency-722d765aa952	https://elizarov.medium.com/structured-concurrency-722d765aa952		no
+DEAD	429	-	https://medium.com/androiddevelopers/jetpack-compose-stability-explained-79c10db270c8	https://medium.com/androiddevelopers/jetpack-compose-stability-explained-79c10db270c8		no
+OK	200	direct	https://android-developers.googleblog.com/2019/01/get-your-apps-ready-for-64-bit.html	https://android-developers.googleblog.com/2019/01/get-your-apps-ready-for-64-bit.html	64-bit	yes
+OK	200	se-api	https://stackoverflow.com/questions/44197309/room-cannot-verify-the-data-integrity	https://api.stackexchange.com/2.3/posts/44197309?site=stackoverflow&filter=withbody	Room|verify the data integrity|version	yes
+OK	200	direct	https://android-developers.googleblog.com/2020/09/prefer-storing-data-with-jetpack.html	https://android-developers.googleblog.com/2020/09/prefer-storing-data-with-jetpack.html	DataStore|SharedPreferences	no
+OK	200	se-api	https://stackoverflow.com/questions/46445265/android-8-0-java-lang-illegalstateexception-not-allowed-to-start-service-intent	https://api.stackexchange.com/2.3/posts/46445265?site=stackoverflow&filter=withbody	IllegalStateException	yes
+OK	200	se-api	https://stackoverflow.com/questions/11063102/using-locales-with-javas-tolowercase-and-touppercase	https://api.stackexchange.com/2.3/posts/11063102?site=stackoverflow&filter=withbody	Locale|Turkish	yes
+OK	200	direct	https://letsencrypt.org/2020/12/21/extending-android-compatibility/	https://letsencrypt.org/2020/12/21/extending-android-compatibility	Android|7.1.1|DST Root CA X3	yes
+OK	200	direct	https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/	https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/	JCenter|Bintray|sunset	yes
+OK	200	se-api	https://stackoverflow.com/questions/4843212/the-apk-must-be-signed-with-the-same-certificates-as-the-previous-version	https://api.stackexchange.com/2.3/posts/4843212?site=stackoverflow&filter=withbody	same certificate|keystore	yes
+OK	200	se-api	https://stackoverflow.com/questions/67412084/android-studio-error-manifest-merger-failed-apps-targeting-android-12	https://api.stackexchange.com/2.3/posts/67412084?site=stackoverflow&filter=withbody	Android 12	yes
+DEAD	ERR SSLError	-	https://www.uber.com/blog/nullaway/	https://www.uber.com/blog/nullaway/		no
+OK	200	direct	https://dropbox.tech/mobile/the-not-so-hidden-cost-of-sharing-code-between-ios-and-android	https://dropbox.tech/mobile/the-not-so-hidden-cost-of-sharing-code-between-ios-and-android	C++|sharing code	yes
+DEAD	ERR SSLError	-	https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a	https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a		no
+OK	200	direct	https://developer.android.com/about/versions/15/behavior-changes-15	https://developer.android.com/about/versions/15/behavior-changes-15	dataSync|6 hours|timeout	no
+OK	200	direct	https://developer.android.com/about/versions/14/changes/fgs-types-required	https://developer.android.com/about/versions/14/changes/fgs-types-required	foregroundServiceType|specialUse|dataSync	no
+OK	200	direct	https://developer.android.com/training/monitoring-device-state/doze-standby	https://developer.android.com/training/monitoring-device-state/doze-standby	Doze|App Standby|maintenance window	no
+OK	200	direct	https://developer.android.com/topic/performance/vitals/anr	https://developer.android.com/topic/performance/issues/anr	ANR|5 seconds|input dispatching	no
+OK	200	direct	https://developer.android.com/topic/performance/baselineprofiles/overview	https://developer.android.com/topic/performance/baselineprofiles/overview	Baseline Profile|30%	no
+OK	200	direct	https://developer.android.com/guide/practices/page-sizes	https://developer.android.com/guide/practices/page-sizes	16 KB|page size	no
+OK	200	direct	https://developer.android.com/develop/ui/compose/performance/bestpractices	https://developer.android.com/develop/ui/compose/performance/bestpractices	derivedStateOf|remember|lambda	no
+OK	200	direct	https://developer.android.com/topic/libraries/architecture/saving-states	https://developer.android.com/topic/libraries/architecture/saving-states	process death|SavedStateHandle	no
+DEAD	429	-	https://developer.android.com/develop/background-work/background-tasks/broadcasts/background-execution-limits	https://developer.android.com/develop/background-work/background-tasks/broadcasts/background-execution-limits		no
+DEAD	ERR SSLError	-	https://github.com/square/retrofit/issues/3751	https://github.com/square/retrofit/issues/3751		no
+WEAK	200	se-api	https://stackoverflow.com/questions/39897338/why-does-a-lambda-in-a-viewmodel-leak	https://api.stackexchange.com/2.3/posts/39897338?site=stackoverflow&filter=withbody		no
+DEAD	429	-	https://9to5google.com/2021/03/22/android-apps-crashing-webview-fix/	https://9to5google.com/2021/03/22/android-apps-crashing-webview-fix/		no
+DEAD	404	-	https://android-developers.googleblog.com/2020/12/announcing-kotlin-symbol-processing-ksp.html	https://android-developers.googleblog.com/2020/12/announcing-kotlin-symbol-processing-ksp.html		no
+DEAD	429	-	https://medium.com/androiddevelopers/a-safer-way-to-collect-flows-from-android-uis-23080b1f8bda	https://medium.com/androiddevelopers/a-safer-way-to-collect-flows-from-android-uis-23080b1f8bda		no
+OK	200	direct	https://github.com/Kotlin/kotlinx.coroutines/issues/1814	https://github.com/Kotlin/kotlinx.coroutines/issues/1814	runCatching	yes
+OK	200	se-api	https://stackoverflow.com/questions/34172575/android-6-0-permission-denial-requires-permission-android-permission-write-sett	https://api.stackexchange.com/2.3/posts/34172575?site=stackoverflow&filter=withbody	permission	no
+WEAK	200	se-api	https://stackoverflow.com/questions/52707918/viewlifecycleowner-vs-this-for-livedata-observer-in-fragment	https://api.stackexchange.com/2.3/posts/52707918?site=stackoverflow&filter=withbody		no
+OK	200	se-api	https://stackoverflow.com/questions/4837715/how-to-resize-a-bitmap-in-android	https://api.stackexchange.com/2.3/posts/4837715?site=stackoverflow&filter=withbody	Bitmap	no
+OK	200	se-api	https://stackoverflow.com/questions/477572/strange-outofmemory-issue-while-loading-an-image-to-a-bitmap-object	https://api.stackexchange.com/2.3/posts/477572?site=stackoverflow&filter=withbody	OutOfMemoryError	yes
+OK	200	se-api	https://stackoverflow.com/questions/57116335/environment-getexternalstoragedirectory-deprecated	https://api.stackexchange.com/2.3/posts/57116335?site=stackoverflow&filter=withbody	getExternalStorageDirectory|deprecated	yes
+WEAK	200	se-api	https://stackoverflow.com/questions/26903452/avoid-memory-leak-in-singleton	https://api.stackexchange.com/2.3/posts/26903452?site=stackoverflow&filter=withbody		no
+OK	200	direct	https://www.theverge.com/2021/3/22/22345696/google-android-apps-crashing-fix-system-webview	https://www.theverge.com/2021/3/22/22345696/google-android-apps-crashing-fix-system-webview	WebView|crash	yes
+OK	200	direct	https://android-developers.googleblog.com/2024/12/reddit-improved-app-startup-speed-using-baseline-profiles-r8.html	https://android-developers.googleblog.com/2024/12/reddit-improved-app-startup-speed-using-baseline-profiles-r8.html	Reddit|Baseline Profiles|51%	yes
+OK	200	direct	https://blog.duolingo.com/slashed-android-startup-time-baseline-profiles/	https://blog.duolingo.com/slashed-android-startup-time-baseline-profiles/	Baseline|30%|startup	yes
+OK	200	direct	https://engineering.fb.com/2025/10/01/android/accelerating-our-android-apps-with-baseline-profiles/	https://engineering.fb.com/2025/10/01/android/accelerating-our-android-apps-with-baseline-profiles/	Baseline	yes
+OK	200	direct	https://www.gendigital.com/blog/insights/research/how-we-fought-with-anr-rate-in-android-vitals	https://www.gendigital.com/blog/insights/research/how-we-fought-with-anr-rate-in-android-vitals	ANR|SharedPreferences	yes
+DEAD	ERR SSLError	-	https://medium.com/bumble-tech/how-we-achieved-a-6x-reduction-of-anrs-part-2-fixing-anrs-24fedf9a973f	https://medium.com/bumble-tech/how-we-achieved-a-6x-reduction-of-anrs-part-2-fixing-anrs-24fedf9a973f		no
+OK	200	direct	https://www.theguardian.com/technology/2014/dec/29/twitter-2015-date-bug	https://www.theguardian.com/technology/2014/dec/29/twitter-2015-date-bug	Twitter|2015|Android	yes
+OK	200	direct	https://technology.blog.gov.uk/2021/03/24/how-we-fixed-a-strange-week-year-bug/	https://technology.blog.gov.uk/2021/03/24/how-we-fixed-a-strange-week-year-bug/	week year|YYYY	no
+OK	200	direct	https://developer.android.com/build/migrate-to-ksp	https://developer.android.com/build/migrate-to-ksp	kapt|KSP|maintenance mode	no
+OK	200	direct	https://firebase.blog/posts/2021/02/improve-app-stability-with-firebase-crashlytics-and-kotlin/	https://firebase.blog/posts/2021/02/improve-app-stability-with-firebase-crashlytics-and-kotlin/	20%|Kotlin|crashes	yes
+OK	200	direct	https://tech.co/news/microsoft-patches-911-bug	https://tech.co/news/microsoft-patches-911-bug	Teams|911|Pixel	yes
+OK	200	direct	https://timesofindia.indiatimes.com/gadgets-news/google-fixes-bug-that-gave-whatsapp-microphone-access-on-android-phones-apologises-to-users/articleshow/101150235.cms	https://timesofindia.indiatimes.com/gadgets-news/google-fixes-bug-that-gave-whatsapp-microphone-access-on-android-phones-apologises-to-users/articleshow/101150235.cms	WhatsApp|microphone|Privacy Dashboard	yes
+OK	200	direct	https://developer.android.com/topic/performance/issues/bitmap-memory-usage	https://developer.android.com/topic/performance/issues/bitmap-memory-usage	ARGB_8888|RGB_565	no
+OK	200	direct	https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-dispatchers/-i-o.html	https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-dispatchers/-i-o.html	64|blocking|limitedParallelism	no
+OK	200	direct	https://developer.squareup.com/blog/leakcanary-detect-all-memory-leaks/	https://developer.squareup.com/blog/leakcanary-detect-all-memory-leaks/	LeakCanary|OutOfMemoryError	yes
+DEAD	ERR SSLError	-	https://eng.lyft.com/detecting-android-memory-leaks-in-production-29e9c97e2ba1	https://eng.lyft.com/detecting-android-memory-leaks-in-production-29e9c97e2ba1		no
+OK	200	direct	https://engineering.block.xyz/blog/the-leakcanary-method	https://engineering.block.xyz/blog/the-leakcanary-method	LeakCanary|leak trace	yes
+OK	200	direct	https://github.com/invertase/notifee/issues/1107	https://github.com/invertase/notifee/issues/1107	shortService|foreground	yes
+OK	200	direct	https://thehackernews.com/2017/11/android-accessibility-services.html	https://thehackernews.com/2017/11/android-accessibility-services.html	accessibility|30 days	yes
+OK	200	se-api	https://stackoverflow.com/questions/77520968/why-am-i-encountering-the-error-starting-fgs-without-a-type-when-executing-the	https://api.stackexchange.com/2.3/posts/77520968?site=stackoverflow&filter=withbody	Starting FGS without a type	no
+WEAK	200	direct	https://kotlinlang.org/docs/cancellation-and-timeouts.html	https://kotlinlang.org/docs/cancellation-and-timeouts.html		no
+OK	200	direct	https://kotlinlang.org/docs/exception-handling.html	https://kotlinlang.org/docs/exception-handling.html	CoroutineExceptionHandler|SupervisorJob	no
+OK	200	direct	https://developer.android.com/kotlin/coroutines/coroutines-best-practices	https://developer.android.com/kotlin/coroutines/coroutines-best-practices	Inject dispatchers|GlobalScope|main-safe	no
+OK	200	direct	https://developer.android.com/topic/libraries/architecture/viewmodel	https://developer.android.com/topic/libraries/architecture/viewmodel	ViewModel|Context|leak	no
+OK	200	direct	https://developer.android.com/guide/topics/manifest/activity-element	https://developer.android.com/guide/topics/manifest/activity-element	configChanges	no
+OK	200	direct	https://developer.android.com/training/articles/security-config	https://developer.android.com/privacy-and-security/security-config	cleartextTrafficPermitted|pin-set|debug-overrides	no
+OK	200	direct	https://developer.android.com/privacy-and-security/risks/insecure-webview-native-bridges	https://developer.android.com/privacy-and-security/risks/insecure-webview-native-bridges	addJavascriptInterface	no
+OK	200	direct	https://developer.android.com/topic/performance/vitals	https://developer.android.com/google/play/vitals	bad behavior threshold|1.09%|0.47%	no
+OK	200	direct	https://developer.android.com/develop/ui/compose/side-effects	https://developer.android.com/develop/ui/compose/side-effects	LaunchedEffect|rememberUpdatedState|DisposableEffect	no
+OK	200	direct	https://developer.android.com/develop/ui/compose/lists	https://developer.android.com/develop/ui/compose/lists	key|LazyColumn|contentType	no
+OK	200	direct	https://developer.android.com/develop/ui/compose/state	https://developer.android.com/develop/ui/compose/state	rememberSaveable|state hoisting	no
+OK	200	direct	https://developer.android.com/training/data-storage/room/migrating-db-versions	https://developer.android.com/training/data-storage/room/migrating-db-versions	Migration|fallbackToDestructiveMigration|exportSchema	no
+OK	200	direct	https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started/define-work	https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started/define-work	expedited|WorkRequest	no
+OK	200	direct	https://developer.android.com/studio/publish/app-signing	https://developer.android.com/studio/publish/app-signing	Play App Signing|upload key	no
+DEAD	ERR SSLError	-	https://developer.android.com/guide/topics/resources/pluralization	https://developer.android.com/guide/topics/resources/pluralization		no
+OK	200	direct	https://developer.android.com/training/basics/supporting-devices/languages	https://developer.android.com/training/basics/supporting-devices/languages	RTL|supportsRtl	no
+OK	200	direct	https://developer.android.com/guide/topics/resources/app-languages	https://developer.android.com/guide/topics/resources/app-languages	per-app language	no
+OK	200	direct	https://developer.android.com/about/versions/12/behavior-changes-12	https://developer.android.com/about/versions/12/behavior-changes-12	pending intent mutability|exported|exact alarm	no
+OK	200	direct	https://developer.android.com/about/versions/14/behavior-changes-14	https://developer.android.com/about/versions/14/behavior-changes-14	foreground service types|exact alarms|Dynamic code loading	no
+OK	200	direct	https://developer.android.com/develop/ui/views/launch/splash-screen	https://developer.android.com/develop/ui/views/launch/splash-screen	SplashScreen|Android 12	no
+OK	200	direct	https://developer.android.com/guide/navigation/custom-back/predictive-back-gesture	https://developer.android.com/guide/navigation/custom-back/predictive-back-gesture	predictive back|OnBackPressedCallback	no
+OK	200	direct	https://developer.android.com/topic/performance/appstartup/analysis-optimization	https://developer.android.com/topic/performance/appstartup/analysis-optimization	TTID|TTFD|reportFullyDrawn	no
+OK	200	direct	https://developer.android.com/reference/android/os/StrictMode	https://developer.android.com/reference/android/os/StrictMode	StrictMode	no
+OK	200	direct	https://developer.android.com/guide/components/activities/process-lifecycle	https://developer.android.com/guide/components/activities/process-lifecycle	process|cached|foreground	no
+OK	200	direct	https://github.com/doublesymmetry/react-native-track-player/issues/2327	https://github.com/doublesymmetry/react-native-track-player/issues/2327	RECEIVER_EXPORTED|SecurityException	yes
+OK	200	direct	https://github.com/react/react-native/issues/52594	https://github.com/react/react-native/issues/52594	16KB|alignment	yes
+OK	200	direct	https://github.com/tailscale/tailscale/issues/20725	https://github.com/tailscale/tailscale/issues/20725	was already used|LazyColumn	yes
+OK	200	direct	https://github.com/nextcloud/talk-android/issues/5073	https://github.com/nextcloud/talk-android/issues/5073	infinity maximum height	yes
+OK	200	direct	https://github.com/hrydgard/ppsspp/issues/13684	https://github.com/hrydgard/ppsspp/issues/13684	FileUriExposedException|content://	yes
+OK	200	direct	https://github.com/nextcloud/android-library/issues/336	https://github.com/nextcloud/android-library/issues/336	Android 9|org.apache.http.legacy	yes
+OK	200	direct	https://github.com/react/react-native/issues/38660	https://github.com/react/react-native/issues/38660	Namespace not specified|AGP	yes
+OK	200	direct	https://github.com/google/bundletool/issues/109	https://github.com/google/bundletool/issues/109	native library|split	yes
+OK	200	direct	https://github.com/ChuckerTeam/chucker/issues/487	https://github.com/ChuckerTeam/chucker/issues/487	Cannot access database on the main thread	yes
+OK	200	direct	https://github.com/processing/processing-android/issues/737	https://github.com/processing/processing-android/issues/737	65536|single dex	yes
+OK	200	direct	https://github.com/Kotlin/kotlinx.serialization/issues/2861	https://github.com/Kotlin/kotlinx.serialization/issues/2861	MinifyEnabled|is not found	yes
+OK	200	direct	https://github.com/opentok/opentok-android-sdk-samples/issues/414	https://github.com/opentok/opentok-android-sdk-samples/issues/414	BLUETOOTH_CONNECT|API level 31	yes
+OK	200	direct	https://github.com/invertase/notifee/issues/501	https://github.com/invertase/notifee/issues/501	lockscreen|full screen	yes
+OK	200	direct	https://handstandsam.com/2021/01/15/my-mutablestateflow-didnt-emit/	https://handstandsam.com/2021/01/15/my-mutablestateflow-didnt-emit/	MutableStateFlow|equals	yes
+OK	200	direct	https://github.com/ivpusic/react-native-image-crop-picker/issues/2135	https://github.com/ivpusic/react-native-image-crop-picker/issues/2135	READ_MEDIA_VISUAL_USER_SELECTED	yes
+OK	200	direct	https://github.com/PureWriter/ToastCompat/issues/16	https://github.com/PureWriter/ToastCompat/issues/16	getView|deprecated	yes
+OK	200	direct	https://github.com/android/codelab-android-workmanager/issues/16	https://github.com/android/codelab-android-workmanager/issues/16	100 distinct jobs	yes
+OK	200	direct	https://github.com/google/gson/issues/1657	https://github.com/google/gson/issues/1657	null|default	yes
+OK	200	direct	https://github.com/owncloud/android/issues/4813	https://github.com/owncloud/android/issues/4813	_binding|onDestroyView	yes
+OK	200	direct	https://github.com/android/sunflower/issues/239	https://github.com/android/sunflower/issues/239	unknown to this NavController	yes
+OK	200	direct	https://android-developers.googleblog.com/2025/11/raising-bar-on-battery-performance.html	https://android-developers.googleblog.com/2025/11/raising-bar-on-battery-performance.html	wake lock|5%	yes
+OK	200	direct	https://github.com/firebase/firebase-android-sdk/issues/5218	https://github.com/firebase/firebase-android-sdk/issues/5218	database is locked|SQLITE_BUSY	yes
+OK	200	direct	https://bayton.org/android/android-14-minimum-sdk/	https://bayton.org/android/android-14-minimum-sdk/	Android 14|23	yes
+DEAD	ERR SSLError	-	https://tech.instacart.com/migrating-to-jetpack-compose-587e912ca858	https://tech.instacart.com/migrating-to-jetpack-compose-587e912ca858		no
+DEAD	ERR SSLError	-	https://medium.com/androiddevelopers/jetpack-compose-before-and-after-8b43ba0b7d4f	https://medium.com/androiddevelopers/jetpack-compose-before-and-after-8b43ba0b7d4f		no
+OK	200	direct	https://www.theverge.com/2023/10/16/23919957/pixel-6-android-14-upgrade-bugs-multiple-user-profiles	https://www.theverge.com/2023/10/16/23919957/pixel-6-android-14-upgrade-bugs-multiple-user-profiles	Pixel|multiple|storage	yes
+OK	200	direct	https://github.com/simplex-chat/simplex-chat/issues/6988	https://github.com/simplex-chat/simplex-chat/issues/6988	snapshot was taken	yes
+OK	200	se-api	https://stackoverflow.com/questions/76931031/warning-app-must-target-android-13-api-level-33-or-higher-it-does	https://api.stackexchange.com/2.3/posts/76931031?site=stackoverflow&filter=withbody	target	yes
+DEAD	429	-	http://code.hootsuite.com/orientation-changes-on-android/	http://code.hootsuite.com/orientation-changes-on-android/		no
+OK	200	se-api	https://stackoverflow.com/questions/72664186/why-did-android-13-remove-the-foreground-service-notification	https://api.stackexchange.com/2.3/posts/72664186?site=stackoverflow&filter=withbody	Android 13|foreground service	yes
+OK	200	direct	https://github.com/invertase/notifee/issues/1248	https://github.com/invertase/notifee/issues/1248	dismissible|Android 14	no
+OK	200	direct	https://hifromajay.github.io/papers/mobilesoft19.pdf	https://hifromajay.github.io/papers/mobilesoft19.pdf	crash|Android	no
+OK	200	direct	https://developer.squareup.com/blog/announcing-shark-smart-heap-analysis-reports-for-kotlin/	https://developer.squareup.com/blog/announcing-shark-smart-heap-analysis-reports-for-kotlin/	Shark|heap	yes
+OK	200	direct	https://developer.squareup.com/blog/measure-measure-measure/	https://developer.squareup.com/blog/measure-measure-measure/	build|measure	yes
+WEAK	200	direct	https://chris.banes.dev/composable-metrics/	https://banes.dev/	metrics	no
+OK	200	direct	https://jakewharton.com/androids-java-8-support/	https://jakewharton.com/androids-java-8-support/	D8|desugar|lambda	yes
+OK	200	direct	https://blog.thunderbird.net/2022/06/revealed-thunderbird-on-android-plans-k9/	https://blog.thunderbird.net/2022/06/revealed-thunderbird-on-android-plans-k9/	K-9|Thunderbird	yes
+OK	200	extra:direct	https://developer.android.com/tools/adb	https://developer.android.com/tools/adb	adb|wireless|pair	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	adb 1:34.0.4-1build3 arch=arm64	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://developer.android.com/tools/apksigner	https://developer.android.com/tools/apksigner	apksigner|verify|print-certs	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	apksigner 31.0.2-1ubuntu1 arch=all	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/aapt	https://launchpad.net/ubuntu/noble/+package/aapt	aapt|Android Asset Packaging	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	aapt 1:14~beta1-2build3 arch=arm64	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://developer.android.com/tools/zipalign	https://developer.android.com/tools/zipalign	zipalign|align	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	zipalign 1:10.0.0+r36-1ubuntu2 arch=arm64	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://apktool.org/	https://apktool.org/	apktool|resources	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	apktool 2.7.0+dfsg-7 arch=arm64	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/dexdump	https://launchpad.net/ubuntu/noble/+package/dexdump	dexdump|dex	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	dexdump 14.0.0+r15-1ubuntu2 arch=arm64	licence=Apache-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://openjdk.org/projects/jdk/17/	https://openjdk.org/projects/jdk/17/	JDK 17	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	openjdk-17-jdk-headless 17.0.20.1+1-1~24.04 arch=arm64	licence=GPL-2.0-only WITH Classpath-exception-2.0 (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/xmlstarlet	https://launchpad.net/ubuntu/noble/+package/xmlstarlet	xmlstarlet|XML	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	xmlstarlet 1.6.1-4 arch=arm64	licence=MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://developers.google.com/speed/webp/docs/cwebp	https://developers.google.com/speed/webp/docs/cwebp	cwebp|WebP	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	webp 1.3.2-0.4build3 arch=arm64	licence=BSD-3-Clause (copyright Ubuntu)	yes
+OK	200	extra:direct	https://sqlite.org/cli.html	https://sqlite.org/cli.html	sqlite3|command line	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	sqlite3 3.45.1-1ubuntu2.8 arch=arm64	licence=domaine public (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/BurntSushi/ripgrep	https://github.com/BurntSushi/ripgrep	ripgrep|search	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	ripgrep 14.1.0-1 arch=arm64	licence=Unlicense OR MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://cli.github.com/manual/	https://cli.github.com/manual/	gh|GitHub CLI	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/universe/binary-arm64/Packages.xz	gh 2.45.0-1ubuntu0.3 arch=arm64	licence=MIT (copyright Ubuntu)	yes
+OK	200	extra:direct	https://launchpad.net/ubuntu/noble/+package/unzip	https://launchpad.net/ubuntu/noble/+package/unzip	unzip|zip	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble-updates/main/binary-arm64/Packages.xz	unzip 6.0-28ubuntu4.1 arch=arm64	licence=Info-ZIP (copyright Ubuntu)	yes
+OK	200	extra:direct	https://imagemagick.org/script/compare.php	https://imagemagick.org/script/compare.php/	compare	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	imagemagick 8:6.9.12.98+dfsg1-5.2build2 arch=arm64	licence=ImageMagick (copyright Ubuntu)	yes
+OK	200	extra:direct	https://www.shellcheck.net/	https://www.shellcheck.net/	ShellCheck|shell	yes
+OK	200	extra:apt-ports-arm64	http://ports.ubuntu.com/ubuntu-ports/dists/noble/universe/binary-arm64/Packages.xz	shellcheck 0.9.0-1 arch=arm64	licence=GPL-3.0-or-later (copyright Ubuntu)	yes
+OK	200	extra:direct	https://github.com/androguard/androguard	https://github.com/androguard/androguard	androguard|APK	yes
+OK	200	extra:pypi	https://pypi.org/pypi/androguard/json	androguard	licence=Apache-2.0	yes
+OK	200	extra:direct	https://github.com/android/nowinandroid	https://github.com/android/nowinandroid	nowinandroid	yes
+OK	200	extra:github-api	https://api.github.com/repos/android/nowinandroid	https://github.com/android/nowinandroid	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/android/nowinandroid/main/docs/ArchitectureLearningJourney.md	docs/ArchitectureLearningJourney.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/android/architecture-samples	https://github.com/android/architecture-samples	architecture-samples	yes
+OK	200	extra:github-api	https://api.github.com/repos/android/architecture-samples	https://github.com/android/architecture-samples	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/android/architecture-samples/main/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/android/compose-samples	https://github.com/android/compose-samples	compose-samples	yes
+OK	200	extra:github-api	https://api.github.com/repos/android/compose-samples	https://github.com/android/compose-samples	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/android/compose-samples/main/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/android/platform-samples	https://github.com/android/platform-samples	platform-samples	yes
+OK	200	extra:github-api	https://api.github.com/repos/android/platform-samples	https://github.com/android/platform-samples	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/android/platform-samples/main/samples	samples	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/android/performance-samples	https://github.com/android/performance-samples	performance-samples	yes
+OK	200	extra:github-api	https://api.github.com/repos/android/performance-samples	https://github.com/android/performance-samples	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/android/performance-samples/main/MacrobenchmarkSample	MacrobenchmarkSample	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/square/leakcanary	https://github.com/square/leakcanary	leakcanary	yes
+OK	200	extra:github-api	https://api.github.com/repos/square/leakcanary	https://github.com/square/leakcanary	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/square/leakcanary/main/docs/fundamentals-how-leakcanary-works.md	docs/fundamentals-how-leakcanary-works.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/mrmans0n/compose-rules	https://github.com/mrmans0n/compose-rules	compose-rules	yes
+OK	200	extra:github-api	https://api.github.com/repos/mrmans0n/compose-rules	https://github.com/mrmans0n/compose-rules	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/mrmans0n/compose-rules/main/docs/rules.md	docs/rules.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/takahirom/roborazzi	https://github.com/takahirom/roborazzi	roborazzi	yes
+OK	200	extra:github-api	https://api.github.com/repos/takahirom/roborazzi	https://github.com/takahirom/roborazzi	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/takahirom/roborazzi/main/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/Kotlin/kotlinx.coroutines	https://github.com/Kotlin/kotlinx.coroutines	kotlinx.coroutines	yes
+OK	200	extra:github-api	https://api.github.com/repos/Kotlin/kotlinx.coroutines	https://github.com/Kotlin/kotlinx.coroutines	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/Kotlin/kotlinx.coroutines/master/docs/topics/exception-handling.md	docs/topics/exception-handling.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/urbandroid-team/dont-kill-my-app	https://github.com/urbandroid-team/dont-kill-my-app	dont-kill-my-app	yes
+OK	200	extra:github-api	https://api.github.com/repos/urbandroid-team/dont-kill-my-app	https://github.com/urbandroid-team/dont-kill-my-app	spdx=CC-BY-4.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/urbandroid-team/dont-kill-my-app/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/ktlint/ktlint	https://github.com/ktlint/ktlint	ktlint	yes
+OK	200	extra:github-api	https://api.github.com/repos/ktlint/ktlint	https://github.com/ktlint/ktlint	spdx=MIT archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/ktlint/ktlint/master/documentation/release-latest/docs/rules/standard.md	documentation/release-latest/docs/rules/standard.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/detekt/detekt	https://github.com/detekt/detekt	detekt	yes
+OK	200	extra:github-api	https://api.github.com/repos/detekt/detekt	https://github.com/detekt/detekt	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/detekt/detekt/main/config/detekt/detekt.yml	config/detekt/detekt.yml	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/JakeWharton/diffuse	https://github.com/JakeWharton/diffuse	diffuse	yes
+OK	200	extra:github-api	https://api.github.com/repos/JakeWharton/diffuse	https://github.com/JakeWharton/diffuse	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/JakeWharton/diffuse/trunk/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/google/bundletool	https://github.com/google/bundletool	bundletool	yes
+OK	200	extra:github-api	https://api.github.com/repos/google/bundletool	https://github.com/google/bundletool	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/google/bundletool/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/skylot/jadx	https://github.com/skylot/jadx	jadx	yes
+OK	200	extra:github-api	https://api.github.com/repos/skylot/jadx	https://github.com/skylot/jadx	spdx=Apache-2.0 archived=false	yes
+OK	200	extra:lire_dabord	https://raw.githubusercontent.com/skylot/jadx/master/README.md	README.md	fichier ou dossier présent	yes
+OK	200	extra:direct	https://github.com/mobile-next/mobile-mcp	https://github.com/mobile-next/mobile-mcp	mobile-mcp|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@mobilenext/mobile-mcp	@mobilenext/mobile-mcp	licence=Apache-2.0	yes
+OK	200	extra:direct	https://github.com/upstash/context7	https://github.com/upstash/context7	context7|MCP	yes
+OK	200	extra:npm	https://registry.npmjs.org/@upstash/context7-mcp	@upstash/context7-mcp	licence=MIT	yes
+OK	200	extra:direct	https://github.com/github/github-mcp-server	https://github.com/github/github-mcp-server	github-mcp-server|MCP	yes
+OK	200	extra:github-release	https://github.com/github/github-mcp-server/releases/latest	github/github-mcp-server	licence=MIT	yes
+OK	200	extra:direct	https://github.com/modelcontextprotocol/servers/tree/main/src/git	https://github.com/modelcontextprotocol/servers/tree/main/src/git	git|MCP	yes
+OK	200	extra:pypi	https://pypi.org/pypi/mcp-server-git/json	mcp-server-git	licence=MIT	yes

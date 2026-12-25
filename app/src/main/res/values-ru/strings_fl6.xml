@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lane L2, 0.4 (FL6): Gemini API-key mode for agy. -->
+<resources>
+    <string name="fl6_key_row_title">Ключ API Gemini</string>
+    <string name="fl6_key_field_label">Ключ Gemini API</string>
+    <string name="fl6_key_field_placeholder">Вставьте ключ (AIza…)</string>
+    <string name="fl6_key_get">Получить ключ</string>
+    <string name="fl6_key_verify">Проверить</string>
+    <string name="fl6_key_verifying">Проверка ключа…</string>
+    <string name="fl6_key_ok">Ключ в порядке</string>
+    <string name="fl6_key_saved">Ключ сохранён ····%1$s</string>
+    <string name="fl6_key_active_title">Ключ Gemini API</string>
+    <string name="fl6_key_active_sub">Только Gemini</string>
+    <string name="fl6_key_use_google">Вернуться ко входу через Google</string>
+    <string name="fl6_key_forget">Удалить ключ</string>
+    <string name="fl6_key_hint_shape">Не похоже на ключ Gemini (он начинается с AIza).</string>
+    <string name="fl6_key_show_details">Подробнее</string>
+    <string name="fl6_key_error_empty">Сначала вставьте ключ.</string>
+    <string name="fl6_key_error_busy">Дождитесь окончания текущей задачи, затем проверьте.</string>
+    <string name="fl6_key_error_invalid">Google отклоняет этот ключ. Проверьте его или создайте новый.</string>
+    <string name="fl6_key_error_permission">У ключа нет доступа к Gemini API. Создайте ключ в AI Studio.</string>
+    <string name="fl6_key_error_quota">Квота ключа исчерпана. Повторите позже или используйте другой ключ.</string>
+    <string name="fl6_key_error_region">Gemini API недоступен в вашем регионе.</string>
+    <string name="fl6_key_error_network">Нет связи с Google. Проверьте сеть и повторите.</string>
+    <string name="fl6_key_error_timeout">Нет ответа за 30 с. Повторите (медленная сеть?).</string>
+    <string name="fl6_key_error_old_agy">Эта версия Antigravity не поддерживает ключи. Обновите её.</string>
+    <string name="fl6_key_error_unknown">Проверка не удалась. Смотрите подробности.</string>
+</resources>
