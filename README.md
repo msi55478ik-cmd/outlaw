@@ -1,5 +1,15 @@
 # Outlaw
 
+> **I never had a computer.** I'm Sam, a high-school student in Côte d'Ivoire. My only machine is a budget Android phone — so I built a coding agent that lives inside the phone. No laptop, no server: just a phone, turned into a machine that can code.
+>
+> Built on the open-source Mobile Harness foundation — credit where it's due — then rebuilt into my own agent, my own approvals, my own machine.
+>
+> **Download:** [Outlaw 0.2.7 release](https://github.com/msi55478ik-cmd/outlaw/releases/tag/v0.2.7) · MIT license · Android 9+, ARM64
+>
+> If you believe a phone should be enough to start building, a ⭐ helps more people find it.
+
+<img src="assets/readme/terminal.png" width="280" alt="Outlaw Linux terminal (Ubuntu 24.04, PRoot) running on an Android phone">
+
 Outlaw is an autonomous coding agent harness for Android phones. It runs its own native agent (your own API keys,
 Gemini first, plus the other labs' model-native profiles), a real Linux environment (PRoot) for builds and commands,
 and optional external CLI engines (Claude Code, DeepSeek Harness, Antigravity, Cursor, Copilot). In « Demander » mode every
