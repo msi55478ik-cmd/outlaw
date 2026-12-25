@@ -8,7 +8,6 @@
 >
 > If you believe a phone should be enough to start building, a ⭐ helps more people find it.
 
-<img src="assets/readme/terminal.png" width="280" alt="Outlaw Linux terminal (Ubuntu 24.04, PRoot) running on an Android phone">
 
 Outlaw is an autonomous coding agent harness for Android phones. It runs its own native agent (your own API keys,
 Gemini first, plus the other labs' model-native profiles), a real Linux environment (PRoot) for builds and commands,
